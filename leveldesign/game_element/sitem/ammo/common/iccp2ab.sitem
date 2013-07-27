@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.4 $" State="modified">
+  <PARENT Filename="_gcp2a.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="autolaunch ammo blunt"/>
+      <ATOM Name="origin" Value="common"/>
+      <ATOM Name="family" Value="ammo"/>
+      <ATOM Name="CraftPlan" Value="bccpea01.sbrick"/>
+    </STRUCT>
+    <STRUCT Name="ammo">
+      <ATOM Name="damage type" Value="Blunt"/>
+      <ATOM Name="long range limit" Value="long"/>
+      <ATOM Name="medium range limit" Value="0.5*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="short range limit" Value="0.3*&quot;ammo.long range limit&quot;"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="BK_generic_brick.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Nov 14 13:48:59 2002 (favre) .ammo.medium range limit = 0.5*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Thu Nov 14 13:48:59 2002 (favre) .ammo.short range limit = 0.3*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Fri Sep 19 15:56:48 2003 (coutelas) .AsBrick.Client.IconBack = BK_zorai_brick.tga
+Fri Sep 19 15:56:48 2003 (coutelas) .ammo.weapon type = autolaunch zorai
+Fri Sep 19 15:56:48 2003 (coutelas) .faber.Skill = zorai autolaunch ammo craft
+Fri Sep 19 16:00:07 2003 (coutelas) .ammo.damage type = Blunt
+Fri Sep 19 16:00:07 2003 (coutelas) .basics.name = zorai autolaunch ammo blunt
+Fri Sep 19 16:00:07 2003 (coutelas) .faber.Skill = zorai autolaunch blunt ammo craft
+Mon Sep 27 14:12:18 2004 (peloille) .ammo.magazine = </LOG>
+</FORM>

@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="Consommable"/>
+      <ATOM Name="origin" Value="common"/>
+      <ATOM Name="family" Value="consumable"/>
+      <ATOM Name="stackable" Value="99"/>
+      <ATOM Name="Drop or Sell" Value="true"/>
+      <ATOM Name="Bulk" Value="1"/>
+      <ATOM Name="Saleable" Value="false"/>
+      <ATOM Name="Consumable" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="ico_mission_medicine.tga"/>
+      <ATOM Name="icon background" Value="BK_Outpost.tga"/>
+      <ATOM Name="icon overlay" Value="ico_mission_medicine.tga"/>
+      <ATOM Name="IconOverColor" Value="175,250,180"/>
+    </STRUCT>
+    <STRUCT Name="Consumable">
+      <ATOM Name="Family" Value="desert_forage_success"/>
+      <ATOM Name="OverdoseTimer" Value="600"/>
+      <ATOM Name="ConsumptionTime" Value="3"/>
+      <ATOM Name="BreakWhenHit" Value="true"/>
+      <ATOM Name="Sit" Value="false"/>
+      <ATOM Name="StandUp" Value="true"/>
+      <ATOM Name="Swim" Value="false"/>
+      <ATOM Name="Mektoub" Value="false"/>
+      <ATOM Name="Property 0" Value="SP_MOD_FORAGE_SUCCESS:desert:1:0:600:0"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Wed Oct 19 15:39:11 2005 (peloille) .Consumable.Property 0 = SP_CHG_CHARAC:Dexterity:0.1:0:3600:0
+Fri Sep 29 14:33:17 2006 (coutelas) .Consumable.Family = forage_success
+Fri Sep 29 14:33:17 2006 (coutelas) .Consumable.Property 0 = SP_MOD_FORAGE_SUCCESS:desert:0.1:0:3600:0
+Tue Jun 12 18:33:24 2007 (coutelas) .Consumable.Family = desert_forage_success
+Tue Jun 12 18:33:24 2007 (coutelas) .Consumable.OverdoseTimer = 600</LOG>
+</FORM>

@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_fame_none.creature"/>
+  <PARENT Filename="fyha1.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Level" Value="2.5"/>
+      <ATOM Name="PlayerSkillLevel" Value="25"/>
+      <ATOM Name="NbPlayers" Value="3"/>
+      <ATOM Name="PlayerHpLevel" Value="70"/>
+      <ATOM Name="NbHitToKillPlayer" Value="100"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.002777778"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Color" Value="5"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Color" Value="5"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Color" Value="5"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Color" Value="5"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="1.66"/>
+        <ATOM Name="RunSpeed" Value="6"/>
+      </STRUCT>
+      <ATOM Name="life" Value="250"/>
+      <ATOM Name="AttackSpeed" Value="3"/>
+      <ATOM Name="LifeRegen" Value="2"/>
+      <ATOM Name="AttackLevel" Value="25"/>
+      <ATOM Name="DefenseLevel" Value="25"/>
+      <ATOM Name="XPLevel" Value="25"/>
+      <ATOM Name="TauntLevel" Value="1"/>
+      <ATOM Name="RegionForce" Value="1"/>
+      <ATOM Name="ForceLevel" Value="3"/>
+      <ATOM Name="LocalCode" Value="3"/>
+      <ATOM Name="DodgeAsDefense" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="Quantity" Value="1"/>
+        <ATOM Name="MinQuality" Value="1"/>
+        <ATOM Name="MaxQuality" Value="1"/>
+        <ATOM Name="AssociatedItem" Value="newbie_plans.sitem"/>
+        <ATOM Name="PresenceProbabilities" Value="10"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="Attackable" Value="true"/>
+      <ATOM Name="LootHarvestState" Value="Lootable"/>
+      <ATOM Name="XPGainCoef" Value="1"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="DistModulator" Value="0.1"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingFactor" Value="20"/>
+      <ATOM Name="SlashingFactor" Value="20"/>
+      <ATOM Name="BluntFactor" Value="20"/>
+      <ATOM Name="RotFactor" Value="20"/>
+      <ATOM Name="AcidFactor" Value="15"/>
+      <ATOM Name="ColdFactor" Value="15"/>
+      <ATOM Name="FireFactor" Value="10"/>
+      <ATOM Name="PoisonFactor" Value="10"/>
+      <ATOM Name="ElectricityFactor" Value="10"/>
+      <ATOM Name="ShockFactor" Value="10"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="10"/>
+      <ATOM Name="Sleep" Value="10"/>
+      <ATOM Name="Stun" Value="10"/>
+      <ATOM Name="Root" Value="10"/>
+      <ATOM Name="Blind" Value="10"/>
+      <ATOM Name="Snare" Value="10"/>
+      <ATOM Name="Slow" Value="10"/>
+      <ATOM Name="Acid" Value="10"/>
+      <ATOM Name="Cold" Value="10"/>
+      <ATOM Name="Electricity" Value="10"/>
+      <ATOM Name="Fire" Value="10"/>
+      <ATOM Name="Poison" Value="10"/>
+      <ATOM Name="Rot" Value="10"/>
+    </STRUCT>
+    <ATOM Name="action_cfg" Value="1000f"/>
+    <ATOM Name="creature_level" Value="12"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Apr 07 18:53:36 2006 (gueney) .Basics.AttackLevel = 25
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.DefenseLevel = 25
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.ForceLevel = 3
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.Level = 2.5
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.LifeRegen = 2
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.LocalCode = 3
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.NbHitToKillPlayer = 100
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.PlayerHpLevel = 70
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.PlayerSkillLevel = 25
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.XPLevel = 25
+Fri Apr 07 18:53:36 2006 (gueney) .Basics.life = 250
+Fri Apr 07 18:53:36 2006 (gueney) .Harvest.MP1.AssociatedItem = newbie_plans.sitem
+Fri Apr 07 18:53:36 2006 (gueney) .Harvest.MP1.MaxQuality = 1
+Fri Apr 07 18:53:36 2006 (gueney) .Harvest.MP1.MinQuality = 1
+Fri Apr 07 18:53:36 2006 (gueney) .Harvest.MP1.PresenceProbabilities = 10
+Fri Apr 07 18:53:36 2006 (gueney) .Harvest.MP1.Quantity = 1</LOG>
+</FORM>

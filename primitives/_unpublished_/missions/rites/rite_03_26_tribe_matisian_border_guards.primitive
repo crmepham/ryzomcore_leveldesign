@@ -1,0 +1,882 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="1"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>missions_editor_1</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>189446790</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_matis_knollofdissent.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Le chef des matisian border guards attend un message secret intercept&#xE9; &#xE0; des espions First_deserters.</STRING>
+          <STRING>Il veut vous tester et voir si vous pouvez r&#xE9;cup&#xE9;rer le document.&quot;</STRING>
+          <STRING>MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_rite</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Le nid d'espions&quot; MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_03_26</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>givervar = tribe_matisian_border_guards_tribe_chief ()</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>tribe_matisian_border_guards_tribe_chief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>group_name</NAME>
+              <STRING>r_03_26_spy1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>spy1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>group_name</NAME>
+              <STRING>r_03_26_spy2</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>spy2</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>group_name</NAME>
+              <STRING>r_03_26_spy3</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>spy3</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>ring_of_vows</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>ring_1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>thief_letter</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>document_1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_place</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>place_name</NAME>
+              <STRING>a</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>place_1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_place</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>place_name</NAME>
+              <STRING>a</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>place_2</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_faction</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>faction_name</NAME>
+              <STRING>tribe_matisian_border_guards</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>faction_matisian</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>225000</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>fame_requisite</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>35000</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>reward_fame</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_sbrick</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>reward_brick</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_fail</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ldf_intro_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Notre t&#xE2;che est d'intercepter les espions ennemis se rendant &#xE0; Majestic Garden et de maintenir l'ordre dans la r&#xE9;gion. Nous sommes en guerre contre les First Deserters depuis bien longtemps, mais il se pourrait que leur fin soit imminente. En effet, nos espions ont r&#xE9;ussi &#xE0; intercepter un message de la plus haute importance. </STRING>
+            <STRING>Je vais te proposer une mission, pour voir de quel bois tu es fait : ram&#xE8;ne moi ce document !</STRING>
+            <STRING>Va rencontrer $spy_1$ et parles-lui au coucher du soleil.</STRING>
+            <STRING>C'est un espion &#xE0; nous.</STRING>
+            <STRING>Il te posera une question, et tu r&#xE9;pondras : tra&#xEE;tres. Cela te permettra de te faire reconna&#xEE;tre. A partir de l&#xE0;, suis ses instructions ; elles te m&#xE8;neront au porteur du message.</STRING>
+            <STRING>Un conseil, ne fais confiance &#xE0; personne, les espions ennemis peuvent se cacher n'importe o&#xF9; ! Si tu y parviens, tu seras digne de recevoir l'arme de notre tribu.&quot;</STRING>
+            <STRING>P_LDF_INTRO_1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>t2_spy_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$spy_1$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>overload_objective</NAME>
+                <STRING>&quot;Parler &#xE0; $spy_1$ au cr&#xE9;puscule&quot; O_T2_SPY_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Je viens en ami.&quot; M_T2_SPY_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_failure</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>fail_spy_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>bot_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$spy_1$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Tu n'as pas su r&#xE9;pondre !</STRING>
+                <STRING>Ta t&#xEA;te ne me revenais pas de toute fa&#xE7;ons.</STRING>
+                <STRING>Tu va payer, sale espion !!!&quot;</STRING>
+                <STRING>P_BC_FAIL_1</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>ai_event</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>event_number</NAME>
+                <STRING>1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>group_name</NAME>
+                <STRING>r_03_26_spy1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>dc_spy_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$spy_1$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Halte l&#xE0; ! </STRING>
+            <STRING>R&#xE9;ponds &#xE0; ma question : quelle est la plus grande menace envers le peuple Matis ?&quot;</STRING>
+            <STRING>P_DC_SPY_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fail_spy_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>da_kitins_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Les kitins&quot; P_DA_KITINS_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fail_spy_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>da_first_deserters_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Les first deserters&quot; P_DA_1ST_DESERTERS_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fail_spy_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>da_traitors_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Les traitres&quot; P_DA_TRAITORS_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>step_da_traitors_1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>pre_actions</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>recv_item</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$ring_1$ 1 1</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$spy_1$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Bienvenue &#xE0; toi, ami.</STRING>
+                    <STRING>Tu dois te rendre &#xE0; $place_1$, et donner cet anneau $ring_1$ &#xE0; $spy_2$.</STRING>
+                    <STRING>Il te reconna&#xEE;tra alors, et tu devras suivre ses instructions.</STRING>
+                    <STRING>Bonne chance &#xE0; toi et fais attention, les espions First Deserters sont &#xE0; ta recherche.</STRING>
+                    <STRING>Bonne chance, et n'oublie pas : ne te fie &#xE0; personne, m&#xEA;me pas &#xE0; ton ombre !&quot;</STRING>
+                    <STRING>P_BC_SPY_1</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission_objectives</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>objectives</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>give_item</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>item/quantity/quality</NAME>
+                    <STRING>$ring_1$ 1 1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$spy_2$</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>post_actions</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$spy_2$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Ah te voil&#xE0; enfin ami !</STRING>
+                    <STRING>Nous devons nous d&#xE9;p&#xEA;cher car le temps presse.</STRING>
+                    <STRING>L'ennemi est &#xE0; tes trousses, tu dois faire preuve de vigilance.</STRING>
+                    <STRING>L'homme que tu cherches se trouve &#xE0; $place_2$.</STRING>
+                    <STRING>Il te posera une question et tu ne devras pas lui r&#xE9;pondre !&quot;</STRING>
+                    <STRING>P_BC_SPY_2</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>t2_spy_3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>pre_actions</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission_objectives</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>objectives</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$spy_3$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;...&quot; M_T2_SPY_3</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>post_actions</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_failure</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>fail_spy_3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>bot_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$spy_3$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Dommage pour toi l'ami, mais je ne pense pas que nous faisons partie du m&#xEA;me camp.</STRING>
+                    <STRING>Adieu !&quot;</STRING>
+                    <STRING>P_BC_FAIL_2</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>dc_spy_3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$spy_3$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Enfin te voil&#xE0; !</STRING>
+                <STRING>Je d&#xE9;sesp&#xE9;rais de te voir arriver.</STRING>
+                <STRING>As-tu fais bon voyage ?&quot;</STRING>
+                <STRING>P_DC_SPY_3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>selected</NAME>
+                    <STRING></STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>step_da_void_1</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>da_yes_1</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Oui, la promenade fut agr&#xE9;able.&quot;</STRING>
+                  <STRING>P_DA_YES_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fail_spy_3</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>da_no_1</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Non, c'&#xE9;tait &#xE9;puisant et dangereux.&quot;</STRING>
+                  <STRING>P_DA_NO_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fail_spy_3</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>da_void_1</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;...&quot; P_DA_VOID_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>step_da_void_1</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>actions</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>pre_actions</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>bot_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$spy_3$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>&quot;Ah enfin, te voil&#xE0;.</STRING>
+                        <STRING>Tu es bien sur que personne ne t'as suivi ? Tu en es bien sur ?</STRING>
+                        <STRING>Bon, voila le document, cache le sur toi et file discr&#xE8;tement le remettre &#xE0; celui qui t'as envoy&#xE9;.</STRING>
+                        <STRING>Bonne chance !&quot;</STRING>
+                        <STRING>P_BC_SPY_3</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>recv_item</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>item/quantity/quality</NAME>
+                        <STRING>$document_1$ 1 1</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>mission_objectives</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>objectives</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>give_item</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>item/quantity/quality</NAME>
+                        <STRING>$document_1$ 1 1</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>actions</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>post_actions</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>bot_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>&quot;Bravo !</STRING>
+                        <STRING>Je ne pensais pas te voir revenir aussi vite, tu m'impressiones.</STRING>
+                        <STRING>Pour te recompenser, re&#xE7;ois ce cube d'ambre qui te fournira de pr&#xE9;cieuses informations sur notre tribu.</STRING>
+                        <STRING>Tu fais d&#xE9;sormais partie de nos alli&#xE9;s, voici en r&#xE9;compense une de nos armes.</STRING>
+                        <STRING>Tu pourras de plus apprendre comment les fabriquer aupr&#xE8;s du foreman de notre campement.&quot;</STRING>
+                        <STRING>P_BC_DEBRIEF_1</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>recv_item</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

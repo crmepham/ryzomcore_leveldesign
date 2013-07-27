@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.5 $" State="modified">
+  <PARENT Filename="_light_armor.item"/>
+  <STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="map_variant" Value="Medium Quality"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="int ((&quot;Item STA High&quot;*0.6)/3)"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4+2)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+        <ATOM Name="MP 2" Value="desert_bul_fat.item"/>
+        <ATOM Name="Quantity 2" Value="2"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 06 12:08:42 2002 (mauduit) .3d.map_variant = Low Quality
+Tue Aug 06 14:54:19 2002 (mauduit) .3d.map_variant = Medium Quality
+Tue Aug 06 16:36:26 2002 (mauduit) Form Parents = 
+Thu Jun 05 17:17:03 2003 (receveur) Form Parents = </LOG>
+</FORM>

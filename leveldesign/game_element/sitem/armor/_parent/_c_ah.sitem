@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.9 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="heavy armor"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ATOM Name="WearEquipmentMalus" Value="0.2"/>
+      </STRUCT>
+      <ATOM Name="Bulk" Value="7"/>
+      <ATOM Name="Time to Equip In Ticks" Value="50"/>
+      <ATOM Name="RequiredSkill" Value="none"/>
+      <ATOM Name="RequiredSkillQualityFactor" Value="1"/>
+      <ATOM Name="RequiredSkillQualityOffset" Value="-25"/>
+      <ATOM Name="RequiredCharac" Value="Constitution"/>
+      <ATOM Name="RequiredCharacQualityFactor" Value="1"/>
+      <ATOM Name="RequiredCharacQualityOffset" Value="-10"/>
+    </STRUCT>
+    <STRUCT Name="armor">
+      <ATOM Name="Armor category" Value="Heavy"/>
+    </STRUCT>
+    <STRUCT Name="crafting tool">
+      <ATOM Name="type" Value="Blacksmith tools"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="map_variant" Value="Default"/>
+      <ATOM Name="icon overlay" Value="PW_heavy.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jul 30 15:27:43 2002 (receveur) .basics.family = armor
+Tue Jul 30 15:27:43 2002 (receveur) .basics.name = light armor
+Tue Jul 30 15:27:43 2002 (receveur) .basics.quality level = $filename
+Tue Jul 30 15:28:55 2002 (receveur) .armor.protection type[0] = Piercing
+Tue Jul 30 15:28:55 2002 (receveur) .armor.protection type[0] Renamed = piercing
+Tue Jul 30 15:28:55 2002 (receveur) formName Resized = 1
+Tue Jul 30 15:30:35 2002 (receveur) .armor.Armor category = light
+Tue Jul 30 15:30:35 2002 (receveur) .armor.max protection = light
+Tue Jul 30 15:30:35 2002 (receveur) .armor.protection = light
+Tue Jul 30 15:30:35 2002 (receveur) .armor.skill = light armour wear
+Tue Jul 30 15:33:28 2002 (receveur) .basics.name = medium armor
+Tue Jul 30 15:33:55 2002 (receveur) .armor.Armor category = medium
+Tue Jul 30 15:33:55 2002 (receveur) .armor.max protection = medium
+Tue Jul 30 15:33:55 2002 (receveur) .armor.protection = medium
+Tue Jul 30 15:33:55 2002 (receveur) .armor.skill = medium armour wear
+Tue Jul 30 15:34:46 2002 (receveur) .armor.Armor category = Heavy
+Tue Jul 30 15:34:46 2002 (receveur) .armor.max protection = heavy
+Tue Jul 30 15:34:46 2002 (receveur) .armor.protection = Heavy
+Tue Jul 30 15:34:46 2002 (receveur) .armor.skill = heavy armour wear
+Tue Jul 30 15:35:02 2002 (receveur) .armor.protection type[1] = Slashing
+Tue Jul 30 15:35:02 2002 (receveur) .armor.protection type[1] Renamed = slashing
+Tue Jul 30 15:35:02 2002 (receveur) formName Resized = 2
+Tue Jul 30 15:35:19 2002 (receveur) .basics.name = heavy armor
+Tue Aug 27 12:07:14 2002 (wuibout) .3d.icon overlay = PW_heavy.tga
+Fri Feb 21 13:57:59 2003 (favre) .faber.Career = faber
+Wed Feb 26 17:30:28 2003 (favre) .faber.Tool type = Blacksmith tools
+Wed Feb 26 17:30:36 2003 (favre) .crafting tool.type = Blacksmith tools
+Thu Feb 27 15:17:03 2003 (receveur) .faber.Create.Quantity 1 = 6
+Thu Feb 27 15:17:03 2003 (receveur) .faber.Create.Quantity 2 = 5
+Thu Feb 27 15:20:33 2003 (receveur) .faber.Create.MP 1 = wood.item
+Thu Feb 27 15:21:03 2003 (receveur) .faber.Create.MP 2 = resin.item
+Wed Sep 17 15:57:09 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Armor shell
+Wed Sep 17 15:57:09 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Armor interior coating
+
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.MP 2 Property = Supple
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.MP 4 = Raw Material for Armor clip
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.MP 4 Property = Stiff
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.Quantity 3 = 1
+Wed Sep 17 15:58:29 2003 (coutelas) .faber.Create.Quantity 4 = 1
+Wed Sep 17 15:58:48 2003 (coutelas) .faber.Create.Quantity 1 = 3
+Wed Sep 17 15:58:48 2003 (coutelas) .faber.Create.Quantity 2 = 3
+Wed Sep 17 15:58:48 2003 (coutelas) .faber.Create.Quantity 3 = 3
+Wed Sep 17 15:58:48 2003 (coutelas) .faber.Create.Quantity 4 = 3
+Thu Sep 18 10:45:41 2003 (coutelas) .basics.ItemType = 
+Thu Sep 18 10:45:41 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Armor interior coating
+Thu Sep 18 10:45:41 2003 (coutelas) .faber.Create.MP 3 = Raw Material for Armor interior stuffing
+Thu Sep 18 10:46:02 2003 (coutelas) .faber.Create.MP 3 Property = Cushion
+
+Thu Sep 18 18:50:21 2003 (coutelas) .AsBrick.Basics.FamilyId = RootFaber
+Fri Sep 19 11:38:27 2003 (coutelas) .AsBrick.Client.IconOver = item_plan_over.tga
+Fri Jan 30 11:05:31 2004 (coutelas) .basics.Bulk = 7
+Fri Feb 06 17:26:11 2004 (coutelas) .basics.Time to Equip In Ticks = 5
+Thu Apr 21 14:29:18 2005 (peloille) .basics.RequiredCharacQualityFactor = 1
+Thu Apr 21 14:29:18 2005 (peloille) .basics.RequiredCharacQualityOffset = -10
+Thu Apr 21 14:35:30 2005 (peloille) .basics.RequiredCharac = Constitution
+Thu Jul 21 15:03:22 2005 (peloille) .basics.RequiredCharac = 
+Thu Jul 21 15:03:22 2005 (peloille) .basics.RequiredSkill = none
+Thu Jul 21 15:03:22 2005 (peloille) .basics.RequiredSkillQualityFactor = 1
+Thu Jul 21 15:03:22 2005 (peloille) .basics.RequiredSkillQualityOffset = -25
+Thu Jul 21 16:22:45 2005 (peloille) .basics.RequiredCharac = Constitution</LOG>
+</FORM>

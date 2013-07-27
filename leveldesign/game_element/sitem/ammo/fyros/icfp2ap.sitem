@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.6 $" State="modified">
+  <PARENT Filename="_gfp2a.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="fyros autolaunch ammo piercing"/>
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="family" Value="ammo"/>
+      <ATOM Name="CraftPlan" Value="bcfpea02.sbrick"/>
+    </STRUCT>
+    <STRUCT Name="ammo">
+      <ATOM Name="damage type" Value="Piercing"/>
+      <ATOM Name="long range limit" Value="long"/>
+      <ATOM Name="medium range limit" Value="0.7*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="short range limit" Value="0.5*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="rate of fire" Value="2"/>
+      <ATOM Name="latency" Value="6"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Nov 14 12:16:05 2002 (favre) .ammo.medium range limit = 0.7*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Thu Nov 14 12:16:05 2002 (favre) .ammo.short range limit = 0.5*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Mon Jan 27 10:27:18 2003 (favre) .ammo.weapon type = 
+Fri Sep 19 15:25:20 2003 (coutelas) .faber.Create.MP 1 Family = Wood
+Fri Sep 19 15:25:20 2003 (coutelas) .faber.Create.MP 2 Family = Wood
+Fri Sep 19 15:25:20 2003 (coutelas) .faber.Create.MP 3 Property = BurnWithFlame
+Fri Sep 19 15:25:20 2003 (coutelas) .faber.Skill = fyros autolaunch craft
+Fri Sep 19 15:25:46 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros_brick.tga
+Fri Sep 19 15:42:54 2003 (coutelas) .ammo.damage type = Piercing
+Fri Sep 19 15:42:54 2003 (coutelas) .basics.name = fyros autolaunch ammo piercing
+Fri Sep 19 15:42:54 2003 (coutelas) .faber.Skill = fyros special autolaunch piercing ammo craft
+Mon Sep 27 11:50:24 2004 (peloille) .ammo.magazine = a few
+Mon Sep 27 14:14:41 2004 (peloille) .ammo.magazine = </LOG>
+</FORM>

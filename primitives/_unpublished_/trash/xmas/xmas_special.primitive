@@ -1,0 +1,466 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="989"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>property_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>property_xmas</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_fyros</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_fyros</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_matis</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_matis</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_tryker</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_tryker</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_zorai</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_zorai</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>script_xmas2005</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>maxCadeauFyros = 118;</STRING>
+          <STRING>maxCadeauMatis = 127;</STRING>
+          <STRING>maxCadeauTryker = 151;</STRING>
+          <STRING>maxCadeauZorai = 117;</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>decrease_xmas()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == &quot;fyros&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;);</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;,compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == &quot;matis&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar(&quot;Xmas2005State:matisXmasSpawn&quot;);</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar(&quot;Xmas2005State:matisXmasSpawn&quot;,compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == &quot;tryker&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;);</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;,compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == &quot;zorai&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;);</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;,compteurTemp);</STRING>
+          <STRING>	}</STRING>
+          <STRING>	()dataSave();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>spawn_cadeau()</STRING>
+          <STRING>{</STRING>
+          <STRING>	$zone_spawn_template = &quot;zone_cadeau_&quot; + $peuple;</STRING>
+          <STRING>	$groupe_cadeau_template = &quot;npc_cadeau_&quot; + $peuple;</STRING>
+          <STRING>	$state_machine_template = &quot;state_machine_cadeau&quot;;</STRING>
+          <STRING>	print(&quot;spawn des cadeaux : &quot;,$zone_spawn_template,&quot;  &quot;,$groupe_cadeau_template,&quot;   &quot;,$state_machine_template);</STRING>
+          <STRING>	($zone_cadeau)getZoneWithFlags($zone_spawn_template, &quot;&quot;, &quot;&quot;);</STRING>
+          <STRING>	($group_cadeau)getGroupTemplateWithFlags($groupe_cadeau_template, &quot;&quot;);</STRING>
+          <STRING>	()newNpcChildGroup($group_cadeau, $state_machine_template , $zone_cadeau);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>spawnStuff()</STRING>
+          <STRING>{</STRING>
+          <STRING>	compteur_spawn = 0;</STRING>
+          <STRING>	while(compteur_spawn &lt; maxCadeau)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		spawn_cadeau();</STRING>
+          <STRING>		compteur_spawn++;</STRING>
+          <STRING>	}</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeFyros()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = &quot;&quot;;</STRING>
+          <STRING>	 $parameter = &quot;&quot;;</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = &quot;fyros&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasFyros)getNamedEntityProp(&quot;xmas2005_fyros&quot;, &quot;state&quot;);</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasFyros);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasFyros,0,6);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasFyros == &quot;spawn&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_fyros.spawn();</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauFyros;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	 ()dataSetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;,maxCadeauFyros);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp(&quot;xmas2005_fyros&quot;, &quot;state&quot;, &quot;spawn_ok&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == &quot;refill&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasFyros,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_fyros)dataGetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;);</STRING>
+          <STRING> 	 		()setNamedEntityProp(&quot;xmas2005_fyros&quot;, &quot;state&quot;, &quot;refill_ok&quot;);</STRING>
+          <STRING>	 		nb_spawn_fyros = nb_spawn_fyros + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;,nb_spawn_fyros);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = &quot;&quot;;</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != &quot;ok&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp(&quot;xmas2005_fyros&quot;, &quot;state&quot;, &quot;wrong parameters&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeMatis()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = &quot;&quot;;</STRING>
+          <STRING>	 $parameter = &quot;&quot;;</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = &quot;matis&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasMatis)getNamedEntityProp(&quot;xmas2005_matis&quot;, &quot;state&quot;);</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasMatis);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasMatis,0,6);</STRING>
+          <STRING> 	 	print(&quot;param saisi : &quot;, $order);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasMatis == &quot;spawn&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_matis.spawn();</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauMatis;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	 ()dataSetVar(&quot;Xmas2005State:matisXmasSpawn&quot;,maxCadeauMatis);</STRING>
+          <STRING>	 	 ()setNamedEntityProp(&quot;xmas2005_matis&quot;, &quot;state&quot;, &quot;spawn_ok&quot;);</STRING>
+          <STRING>  	 	 ()dataSave();</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == &quot;refill&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasMatis,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_matis)dataGetVar(&quot;Xmas2005State:matisXmasSpawn&quot;);</STRING>
+          <STRING>	 		nb_spawn_matis = nb_spawn_matis + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar(&quot;Xmas2005State:matisXmasSpawn&quot;,nb_spawn_matis);</STRING>
+          <STRING> 	 		()setNamedEntityProp(&quot;xmas2005_matis&quot;, &quot;state&quot;, &quot;refill_ok&quot;);</STRING>
+          <STRING> 	 		()dataSave();</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = &quot;&quot;;</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != &quot;ok&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp(&quot;xmas2005_matis&quot;, &quot;state&quot;, &quot;wrong parameters&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeTryker()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = &quot;&quot;;</STRING>
+          <STRING>	 $parameter = &quot;&quot;;</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = &quot;tryker&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasTryker)getNamedEntityProp(&quot;xmas2005_tryker&quot;, &quot;state&quot;);</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasTryker);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasTryker,0,6);</STRING>
+          <STRING> 	 	print(&quot;param de refill saisi : &quot;,$order,&quot;  &quot;,$stateXmasTryker);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasTryker == &quot;spawn&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_tryker.spawn();</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauTryker;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	 ()dataSetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;,maxCadeauTryker);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp(&quot;xmas2005_tryker&quot;, &quot;state&quot;, &quot;spawn_ok&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == &quot;refill&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasTryker,6,3);</STRING>
+          <STRING> 	 	print(&quot;qte refill saisie : &quot;,$countTmp,&quot;  &quot;,$stateXmasTryker);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_tryker)dataGetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;);</STRING>
+          <STRING>	 		nb_spawn_tryker = nb_spawn_tryker + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;,nb_spawn_tryker);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 		()setNamedEntityProp(&quot;xmas2005_tryker&quot;, &quot;state&quot;, &quot;refill_ok&quot;);</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = &quot;&quot;;</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != &quot;ok&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp(&quot;xmas2005_tryker&quot;, &quot;state&quot;, &quot;wrong parameters&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeZorai()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = &quot;&quot;;</STRING>
+          <STRING>	 $parameter = &quot;&quot;;</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = &quot;zorai&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasZorai)getNamedEntityProp(&quot;xmas2005_zorai&quot;, &quot;state&quot;);</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasZorai);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasZorai,0,6);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasZorai == &quot;spawn&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_zorai.spawn();</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauZorai;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	 ()dataSetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;,maxCadeauZorai);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp(&quot;xmas2005_zorai&quot;, &quot;state&quot;, &quot;spawn_ok&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == &quot;refill&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = &quot;ok&quot;;</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasZorai,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_zorai)dataGetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;);</STRING>
+          <STRING>	 		nb_spawn_zorai = nb_spawn_zorai + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;,nb_spawn_zorai);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 		()setNamedEntityProp(&quot;xmas2005_zorai&quot;, &quot;state&quot;, &quot;refill_ok&quot;);</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = &quot;&quot;;</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != &quot;ok&quot;)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp(&quot;xmas2005_zorai&quot;, &quot;state&quot;, &quot;wrong parameters&quot;);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// ================================</STRING>
+          <STRING>checkStateXmas()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == &quot;fyros&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar(&quot;Xmas2005State:fyrosXmasSpawn&quot;);</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_fyros.spawn();</STRING>
+          <STRING>			()setNamedEntityProp(&quot;xmas2005_fyros&quot;, &quot;state&quot;, &quot;spawn&quot;);</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == &quot;matis&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar(&quot;Xmas2005State:matisXmasSpawn&quot;);</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			print(&quot;spawn des cdeaux apres data persistante : &quot;,cadeauSpawn);</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_matis.spawn();</STRING>
+          <STRING>			()setNamedEntityProp(&quot;xmas2005_matis&quot;, &quot;state&quot;, &quot;spawn&quot;);</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == &quot;tryker&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar(&quot;Xmas2005State:trykerXmasSpawn&quot;);</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_tryker.spawn();</STRING>
+          <STRING>			()setNamedEntityProp(&quot;xmas2005_tryker&quot;, &quot;state&quot;, &quot;spawn&quot;);</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == &quot;zorai&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar(&quot;Xmas2005State:zoraiXmasSpawn&quot;);</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_zorai.spawn();</STRING>
+          <STRING>			()setNamedEntityProp(&quot;xmas2005_zorai&quot;, &quot;state&quot;, &quot;spawn&quot;);</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING>}</STRING>
+          <STRING>// ====================================================================== //</STRING>
+          <STRING>createEntity()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == &quot;fyros&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity(&quot;xmas2005_fyros&quot;);</STRING>
+          <STRING>		()addNamedEntityListener(&quot;xmas2005_fyros&quot;, &quot;state&quot;, &quot;onXmasChangeFyros&quot;);</STRING>
+          <STRING>	} else if ($peuple == &quot;matis&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity(&quot;xmas2005_matis&quot;);</STRING>
+          <STRING>		()addNamedEntityListener(&quot;xmas2005_matis&quot;, &quot;state&quot;, &quot;onXmasChangeMatis&quot;);</STRING>
+          <STRING>	} else if ($peuple == &quot;tryker&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity(&quot;xmas2005_tryker&quot;);</STRING>
+          <STRING>		()addNamedEntityListener(&quot;xmas2005_tryker&quot;, &quot;state&quot;, &quot;onXmasChangeTryker&quot;);</STRING>
+          <STRING>	} else if ($peuple == &quot;zorai&quot;)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity(&quot;xmas2005_zorai&quot;);</STRING>
+          <STRING>		()addNamedEntityListener(&quot;xmas2005_zorai&quot;, &quot;state&quot;, &quot;onXmasChangeZorai&quot;);</STRING>
+          <STRING>	}</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// ====================================================================== //</STRING>
+          <STRING>print(&quot;creation des entites nommees&quot;,$peuple);</STRING>
+          <STRING>createEntity();</STRING>
+          <STRING>checkStateXmas();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_xmas_stuff</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="983"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_bul.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="First Name" Value="lake bul"/>
+      <ATOM Name="Ecosystem" Value="Lacustre"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Texture" Value="Lacustre/Low Quality/Young"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="int((&quot;Basics.Level&quot;+4)/5)*0.4"/>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ATOM Name="loot1" Value=""/>
+      <ATOM Name="loot2" Value=""/>
+      <ATOM Name="loot3" Value=""/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:23:00 2002 (corvazier) File converted from old format
+Thu Jun 20 10:29:03 2002 (gatto) .3d data.Equipment[0].Texture = Lacustre/Low Quality/Young
+Tue Jul 09 12:07:32 2002 (mauduit) .Basics.Equipment.Body.Texture = Lacustre/Low Quality/Young
+Thu Sep 26 15:27:40 2002 (favre) .Harvest.MP3.AssociatedItem = wetland_bul_fat_lvl_01.item
+Mon Sep 30 11:19:01 2002 (favre) .Basics.Ecosystem = Lacustre
+Wed Oct 09 11:31:01 2002 (favre) .Loot.loot1 = 
+Wed Oct 09 11:31:01 2002 (favre) .Loot.loot2 = 
+Wed Oct 09 11:31:01 2002 (favre) .Loot.loot3 = 
+Mon Oct 20 17:00:31 2003 (monnerot) .3d data.Scale = int((&quot;Basics.Level&quot;+4)/5)*0.4
+Fri Oct 24 18:00:03 2003 (monnerot) .Harvest.MP3.AssociatedItem = </LOG>
+</FORM>

@@ -1,0 +1,2247 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="81"/>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>npc_kitiniere</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2533.350098" Y="-17391.958984" Z="0.000000"/>
+        <PT X="2527.231201" Y="-17396.085938" Z="0.000000"/>
+        <PT X="2524.068848" Y="-17400.347656" Z="0.000000"/>
+        <PT X="2519.462646" Y="-17403.234375" Z="0.000000"/>
+        <PT X="2516.850098" Y="-17406.396484" Z="0.000000"/>
+        <PT X="2522.350098" Y="-17412.859375" Z="0.000000"/>
+        <PT X="2529.568848" Y="-17418.910156" Z="0.000000"/>
+        <PT X="2534.862549" Y="-17420.148438" Z="0.000000"/>
+        <PT X="2540.843994" Y="-17416.503906" Z="0.000000"/>
+        <PT X="2550.468994" Y="-17411.966797" Z="0.000000"/>
+        <PT X="2556.037842" Y="-17409.285156" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17406.826172" Z="0.000000"/>
+        <PT X="2559.784668" Y="-17401.050781" Z="0.000000"/>
+        <PT X="2559.990967" Y="-17395.275391" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17390.255859" Z="0.000000"/>
+        <PT X="2556.416016" Y="-17386.613281" Z="0.000000"/>
+        <PT X="2552.084717" Y="-17382.761719" Z="0.000000"/>
+        <PT X="2543.215576" Y="-17382.488281" Z="0.000000"/>
+        <PT X="2540.809326" Y="-17385.996094" Z="0.000000"/>
+        <PT X="2536.959473" Y="-17389.156250" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>stand_on_start_point</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>front_guard_event_standby</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>front_ranger_guard</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="3"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2530.737793" Y="-17389.863281" Z="0.000000"/>
+            <ANGLE VALUE="-3.818998"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00cb5a8018793b4e</STRING>
+              <STRING>VPB:000000c296290000</STRING>
+              <STRING>VPC:001336b4a5bb288b</STRING>
+              <STRING>CLIENT_SHEET:basic_matis_male_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Pechio Anino$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>ring_guard_melee_tank_slash_f4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="6"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="599"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>minTimeGo = 3000;</STRING>
+              <STRING>maxTimeGo = 6000;</STRING>
+              <STRING>timerGo = 0;</STRING>
+              <STRING>(timerGo)rndm(minTimeGo,maxTimeGo);</STRING>
+              <STRING>(timerGo)floor(timerGo);</STRING>
+              <STRING>()setTimer(timerGo,0);</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="20"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>emot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>point</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>set_timer_t1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>timer</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>20</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>say</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_LOOK_KITIN_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_LOOK_KITIN_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_LOOK_KITIN_3</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t1_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="60"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>front_guard_event_alert</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>group_under_attack</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="80"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>say</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>say: RANGERS_GUARDS_KITINIERE_UNDER_ATTACK</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()timerSuspend(0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>group_attack_end</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="81"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>say</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>say: RANGERS_GUARDS_KITINIERE_ATTACK_ENDED</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()timerResume(0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPath">
+        <PT X="2528.899902" Y="-17388.089844" Z="0.000000"/>
+        <PT X="2521.062256" Y="-17382.177734" Z="0.000000"/>
+        <PT X="2516.800293" Y="-17375.773438" Z="0.000000" SELECTED="true"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>follow_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>ai_profile_params</NAME>
+          <STRING>running</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>front_guard_event_alert</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="61"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>destination_reached_all</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="62"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>set_timer_t0</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>50</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="63"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>begin_state</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>begin_state</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>front_guard_event_return</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>say</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_IS_SAFE_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_IS_SAFE_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_EVENT_IS_SAFE_3</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPath">
+        <PT X="2521.131348" Y="-17382.177734" Z="0.000000"/>
+        <PT X="2531.719482" Y="-17390.568359" Z="0.000000"/>
+        <PT X="2530.962891" Y="-17389.935547" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>follow_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>front_guard_event_return</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="64"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>destination_reached_all</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="65"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>front_guard_event_standby</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2539.571533" Y="-17404.212891" Z="0.000000" SELECTED="true"/>
+        <PT X="2541.908936" Y="-17405.380859" Z="0.000000"/>
+        <PT X="2542.596436" Y="-17403.457031" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>normal</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>stand_on_start_point</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>ranger_welcomer</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="10"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_welcomer_group</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="11"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2541.083984" Y="-17404.384766" Z="0.000000"/>
+            <ANGLE VALUE="2.415099"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>menu: MENU_WHOAMI WHOAMI_KITINIERE_RANGER</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CHEAD : 2</STRING>
+              <STRING>CARMS : 2</STRING>
+              <STRING>CHANDS : 2</STRING>
+              <STRING>CBODY : 2</STRING>
+              <STRING>CLEGS : 1</STRING>
+              <STRING>CFEETS : 1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Ana Ryon$fct_ranger_kitiniere_welcomer$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>company_of_the_drill_loge_master_f_f_b1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="12"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPath">
+        <PT X="2526.338135" Y="-17398.455078" Z="0.000000"/>
+        <PT X="2519.600586" Y="-17404.435547" Z="0.000000"/>
+        <PT X="2520.013184" Y="-17410.210938" Z="0.000000"/>
+        <PT X="2524.825684" Y="-17415.230469" Z="0.000000"/>
+        <PT X="2529.913086" Y="-17416.949219" Z="0.000000"/>
+        <PT X="2533.488037" Y="-17419.148438" Z="0.000000"/>
+        <PT X="2541.463135" Y="-17415.779297" Z="0.000000"/>
+        <PT X="2549.163330" Y="-17412.617188" Z="0.000000"/>
+        <PT X="2555.419434" Y="-17409.730469" Z="0.000000"/>
+        <PT X="2557.825684" Y="-17406.636719" Z="0.000000"/>
+        <PT X="2558.307129" Y="-17402.029297" Z="0.000000"/>
+        <PT X="2558.994629" Y="-17396.253906" Z="0.000000"/>
+        <PT X="2557.825684" Y="-17390.273438" Z="0.000000"/>
+        <PT X="2555.213135" Y="-17387.384766" Z="0.000000"/>
+        <PT X="2551.396729" Y="-17386.425781" Z="0.000000"/>
+        <PT X="2549.300537" Y="-17387.728516" Z="0.000000"/>
+        <PT X="2543.869385" Y="-17385.460938" Z="0.000000"/>
+        <PT X="2540.294434" Y="-17385.666016" Z="0.000000"/>
+        <PT X="2534.725586" Y="-17388.554688" Z="0.000000"/>
+        <PT X="2537.578857" Y="-17391.441406" Z="0.000000" SELECTED="true"/>
+        <PT X="2536.788086" Y="-17392.955078" Z="0.000000"/>
+        <PT X="2535.584961" Y="-17394.398438" Z="0.000000"/>
+        <PT X="2531.975830" Y="-17396.873047" Z="0.000000"/>
+        <PT X="2528.263184" Y="-17398.384766" Z="0.000000"/>
+        <PT X="2526.819336" Y="-17398.386719" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>follow_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>route_guards</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="13"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_patrol</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="14"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2526.750000" Y="-17399.417969" Z="0.000000"/>
+            <ANGLE VALUE="-2.817616"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00cbdb001a59835e</STRING>
+              <STRING>VPB:000000c306310000</STRING>
+              <STRING>VPC:00067276b81f216f</STRING>
+              <STRING>CLIENT_SHEET:basic_tryker_male_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Angus Mac'Batty$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>ring_guard_melee_tank_pierce_f4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="15"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2525.512451" Y="-17397.769531" Z="0.000000"/>
+            <ANGLE VALUE="-2.817616"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00cc1b901c99c36f</STRING>
+              <STRING>VPB:000000c396380000</STRING>
+              <STRING>VPC:001718b67d736cde</STRING>
+              <STRING>CLIENT_SHEET:basic_zorai_female_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Chi Do-Tian$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>ring_guard_melee_tank_blunt_f4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="16"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>destination_reached_all</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="17"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>route_guards</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2531.494141" Y="-17390.378906" Z="0.000000"/>
+        <PT X="2528.743652" Y="-17396.015625" Z="0.000000"/>
+        <PT X="2525.856445" Y="-17400.210938" Z="0.000000"/>
+        <PT X="2526.750244" Y="-17401.583984" Z="0.000000"/>
+        <PT X="2529.706543" Y="-17401.171875" Z="0.000000"/>
+        <PT X="2534.725098" Y="-17401.310547" Z="0.000000" SELECTED="true"/>
+        <PT X="2540.018799" Y="-17402.615234" Z="0.000000"/>
+        <PT X="2545.518799" Y="-17403.992188" Z="0.000000"/>
+        <PT X="2558.375488" Y="-17395.535156" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17390.255859" Z="0.000000"/>
+        <PT X="2554.215820" Y="-17387.162109" Z="0.000000"/>
+        <PT X="2547.684570" Y="-17387.986328" Z="0.000000"/>
+        <PT X="2541.703125" Y="-17386.888672" Z="0.000000"/>
+        <PT X="2539.228027" Y="-17388.539063" Z="0.000000"/>
+        <PT X="2536.065674" Y="-17389.363281" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>wander</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>wander_guard_fyros_male</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="28"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_guard_f_m</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="29"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2550.606445" Y="-17395.570313" Z="0.000000"/>
+            <ANGLE VALUE="-2.640901"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00cada001598fb40</STRING>
+              <STRING>VPB:000000c216200000</STRING>
+              <STRING>VPC:001d1cb6431f2668</STRING>
+              <STRING>CLIENT_SHEET:basic_fyros_male_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Ulydos Oox$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>ring_guard_melee_tank_slash_f4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="7"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="32"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>minTimeSay = 600;</STRING>
+              <STRING>maxTimeSay = 3000;</STRING>
+              <STRING>timerSay = 0;</STRING>
+              <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+              <STRING>(timerSay)floor(timerSay);</STRING>
+              <STRING>()setTimer(timerSay,0);</STRING>
+              <STRING>$enemyFaction = "kitin";</STRING>
+              <STRING>()setFactionProp("ennemyFaction",$enemyFaction);</STRING>
+              <STRING>()setFactionProp("friendFaction","Player");</STRING>
+              <STRING>()setActivity("faction");</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="33"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_FAMILY_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_FAMILY_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_FAMILY_3</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_FAMILY_4</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_FAMILY_5</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>minTimeSay = 600;</STRING>
+                <STRING>maxTimeSay = 3000;</STRING>
+                <STRING>timerSay = 0;</STRING>
+                <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+                <STRING>(timerSay)floor(timerSay);</STRING>
+                <STRING>()setTimer(timerSay,0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2531.494141" Y="-17390.378906" Z="0.000000"/>
+        <PT X="2528.743652" Y="-17396.015625" Z="0.000000"/>
+        <PT X="2525.856445" Y="-17400.210938" Z="0.000000"/>
+        <PT X="2526.750244" Y="-17401.583984" Z="0.000000"/>
+        <PT X="2529.706543" Y="-17401.171875" Z="0.000000"/>
+        <PT X="2534.725098" Y="-17401.310547" Z="0.000000" SELECTED="true"/>
+        <PT X="2540.018799" Y="-17402.615234" Z="0.000000"/>
+        <PT X="2545.518799" Y="-17403.992188" Z="0.000000"/>
+        <PT X="2558.375488" Y="-17395.535156" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17390.255859" Z="0.000000"/>
+        <PT X="2554.215820" Y="-17387.162109" Z="0.000000"/>
+        <PT X="2547.684570" Y="-17387.986328" Z="0.000000"/>
+        <PT X="2541.703125" Y="-17386.888672" Z="0.000000"/>
+        <PT X="2539.228027" Y="-17388.539063" Z="0.000000"/>
+        <PT X="2536.065674" Y="-17389.363281" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>wander</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>wander_guard_fyros_female</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="36"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_guard_f_f</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="37"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2542.493896" Y="-17390.000000" Z="0.000000"/>
+            <ANGLE VALUE="-2.817616"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00ca9a1015b9033f</STRING>
+              <STRING>VPB:000000c216200000</STRING>
+              <STRING>VPC:000eb0ae0300a5d1</STRING>
+              <STRING>CLIENT_SHEET:basic_fyros_female_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Ceyla Oox$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>ring_guard_melee_tank_slash_f4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="4"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="42"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>minTimeSay = 600;</STRING>
+              <STRING>maxTimeSay = 3000;</STRING>
+              <STRING>timerSay = 0;</STRING>
+              <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+              <STRING>(timerSay)floor(timerSay);</STRING>
+              <STRING>()setTimer(timerSay,0);</STRING>
+              <STRING>$enemyFaction = "kitin";</STRING>
+              <STRING>()setFactionProp("ennemyFaction",$enemyFaction);</STRING>
+              <STRING>()setFactionProp("friendFaction","Player");</STRING>
+              <STRING>()setActivity("faction");</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="43"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_ULYDOS_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_ULYDOS_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_ULYDOS_3</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_ULYDOS_4</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_ULYDOS_5</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>minTimeSay = 600;</STRING>
+                <STRING>maxTimeSay = 3000;</STRING>
+                <STRING>timerSay = 0;</STRING>
+                <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+                <STRING>(timerSay)floor(timerSay);</STRING>
+                <STRING>()setTimer(timerSay,0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2531.494141" Y="-17390.378906" Z="0.000000"/>
+        <PT X="2528.743652" Y="-17396.015625" Z="0.000000"/>
+        <PT X="2525.856445" Y="-17400.210938" Z="0.000000"/>
+        <PT X="2526.750244" Y="-17401.583984" Z="0.000000"/>
+        <PT X="2529.706543" Y="-17401.171875" Z="0.000000"/>
+        <PT X="2534.725098" Y="-17401.310547" Z="0.000000" SELECTED="true"/>
+        <PT X="2540.018799" Y="-17402.615234" Z="0.000000"/>
+        <PT X="2545.518799" Y="-17403.992188" Z="0.000000"/>
+        <PT X="2558.375488" Y="-17395.535156" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17390.255859" Z="0.000000"/>
+        <PT X="2554.215820" Y="-17387.162109" Z="0.000000"/>
+        <PT X="2547.684570" Y="-17387.986328" Z="0.000000"/>
+        <PT X="2541.703125" Y="-17386.888672" Z="0.000000"/>
+        <PT X="2539.228027" Y="-17388.539063" Z="0.000000"/>
+        <PT X="2536.065674" Y="-17389.363281" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>wander</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>wander_guard_zorai_female</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="44"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_guard_z_f</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="45"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2535.481445" Y="-17394.746094" Z="0.000000"/>
+            <ANGLE VALUE="-2.640901"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:008a1bb00019d375</STRING>
+              <STRING>VPB:000000c3b63b0000</STRING>
+              <STRING>VPC:000eac4e842d9324</STRING>
+              <STRING>CLIENT_SHEET:basic_zorai_female_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Chi-Em Zhug$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>zorai_dynastic_soldier_nuker_event_f_f2</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="34"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="50"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>minTimeSay = 1200;</STRING>
+              <STRING>maxTimeSay = 6000;</STRING>
+              <STRING>timerSay = 0;</STRING>
+              <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+              <STRING>(timerSay)floor(timerSay);</STRING>
+              <STRING>()setTimer(timerSay,0);</STRING>
+              <STRING>$enemyFaction = "kitin";</STRING>
+              <STRING>()setFactionProp("ennemyFaction",$enemyFaction);</STRING>
+              <STRING>()setFactionProp("friendFaction","Player");</STRING>
+              <STRING>()setActivity("faction");</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="51"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_STORY_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_STORY_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_STORY_3</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_STORY_4</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_STORY_5</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>minTimeSay = 1200;</STRING>
+                <STRING>maxTimeSay = 6000;</STRING>
+                <STRING>timerSay = 0;</STRING>
+                <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+                <STRING>(timerSay)floor(timerSay);</STRING>
+                <STRING>()setTimer(timerSay,0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="2531.494141" Y="-17390.378906" Z="0.000000"/>
+        <PT X="2528.743652" Y="-17396.015625" Z="0.000000"/>
+        <PT X="2525.856445" Y="-17400.210938" Z="0.000000"/>
+        <PT X="2526.750244" Y="-17401.583984" Z="0.000000"/>
+        <PT X="2529.706543" Y="-17401.171875" Z="0.000000"/>
+        <PT X="2534.725098" Y="-17401.310547" Z="0.000000" SELECTED="true"/>
+        <PT X="2540.018799" Y="-17402.615234" Z="0.000000"/>
+        <PT X="2545.518799" Y="-17403.992188" Z="0.000000"/>
+        <PT X="2558.375488" Y="-17395.535156" Z="0.000000"/>
+        <PT X="2558.341064" Y="-17390.255859" Z="0.000000"/>
+        <PT X="2554.215820" Y="-17387.162109" Z="0.000000"/>
+        <PT X="2547.684570" Y="-17387.986328" Z="0.000000"/>
+        <PT X="2541.703125" Y="-17386.888672" Z="0.000000"/>
+        <PT X="2539.228027" Y="-17388.539063" Z="0.000000"/>
+        <PT X="2536.065674" Y="-17389.363281" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>guard</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>wander</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>wander_guard_matis_male</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>vertical_pos</NAME>
+          <STRING>lower</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="52"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>bot_vertical_pos</NAME>
+            <STRING>lower</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>ranger_guard_m_m</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>grp_parameters</NAME>
+              <STRING>bot_attackable</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="53"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="2541.256592" Y="-17398.322266" Z="0.000000"/>
+            <ANGLE VALUE="-2.640901"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>VPA:00039ab000195354</STRING>
+              <STRING>VPB:000000c2d62b0000</STRING>
+              <STRING>VPC:00004ca202b1e5cb</STRING>
+              <STRING>CLIENT_SHEET:basic_matis_male_e4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>Analis Teroni$fct_ranger_guard$</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>matis_royal_guard_nuker_event_h_f1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>vertical_pos</NAME>
+              <STRING>lower</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="35"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="58"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>minTimeSay = 1200;</STRING>
+              <STRING>maxTimeSay = 6000;</STRING>
+              <STRING>timerSay = 0;</STRING>
+              <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+              <STRING>(timerSay)floor(timerSay);</STRING>
+              <STRING>()setTimer(timerSay,0);</STRING>
+              <STRING>$enemyFaction = "kitin";</STRING>
+              <STRING>()setFactionProp("ennemyFaction",$enemyFaction);</STRING>
+              <STRING>()setFactionProp("friendFaction","Player");</STRING>
+              <STRING>()setActivity("faction");</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="59"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>multi_actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>random_select</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_NO_FEAR_1</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_NO_FEAR_2</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_NO_FEAR_3</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_NO_FEAR_4</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>say</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>say: RANGERS_GUARDS_KITINIERE_NO_FEAR_5</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>minTimeSay = 1200;</STRING>
+                <STRING>maxTimeSay = 6000;</STRING>
+                <STRING>timerSay = 0;</STRING>
+                <STRING>(timerSay)rndm(minTimeSay,maxTimeSay);</STRING>
+                <STRING>(timerSay)floor(timerSay);</STRING>
+                <STRING>()setTimer(timerSay,0);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

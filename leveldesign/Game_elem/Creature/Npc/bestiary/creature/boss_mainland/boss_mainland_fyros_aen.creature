@@ -1,0 +1,139 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="ffeb2.creature"/>
+  <PARENT Filename="_fame_horde.creature"/>
+  <PARENT Filename="boss_b2.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Level" Value="20"/>
+      <ATOM Name="PlayerSkillLevel" Value="200"/>
+      <ATOM Name="NbPlayers" Value="60"/>
+      <ATOM Name="PlayerHpLevel" Value="20"/>
+      <ATOM Name="NbHitToKillPlayer" Value="3"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.002777778"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Color" Value="1"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="1.66"/>
+        <ATOM Name="RunSpeed" Value="6"/>
+      </STRUCT>
+      <ATOM Name="life" Value="800000"/>
+      <ATOM Name="AttackSpeed" Value="2"/>
+      <ATOM Name="LifeRegen" Value="8000"/>
+      <ATOM Name="AttackLevel" Value="200"/>
+      <ATOM Name="DefenseLevel" Value="190"/>
+      <ATOM Name="XPLevel" Value="200"/>
+      <ATOM Name="TauntLevel" Value="20"/>
+      <ATOM Name="RegionForce" Value="5"/>
+      <ATOM Name="ForceLevel" Value="8"/>
+      <ATOM Name="DodgeAsDefense" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1.3"/>
+      <ARRAY Name="HairItem">
+        <STRUCT>
+          <ATOM Name="Item" Value="fy_cheveux_long01.item"/>
+        </STRUCT>
+      </ARRAY>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ARRAY Name="Loot Tables">
+        <ATOM Value="boss_mainland_fyros.loot_table"/>
+        <ATOM Value="boss_mainland_craft_plan_04.loot_table"/>
+        <ATOM Value="boss_mainland_craft_ingredient.loot_table"/>
+        <ATOM Value="boss_mainland_xpcat.loot_table"/>
+      </ARRAY>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="LootHarvestState" Value="Lootable"/>
+      <ATOM Name="XPGainCoef" Value="60"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="DistModulator" Value="0.1"/>
+      <ATOM Name="AggroRadiusD1" Value="50"/>
+      <ATOM Name="AggroRadiusD2" Value="50"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingFactor" Value="10"/>
+      <ATOM Name="SlashingFactor" Value="10"/>
+      <ATOM Name="BluntFactor" Value="25"/>
+      <ATOM Name="RotFactor" Value="25"/>
+      <ATOM Name="AcidFactor" Value="10"/>
+      <ATOM Name="ColdFactor" Value="10"/>
+      <ATOM Name="FireFactor" Value="0"/>
+      <ATOM Name="PoisonFactor" Value="0"/>
+      <ATOM Name="ElectricityFactor" Value="0"/>
+      <ATOM Name="ShockFactor" Value="0"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="36000"/>
+      <ATOM Name="Sleep" Value="36000"/>
+      <ATOM Name="Stun" Value="36000"/>
+      <ATOM Name="Root" Value="36000"/>
+      <ATOM Name="Blind" Value="36000"/>
+      <ATOM Name="Madness" Value="36000"/>
+      <ATOM Name="Snare" Value="350"/>
+      <ATOM Name="Slow" Value="200"/>
+      <ATOM Name="Acid" Value="200"/>
+      <ATOM Name="Cold" Value="200"/>
+      <ATOM Name="Electricity" Value="200"/>
+      <ATOM Name="Fire" Value="200"/>
+      <ATOM Name="Poison" Value="200"/>
+      <ATOM Name="Rot" Value="200"/>
+      <ATOM Name="Shockwave" Value="200"/>
+    </STRUCT>
+    <ATOM Name="action_cfg" Value="1010f"/>
+    <ATOM Name="item_right" Value="icfm2sa.sitem"/>
+    <ATOM Name="item_r_stat" Value="e2l.itemstat"/>
+    <ATOM Name="creature_level" Value="200"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 10 07:48:06 2006 (mauduit) .3d data.HairItem[0].Item = fy_cheveux_long01.item
+Tue Oct 10 07:48:06 2006 (mauduit) .3d data.HairItem[1].Item = fy_cheveux_long01.item
+Tue Oct 10 07:48:06 2006 (mauduit) formName Deleted = 
+Tue Oct 10 08:12:47 2006 (mauduit) .Loot.Loot Table = boss_mainland_fyros.loot_table
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Blind = 36000
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Fear = 36000
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Madness = 36000
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Root = 36000
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Shockwave = 200
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Sleep = 36000
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Snare = 350
+Tue Oct 10 11:58:41 2006 (mauduit) .Resists.Stun = 36000
+Wed Nov 08 09:58:32 2006 (mauduit) .Combat.AggroRadiusD1 = 50
+Wed Nov 08 09:58:32 2006 (mauduit) .Combat.AggroRadiusD2 = 50
+Wed Nov 08 10:04:11 2006 (mauduit) .Basics.life = 600000
+Wed Nov 08 10:52:23 2006 (mauduit) .Basics.LifeRegen = 10000
+Thu Nov 09 15:46:54 2006 (mauduit) .Loot.Loot Tables[1] = boss_mainland_craft_plan.loot_table
+Thu Nov 09 15:46:54 2006 (mauduit) formName Resized = 2
+Tue Nov 14 08:16:38 2006 (mauduit) .Loot.Loot Tables[2] = boss_mainland_craft_ingredient.loot_table
+Tue Nov 14 08:16:38 2006 (mauduit) formName Resized = 3
+Wed Jan 03 10:35:01 2007 (mauduit) .Loot.Loot Tables[3] = boss_mainland_xpcat.loot_table
+Wed Jan 03 10:35:01 2007 (mauduit) formName Resized = 4
+Wed Jan 03 10:52:25 2007 (mauduit) .Loot.Loot Tables[1] = boss_mainland_craft_plan_04.loot_table
+Wed Jan 03 15:29:52 2007 (mauduit) .Basics.LifeRegen = 8000
+Wed Jan 03 15:29:52 2007 (mauduit) .Basics.life = 800000</LOG>
+</FORM>

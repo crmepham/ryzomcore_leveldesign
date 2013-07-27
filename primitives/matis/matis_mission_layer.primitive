@@ -1,0 +1,2625 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="52"/>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>Accueil Yrkanis</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_folder</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>office tourisme</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_zone</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>office_tourisme_m1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="4"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>office_tourisme_m1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="5"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="4686.400391" Y="-3219.699463" Z="0.000000"/>
+              <ANGLE VALUE="-1.934044"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CU: 4</STRING>
+                <STRING>CL: 4</STRING>
+                <STRING>CH: 1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>office_tourisme_m1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>mafc2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="12"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>YRKANIS_CITY_WELCOMER_1</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'matis_city_guide.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>auto : YRKANIS_CITY_WELCOMER_1_P_AUTO_GUIDE1</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : office_tourisme_m1</STRING>
+                  <STRING>decl : bot : lalamus</STRING>
+                  <STRING>decl : bot : aelafxlae</STRING>
+                  <STRING>decl : bot : ela</STRING>
+                  <STRING>decl : bot : avvxa</STRING>
+                  <STRING>decl : bot : aexsmvza</STRING>
+                  <STRING>decl : bot : famzxa</STRING>
+                  <STRING>decl : bot : axilialli</STRING>
+                  <STRING>decl : bot : eananzxzae</STRING>
+                  <STRING>decl : bot : leasafvtsae</STRING>
+                  <STRING>decl : bot : usstus</STRING>
+                  <STRING>decl : bot : afsfvlus</STRING>
+                  <STRING>decl : bot : afexausxsus</STRING>
+                  <STRING>decl : bot : enys</STRING>
+                  <STRING>decl : bot : emaza</STRING>
+                  <STRING>decl : bot : fxutlus</STRING>
+                  <STRING>decl : bot : aezna</STRING>
+                  <STRING>decl : bot : zelezta</STRING>
+                  <STRING>decl : bot : naxzys</STRING>
+                  <STRING>decl : bot : uneutvxus</STRING>
+                  <STRING>decl : bot : easssa</STRING>
+                  <STRING>decl : bot : sufyus</STRING>
+                  <STRING>decl : bot : asyzmys</STRING>
+                  <STRING>decl : bot : anuavtyus</STRING>
+                  <STRING>decl : bot : lvemtsae</STRING>
+                  <STRING>decl : bot : eavmzvys</STRING>
+                  <STRING>decl : bot : mvatsae</STRING>
+                  <STRING>decl : bot : felezae</STRING>
+                  <STRING>decl : bot : layfylyus</STRING>
+                  <STRING>decl : bot : uneutvxustvxus</STRING>
+                  <STRING>decl : bot : savnfae</STRING>
+                  <STRING>decl : bot : xyetynftys</STRING>
+                  <STRING>decl : bot : eyvzlys</STRING>
+                  <STRING>decl : bot : aelaxtae</STRING>
+                  <STRING>decl : bot : avaselvyus</STRING>
+                  <STRING>decl : bot : auzxtaznfys</STRING>
+                  <STRING>decl : bot : avlaetzus</STRING>
+                  <STRING>decl : bot : axaxynvus</STRING>
+                  <STRING>decl : bot : office_tourisme_m2</STRING>
+                  <STRING>decl : place : place_yrk_p_1</STRING>
+                  <STRING>decl : place : place_yrk_p_2</STRING>
+                  <STRING>decl : place : place_yrk_p_3</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : YRKANIS_CITY_WELCOMER_1_MIS_TITLE</STRING>
+                  <STRING>mission_desc : YRKANIS_CITY_WELCOMER_1_MIS_DESC</STRING>
+                  <STRING># step_ask</STRING>
+                  <STRING>jump_point : step_ask</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_WELCOMER_1</STRING>
+                  <STRING># dc_intro_guide</STRING>
+                  <STRING>jump_point : dc_intro_guide</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_WELCOMER_1 : dc_choix_district_c YRKANIS_CITY_WELCOMER_1_P_DA_TRAINER_C_1 : dc_choix_district_h YRKANIS_CITY_WELCOMER_1_P_DA_TRAINER_H_1 : dc_choix_district_m YRKANIS_CITY_WELCOMER_1_P_DA_TRAINER_M_1 : dc_choix_district_f YRKANIS_CITY_WELCOMER_1_P_DA_TRAINER_F_1 : step_answer_la YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_LA_1 : step_answer_ma YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_MA_1 : step_answer_ha YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_HA_1 : step_dyn_more_1 YRKANIS_CITY_WELCOMER_1_P_DA_MORE_1</STRING>
+                  <STRING># jump to abandon 1</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># dc_choix_district_c</STRING>
+                  <STRING>jump_point : dc_choix_district_c</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_CHOICE_TRAINER_C1 : step_answer_c1 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_1 : step_answer_c2 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_2 : step_answer_c3 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_3</STRING>
+                  <STRING># jump to abandon 2</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_c1</STRING>
+                  <STRING>jump_point : step_answer_c1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_C_1; lalamus</STRING>
+                  <STRING>remove_compass_npc : lalamus</STRING>
+                  <STRING>add_compass_npc : lalamus</STRING>
+                  <STRING># jump to wait</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_c2</STRING>
+                  <STRING>jump_point : step_answer_c2</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_C_1; aelafxlae</STRING>
+                  <STRING>remove_compass_npc : aelafxlae</STRING>
+                  <STRING>add_compass_npc : aelafxlae</STRING>
+                  <STRING># jump to wait2</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_c3</STRING>
+                  <STRING>jump_point : step_answer_c3</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_C_1; ela</STRING>
+                  <STRING>remove_compass_npc : ela</STRING>
+                  <STRING>add_compass_npc : ela</STRING>
+                  <STRING># jump to wait3</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># dc_choix_district_h</STRING>
+                  <STRING>jump_point : dc_choix_district_h</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_CHOICE_TRAINER_C1 : step_answer_h1 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_1 : step_answer_h2 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_2 : step_answer_h3 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_3</STRING>
+                  <STRING># jump to abandon 3</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_h1</STRING>
+                  <STRING>jump_point : step_answer_h1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_H_11; avvxa</STRING>
+                  <STRING>remove_compass_npc : avvxa</STRING>
+                  <STRING>add_compass_npc : avvxa</STRING>
+                  <STRING># jump to wait4</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_h2</STRING>
+                  <STRING>jump_point : step_answer_h2</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_H_11; aexsmvza</STRING>
+                  <STRING>remove_compass_npc : aexsmvza</STRING>
+                  <STRING>add_compass_npc : aexsmvza</STRING>
+                  <STRING># jump to wait5</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_h3</STRING>
+                  <STRING>jump_point : step_answer_h3</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_H_11; famzxa</STRING>
+                  <STRING>remove_compass_npc : famzxa</STRING>
+                  <STRING>add_compass_npc : famzxa</STRING>
+                  <STRING># jump to wait6</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># dc_choix_district_m</STRING>
+                  <STRING>jump_point : dc_choix_district_m</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_CHOICE_TRAINER_C1 : step_answer_m1 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_1 : step_answer_m2 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_2 : step_answer_m3 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_3</STRING>
+                  <STRING># jump to abandon 4</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_m1</STRING>
+                  <STRING>jump_point : step_answer_m1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_M_11; axilialli</STRING>
+                  <STRING>remove_compass_npc : axilialli</STRING>
+                  <STRING>add_compass_npc : axilialli</STRING>
+                  <STRING># jump to wait7</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_m2</STRING>
+                  <STRING>jump_point : step_answer_m2</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_M_11; eananzxzae</STRING>
+                  <STRING>remove_compass_npc : eananzxzae</STRING>
+                  <STRING>add_compass_npc : eananzxzae</STRING>
+                  <STRING># jump to wait8</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_m3</STRING>
+                  <STRING>jump_point : step_answer_m3</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_M_11; leasafvtsae</STRING>
+                  <STRING>remove_compass_npc : leasafvtsae</STRING>
+                  <STRING>add_compass_npc : leasafvtsae</STRING>
+                  <STRING># jump to wait9</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># dc_choix_district_f</STRING>
+                  <STRING>jump_point : dc_choix_district_f</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_CHOICE_TRAINER_C1 : step_answer_f1 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_1 : step_answer_f2 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_2 : step_answer_f3 YRKANIS_CITY_WELCOMER_1_P_DA_DISTRICT_C11; place_yrk_p_3</STRING>
+                  <STRING># jump to abandon 5</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_f1</STRING>
+                  <STRING>jump_point : step_answer_f1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_F_11; usstus</STRING>
+                  <STRING>remove_compass_npc : usstus</STRING>
+                  <STRING>add_compass_npc : usstus</STRING>
+                  <STRING># jump to wait10</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_f2</STRING>
+                  <STRING>jump_point : step_answer_f2</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_F_11; afsfvlus</STRING>
+                  <STRING>remove_compass_npc : afsfvlus</STRING>
+                  <STRING>add_compass_npc : afsfvlus</STRING>
+                  <STRING># jump to wait11</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_f3</STRING>
+                  <STRING>jump_point : step_answer_f3</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_F_11; afexausxsus</STRING>
+                  <STRING>remove_compass_npc : afexausxsus</STRING>
+                  <STRING>add_compass_npc : afexausxsus</STRING>
+                  <STRING># jump to wait12</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_la</STRING>
+                  <STRING>jump_point : step_answer_la</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_LA_1; fxutlus; eavmzvys</STRING>
+                  <STRING>remove_compass_npc : fxutlus</STRING>
+                  <STRING>remove_compass_npc : eavmzvys</STRING>
+                  <STRING>add_compass_npc : fxutlus</STRING>
+                  <STRING>add_compass_npc : eavmzvys</STRING>
+                  <STRING># jump to wait13</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_ma</STRING>
+                  <STRING>jump_point : step_answer_ma</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_MA_1; aezna; mvatsae</STRING>
+                  <STRING>remove_compass_npc : aezna</STRING>
+                  <STRING>remove_compass_npc : mvatsae</STRING>
+                  <STRING>add_compass_npc : aezna</STRING>
+                  <STRING>add_compass_npc : mvatsae</STRING>
+                  <STRING># jump to wait14</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_ha</STRING>
+                  <STRING>jump_point : step_answer_ha</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_HA_1; zelezta; felezae</STRING>
+                  <STRING>remove_compass_npc : zelezta</STRING>
+                  <STRING>remove_compass_npc : felezae</STRING>
+                  <STRING>add_compass_npc : zelezta</STRING>
+                  <STRING>add_compass_npc : felezae</STRING>
+                  <STRING># jump to wait15</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_dyn_more_1</STRING>
+                  <STRING>jump_point : step_dyn_more_1</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_WELCOMER_MORE_1 : step_answer_rg YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_RG_1 : step_answer_mk1 YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_MK_1 : step_answer_to YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_TO_1 : step_answer_jw YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_JW_1 : step_answer_rw YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_LRW_1 : step_answer_lm YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_LM_1 : step_answer_hm YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_HM_1 : step_dyn_more_2 YRKANIS_CITY_WELCOMER_1_P_DA_MORE_2</STRING>
+                  <STRING># jump to abandon 5</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_rg</STRING>
+                  <STRING>jump_point : step_answer_rg</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_RG_1; emaza; lvemtsae</STRING>
+                  <STRING>remove_compass_npc : emaza</STRING>
+                  <STRING>remove_compass_npc : lvemtsae</STRING>
+                  <STRING>add_compass_npc : emaza</STRING>
+                  <STRING>add_compass_npc : lvemtsae</STRING>
+                  <STRING># jump to wait16</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_mk1</STRING>
+                  <STRING>jump_point : step_answer_mk1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_MK_1; enys</STRING>
+                  <STRING>remove_compass_npc : enys</STRING>
+                  <STRING>add_compass_npc : enys</STRING>
+                  <STRING># jump to wait17</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_to</STRING>
+                  <STRING>jump_point : step_answer_to</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_TO_1; asyzmys; eyvzlys</STRING>
+                  <STRING>remove_compass_npc : asyzmys</STRING>
+                  <STRING>remove_compass_npc : eyvzlys</STRING>
+                  <STRING>add_compass_npc : asyzmys</STRING>
+                  <STRING>add_compass_npc : eyvzlys</STRING>
+                  <STRING># jump to wait18</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_jw</STRING>
+                  <STRING>jump_point : step_answer_jw</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_JW_1; anuavtyus; aelaxtae</STRING>
+                  <STRING>remove_compass_npc : anuavtyus</STRING>
+                  <STRING>remove_compass_npc : aelaxtae</STRING>
+                  <STRING>add_compass_npc : anuavtyus</STRING>
+                  <STRING>add_compass_npc : aelaxtae</STRING>
+                  <STRING># jump to wait19</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_rw</STRING>
+                  <STRING>jump_point : step_answer_rw</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_RW_1; easssa; savnfae; sufyus; xyetynftys</STRING>
+                  <STRING>remove_compass_npc : easssa</STRING>
+                  <STRING>remove_compass_npc : sufyus</STRING>
+                  <STRING>remove_compass_npc : savnfae</STRING>
+                  <STRING>remove_compass_npc : xyetynftys</STRING>
+                  <STRING>add_compass_npc : easssa</STRING>
+                  <STRING>add_compass_npc : sufyus</STRING>
+                  <STRING>add_compass_npc : savnfae</STRING>
+                  <STRING>add_compass_npc : xyetynftys</STRING>
+                  <STRING># jump to wait20</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_lm</STRING>
+                  <STRING>jump_point : step_answer_lm</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_LM_1; naxzys; layfylyus</STRING>
+                  <STRING>remove_compass_npc : naxzys</STRING>
+                  <STRING>remove_compass_npc : layfylyus</STRING>
+                  <STRING>add_compass_npc : naxzys</STRING>
+                  <STRING>add_compass_npc : layfylyus</STRING>
+                  <STRING># jump to wait21</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_hm</STRING>
+                  <STRING>jump_point : step_answer_hm</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_HM_1; uneutvxus; uneutvxustvxus</STRING>
+                  <STRING>remove_compass_npc : uneutvxus</STRING>
+                  <STRING>remove_compass_npc : uneutvxustvxus</STRING>
+                  <STRING>add_compass_npc : uneutvxus</STRING>
+                  <STRING>add_compass_npc : uneutvxustvxus</STRING>
+                  <STRING># jump to wait22</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_dyn_more_2</STRING>
+                  <STRING>jump_point : step_dyn_more_2</STRING>
+                  <STRING>dyn_chat : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_DC_WELCOMER_MORE_2 : step_answer_tt YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_TT : step_answer_hd YRKANIS_CITY_WELCOMER_1_P_DA_MERCHANT_HD : step_answer_others YRKANIS_CITY_WELCOMER_1_P_DA_OTHERS_1 : step_abandon YRKANIS_CITY_WELCOMER_1_P_DA_ABANDON_1 : dc_intro_guide YRKANIS_CITY_WELCOMER_1_P_DA_BACK_1</STRING>
+                  <STRING># jump to abandon 6</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_answer_tt</STRING>
+                  <STRING>jump_point : step_answer_tt</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_TT_1; avaselvyus; auzxtaznfys</STRING>
+                  <STRING>remove_compass_npc : avaselvyus</STRING>
+                  <STRING>remove_compass_npc : auzxtaznfys</STRING>
+                  <STRING>add_compass_npc : avaselvyus</STRING>
+                  <STRING>add_compass_npc : auzxtaznfys</STRING>
+                  <STRING># jump to wait23</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_hd</STRING>
+                  <STRING>jump_point : step_answer_hd</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_HD_1; avlaetzus; axaxynvus</STRING>
+                  <STRING>remove_compass_npc : avlaetzus</STRING>
+                  <STRING>remove_compass_npc : axaxynvus</STRING>
+                  <STRING>add_compass_npc : avlaetzus</STRING>
+                  <STRING>add_compass_npc : axaxynvus</STRING>
+                  <STRING># jump to wait24</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_answer_others</STRING>
+                  <STRING>jump_point : step_answer_others</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ANSWER_OTHERS_1; office_tourisme_m2</STRING>
+                  <STRING>remove_compass_npc : office_tourisme_m2</STRING>
+                  <STRING>add_compass_npc : office_tourisme_m2</STRING>
+                  <STRING># jump to wait25</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_abandon</STRING>
+                  <STRING>jump_point : step_abandon</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_BC_ABANDON_1</STRING>
+                  <STRING># jump to abandon</STRING>
+                  <STRING>jump : abandon</STRING>
+                  <STRING># jump to dc_intro_guide</STRING>
+                  <STRING>jump : dc_intro_guide</STRING>
+                  <STRING># wait</STRING>
+                  <STRING>jump_point : wait</STRING>
+                  <STRING>hide_obj</STRING>
+                  <STRING>talk_to : office_tourisme_m1 : YRKANIS_CITY_WELCOMER_1_P_T2_WELCOMER</STRING>
+                  <STRING># jump to step_ask</STRING>
+                  <STRING>jump : step_ask</STRING>
+                  <STRING># abandon</STRING>
+                  <STRING>jump_point : abandon</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="11"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="4686.605469" Y="-3220.528076" Z="0.000000"/>
+              <ANGLE VALUE="-1.865322"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>comptoir_office_tourisme_m1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>object_counter</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="10"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_zone</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>office_tourisme_m2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="2"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>office_tourisme_m2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="6"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="4687.225586" Y="-3220.077637" Z="0.000000"/>
+              <ANGLE VALUE="-1.934044"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CU: 4</STRING>
+                <STRING>CL: 4</STRING>
+                <STRING>CH: 1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>is_stuck</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>office_tourisme_m2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>mafc2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="15"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>YRKANIS_CITY_WELCOMER_2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'matis_city_guide.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>auto : YRKANIS_CITY_WELCOMER_2_YRKANIS_CITY_WELCOMER_2_P_AUTO_GUIDE1</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : office_tourisme_m2</STRING>
+                  <STRING>decl : bot : yrkanis_sage</STRING>
+                  <STRING>decl : bot : yrkanis_barman</STRING>
+                  <STRING>decl : bot : yrkanis_intendant</STRING>
+                  <STRING>decl : bot : yrkanis_guard_chief</STRING>
+                  <STRING>decl : bot : yrkanis_karavan_officer</STRING>
+                  <STRING>decl : bot : yrkanis_kami_master</STRING>
+                  <STRING>decl : bot : office_tourisme_m1</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : YRKANIS_CITY_WELCOMER_2_MIS_TITLE</STRING>
+                  <STRING>mission_desc : YRKANIS_CITY_WELCOMER_2_MIS_DESC</STRING>
+                  <STRING># step_ask</STRING>
+                  <STRING>jump_point : step_ask</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_WELCOMER2_1</STRING>
+                  <STRING># dc_info_officers</STRING>
+                  <STRING>dyn_chat : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_DC_INFO_WELCOMER2 : step_sage YRKANIS_CITY_WELCOMER_2_P_DA_SAGE_1 : step_barman YRKANIS_CITY_WELCOMER_2_P_DA_BARMAN_1 : step_intendant YRKANIS_CITY_WELCOMER_2_P_DA_INTENDANT_1 : step_guard_chief YRKANIS_CITY_WELCOMER_2_P_DA_GUARDCHIEF_1 : step_karavan_officer YRKANIS_CITY_WELCOMER_2_P_DA_KARAVAN_OFFICER_1 : step_kami_master YRKANIS_CITY_WELCOMER_2_P_DA_KAMI_MASTER_1 : step_welcomer_1 YRKANIS_CITY_WELCOMER_2_P_DA_WELCOMER1 : step_abandon YRKANIS_CITY_WELCOMER_2_P_DA_ABANDON_1</STRING>
+                  <STRING># jump to step_abandon</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># step_sage</STRING>
+                  <STRING>jump_point : step_sage</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_SAGE_1; yrkanis_sage</STRING>
+                  <STRING>remove_compass_npc : yrkanis_sage</STRING>
+                  <STRING>add_compass_npc : yrkanis_sage</STRING>
+                  <STRING># jump to wait</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_barman</STRING>
+                  <STRING>jump_point : step_barman</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_BARMAN_1; yrkanis_barman</STRING>
+                  <STRING>remove_compass_npc : yrkanis_barman</STRING>
+                  <STRING>add_compass_npc : yrkanis_barman</STRING>
+                  <STRING># jump to wait2</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_intendant</STRING>
+                  <STRING>jump_point : step_intendant</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_INTENDANT_1; yrkanis_intendant</STRING>
+                  <STRING>remove_compass_npc : yrkanis_intendant</STRING>
+                  <STRING>add_compass_npc : yrkanis_intendant</STRING>
+                  <STRING># jump to wait3</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_guard_chief</STRING>
+                  <STRING>jump_point : step_guard_chief</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_GUARD_CHIEF_1; yrkanis_guard_chief</STRING>
+                  <STRING>remove_compass_npc : yrkanis_guard_chief</STRING>
+                  <STRING>add_compass_npc : yrkanis_guard_chief</STRING>
+                  <STRING># jump to wait4</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_karavan_officer</STRING>
+                  <STRING>jump_point : step_karavan_officer</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_KARAVAN_OFFICER_1; yrkanis_karavan_officer</STRING>
+                  <STRING>remove_compass_npc : yrkanis_karavan_officer</STRING>
+                  <STRING>add_compass_npc : yrkanis_karavan_officer</STRING>
+                  <STRING># jump to wait5</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_kami_master</STRING>
+                  <STRING>jump_point : step_kami_master</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_KAMI_MASTER_1; yrkanis_kami_master</STRING>
+                  <STRING>remove_compass_npc : yrkanis_kami_master</STRING>
+                  <STRING>add_compass_npc : yrkanis_kami_master</STRING>
+                  <STRING># jump to wait6</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># step_welcomer_1</STRING>
+                  <STRING>jump_point : step_welcomer_1</STRING>
+                  <STRING>bot_chat : tell : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_BC_WELCOMER_1; office_tourisme_m1</STRING>
+                  <STRING>remove_compass_npc : office_tourisme_m1</STRING>
+                  <STRING>add_compass_npc : office_tourisme_m1</STRING>
+                  <STRING># jump to wait7</STRING>
+                  <STRING>jump : wait</STRING>
+                  <STRING># jump to step_abandon</STRING>
+                  <STRING>jump : step_abandon</STRING>
+                  <STRING># wait</STRING>
+                  <STRING>jump_point : wait</STRING>
+                  <STRING>hide_obj</STRING>
+                  <STRING>talk_to : office_tourisme_m2 : YRKANIS_CITY_WELCOMER_2_P_T2_WELCOMER2</STRING>
+                  <STRING># jump to step_ask</STRING>
+                  <STRING>jump : step_ask</STRING>
+                  <STRING># step_abandon</STRING>
+                  <STRING>jump_point : step_abandon</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="16"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_folder</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>strangers_welcomer</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="36"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_zone</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>strangers_welcomer_m1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="18"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>strangers_welcomer_m1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="19"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="4656.047363" Y="-3234.790039" Z="0.000000"/>
+              <ANGLE VALUE="-6.106472"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>equipment</NAME>
+                <STRING>CU: 4</STRING>
+                <STRING>CL: 4</STRING>
+                <STRING>CH: 5</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>strangers_welcomer_m1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>mahc2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="20"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C001V001_12569</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C001V001_12569</STRING>
+                  <STRING></STRING>
+                  <STRING>#ritual task linked to rite : R_02_04</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission craft</STRING>
+                  <STRING>#mission tags, intro and journal texts</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_craft</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_CRAFT_7_TITLE; 4; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_CRAFT_INTRO_1; icmje; 1; 40; 0; 0; 4; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>craft : icmje 1 40</STRING>
+                  <STRING>give_item : icmje 1 40 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 6500</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="875"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C001V003_12570</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C001V003_12570</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission craft</STRING>
+                  <STRING>#mission tags, intro and journal texts</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_craft</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_CRAFT_6_TITLE; 8; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_CRAFT_INTRO_1; icmr2a; 7; 12; 0; 0; 8; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>craft : icmr2a 7 12</STRING>
+                  <STRING>give_item : icmr2a 7 12 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 7600</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="874"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C001V007_12571</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C001V007_12571</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission craft</STRING>
+                  <STRING>#mission tags, intro and journal texts</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_craft</STRING>
+                  <STRING>player_replay_timer : 83000</STRING>
+                  <STRING>timer : 4400</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_CRAFT_6_TITLE; 1; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_CRAFT_INTRO_3; icmm1sa; 3; 17; icmm2bm; 2; 35; icmm1ps; 1; 45; 0; 4400; 1; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>craft : icmm1sa 3 17; icmm2bm 2 35; icmm1ps 1 45</STRING>
+                  <STRING>give_item : icmm1sa 3 17; icmm2bm 2 35; icmm1ps 1 45 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 13000</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="873"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C001V003_12572</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C001V003_12572</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission craft</STRING>
+                  <STRING>#mission tags, intro and journal texts</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_craft</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_CRAFT_5_TITLE; 9; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_CRAFT_INTRO_1; icmahh; 8; 12; 0; 0; 9; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>craft : icmahh 8 12</STRING>
+                  <STRING>give_item : icmahh 8 12 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 8400</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="872"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C002V001_12573</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C002V001_12573</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission forage</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_forage</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING>req_season : spring</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_FORAGE_4_TITLE; 10; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_FORAGE_INTRO_1; m0208dxacb01; 1; 40; 0; 0; 10; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>forage : m0208dxacb01 1 40 </STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 6200</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="871"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C002V007_12574</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C002V007_12574</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission forage</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_forage</STRING>
+                  <STRING>player_replay_timer : 47000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_FORAGE_4_TITLE; 1; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_FORAGE_INTRO_3; m0187dxacb01; 3; 11; m0209dxacb01; 2; 35; m0181dxacb01; 1; 45; 0; 0; 1; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>forage : m0187dxacb01 3 11; m0209dxacb01 2 35; m0181dxacb01 1 45 </STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 12000</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="870"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C003V006_12575</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C003V006_12575</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission forage and give</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_forage</STRING>
+                  <STRING>player_replay_timer : 79000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_FORAGE_GIVE_6_TITLE; 7; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_FORAGE_GIVE_INTRO_2; m0182dxacb01; 6; 8; m0218dxacb01; 6; 15; 0; 0; 7; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>forage : m0182dxacb01 6 8; m0218dxacb01 6 15</STRING>
+                  <STRING>give_item : m0182dxacb01 6 8; m0218dxacb01 6 15 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 11000</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="869"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C003V001_12576</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C003V001_12576</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission forage and give</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_forage</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING>req_season : autumn</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_FORAGE_GIVE_1_TITLE; 3; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_FORAGE_GIVE_INTRO_1; m0191dxacb01; 1; 45; 0; 0; 3; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>forage : m0191dxacb01 1 45</STRING>
+                  <STRING>give_item : m0191dxacb01 1 45 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 6700</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="868"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C003V005_12577</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C003V005_12577</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission forage and give</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_forage</STRING>
+                  <STRING>player_replay_timer : 75000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_FORAGE_GIVE_1_TITLE; 1; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_FORAGE_GIVE_INTRO_2; m0199dxacb01; 7; 5; m0210dxacb01; 1; 30; 0; 0; 1; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>forage : m0199dxacb01 7 5; m0210dxacb01 1 30</STRING>
+                  <STRING>give_item : m0199dxacb01 7 5; m0210dxacb01 1 30 : giver</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 10000</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="867"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C004V004_12578</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C004V004_12578</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission kill race</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#decl</STRING>
+                  <STRING>decl : place : region_majesticgarden</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_fight</STRING>
+                  <STRING>player_replay_timer : 99000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_KILL_SPECIES_1_TITLE ; region_majesticgarden; 6; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_KILL_SPECIES_INTRO_2; regus; 5; chonari; 5; 0; 0; 6; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>kill_race: regus 5; chonari 5 : region_majesticgarden</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 7300</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="866"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C006V001_12579</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C006V001_12579</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission give item</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#decl</STRING>
+                  <STRING>decl : place : region_majesticgarden</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_travel</STRING>
+                  <STRING>player_replay_timer : 43000</STRING>
+                  <STRING>timer : 6800</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_GIVE_ITEM_7_TITLE ; region_majesticgarden; 8; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_GIVE_ITEM_INTRO_1; message; 1; fyros_hawker_m4; 0 ; region_majesticgarden; 6800; 8; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#receive all the items</STRING>
+                  <STRING>recv_item: message 1 50</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>give_item: message 1 50 : fyros_hawker_m4</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 3900</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="865"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>C012V001_12580</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING>#C012V001_12580</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission kill npc</STRING>
+                  <STRING></STRING>
+                  <STRING>replayable</STRING>
+                  <STRING>solo</STRING>
+                  <STRING></STRING>
+                  <STRING>#decl</STRING>
+                  <STRING>decl : place : region_majesticgarden</STRING>
+                  <STRING>decl : bot  : bandit_majesticgarden_2</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre requisites</STRING>
+                  <STRING>mission_icon :  generic_fight</STRING>
+                  <STRING>player_replay_timer : 89000</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>#money reward declaration</STRING>
+                  <STRING>decl : faction : matis</STRING>
+                  <STRING>mission_title : TEMPLATE_TASK_KILL_NPC_0_TITLE_BANDIT; "bandit_majesticgarden_2" ; region_majesticgarden; 6; matis</STRING>
+                  <STRING>mission_desc : TEMPLATE_TASK_KILL_NPC_INTRO_BANDIT; "bandit_majesticgarden_2" ; 2; 0; 0; 6; matis</STRING>
+                  <STRING></STRING>
+                  <STRING>#steps</STRING>
+                  <STRING>kill_npc_by_name : bandit_majesticgarden_2 2</STRING>
+                  <STRING></STRING>
+                  <STRING>#rewards</STRING>
+                  <STRING>recv_fame : matis 8500</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="864"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>artisan_royal</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="17"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>yrkanis_artisan_royal</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="21"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>yrkanis_artisan_royal</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="22"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4638.803711" Y="-3495.807861" Z="0.000000"/>
+            <ANGLE VALUE="-0.657771"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CU: 3</STRING>
+              <STRING>CL: 3</STRING>
+              <STRING>CH: 3</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>yrkanis_artisan_royal_m1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>mahc3old</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="23"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PT X="4971.653320" Y="-4479.435547" Z="0.000000"/>
+      <PT X="4962.990723" Y="-4481.222656" Z="0.000000"/>
+      <PT X="4965.396484" Y="-4496.691406" Z="0.000000"/>
+      <PT X="4977.564941" Y="-4496.966309" Z="0.000000"/>
+      <PT X="4979.765625" Y="-4481.910156" Z="0.000000"/>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>place</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>displayed</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>main place</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>place_cimetiere_avalae</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>reported</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="24"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>cwmf03_bandits</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="25"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="4971.653320" Y="-4479.435547" Z="0.000000"/>
+        <PT X="4962.990723" Y="-4481.222656" Z="0.000000"/>
+        <PT X="4965.396973" Y="-4496.690918" Z="0.000000"/>
+        <PT X="4977.564941" Y="-4496.897949" Z="0.000000"/>
+        <PT X="4979.765625" Y="-4481.910156" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>wander</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>cwmf03_bandits</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="27"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>autoSpawn</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>cwmf03_bandits</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="28"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="173"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>jeSuisSpawn = 0;</STRING>
+                <STRING>autoDepopTimer = 1200;</STRING>
+                <STRING>mobDeathTimer = 100;</STRING>
+                <STRING></STRING>
+                <STRING>spawnMob()</STRING>
+                <STRING>{</STRING>
+                <STRING>()spawn();</STRING>
+                <STRING>jeSuisSpawn = 1;</STRING>
+                <STRING>()setAttackable(1);</STRING>
+                <STRING>$enemyFaction = "Player";</STRING>
+                <STRING>()setFactionProp("ennemyFaction",$enemyFaction);</STRING>
+                <STRING>()setActivity("faction");</STRING>
+                <STRING>()setAggro(20,12);</STRING>
+                <STRING>()setTimer(autoDepopTimer,0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>deathMob()</STRING>
+                <STRING>{</STRING>
+                <STRING>()setTimer(mobDeathTimer,1);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_0</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>user_event_0 // called by mission to pop</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="175"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (jeSuisSpawn == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>spawnMob();</STRING>
+                <STRING>log("Je pop le mob");</STRING>
+                <STRING>}</STRING>
+                <STRING>else</STRING>
+                <STRING>{</STRING>
+                <STRING>log("je suis d&#xE9;j&#xE0; spawn esp&#xE8;ce de boulet");</STRING>
+                <STRING>()setEvent(1);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="176"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()timerDisable(0);</STRING>
+                <STRING>log("timer auto depop desable");</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_attack_end</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="177"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()setTimer(autoDepopTimer,0);</STRING>
+                <STRING>log("timer auto depop unable");</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t0_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="178"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>multi_actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>code</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>jeSuisSpawn = 0;</STRING>
+                  <STRING>()despawn(1);</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>send_message</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>EGS</STRING>
+                  <STRING>cwmf03</STRING>
+                  <STRING>mission_failed</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t1_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="179"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>jeSuisSpawn = 0;</STRING>
+                <STRING>()despawn(1);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="181"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>multi_actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>code</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>deathMob();</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>send_message</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>EGS</STRING>
+                  <STRING>cwmf03</STRING>
+                  <STRING>mission_success</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="68"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>send_message</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>EGS</STRING>
+                <STRING>cwmf03</STRING>
+                <STRING>mission_failed</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4978.171875" Y="-4484.349609" Z="0.000000"/>
+            <ANGLE VALUE="-2.444552"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>cwmf03_bandit_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>cuthroat_b_melee_a_m_h</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="29"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4966.897461" Y="-4493.837402" Z="0.000000"/>
+            <ANGLE VALUE="0.746128"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>cwmf03_bandit_2</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>cuthroat_b_melee_a_m_h</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="32"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4965.590820" Y="-4484.762207" Z="0.000000"/>
+            <ANGLE VALUE="-0.638136"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>cwmf03_bandit_3</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>cuthroat_b_melee_a_m_h</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="31"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4975.834473" Y="-4493.218750" Z="0.000000"/>
+            <ANGLE VALUE="-4.152793"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>cwmf03_bandit_4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>cuthroat_b_melee_a_m_h</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="30"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>fauna</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>bodoc_vagabondant</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="33"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>group_fauna</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>bodoc_vagabondant</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimPoint">
+          <PT X="4624.912598" Y="-3710.749023" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>rest</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>rest</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>radius</NAME>
+            <STRING>40</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="38"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimPoint">
+          <PT X="4683.487305" Y="-3712.398926" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>food</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>food</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>radius</NAME>
+            <STRING>40</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="37"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimPoint">
+          <PT X="4767.362305" Y="-3719.548584" Z="0.000000"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>spawn</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>spawn</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>radius</NAME>
+            <STRING>40</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="35"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="34"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>population</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>bodoc_vagabondant</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>spawn_type</NAME>
+            <STRING>always</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>weight</NAME>
+            <STRING>1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="39"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>people</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>count</NAME>
+              <STRING>10</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>creature_code</NAME>
+              <STRING>chbfb2</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>bodoc_vagabondant</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>depositzone_list</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>depositzone_missions_30_50</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimZone">
+        <PT X="4188.732422" Y="-3647.412842" Z="0.000000"/>
+        <PT X="4180.344238" Y="-3648.787598" Z="0.000000"/>
+        <PT X="4177.594238" Y="-3656.075195" Z="0.000000"/>
+        <PT X="4182.544434" Y="-3663.087646" Z="0.000000"/>
+        <PT X="4191.069336" Y="-3664.187744" Z="0.000000"/>
+        <PT X="4194.232422" Y="-3658.412842" Z="0.000000"/>
+        <PT X="4195.056641" Y="-3650.987793" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>depositzone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>exact_mp_item</NAME>
+          <STRING>m0187dxacb01</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>depositzone_cwmh01</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="41"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="3749.248535" Y="-3260.353027" Z="0.000000"/>
+        <PT X="3742.648438" Y="-3287.577881" Z="0.000000"/>
+        <PT X="3744.848389" Y="-3306.277588" Z="0.000000"/>
+        <PT X="3761.073486" Y="-3313.702637" Z="0.000000"/>
+        <PT X="3778.948730" Y="-3311.502930" Z="0.000000"/>
+        <PT X="3783.348633" Y="-3295.827881" Z="0.000000"/>
+        <PT X="3779.498535" Y="-3262.552734" Z="0.000000"/>
+        <PT X="3765.748535" Y="-3257.327881" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>depositzone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>deposit_statquality_max</NAME>
+          <STRING>35</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>deposit_statquality_min</NAME>
+          <STRING>35</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>exact_mp_item</NAME>
+          <STRING>m0187dxacb01</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>depositzone_cwmh02</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="42"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PT X="3615.741455" Y="-2923.686523" Z="0.000000" SELECTED="true"/>
+        <PT X="3606.391602" Y="-2926.849121" Z="0.000000" SELECTED="true"/>
+        <PT X="3603.503662" Y="-2933.861572" Z="0.000000" SELECTED="true"/>
+        <PT X="3606.116455" Y="-2942.111572" Z="0.000000" SELECTED="true"/>
+        <PT X="3612.578857" Y="-2945.274170" Z="0.000000" SELECTED="true"/>
+        <PT X="3623.028809" Y="-2944.449219" Z="0.000000" SELECTED="true"/>
+        <PT X="3627.154053" Y="-2939.499023" Z="0.000000" SELECTED="true"/>
+        <PT X="3628.116455" Y="-2932.211670" Z="0.000000" SELECTED="true"/>
+        <PT X="3623.991455" Y="-2925.474365" Z="0.000000" SELECTED="true"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>depositzone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>depositzone_cwmh03</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="43"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PT X="4188.732422" Y="-3647.412842" Z="0.000000"/>
+      <PT X="4180.344238" Y="-3648.787598" Z="0.000000"/>
+      <PT X="4177.594238" Y="-3656.075195" Z="0.000000"/>
+      <PT X="4182.544434" Y="-3663.087646" Z="0.000000"/>
+      <PT X="4191.069336" Y="-3664.187744" Z="0.000000"/>
+      <PT X="4194.232422" Y="-3658.412842" Z="0.000000"/>
+      <PT X="4195.056641" Y="-3650.987793" Z="0.000000"/>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>place</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>displayed</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>main place</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>place_cwmh01_mp1</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>reported</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="45"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PT X="3749.248535" Y="-3260.353027" Z="0.000000"/>
+      <PT X="3742.648438" Y="-3287.577881" Z="0.000000"/>
+      <PT X="3744.848389" Y="-3306.277588" Z="0.000000"/>
+      <PT X="3761.073486" Y="-3313.702637" Z="0.000000"/>
+      <PT X="3778.948730" Y="-3311.502930" Z="0.000000"/>
+      <PT X="3783.348633" Y="-3295.827881" Z="0.000000"/>
+      <PT X="3779.498535" Y="-3262.552734" Z="0.000000"/>
+      <PT X="3765.748535" Y="-3257.327881" Z="0.000000"/>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>place</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>displayed</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>main place</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>place_cwmh02_mp1</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>reported</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="46"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PT X="3615.741455" Y="-2923.686523" Z="0.000000"/>
+      <PT X="3606.391602" Y="-2926.849121" Z="0.000000"/>
+      <PT X="3603.503662" Y="-2933.861572" Z="0.000000"/>
+      <PT X="3606.116455" Y="-2942.111572" Z="0.000000"/>
+      <PT X="3612.578857" Y="-2945.274170" Z="0.000000"/>
+      <PT X="3623.028809" Y="-2944.449219" Z="0.000000"/>
+      <PT X="3627.154053" Y="-2939.499023" Z="0.000000"/>
+      <PT X="3628.116455" Y="-2932.211670" Z="0.000000"/>
+      <PT X="3623.991455" Y="-2925.474365" Z="0.000000"/>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>place</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>displayed</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>main place</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>place_cwmh03_mp1</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>reported</NAME>
+        <STRING>false</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="47"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>yrkanis_medecin</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="48"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>yrkanis_medecin</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="49"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>yrkanis_medecin</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="50"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4732.166016" Y="-3528.601807" Z="0.000000"/>
+            <ANGLE VALUE="-3.642284"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CU: 6</STRING>
+              <STRING>CL: 6</STRING>
+              <STRING>CH: 4</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>yrkanis_medecin_m1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>mahc3old</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="52"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

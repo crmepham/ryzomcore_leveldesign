@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="tribe"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Value="Chest"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="CA_HOM_armor01_gilet.shape"/>
+      <ATOM Name="shape_female" Value="CA_HOF_armor01_gilet.shape"/>
+      <ATOM Name="icon" Value="AR_gilet.tga"/>
+      <ATOM Name="icon background" Value="BK_matis.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:17:02 2002 (mauduit) .3d.shape = TR_HOM_armor01_gilet.shape
+Tue Jul 09 14:14:25 2002 (mauduit) .3d.shape_female = TR_HOF_armor01_gilet.shape
+Tue Jul 09 14:14:25 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Chest
+Tue Jul 09 14:14:25 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:14:25 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:14:25 2002 (mauduit) formName Resized = 1
+Mon Jul 15 14:13:26 2002 (mauduit) .3d.color = UserColor
+Mon Aug 26 17:04:01 2002 (receveur) .basics.origin = matis
+Tue Aug 27 12:08:34 2002 (wuibout) .3d.icon = AR_gilet.tga
+Tue Aug 27 12:08:34 2002 (wuibout) .3d.icon background = BK_matis.tga
+Mon Sep 09 16:31:44 2002 (mauduit) .3d.shape = MA_HOM_armor01_gilet.shape
+Mon Sep 09 16:31:44 2002 (mauduit) .3d.shape_female = MA_HOF_armor01_gilet.shape
+Wed Dec 18 17:11:37 2002 (mauduit) .3d.shape = CA_HOM_armor01_gilet.shape
+Wed Dec 18 17:11:37 2002 (mauduit) .3d.shape_female = CA_HOF_armor01_gilet.shape
+Wed Dec 18 17:11:37 2002 (mauduit) .basics.origin = tribe</LOG>
+</FORM>

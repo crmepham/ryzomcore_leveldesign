@@ -1,0 +1,191 @@
+Système de patrouille : 
+
+- Constantes à déclarer dans la statemachine patrol_system juste avant l'import : 
+
+//DISPERSION_RADIUS
+//INIT_BASE_LEVEL
+//INIT_NB_PATROLS_MAX
+//INIT_AGGRO_RANGE
+//INIT_AGGRO_UPDATE
+//INIT_UPDATE_GROUPS_TIMER
+//
+//$SUBTYPE_PATROLS
+//$STATEMACHINE_PATROLS
+//$FLAG_GROUP_PATROLS
+//
+//$NAME_FOR_ENTITY_SYSTEM
+
+Ne pas oublier de déclencher la méthode "initSystem()" après l'import pour déclencher le système
+
+- Events de la statemachine patrol_system : 
+
+timer_t0_triggered	(qui appelle la méthode "t0Triggered()" )
+timer_t3_triggered	(qui appelle la méthode "t3Triggered()" )
+
+- Events de la statemachine patrol_patrols : 
+
+destination_reached_all	(qui appelle la méthode "destinationReached()" )
+group_eliminated	(qui appelle la méthode "groupEliminated()" )
+
+
+Système de raiders : 
+
+- constantes à déclarer dans la statemachine raiders_system juste avant l'import : 
+
+//DISPERSION_RADIUS
+//INIT_BASE_LEVEL
+//INIT_AGGRO_RANGE
+//INIT_AGGRO_UPDATE
+//INIT_UPDATE_GROUPS_TIMER
+//INIT_WAVE_TIMER
+//INIT_NB_RAIDERS_GROUPS_BY_WAVE
+//
+//$SUBTYPE_RAIDERS
+//$STATEMACHINE_RAIDERS
+//$FLAG_GROUP_RAIDERS
+//
+//$NAME_FOR_ENTITY_SYSTEM
+//$NAME_FOR_ENTITY_STATE
+
+Ne pas oublier de déclencher la méthode "initSystem()" après l'import pour déclencher le système
+
+- Events de la statemachine raiders_system : 
+
+timer_t1_triggered	(qui appelle la méthode "t1Triggered()" )
+timer_t2_triggered	(qui appelle la méthode "t2Triggered()" )
+timer_t3_triggered	(qui appelle la méthode "t3Triggered()" )
+
+- Events de la statemachine raiders_raiders : 
+
+destination_reached_all	(qui appelle la méthode "destinationReached()" )
+group_eliminated	(qui appelle la méthode "groupEliminated()" )
+
+
+Système d'outpost : 
+
+- constantes à déclarer dans la statemachine outpost_system juste avant l'import : 
+
+//INIT_BASE_LEVEL
+//INIT_NB_GUARD_GROUPS
+//INIT_UPDATE_GROUPS_TIMER
+//
+//$SUBTYPE_GUARDS
+//$STATEMACHINE_GUARDS
+//$FLAG_GROUP_GUARDS_GOOD
+//$FLAG_GROUP_GUARDS_BAD
+//
+//$SUBTYPE_BOSS
+//$STATEMACHINE_BOSS
+//$FLAG_GROUP_BOSS_GOOD
+//$FLAG_GROUP_BOSS_BAD
+//
+//$SIDE_KIND
+//$SIDE_MEAN
+//
+//$NAME_FOR_ENTITY_SYSTEM
+
+Ne pas oublier de déclencher la méthode "initSystem()" après l'import pour déclencher le système
+
+- Events de la statemachine Outpost_system : 
+
+timer_t0_triggered	(qui appelle la méthode "t0Triggered()" )
+timer_t3_triggered	(qui appelle la méthode "t3Triggered()" )
+
+- Events de la statemachine outpost_guards : 
+
+timer_t0_triggered	(qui appelle la méthode "t0Triggered()" )
+group_eliminated	(qui appelle la méthode "groupEliminated()" )
+
+- Events de la statemachine outpost_boss : 
+
+timer_t0_triggered	(qui appelle la méthode "t0Triggered()" )
+group_eliminated	(qui appelle la méthode "groupEliminated()" )
+
+
+
+
+
+
+Parent NPC statique : 
+
+- Constantes et variables à déclarer dans le parent statique qui créera les systèmes : 
+
+$SUBTYPE_PATROL_SYSTEM
+$SUBTYPE_RAIDERS_SYSTEM
+$SUBTYPE_OUTPOST_SYSTEM
+$spawnzone_group
+UPDATE_ENTITIES_TIMER
+DespawnTimePatrols
+DespawnTimeRaiders
+$faction_patrols
+$ennemy_faction_patrols
+$friend_faction_patrols
+$faction_raiders
+$ennemy_faction_raiders
+$friend_faction_raiders
+$faction_outpost_good
+$ennemy_faction_outpost_good
+$faction_outpost_bad
+$ennemy_faction_outpost_bad
+$flag_spawn_outpost
+$flag_spawn_oneof_patrols
+$flag_spawn_mandatory_patrols
+$flag_spawn_oneof_raiders
+$flag_spawn_mandatory_raiders
+$flag_spawn_outpost
+$flag_roaming_oneof_patrols
+$flag_roaming_mandatory_patrols
+$flag_rendezvous_point_raiders
+$final_destination_zone_for_raiders (ceci étant la zone déterminée pour être attaquée par le système de raiders qu'on va créer)
+NbPatrolsSystem (qui compte le nombre de systèmes de patrouille spawnés au départ)
+NbRaidersSystem (qui compte le nombre de systèmes de raid spawnés au départ)
+NumeroRaidersSent (à initialiser à 1)
+
+
+- Méthodes à implémenter dans le parent : 
+
+grantAuthorizationForNextRaid()
+{
+  if ( NbRaidersSystem > 0 )
+  {
+    onchildren()
+    {
+      if ( $type == $SUBTYPE_RAIDERS_SYSTEM )
+      {
+        if ( numero == parent.NumeroRaidersSent )
+        {
+          authorizationGranted();
+        }
+      }
+    }
+    NumeroRaidersSent++;
+    if ( NumeroRaidersSent > NbRaidersSystem )
+    {
+      NumeroRaidersSent = 1;
+    }
+  }
+}
+
+- Méthodes utilisables par le parent statique pour piloter le système de patrouille : 
+
+endSystemNow()
+endSystemOverTime()
+resetSpawnFlag()
+resetRoamingFlag()
+updateAggroRange()
+updateFactions()
+
+- Méthodes utilisables par le parent statique pour piloter le système de raid : 
+
+endSystemNow()
+endSystemOverTime()
+resetSpawnFlag()
+updateAggroRange()
+updateFactions()
+
+- Méthodes utilisables par le parent statique pour piloter le système d'outpost : 
+
+endSystemOverTime()
+endSystemNow()
+
+

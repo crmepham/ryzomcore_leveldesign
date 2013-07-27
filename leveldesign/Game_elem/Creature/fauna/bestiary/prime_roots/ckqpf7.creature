@@ -1,0 +1,326 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.7 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="DamageLocalisationTable" Value="kitin"/>
+      <ATOM Name="Size" Value="big"/>
+      <ATOM Name="Profile" Value="magician"/>
+      <ATOM Name="Level" Value="30"/>
+      <ATOM Name="PlayerSkillLevel" Value="25"/>
+      <ATOM Name="NbPlayers" Value="40"/>
+      <ATOM Name="PlayerHpLevel" Value="3000"/>
+      <ATOM Name="NbHitToKillPlayer" Value="100"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.00126"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="TR_MO_Kitin_queen.shape"/>
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+        <STRUCT Name="Face">
+          <ATOM Name="Texture" Value="PrimR"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="0"/>
+        <ATOM Name="RunSpeed" Value="0"/>
+        <ATOM Name="GroupDispersion" Value="0.55"/>
+      </STRUCT>
+      <ATOM Name="type" Value="predator_plant"/>
+      <ATOM Name="life" Value="2000000"/>
+      <ATOM Name="AttackSpeed" Value="2.5"/>
+      <ATOM Name="LifeRegen" Value="10000"/>
+      <ATOM Name="AttackLevel" Value="280"/>
+      <ATOM Name="DefenseLevel" Value="280"/>
+      <ATOM Name="XPLevel" Value="280"/>
+      <ATOM Name="TauntLevel" Value="280"/>
+      <ATOM Name="MeleeReachValue" Value="10"/>
+      <ATOM Name="RegionForce" Value="6"/>
+      <ATOM Name="ForceLevel" Value="8"/>
+      <ATOM Name="DodgeAsDefense" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="TR_MO_Kitin_queen.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="kitinqueen"/>
+      <ATOM Name="LodCharacterDistance" Value="200"/>
+      <ATOM Name="Scale" Value="1.5"/>
+      <ATOM Name="SoundFamily" Value="2"/>
+      <ATOM Name="SoundVariation" Value="2"/>
+      <ATOM Name="ForceDisplayCreatureName" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+        <ATOM Name="AssociatedItem" Value="m0312dxacf01"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP4">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP5">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP6">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP7">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP8">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP9">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+      <STRUCT Name="MP10">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+        <ATOM Name="MinQuality" Value="265"/>
+        <ATOM Name="MaxQuality" Value="250"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="CollisionRadius" Value="15.0"/>
+      <ATOM Name="ClipRadius" Value="0.0"/>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="LootHarvestState" Value="Harvestable"/>
+      <ATOM Name="XPGainCoef" Value="20"/>
+      <ATOM Name="Turn" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="AggroRadiusNotHungry" Value="20"/>
+      <ATOM Name="AggroRadiusHungry" Value="20"/>
+      <ATOM Name="AggroRadiusHunting" Value="20"/>
+      <ATOM Name="DistModulator" Value="0.2"/>
+      <ATOM Name="TargetModulator" Value="0.5"/>
+      <ATOM Name="LifeLevelModulator" Value="0.01"/>
+      <ATOM Name="CourageModulator" Value="1"/>
+      <ATOM Name="GroupCohesionModulator" Value="0.02"/>
+      <ATOM Name="AssistDist" Value="0"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingMax" Value="2000"/>
+      <ATOM Name="PiercingFactor" Value="70"/>
+      <ATOM Name="SlashingMax" Value="2000"/>
+      <ATOM Name="SlashingFactor" Value="80"/>
+      <ATOM Name="BluntMax" Value="2000"/>
+      <ATOM Name="BluntFactor" Value="80"/>
+      <ATOM Name="RotMax" Value="2000"/>
+      <ATOM Name="RotFactor" Value="90"/>
+      <ATOM Name="AcidMax" Value="2000"/>
+      <ATOM Name="AcidFactor" Value="80"/>
+      <ATOM Name="ColdMax" Value="2000"/>
+      <ATOM Name="ColdFactor" Value="75"/>
+      <ATOM Name="FireMax" Value="2000"/>
+      <ATOM Name="FireFactor" Value="75"/>
+      <ATOM Name="PoisonMax" Value="2000"/>
+      <ATOM Name="PoisonFactor" Value="90"/>
+      <ATOM Name="ElectricityMax" Value="2000"/>
+      <ATOM Name="ElectricityFactor" Value="80"/>
+      <ATOM Name="ShockMax" Value="2000"/>
+      <ATOM Name="ShockFactor" Value="80"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="32767"/>
+      <ATOM Name="Sleep" Value="32767"/>
+      <ATOM Name="Stun" Value="300"/>
+      <ATOM Name="Root" Value="200"/>
+      <ATOM Name="Blind" Value="285"/>
+      <ATOM Name="Madness" Value="32767"/>
+      <ATOM Name="Snare" Value="32767"/>
+      <ATOM Name="Slow" Value="32767"/>
+      <ATOM Name="Acid" Value="260"/>
+      <ATOM Name="Cold" Value="270"/>
+      <ATOM Name="Electricity" Value="260"/>
+      <ATOM Name="Fire" Value="260"/>
+      <ATOM Name="Poison" Value="260"/>
+      <ATOM Name="Rot" Value="270"/>
+      <ATOM Name="Shockwave" Value="260"/>
+    </STRUCT>
+    <STRUCT Name="Damage Shield">
+      <ATOM Name="Damage" Value="100"/>
+      <ATOM Name="Drained HP" Value="0"/>
+    </STRUCT>
+    <ARRAY Name="range_cfg">
+      <ATOM Value="kitin_queen.actionlist"/>
+    </ARRAY>
+    <ATOM Name="attack_list1" Value="swarmplant.attack_list"/>
+    <ATOM Name="category" Value="K"/>
+    <ATOM Name="race_code" Value="Q"/>
+    <ATOM Name="group_assist" Value="ka,kb,kc"/>
+    <ATOM Name="group_attack" Value="ba,bb,bc,ha,hb,hc,hd,he,hf,hg,hh,hi,hj,hk,hl,hm,hn,ho,hp,hq,hr,hs,ht,hu,hv,hw,hx,zp"/>
+    <ATOM Name="creature_level" Value="30"/>
+    <ATOM Name="group_id" Value="KQ"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Wed Jul 26 15:39:53 2006 (gueney) .3d data.AnimSetBaseName = 
+Wed Jul 26 15:39:53 2006 (gueney) .3d data.Skel = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.AttackLevel = 300
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.DefenseLevel = 300
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Arms.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Body.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Feet.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Hands.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Head.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Equipment.Legs.Item = 
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.Level = 30
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.LifeRegen = 875
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.NbHitToKillPlayer = 100
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.PlayerHpLevel = 3500
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.TauntLevel = 270
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.XPLevel = 300
+Wed Jul 26 15:39:53 2006 (gueney) .Basics.life = 650000
+Wed Jul 26 15:39:53 2006 (gueney) .creature_level = 30
+Wed Jul 26 15:43:00 2006 (gueney) .Collision.CollisionRadius = 
+Wed Jul 26 15:43:00 2006 (gueney) .Properties.XPGainCoef = 20
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.AcidMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.BluntMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ColdFactor = 50
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ColdMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ElectricityFactor = 50
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ElectricityMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.FireFactor = 50
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.FireMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.PiercingMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.PoisonFactor = 50
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.PoisonMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.RotMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ShockFactor = 50
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.ShockMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Protections.SlashingMax = 2000
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Acid = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Blind = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Electricity = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Fear = 32767
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Fire = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Madness = 32767
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Poison = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Root = 32767
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Rot = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Shockwave = 300
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Slow = 32767
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Snare = 32767
+Wed Jul 26 15:43:00 2006 (gueney) .Resists.Stun = 300
+Wed Jul 26 15:46:28 2006 (gueney) .Basics.DamageLocalisationTable = kitin
+Wed Jul 26 15:46:28 2006 (gueney) .Basics.Profile = magician
+Wed Jul 26 15:46:28 2006 (gueney) .Basics.Size = big
+Wed Jul 26 15:46:28 2006 (gueney) .Basics.life = 1650000
+Wed Jul 26 15:46:28 2006 (gueney) .Basics.type = predator_plant
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Arms.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Body.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Face.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Feet.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Hands.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Head.Texture = PrimR
+Wed Jul 26 15:47:11 2006 (gueney) .Basics.Equipment.Legs.Texture = PrimR
+Wed Jul 26 15:50:02 2006 (gueney) .group_assist = ka,kb,kc
+Wed Jul 26 15:50:02 2006 (gueney) .group_id = KQ
+Wed Jul 26 15:50:02 2006 (gueney) .race_code = Q
+Wed Jul 26 15:51:45 2006 (gueney) .attack_list1 = swarmplant.attack_list
+Wed Jul 26 15:54:39 2006 (gueney) formName Resized = 1
+Wed Jul 26 15:56:10 2006 (gueney) .range_cfg[0] = kitin_queen.actionlist
+Wed Jul 26 16:21:23 2006 (gueney) .Harvest.MP1.AssociatedItem = m0312dxacf01
+Thu Jul 27 15:45:33 2006 (tran) .3d data.LodCharacterDistance = 80
+Thu Jul 27 15:45:33 2006 (tran) .3d data.Skel = TR_MO_Kitin_queen_jo.skel
+Thu Jul 27 15:45:33 2006 (tran) .Basics.Equipment.Body.Item = TR_MO_Kitin_queen_jo.shape
+Thu Jul 27 16:12:30 2006 (tran) .3d data.AnimSetBaseName = kitinqueen
+Thu Jul 27 16:12:30 2006 (tran) .3d data.LodCharacterDistance = 200
+Fri Aug 25 14:49:42 2006 (gueney) .Basics.LifeRegen = 1000
+Fri Aug 25 14:49:42 2006 (gueney) .Basics.PlayerHpLevel = 1800
+Fri Aug 25 14:49:42 2006 (gueney) .Basics.TauntLevel = 270
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.ColdFactor = 60
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.ElectricityFactor = 80
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.FireFactor = 60
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.PiercingFactor = 60
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.PoisonFactor = 90
+Fri Aug 25 14:49:42 2006 (gueney) .Protections.ShockFactor = 80
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Acid = 280
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Electricity = 280
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Fire = 280
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Poison = 280
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Rot = 280
+Fri Aug 25 14:49:42 2006 (gueney) .Resists.Shockwave = 280
+Mon Aug 28 13:01:40 2006 (gueney) .3d data.Skel = TR_MO_Kitin_queen.skel
+Tue Aug 29 12:30:12 2006 (gueney) .Basics.Equipment.Body.Item = TR_MO_Kitin_queen.shape
+Tue Aug 29 12:32:01 2006 (gueney) .Basics.Equipment.Body.Item = TR_MO_Kitin_queen.shape
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.AttackLevel = 280
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.DefenseLevel = 280
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.LifeRegen = 20000
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.PlayerHpLevel = 2200
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.TauntLevel = 280
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.XPLevel = 280
+Tue Aug 29 19:14:25 2006 (gueney) .Basics.life = 2000000
+Tue Aug 29 19:14:25 2006 (gueney) .Protections.ColdFactor = 75
+Tue Aug 29 19:14:25 2006 (gueney) .Protections.PiercingFactor = 70
+Tue Aug 29 19:14:25 2006 (gueney) .Protections.PoisonFactor = 90
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Acid = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Cold = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Electricity = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Fire = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Poison = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Rot = 260
+Tue Aug 29 19:14:25 2006 (gueney) .Resists.Shockwave = 260
+Tue Aug 29 19:14:49 2006 (gueney) .Basics.PlayerHpLevel = 3000
+Tue Aug 29 19:16:34 2006 (gueney) .Basics.DodgeAsDefense = false
+Tue Aug 29 19:24:36 2006 (gueney) .Protections.FireFactor = 75
+Tue Aug 29 19:24:36 2006 (gueney) .Protections.RotFactor = 90
+Tue Aug 29 19:24:36 2006 (gueney) .Resists.Blind = 285
+Tue Aug 29 19:24:36 2006 (gueney) .Resists.Cold = 270
+Tue Aug 29 19:24:36 2006 (gueney) .Resists.Root = 200
+Tue Aug 29 19:24:36 2006 (gueney) .Resists.Rot = 270
+Tue Aug 29 19:28:56 2006 (gueney) .Basics.LifeRegen = 10000
+Wed Sep 13 19:32:16 2006 (gueney) .Properties.Turn = false
+Wed Sep 13 19:33:53 2006 (gueney) .Collision.CollisionRadius = 15.0</LOG>
+</FORM>

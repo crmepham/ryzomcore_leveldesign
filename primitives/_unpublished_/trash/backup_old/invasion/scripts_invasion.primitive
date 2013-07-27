@@ -1,0 +1,3450 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="33"/>
+<!--@expanded-->
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>patrols</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//Les constantes a d&#xE9;clarer dans la machine a &#xE9;tat importeuse//</STRING>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//</STRING>
+          <STRING>//DISPERSION_RADIUS</STRING>
+          <STRING>//INIT_NB_PATROLS_MAX</STRING>
+          <STRING>//INIT_AGGRO_RANGE</STRING>
+          <STRING>//INIT_AGGRO_UPDATE</STRING>
+          <STRING>//INIT_UPDATE_GROUPS_TIMER</STRING>
+          <STRING>//</STRING>
+          <STRING>//$SUBTYPE_PATROLS</STRING>
+          <STRING>//$STATEMACHINE_PATROLS</STRING>
+          <STRING>//$FLAG_GROUP_PATROLS</STRING>
+          <STRING>//</STRING>
+          <STRING>//$NAME_FOR_ENTITY_SYSTEM</STRING>
+          <STRING>//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PATROL_SYSTEM;</STRING>
+          <STRING>numero = parent.NbPatrolsSystem;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING>BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>DespawnTime = parent.DespawnTimePatrols;</STRING>
+          <STRING>$faction = parent.$faction_patrols;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction_patrols;</STRING>
+          <STRING>$friend_faction = parent.$friend_faction_patrols;</STRING>
+          <STRING>NbPatrolsMax = INIT_NB_PATROLS_MAX;</STRING>
+          <STRING>NbPatrols = 0;</STRING>
+          <STRING>$flag_spawn_oneof = parent.$flag_spawn_oneof_patrols;</STRING>
+          <STRING>$flag_spawn_mandatory = parent.$flag_spawn_mandatory_patrols;</STRING>
+          <STRING>$flag_roaming_oneof = parent.$flag_roaming_oneof_patrols;</STRING>
+          <STRING>$flag_roaming_mandatory = parent.$flag_roaming_mandatory_patrols;</STRING>
+          <STRING>UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>UpdateGroupsTimer = INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING>EtatPatrol = 0;</STRING>
+          <STRING></STRING>
+          <STRING>temp = 0;</STRING>
+          <STRING>temp1 = 0;</STRING>
+          <STRING>temp2 = 0;</STRING>
+          <STRING>$temp = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de patrouille</STRING>
+          <STRING>initSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  EtatPatrol = 0;</STRING>
+          <STRING>  BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  $flag_spawn_oneof = parent.$flag_spawn_oneof_patrols;</STRING>
+          <STRING>  $flag_spawn_mandatory = parent.$flag_spawn_mandatory_patrols;</STRING>
+          <STRING>  $flag_roaming_oneof = parent.$flag_roaming_oneof_patrols;</STRING>
+          <STRING>  $flag_roaming_mandatory = parent.$flag_roaming_mandatory_patrols;</STRING>
+          <STRING>  $faction = parent.$faction_patrols;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_patrols;</STRING>
+          <STRING>  $friend_faction = parent.$friend_faction_patrols;</STRING>
+          <STRING>  NbPatrolsMax = INIT_NB_PATROLS_MAX;</STRING>
+          <STRING>  UpdateGroupsTimer = INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntities();</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  createEntitiesListeners();</STRING>
+          <STRING></STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimer,0);</STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,3);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret imm&#xE9;diat du systeme de patrouille</STRING>
+          <STRING>endSystemNow()</STRING>
+          <STRING>{</STRING>
+          <STRING>  EtatPatrol = 0;</STRING>
+          <STRING>  killAllPatrols();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret du systeme de patrouille</STRING>
+          <STRING>endSystemOverTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  EtatPatrol = 0;</STRING>
+          <STRING>  NbPatrolsMax = 0;</STRING>
+          <STRING>  UpdateGroupsTimer = INIT_UPDATE_GROUPS_TIMER * 4;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesProps()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(EtatPatrol)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 1 : $temp = &quot;Active&quot;;</STRING>
+          <STRING>    case 0 : $temp = &quot;Inactive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,$temp);</STRING>
+          <STRING>  $temp = NbPatrols + &quot; current patrol groups and &quot; + NbPatrolsMax + &quot; max groups&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,$temp);</STRING>
+          <STRING>  temp = BaseLevel * 13;</STRING>
+          <STRING>  $temp = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,$temp);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListeners()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisible_GM_state&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_setNbPatrols&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de patrouille</STRING>
+          <STRING>destroyEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisble_GM_setNbPatrols&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisible_GM_state&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de patrouilles</STRING>
+          <STRING>spawnOnePatrolsGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbPatrols++;</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_PATROLS,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof,$flag_spawn_mandatory,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroupMl($group,$STATEMACHINE_PATROLS,$spawnzone_group,BaseLevel,DispersionRadius);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//tuer tous les groupes de patrouille</STRING>
+          <STRING>killAllPatrols()</STRING>
+          <STRING>{</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>      ()setDespawnTime(50);</STRING>
+          <STRING>      ()downScaleHP(0);</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de patrouille a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>onePatrolDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  temp = caller.numero;</STRING>
+          <STRING>  NbPatrols--;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( $type == $subtype_patrols &amp;&amp; numero &gt; parent.temp )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      numero--;</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimer,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//red&#xE9;finition du flag de zone de spawn</STRING>
+          <STRING>resetSpawnFlag()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $flag_spawn_oneof = parent.$flag_spawn_oneof_patrols;</STRING>
+          <STRING>  $flag_spawn_mandatory = parent.$flag_spawn_mandatory_patrols;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//red&#xE9;finition du flag de roaming</STRING>
+          <STRING>resetRoamingFlag()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $flag_roaming_oneof = parent.$flag_roaming_oneof_patrols;</STRING>
+          <STRING>  $flag_roaming_mandatory = parent.$flag_roaming_mandatory_patrols;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    updateRoamingFlag();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRange()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.PatrolsAggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.PatrolsAggroUpdate;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    updateAggroRange();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactions()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction = parent.$faction_patrols;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_patrols;</STRING>
+          <STRING>  $friend_faction = parent.$friend_faction_patrols;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    updateFactions();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t0_triggered</STRING>
+          <STRING>//on fait tendre le nombre r&#xE9;el de groupes de patrouille vers la valeur th&#xE9;orique a atteindre NbPatrolsMax</STRING>
+          <STRING>t0Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  if ( NbPatrols &lt; NbPatrolsMax &amp;&amp; EtatPatrol == 1)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    spawnOnePatrolsGroup();</STRING>
+          <STRING>    ()setTimer(UpdateGroupsTimer,0);</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t3_triggered</STRING>
+          <STRING>//mise a jour des informations des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>t3Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,3);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement d'&#xE9;tat du systeme de patrouille</STRING>
+          <STRING>invisible_GM_state()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( EtatPatrol != temp1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 :</STRING>
+          <STRING>         {</STRING>
+          <STRING>          endSystemNow();</STRING>
+          <STRING>          EtatPatrol = temp1;</STRING>
+          <STRING>         }</STRING>
+          <STRING>        case 1 :</STRING>
+          <STRING>         {</STRING>
+          <STRING>          ()setTimer(UpdateGroupsTimer,0);</STRING>
+          <STRING>          EtatPatrol = temp1;</STRING>
+          <STRING>         }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du nombre de patrouilles</STRING>
+          <STRING>invisible_GM_setNbPatrols()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbPatrolsMax = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimer,0);</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des patrouilles</STRING>
+          <STRING>invisible_GM_setBaseLevel()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1 = temp1/13;</STRING>
+          <STRING>    (temp1)round(temp1);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1 &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1 &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    BaseLevel = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>patrols_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PATROLS;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$destination_zone = &quot;&quot;;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING>$friend_faction = parent.$friend_faction;</STRING>
+          <STRING>numero = parent.NbPatrols;</STRING>
+          <STRING>$flag_roaming_oneof = parent.$flag_roaming_oneof;</STRING>
+          <STRING>$flag_roaming_mandatory = parent.$flag_roaming_mandatory;</STRING>
+          <STRING>DespawnTime = parent.DespawnTime;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe de patrouille se balade dans la r&#xE9;gion</STRING>
+          <STRING>roam()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_roaming_oneof,$flag_roaming_mandatory);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour du flag de roaming</STRING>
+          <STRING>updateRoamingFlag()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $flag_roaming_oneof = parent.$flag_roaming_oneof;</STRING>
+          <STRING>  $flag_roaming_mandatory = parent.$flag_roaming_mandatory;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRange()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.AggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>  ()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour du temps de despawn</STRING>
+          <STRING>updateDespawnTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  DespawnTime = parent.DespawnTime;</STRING>
+          <STRING>  ()setDespawnTime(DespawnTime);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactions()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction = parent.$faction;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_fation;</STRING>
+          <STRING>  $friend_faction = parent.$friend_fation;</STRING>
+          <STRING>  ()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>  ()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING>  ()setFactionProp(&quot;friendFaction&quot;,$friend_faction);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>  roam();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>groupEliminated()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.onePatrolDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING>()setFactionProp(&quot;friendFaction&quot;,$friend_faction);</STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(DespawnTime);</STRING>
+          <STRING></STRING>
+          <STRING>roam();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>patrols_patrols</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>raiders</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//Les constantes a d&#xE9;clarer dans la machine a &#xE9;tat importeuse//</STRING>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//</STRING>
+          <STRING>//DISPERSION_RADIUS</STRING>
+          <STRING>//INIT_BASE_LEVEL</STRING>
+          <STRING>//INIT_AGGRO_RANGE</STRING>
+          <STRING>//INIT_AGGRO_UPDATE</STRING>
+          <STRING>//INIT_UPDATE_GROUPS_TIMER</STRING>
+          <STRING>//INIT_WAVE_TIMER</STRING>
+          <STRING>//INIT_NB_RAIDERS_GROUPS_BY_WAVE</STRING>
+          <STRING>//</STRING>
+          <STRING>//$SUBTYPE_RAIDERS</STRING>
+          <STRING>//$STATEMACHINE_RAIDERS</STRING>
+          <STRING>//$FLAG_GROUP_RAIDERS</STRING>
+          <STRING>//</STRING>
+          <STRING>//$NAME_FOR_ENTITY_SYSTEM</STRING>
+          <STRING>//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_RAIDERS_SYSTEM;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING>BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>DespawnTime = parent.DespawnTimeRaiders;</STRING>
+          <STRING>$faction = parent.$faction_raiders;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction_raiders;</STRING>
+          <STRING>$friend_faction = parent.$friend_faction_raiders;</STRING>
+          <STRING>$flag_spawn_oneof = parent.$flag_spawn_oneof_raiders;</STRING>
+          <STRING>$flag_spawn_mandatory = parent.$flag_spawn_mandatory_raiders;</STRING>
+          <STRING>NbRaidersMax = parent.NbRaidersMax;</STRING>
+          <STRING>NbRaiders = 0;</STRING>
+          <STRING>UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>UpdateGroupsTimer = parent.INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING>behaviour = 0;</STRING>
+          <STRING>etat = 0;</STRING>
+          <STRING></STRING>
+          <STRING>temp = 0;</STRING>
+          <STRING>temp1 = 0;</STRING>
+          <STRING>temp2 = 0;</STRING>
+          <STRING>$temp = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>temp_raiders = 0;</STRING>
+          <STRING>temp1_raiders = 0;</STRING>
+          <STRING>temp2_raiders = 0;</STRING>
+          <STRING>$temp_raiders = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de raid</STRING>
+          <STRING>initSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>  DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  DespawnTime = parent.DespawnTimeRaiders;</STRING>
+          <STRING>  $faction = parent.$faction_raiders;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_raiders;</STRING>
+          <STRING>  $friend_faction = parent.$friend_faction_raiders;</STRING>
+          <STRING>  $flag_spawn_oneof = parent.$flag_spawn_oneof_raiders;</STRING>
+          <STRING>  $flag_spawn_mandatory = parent.$flag_spawn_mandatory_raiders;</STRING>
+          <STRING>  $final_destination_zone = parent.$final_destination_zone_for_raiders;</STRING>
+          <STRING>  NbRaidersMax = parent.NbRaidersMax;</STRING>
+          <STRING>  NbRaiders = 0;</STRING>
+          <STRING>  NbRaidersOnRendezvousPoint = 0;</STRING>
+          <STRING>  UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>  UpdateGroupsTimer = INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING>  behaviour = 0;  </STRING>
+          <STRING>  etat = 0;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntities();</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  createEntitiesListeners();</STRING>
+          <STRING></STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimer,1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret imm&#xE9;diat du systeme de raid</STRING>
+          <STRING>endSystemNow()</STRING>
+          <STRING>{</STRING>
+          <STRING>  killAllRaiders();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_RAIDERS);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesProps()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(behaviour)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 0 : $temp = &quot;waiting&quot;;</STRING>
+          <STRING>    case 1 : $temp = &quot;raiding&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,$temp);</STRING>
+          <STRING>  $temp = NbRaiders + &quot; group &quot; + NbRaidersMax + &quot; Max&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,$temp);</STRING>
+          <STRING>  temp = BaseLevel * 13;</STRING>
+          <STRING>  $temp = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,$temp);</STRING>
+          <STRING></STRING>
+          <STRING>  switch(etat)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 0 : $temp_raiders = &quot;off&quot;;</STRING>
+          <STRING>    case 1 : $temp_raiders = &quot;on&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;state&quot;,$temp_raiders);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListeners()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisible_GM_state&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_setNbRaidersMax&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;state&quot;,&quot;invisible_GM_state_raiders&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de raid</STRING>
+          <STRING>destroyEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_setNbRaidersMax&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisble_GM_state&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING></STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;state&quot;,&quot;invisible_GM_state_raiders&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_RAIDERS);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er une vague de raiders</STRING>
+          <STRING>spawnWave()</STRING>
+          <STRING>{</STRING>
+          <STRING>  while ( NbRaiders &lt; NbRaidersMax )</STRING>
+          <STRING>   {</STRING>
+          <STRING>      spawnOneRaidersGroup();</STRING>
+          <STRING>   }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de raiders</STRING>
+          <STRING>spawnOneRaidersGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>    NbRaiders++;</STRING>
+          <STRING>    ($group)getGroupTemplateWithFlags($FLAG_GROUP_RAIDERS,&quot;&quot;);</STRING>
+          <STRING>    ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof,$flag_spawn_mandatory,&quot;&quot;);</STRING>
+          <STRING>    ()newNpcChildGroupMl($group,$STATEMACHINE_RAIDERS,$spawnzone_group,BaseLevel,DispersionRadius);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//tuer tous les groupes de raiders</STRING>
+          <STRING>killAllRaiders()</STRING>
+          <STRING>{</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>   ()setEvent(9);</STRING>
+          <STRING>  }</STRING>
+          <STRING>  NbRaiders = 0;</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de raiders a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>oneRaidersGroupDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbRaiders--;</STRING>
+          <STRING>  if ( NbRaiders &lt; NbRaiderMax )</STRING>
+          <STRING>  {</STRING>
+          <STRING>   ()setTimer(UpdateGroupsTimer*5,0);</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRange()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.RaidersAggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.RaidersAggroUpdate;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    updateAggroRange();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactions()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction = parent.$faction_raiders;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_raiders;</STRING>
+          <STRING>  $friend_faction = parent.$friend_faction_raiders;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    updateFactions();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t0_triggered</STRING>
+          <STRING>//respawn des raiders morts</STRING>
+          <STRING>t0Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  if ( NbRaiders &lt; NbRaidersMax )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    spawnOneRaidersGroup();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t1_triggered</STRING>
+          <STRING>//mise a jour des informations des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>t1Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement d'&#xE9;tat du systeme de raid</STRING>
+          <STRING>invisible_GM_state()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    switch(temp1)</STRING>
+          <STRING>    {</STRING>
+          <STRING>      case 0 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>       onchildren()</STRING>
+          <STRING>        {</STRING>
+          <STRING>         raidWaiting();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>      case 1 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>        onchildren()</STRING>
+          <STRING>        {</STRING>
+          <STRING>         raidAttacking();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING>   behaviour = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du nombre de groupes de raid par vague</STRING>
+          <STRING>invisible_GM_setNbRaidersMax()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbRaidersMax = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des raiders</STRING>
+          <STRING>invisible_GM_setBaseLevel()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1 = temp1/13;</STRING>
+          <STRING>    (temp1)round(temp1);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1 &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1 &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    BaseLevel = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement d'&#xE9;tat du systeme de raid</STRING>
+          <STRING>invisible_GM_state_raiders()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_raiders)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_RAIDERS,&quot;state&quot;);</STRING>
+          <STRING>  (temp1_raiders,temp2_raiders)strtof($temp_raiders);</STRING>
+          <STRING>  if ( temp2_raiders != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    switch(temp1_raiders)</STRING>
+          <STRING>    {</STRING>
+          <STRING>      case 0 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>       killAllRaiders();</STRING>
+          <STRING>      }</STRING>
+          <STRING>      case 1 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>       spawnWave();</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING>   etat = temp1_raiders;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>invisible_GM_dummy()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>raiders_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_RAIDERS;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$destination_zone = &quot;&quot;;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING>$zone_to_attack = parent.$zone_to_attack;</STRING>
+          <STRING>behaviour = parent.behaviour;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>raidWaiting()</STRING>
+          <STRING> {</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>raidAttacking()</STRING>
+          <STRING> {</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$zone_to_attack,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRange()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.AggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>  ()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactions()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction = parent.$faction;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_fation;</STRING>
+          <STRING>  ()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>  ()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>oneRaidersGroupDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.oneRaidersGroupDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>switch(behaviour)</STRING>
+          <STRING>    {</STRING>
+          <STRING>      case 0 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>       raidWaiting();</STRING>
+          <STRING>      }</STRING>
+          <STRING>      case 1 :</STRING>
+          <STRING>      {</STRING>
+          <STRING>       raidAttacking();</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>raiders_raiders</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="4"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>outpost</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//Les constantes a d&#xE9;clarer dans la machine a &#xE9;tat importeuse//</STRING>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//</STRING>
+          <STRING>//INIT_NB_GUARD_GROUPS</STRING>
+          <STRING>//INIT_UPDATE_GROUPS_TIMER</STRING>
+          <STRING>//</STRING>
+          <STRING>//$SUBTYPE_GUARDS</STRING>
+          <STRING>//$STATEMACHINE_GUARDS</STRING>
+          <STRING>//$FLAG_GROUP_GUARDS_GOOD</STRING>
+          <STRING>//$FLAG_GROUP_GUARDS_BAD</STRING>
+          <STRING>//</STRING>
+          <STRING>//$SUBTYPE_BOSS</STRING>
+          <STRING>//$STATEMACHINE_BOSS</STRING>
+          <STRING>//$FLAG_GROUP_BOSS_GOOD</STRING>
+          <STRING>//$FLAG_GROUP_BOSS_BAD</STRING>
+          <STRING>//</STRING>
+          <STRING>//$SIDE_KIND</STRING>
+          <STRING>//$SIDE_MEAN</STRING>
+          <STRING>//</STRING>
+          <STRING>//$NAME_FOR_ENTITY_SYSTEM</STRING>
+          <STRING>//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_OUTPOST_SYSTEM;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$side = $SIDE_KIND;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING>BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>$flag_spawn = parent.$flag_spawn_outpost;</STRING>
+          <STRING>$flag_group_guards = $FLAG_GROUP_GUARDS_GOOD;</STRING>
+          <STRING>$flag_group_boss = $FLAG_GROUP_BOSS_GOOD;</STRING>
+          <STRING>$faction = parent.$faction_outpost_good;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction_outpost_good;</STRING>
+          <STRING>NbGuards = 0;</STRING>
+          <STRING>NbGuardsMax = INIT_NB_GUARD_GROUPS;</STRING>
+          <STRING>UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING></STRING>
+          <STRING>temp = 0;</STRING>
+          <STRING>temp1 = 0;</STRING>
+          <STRING>temp2 = 0;</STRING>
+          <STRING>$temp = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme d'outpost</STRING>
+          <STRING>initSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $side = $SIDE_KIND;</STRING>
+          <STRING>  BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>  $flag_spawn = parent.$flag_spawn_outpost;</STRING>
+          <STRING>  $flag_group_guards = $FLAG_GROUP_GUARDS_GOOD;</STRING>
+          <STRING>  $flag_group_boss = $FLAG_GROUP_BOSS_GOOD;</STRING>
+          <STRING>  $faction = parent.$faction_outpost_good;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_outpost_good;</STRING>
+          <STRING>  NbGuards = 0;</STRING>
+          <STRING>  NbGuardsMax = INIT_NB_GUARD_GROUPS;</STRING>
+          <STRING>  state_outpost = 0;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntities();</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  createEntitiesListeners();</STRING>
+          <STRING></STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,3);</STRING>
+          <STRING>  ()setTimer(150,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret du systeme d'outpost</STRING>
+          <STRING>endSystemOverTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuardsMax = 0;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret du systeme d'outpost</STRING>
+          <STRING>endSystemNow()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuardsMax = 0;</STRING>
+          <STRING>  NbGuards = 0;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    ()setEvent(9);</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesProps()</STRING>
+          <STRING>{</STRING>
+          <STRING>  if ( state_outpost == 0 )</STRING>
+          <STRING>   {</STRING>
+          <STRING>    $temp = &quot;Inactive&quot;;</STRING>
+          <STRING>   }</STRING>
+          <STRING>  else</STRING>
+          <STRING>   {</STRING>
+          <STRING>    $temp = &quot;Active&quot;;</STRING>
+          <STRING>   }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,$temp);</STRING>
+          <STRING>  $temp = NbGuards + &quot; guards groups and &quot; + NbGuardsMax + &quot; groups max&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,$temp);</STRING>
+          <STRING>  temp = BaseLevel * 13;</STRING>
+          <STRING>  $temp = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,$temp);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListeners()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisible_GM_state&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_setNbGuards&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme</STRING>
+          <STRING>destroyEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_setNbGuards&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisble_GM_state&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//on fait spawner le boss a la mort de tous les guards</STRING>
+          <STRING>spawnBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($flag_group_boss,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn,&quot;&quot;,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroup($group,$STATEMACHINE_BOSS,$spawnzone_group,30);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//on fait spawner un groupe de guards</STRING>
+          <STRING>spawnOneGuardsGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuards++;</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($flag_group_guards,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn,&quot;&quot;,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroupMl($group,$STATEMACHINE_GUARDS,$spawnzone_group,BaseLevel,30);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//le boss de l'outpost est mort</STRING>
+          <STRING>bossDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  reverse();</STRING>
+          <STRING>  ()setTimer(1800,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de guards a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>oneGuardsGroupDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuards--;</STRING>
+          <STRING>  if ( NbGuards == 0 &amp;&amp; NbGuardsMax != 0 )</STRING>
+          <STRING>   {</STRING>
+          <STRING>    spawnBoss();</STRING>
+          <STRING>   }</STRING>
+          <STRING>  if ( NbGuardsMax == 0 )</STRING>
+          <STRING>   {</STRING>
+          <STRING>    ()despawn(1);</STRING>
+          <STRING>   }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//l'outpost a chang&#xE9; de camp</STRING>
+          <STRING>reverse()</STRING>
+          <STRING>{</STRING>
+          <STRING>  if ( $side == $SIDE_KIND )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    $temp = $SIDE_MEAN;</STRING>
+          <STRING>    $flag_group_guards = $FLAG_GROUP_GUARDS_BAD;</STRING>
+          <STRING>    $flag_group_boss = $FLAG_GROUP_BOSS_BAD;</STRING>
+          <STRING>    $faction = parent.$faction_outpost_bad;</STRING>
+          <STRING>    $ennemy_faction = parent.$ennemy_faction_outpost_bad;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  else</STRING>
+          <STRING>  {</STRING>
+          <STRING>    $temp = $SIDE_KIND;</STRING>
+          <STRING>    $flag_group_guards = $FLAG_GROUP_GUARDS_GOOD;</STRING>
+          <STRING>    $flag_group_boss = $FLAG_GROUP_BOSS_GOOD;</STRING>
+          <STRING>    $faction = parent.$faction_outpost_good;</STRING>
+          <STRING>    $ennemy_faction = parent.$ennemy_faction_outpost_good;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  $side = $temp;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t0_triggered</STRING>
+          <STRING>//temps a attendre avant de respawner le contenu de l'outpost avec le nouveau camp</STRING>
+          <STRING>t0Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  if ( state_outpost == 1 )</STRING>
+          <STRING>   {</STRING>
+          <STRING>    if ( NbGuards &lt; NbGuardsMax ) </STRING>
+          <STRING>     {</STRING>
+          <STRING>      spawnOneGuardsGroup();</STRING>
+          <STRING>      ()setTimer(150,0);</STRING>
+          <STRING>     }</STRING>
+          <STRING>    if ( NbGuardsMax == 0 )</STRING>
+          <STRING>     {</STRING>
+          <STRING>      ()despawn(1);</STRING>
+          <STRING>     }</STRING>
+          <STRING>   }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t3_triggered</STRING>
+          <STRING>//mise a jour des informations des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>t3Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,3);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement d'&#xE9;tat du systeme d'outpost</STRING>
+          <STRING>invisible_GM_state()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( state_outpost != temp1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 : </STRING>
+          <STRING>         {</STRING>
+          <STRING>          endSystemNow();</STRING>
+          <STRING>          state_outpost = temp1;</STRING>
+          <STRING>         }</STRING>
+          <STRING>        case 1 : </STRING>
+          <STRING>         {</STRING>
+          <STRING>          ()setTimer(150,0);</STRING>
+          <STRING>          state_outpost = temp1;</STRING>
+          <STRING>          ()setTimer(UpdateEntitiesTimer,3);</STRING>
+          <STRING>         }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement d'&#xE9;tat du systeme de patrouille</STRING>
+          <STRING>invisible_GM_setNbGuards()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbGuardsMax = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(150,0);</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des groupes</STRING>
+          <STRING>invisible_GM_setBaseLevel()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1 = temp1/13;</STRING>
+          <STRING>    (temp1)round(temp1);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1 &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1 &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1 = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    BaseLevel = temp1;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>outpost_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="5"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_GUARDS;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t0_triggered</STRING>
+          <STRING>//la superbe astuce de la mort qui tue pour avoir presque constamment le groupe sur sa zone</STRING>
+          <STRING>t0Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>  ()setTimer(300,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event groupe group_eliminated</STRING>
+          <STRING>groupEliminated()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.oneGuardsGroupDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(50,12);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING></STRING>
+          <STRING>()setTimer(300,0);</STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(100);</STRING>
+          <STRING></STRING>
+          <STRING>if ( parent.$side == parent.$SIDE_KIND )</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()setAttackable(0);</STRING>
+          <STRING>}</STRING>
+          <STRING>else</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()setAttackable(1);</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>outpost_guards</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="9"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_BOSS;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t0_triggered</STRING>
+          <STRING>//la superbe astuce de la mort qui tue pour avoir presque constamment le groupe sur sa zone</STRING>
+          <STRING>t0Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>  ()setTimer(300,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event groupe group_eliminated</STRING>
+          <STRING>groupEliminated()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.bossDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(50,12);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING></STRING>
+          <STRING>()setTimer(300,0);</STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(100);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>outpost_boss</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="6"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>camp</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables generales//</STRING>
+          <STRING>//////////////////////////////////////</STRING>
+          <STRING>DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>UpdateEntitiesTimer = UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les CONSTANTES generales//</STRING>
+          <STRING>///////////////////////////////////////</STRING>
+          <STRING>INIT_AGGRO_RANGE = 20;</STRING>
+          <STRING>INIT_AGGRO_UPDATE = 12;</STRING>
+          <STRING>INIT_UPDATE_ENTITIES_TIMER = 50;</STRING>
+          <STRING>INIT_UPDATE_BOSS_TIMER = 50;</STRING>
+          <STRING>INIT_UPDATE_DEFENDER_TIMER = 300;</STRING>
+          <STRING>INIT_UPDATE_GUARD_TIMER = 300;</STRING>
+          <STRING></STRING>
+          <STRING>DISPERSION_RADIUS = 30;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat Boss//</STRING>
+          <STRING>//////////////////////////////////////////////////////</STRING>
+          <STRING>$type_boss = $SUBTYPE_BOSS_SYSTEM;</STRING>
+          <STRING>DespawnTimeBoss = DESPAWNTIMEBOSS;</STRING>
+          <STRING>$faction_boss = $FACTION_BOSS;</STRING>
+          <STRING>$ennemy_faction_boss = $ENNEMY_FACTION_BOSS;</STRING>
+          <STRING>$friend_faction_boss = $FRIEND_FACTION_BOSS;</STRING>
+          <STRING>SpawnBoss = SPAWN_BOSS;</STRING>
+          <STRING>LivingBoss = LIVING_BOSS;</STRING>
+          <STRING>$flag_spawn_oneof_boss = $FLAG_SPAWN_ONEOF_BOSS;</STRING>
+          <STRING>$flag_spawn_mandatory_boss = $FLAG_SPAWN_MANDATORY_BOSS;</STRING>
+          <STRING>UpdateGroupsTimerBoss = INIT_UPDATE_BOSS_TIMER;</STRING>
+          <STRING>BossEnd = 0;</STRING>
+          <STRING>temp_boss = 0;</STRING>
+          <STRING>temp1_boss = 0;</STRING>
+          <STRING>temp2_boss = 0;</STRING>
+          <STRING>$temp_boss = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>//////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat Defender//</STRING>
+          <STRING>//////////////////////////////////////////////////////////</STRING>
+          <STRING>$type_defender = $SUBTYPE_DEFENDER_SYSTEM;</STRING>
+          <STRING>DespawnTimeDefender = DESPAWNTIMEDEFENDER;</STRING>
+          <STRING>$faction_defender = $FACTION_DEFENDER;</STRING>
+          <STRING>$ennemy_faction_defender = $ENNEMY_FACTION_DEFENDER;</STRING>
+          <STRING>$friend_faction_defender = $FRIEND_FACTION_DEFENDER;</STRING>
+          <STRING>$flag_spawn_oneof_defender = $FLAG_SPAWN_ONEOF_DEFENDER;</STRING>
+          <STRING>$flag_spawn_mandatory_defender = $FLAG_SPAWN_MANDATORY_DEFENDER;</STRING>
+          <STRING>UpdateGroupsTimerDefender = INIT_UPDATE_DEFENDER_TIMER;</STRING>
+          <STRING>DefenderEnd = 0;</STRING>
+          <STRING>temp_defender = 0;</STRING>
+          <STRING>temp1_defender = 0;</STRING>
+          <STRING>temp2_defender = 0;</STRING>
+          <STRING>$temp_defender = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat Guard//</STRING>
+          <STRING>///////////////////////////////////////////////////////</STRING>
+          <STRING>$type = $SUBTYPE_GUARD_SYSTEM;</STRING>
+          <STRING>DespawnTimeGuard = DESPAWNTIMEGUARD;</STRING>
+          <STRING>$faction_guard = $FACTION_GUARD;</STRING>
+          <STRING>$ennemy_faction_guard = $ENNEMY_FACTION_GUARD;</STRING>
+          <STRING>$friend_faction_guard = $FRIEND_FACTION_GUARD;</STRING>
+          <STRING>$flag_spawn_oneof_guard = $FLAG_SPAWN_ONEOF_GUARD;</STRING>
+          <STRING>$flag_spawn_mandatory_guard = $FLAG_SPAWN_MANDATORY_GUARD;</STRING>
+          <STRING>UpdateGroupsTimerGuard = INIT_UPDATE_GUARD_TIMER;</STRING>
+          <STRING>GuardEnd = 0;</STRING>
+          <STRING>temp_guard = 0;</STRING>
+          <STRING>temp1_guard = 0;</STRING>
+          <STRING>temp2_guard = 0;</STRING>
+          <STRING>$temp_guard = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les Fonctions//</STRING>
+          <STRING>////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>/////////fin de la machine a &#xE9;tat camp</STRING>
+          <STRING>EndCamp()</STRING>
+          <STRING>{</STRING>
+          <STRING>  endDefenderSystemOverTime();</STRING>
+          <STRING>  endGuardSystemOverTime();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>/////////Le boss se bat</STRING>
+          <STRING>bossAttacked()</STRING>
+          <STRING>{</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>   bossAttacked();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>/////////Le boss ne se bat plus</STRING>
+          <STRING>bossAttackedEnd()</STRING>
+          <STRING>{</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>   bossAttackedEnd();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="10"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de boss</STRING>
+          <STRING>initBossSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  BossEnd = 0;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  $flag_spawn_oneof_boss = $FLAG_SPAWN_ONEOF_BOSS;</STRING>
+          <STRING>  $flag_spawn_mandatory_boss = $FLAG_SPAWN_MANDATORY_BOSS;</STRING>
+          <STRING>  $faction_boss = $FACTION_BOSS;</STRING>
+          <STRING>  SpawnBoss = SPAWN_BOSS;</STRING>
+          <STRING>  LivingBoss = LIVING_BOSS;</STRING>
+          <STRING>  $ennemy_faction_boss = $ENNEMY_FACTION_BOSS;</STRING>
+          <STRING>  $friend_faction_boss = $FRIEND_FACTION_BOSS;</STRING>
+          <STRING>  UpdateGroupsTimerBoss = INIT_UPDATE_BOSS_TIMER;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntitiesBoss();</STRING>
+          <STRING>  updateEntitiesPropsBoss();</STRING>
+          <STRING>  createEntitiesListenersBoss();</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_BOSS);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesPropsBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(SpawnBoss)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 0 : $temp_boss = &quot;despawn&quot;;</STRING>
+          <STRING>    case 1 : $temp_boss = &quot;spawn&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;state&quot;,$temp_boss);</STRING>
+          <STRING>  switch(LivingBoss)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 0 : $temp_boss = &quot;dead&quot;;</STRING>
+          <STRING>    case 1 : $temp_boss = &quot;alive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;param1&quot;,$temp_boss);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListenersBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;state&quot;,&quot;invisible_GM_spawn_boss&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;param1&quot;,&quot;invisible_GM_dummy_boss&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;param2&quot;,&quot;invisible_GM_dummy_boss&quot;);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de boss</STRING>
+          <STRING>destroyEntitiesBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;state&quot;,&quot;invisible_GM_state_boss&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;param1&quot;,&quot;invisible_GM_dummy_boss&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;param2&quot;,&quot;invisible_GM_dummy_boss&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_BOSS);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe boss</STRING>
+          <STRING>spawnBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  BossEnd = 0;</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_BOSS,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group_boss)getZoneWithFlags($flag_spawn_oneof_boss,$flag_spawn_mandatory_boss,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroup($group,$STATEMACHINE_BOSS,$spawnzone_group_boss,DispersionRadius);</STRING>
+          <STRING>  updateEntitiesPropsBoss();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//despawn du boss</STRING>
+          <STRING>despawnBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING> onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>   despawnBoss();</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsBoss();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//le groupe boss est mort</STRING>
+          <STRING>onBossDeath()</STRING>
+          <STRING>{</STRING>
+          <STRING> LivingBoss = 0;</STRING>
+          <STRING> EndCamp();</STRING>
+          <STRING> updateEntitiesPropsBoss();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactionsBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction_boss = $FACTION_BOSS;</STRING>
+          <STRING>  $ennemy_faction_boss = $ENNEMY_FACTION_BOSS;</STRING>
+          <STRING>  $friend_faction_boss = $FRIEND_FACTION_BOSS;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement inutile</STRING>
+          <STRING>invisible_GM_dummy_boss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesPropsBoss();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement spawn du Boss</STRING>
+          <STRING>invisible_GM_spawn_boss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_boss)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_BOSS,&quot;state&quot;);</STRING>
+          <STRING>  (temp1_boss,temp2_boss)strtof($temp_boss);</STRING>
+          <STRING>  if ( temp2_boss != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( SpawnBoss != temp1_boss )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch ( temp1_boss )</STRING>
+          <STRING>      {</STRING>
+          <STRING>      case 0 :</STRING>
+          <STRING>       {</STRING>
+          <STRING>        despawnBoss();</STRING>
+          <STRING>        LivingBoss = 0;</STRING>
+          <STRING>        SpawnBoss = temp1_boss;</STRING>
+          <STRING>       }</STRING>
+          <STRING>      case 1 :</STRING>
+          <STRING>       {</STRING>
+          <STRING>        spawnBoss();</STRING>
+          <STRING>        LivingBoss = 1;</STRING>
+          <STRING>        SpawnBoss = temp1_boss;</STRING>
+          <STRING>       }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsBoss();</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_system_boss</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="11"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de defense</STRING>
+          <STRING>initDefenderSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Defender_camp = 0;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  $flag_spawn_oneof_defender = $FLAG_SPAWN_ONEOF_DEFENDER;</STRING>
+          <STRING>  $flag_spawn_mandatory_defender = $FLAG_SPAWN_MANDATORY_DEFENDER;</STRING>
+          <STRING>  $faction_defender = $FACTION_DEFENDER;</STRING>
+          <STRING>  $ennemy_faction_defender = $ENNEMY_FACTION_DEFENDER;</STRING>
+          <STRING>  $friend_faction_defender = $FRIEND_FACTION_DEFENDER;</STRING>
+          <STRING>  UpdateGroupsTimerDefender = INIT_UPDATE_DEFENDER_TIMER;</STRING>
+          <STRING>  NbDefenderMax = INIT_NB_DEFENDER_MAX;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  createEntitiesDefender();</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>  createEntitiesListenersDefender();</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret imm&#xE9;diat du systeme de defender</STRING>
+          <STRING>endDefenderSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Defender_camp = 0;</STRING>
+          <STRING>  killAllDefender();</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret progressif du systeme de Defender</STRING>
+          <STRING>endDefenderSystemOverTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Defender_camp = 0;</STRING>
+          <STRING>  NbDefenderMax = 0;</STRING>
+          <STRING>  UpdateGroupsTimerDefender = INIT_UPDATE_GROUPS_TIMER * 4;</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_DEFENDER);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesPropsDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(Defender_camp)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 1 : $temp_defender = &quot;Active&quot;;</STRING>
+          <STRING>    case 0 : $temp_defender = &quot;Inactive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;state&quot;,$temp_defender);</STRING>
+          <STRING>  $temp_defender = NbDefender + &quot; groups defender and &quot; + NbDefenderMax + &quot; groups max&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param1&quot;,$temp_defender);</STRING>
+          <STRING>  temp = DefenderLevel * 13;</STRING>
+          <STRING>  $temp_defender = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param2&quot;,$temp_defender);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListenersDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;state&quot;,&quot;invisible_GM_state_defender&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param1&quot;,&quot;invisible_GM_setNbDefender&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_defender&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de defender</STRING>
+          <STRING>destroyEntitiesDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;state&quot;,&quot;invisible_GM_state_defender&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param1&quot;,&quot;invisible_GM_setNbDefender&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_defender&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_DEFENDER);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de defender</STRING>
+          <STRING>spawnOneDefenderGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>    NbDefender++;</STRING>
+          <STRING>    ($group)getGroupTemplateWithFlags($FLAG_GROUP_DEFENDER,&quot;&quot;);</STRING>
+          <STRING>    ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof_defender,$flag_spawn_mandatory_defender,&quot;&quot;);</STRING>
+          <STRING>    ()newNpcChildGroupMl($group,$STATEMACHINE_DEFENDER,$spawnzone_group,DefenderLevel,DispersionRadius);</STRING>
+          <STRING>    updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//tuer tous les groupes de defender</STRING>
+          <STRING>killAllDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbDefender = 0;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( $type == parent.$SUBTYPE_DEFENDER_SYSTEM )</STRING>
+          <STRING>    {</STRING>
+          <STRING>     ()setEvent(9);</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//spawner tous les groupes de defender</STRING>
+          <STRING>spawnAllDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  while (NbDefender &lt; NbDefenderMax)</STRING>
+          <STRING>    {  </STRING>
+          <STRING>      spawnOneDefenderGroup();</STRING>
+          <STRING>    }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de defender a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>oneDefenderDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbDefender--;</STRING>
+          <STRING>    if ( Defender_camp == 1 &amp;&amp; NbDefenderMax &gt; NbDefender)</STRING>
+          <STRING>    {</STRING>
+          <STRING>     ()setTimer(UpdateGroupsTimerDefender*30,0);</STRING>
+          <STRING>    }</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRangeDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.AggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactionsDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction_defender = $FACTION_DEFENDER;</STRING>
+          <STRING>  $ennemy_faction_defender = $ENNEMY_FACTION_DEFENDER;</STRING>
+          <STRING>  $friend_faction_defender = $FRIEND_FACTION_DEFENDER;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement spawn ou despawn defender</STRING>
+          <STRING>invisible_GM_state_defender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_defender)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;state&quot;);</STRING>
+          <STRING>  (temp1_defender,temp2_defender)strtof($temp_defender);</STRING>
+          <STRING>  if ( temp2_defender != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( Defender_camp != temp1_defender )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1_defender)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         killAllDefender();</STRING>
+          <STRING>        }</STRING>
+          <STRING>        case 1 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         spawnAllDefender();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    Defender_camp = temp1_defender;</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du nombre max de defender</STRING>
+          <STRING>invisible_GM_setNbDefender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_defender)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1_defender,temp2_defender)strtof($temp_defender);</STRING>
+          <STRING>  if ( temp2_defender != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbDefenderMax = temp1_defender;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerDefender,0);</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des defender</STRING>
+          <STRING>invisible_GM_setBaseLevel_defender()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_defender)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_DEFENDER,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1_defender,temp2_defender)strtof($temp_defender);</STRING>
+          <STRING>  if ( temp2_defender != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1_defender = temp1_defender/13;</STRING>
+          <STRING>    (temp1_defender)round(temp1_defender);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1_defender &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_defender = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1_defender &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_defender = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    DefenderLevel = temp1_defender;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsDefender();</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_system_defenders</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="12"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de guard</STRING>
+          <STRING>initGuardSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Guard_camp = 0;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  $flag_spawn_oneof_guard = $FLAG_SPAWN_ONEOF_GUARD;</STRING>
+          <STRING>  $flag_spawn_mandatory_guard = $FLAG_SPAWN_MANDATORY_GUARD;</STRING>
+          <STRING>  $faction_guard = $FACTION_GUARD;</STRING>
+          <STRING>  $ennemy_faction_guard = $ENNEMY_FACTION_GUARD;</STRING>
+          <STRING>  $friend_faction_guard = $FRIEND_FACTION_GUARD;</STRING>
+          <STRING>  UpdateGroupsTimerGuard = INIT_UPDATE_GUARD_TIMER;</STRING>
+          <STRING>  NbGuardMax = INIT_NB_GUARD_MAX;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  createEntitiesGuard();</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>  createEntitiesListenersGuard();</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//tuer toutes les guards</STRING>
+          <STRING>killAllGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuard = 0;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( $type == parent.$SUBTYPE_GUARD_SYSTEM )</STRING>
+          <STRING>    {</STRING>
+          <STRING>     ()setEvent(9);</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING> updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//spawner tous les groupes de guard</STRING>
+          <STRING>spawnAllGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  while (NbGuard &lt; NbGuardMax)</STRING>
+          <STRING>   {  </STRING>
+          <STRING>    spawnOneGuardGroup();</STRING>
+          <STRING>   }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//arret imm&#xE9;diat du systeme de guards</STRING>
+          <STRING>endGuardSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Guard_camp = 0;</STRING>
+          <STRING>  killAllGuard();</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret progressif du systeme de guards</STRING>
+          <STRING>endGuardSystemOverTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  Guard_camp = 0;</STRING>
+          <STRING>  NbGuardMax = 0;</STRING>
+          <STRING>  UpdateGroupsTimerGuard = INIT_UPDATE_GROUPS_TIMER * 4;</STRING>
+          <STRING> updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_GUARD);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesPropsGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(Guard_camp)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 1 : $temp_guard = &quot;Active&quot;;</STRING>
+          <STRING>    case 0 : $temp_guard = &quot;Inactive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,$temp_guard);</STRING>
+          <STRING>  $temp_guard = NbGuard + &quot; groups Guard and &quot; + NbGuardMax + &quot; groups max&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,$temp_guard);</STRING>
+          <STRING>  temp = GuardLevel * 13;</STRING>
+          <STRING>  $temp_guard = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,$temp_guard);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListenersGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,&quot;invisible_GM_state_guard&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,&quot;invisible_GM_setNbGuard&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_guard&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de defender</STRING>
+          <STRING>destroyEntitiesGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,&quot;invisible_GM_state_guard&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,&quot;invisible_GM_setNbGuard&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_guard&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_GUARD);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de guard</STRING>
+          <STRING>spawnOneGuardGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>    NbGuard++;</STRING>
+          <STRING>    ($group)getGroupTemplateWithFlags($FLAG_GROUP_GUARD,&quot;&quot;);</STRING>
+          <STRING>    ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof_guard,$flag_spawn_mandatory_guard,&quot;&quot;);</STRING>
+          <STRING>    ()newNpcChildGroupMl($group,$STATEMACHINE_GUARD,$spawnzone_group,GuardLevel,DispersionRadius);</STRING>
+          <STRING>    updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de guards a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>oneGuardDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuard--;</STRING>
+          <STRING>    if ( Guard_camp == 1 &amp;&amp; NbGuardMax &gt; NbGuard)</STRING>
+          <STRING>    {</STRING>
+          <STRING>     ()setTimer(UpdateGroupsTimerGuard*30,0);</STRING>
+          <STRING>    }</STRING>
+          <STRING> updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRangeGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.AggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactionsGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction_guard = parent.$faction_guard;</STRING>
+          <STRING>  $ennemy_faction_guard = parent.$ennemy_faction_guard;</STRING>
+          <STRING>  $friend_faction_guard = parent.$friend_faction_guard;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement spawn ou despawn guard</STRING>
+          <STRING>invisible_GM_state_guard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( Guard_camp != temp1_guard )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1_guard)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         killAllGuard();</STRING>
+          <STRING>        }</STRING>
+          <STRING>        case 1 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         spawnAllGuard();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    Guard_camp = temp1_guard;</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du nombre max de guard</STRING>
+          <STRING>invisible_GM_setNbGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbGuardMax = temp1_guard;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des guards</STRING>
+          <STRING>invisible_GM_setBaseLevel_guard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1_guard = temp1_guard/13;</STRING>
+          <STRING>    (temp1_guard)round(temp1_guard);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1_guard &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_guard = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1_guard &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_guard = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    GuardLevel = temp1_guard;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_system_guards</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="13"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//le groupe Boss se bat (a mettre au bon endroit)</STRING>
+          <STRING>//bot_begin_fight()</STRING>
+          <STRING>//{</STRING>
+          <STRING>//  parent.bossAttacked();</STRING>
+          <STRING>//}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe ne se bat plus (a mettre au bon endroit)</STRING>
+          <STRING>//()group_attack_end()</STRING>
+          <STRING>//{</STRING>
+          <STRING>// parent.bossAttackedEnd();</STRING>
+          <STRING>//}</STRING>
+          <STRING></STRING>
+          <STRING>//////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//despawn du boss</STRING>
+          <STRING>despawnBoss()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()despawn(1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//////////////////////////////////////////////////</STRING>
+          <STRING>$ennemy_faction_boss = parent.$ennemy_faction_boss;</STRING>
+          <STRING>$friend_faction_boss = parent.$friend_faction_boss;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$friend_faction_boss);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction_boss);</STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_boss</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="7"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//event group_eliminated (a placer au bon endroit)</STRING>
+          <STRING>//groupEliminated()</STRING>
+          <STRING>//{</STRING>
+          <STRING>//  parent.oneDefenderDead();</STRING>
+          <STRING>//}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//le groupe de defender va prot&#xE9;ger le chef</STRING>
+          <STRING>bossAttacked()</STRING>
+          <STRING>{</STRING>
+          <STRING>   BossAttacked = 1;</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_boss_zone,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all (a placer au bon endroit)</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>  if (BossAttacked == 0)</STRING>
+          <STRING>   {</STRING>
+          <STRING>    normalBehavior(); </STRING>
+          <STRING>   }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe retourne a sa position de garde</STRING>
+          <STRING>bossAttackedEnd()</STRING>
+          <STRING>{</STRING>
+          <STRING>  BossAttacked = 0;</STRING>
+          <STRING>  normalBehavior();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//Le groupe trouve une zone de roam et s'y rend</STRING>
+          <STRING>normalBehavior()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$deplacement,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////////////////</STRING>
+          <STRING>//////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>$ennemy_faction_defender = parent.$ennemy_faction_defender;</STRING>
+          <STRING>$friend_faction_defender = parent.$friend_faction_defender;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>DespawnTimeDefender = parent.DespawnTimeDefender;</STRING>
+          <STRING>$type = parent.$SUBTYPE_DEFENDER_SYSTEM;</STRING>
+          <STRING>$tampon = parent.$deplacement;</STRING>
+          <STRING>$deplacement = $tampon;</STRING>
+          <STRING>$flag_boss_zone = parent.$flag_spawn_oneof_boss;</STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(DespawnTimeDefender);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$friend_faction_defender);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction_defender);</STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>normalBehavior();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_defender</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="8"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>//groupEliminated()</STRING>
+          <STRING>//{</STRING>
+          <STRING>//  parent.oneGuardDead();</STRING>
+          <STRING>//}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe de defender va prot&#xE9;ger le chef</STRING>
+          <STRING>bossAttacked()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_boss_zone,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe retourne a sa position de garde</STRING>
+          <STRING>bossAttackedEnd()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$guard_zone,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////////////////</STRING>
+          <STRING>$ennemy_faction_guard = parent.$ennemy_faction_guard;</STRING>
+          <STRING>$friend_faction_guard = parent.$friend_faction_guard;</STRING>
+          <STRING>$guard_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$current_zone =  $guard_zone;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>DespawnTimeGuard = parent.DespawnTimeGuard;</STRING>
+          <STRING>$type = parent.$SUBTYPE_GUARD_SYSTEM;</STRING>
+          <STRING>$flag_boss_zone = parent.$flag_spawn_oneof_boss;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(DespawnTimeGuard);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$friend_faction_guard);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction_guard);</STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>camp_guards</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="14"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>barrier</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables generales//</STRING>
+          <STRING>//////////////////////////////////////</STRING>
+          <STRING>DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>UpdateEntitiesTimer = UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les CONSTANTES generales//</STRING>
+          <STRING>///////////////////////////////////////</STRING>
+          <STRING>INIT_AGGRO_RANGE = 15;</STRING>
+          <STRING>INIT_AGGRO_UPDATE = 12;</STRING>
+          <STRING>INIT_UPDATE_ENTITIES_TIMER = 10;</STRING>
+          <STRING>INIT_UPDATE_GUARD_TIMER = 10;</STRING>
+          <STRING>DISPERSION_RADIUS = 20;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat Guard//</STRING>
+          <STRING>///////////////////////////////////////////////////////</STRING>
+          <STRING>$type = $SUBTYPE_GUARD_SYSTEM;</STRING>
+          <STRING>DespawnTimeGuard = DESPAWNTIMEGUARD;</STRING>
+          <STRING>$faction_guard = $FACTION_GUARD;</STRING>
+          <STRING>$ennemy_faction_guard = $ENNEMY_FACTION_GUARD;</STRING>
+          <STRING>$friend_faction_guard = $FRIEND_FACTION_GUARD;</STRING>
+          <STRING>$flag_spawn_oneof_guard = $FLAG_SPAWN_ONEOF_GUARD;</STRING>
+          <STRING>$flag_spawn_mandatory_guard = $FLAG_SPAWN_MANDATORY_GUARD;</STRING>
+          <STRING>UpdateGroupsTimerGuard = INIT_UPDATE_GUARD_TIMER;</STRING>
+          <STRING>$flag_retreat_oneof_guard = $FLAG_RETREAT_ONEOF_GUARD;</STRING>
+          <STRING>$flag_trap_oneof_guard = $FLAG_TRAP_ONEOF_GUARD;</STRING>
+          <STRING></STRING>
+          <STRING>GuardEnd = 0;</STRING>
+          <STRING>temp_guard = 0;</STRING>
+          <STRING>temp1_guard = 0;</STRING>
+          <STRING>temp2_guard = 0;</STRING>
+          <STRING>$temp_guard = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les Fonctions//</STRING>
+          <STRING>////////////////////////////</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>barrier_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="15"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de guard</STRING>
+          <STRING>initGuardSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  GuardEnd = 0;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  $flag_spawn_oneof_guard = $FLAG_SPAWN_ONEOF_GUARD;</STRING>
+          <STRING>  $flag_spawn_mandatory_guard = $FLAG_SPAWN_MANDATORY_GUARD;</STRING>
+          <STRING>  $faction_guard = $FACTION_GUARD;</STRING>
+          <STRING>  $ennemy_faction_guard = $ENNEMY_FACTION_GUARD;</STRING>
+          <STRING>  $friend_faction_guard = $FRIEND_FACTION_GUARD;</STRING>
+          <STRING>  UpdateGroupsTimerGuard = INIT_UPDATE_GUARD_TIMER;</STRING>
+          <STRING>  NbGuardMax = INIT_NB_GUARD_MAX;</STRING>
+          <STRING></STRING>
+          <STRING>  $flag_retreat_oneof_guard = $FLAG_RETREAT_ONEOF_GUARD;</STRING>
+          <STRING>  $flag_trap_oneof_guard = $FLAG_TRAP_ONEOF_GUARD;</STRING>
+          <STRING></STRING>
+          <STRING>  guardState = 0;</STRING>
+          <STRING></STRING>
+          <STRING>  </STRING>
+          <STRING>  createEntitiesGuard();</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>  createEntitiesListenersGuard();</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//spawner tous les guards</STRING>
+          <STRING>spawnAllGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  while (NbGuard &lt; NbGuardMax)</STRING>
+          <STRING>   {  </STRING>
+          <STRING>    spawnOneGuardGroup();</STRING>
+          <STRING>   }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//tuer toutes les guards</STRING>
+          <STRING>killAllGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>      ()setDespawnTime(50);</STRING>
+          <STRING>      ()downScaleHP(0);</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING>//arret imm&#xE9;diat du systeme de guards</STRING>
+          <STRING>endGuardSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  GuardEnd = 1;</STRING>
+          <STRING>  killAllGuard();</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//arret progressif du systeme de guards</STRING>
+          <STRING>endGuardSystemOverTime()</STRING>
+          <STRING>{</STRING>
+          <STRING>  GuardEnd = 1;</STRING>
+          <STRING>  NbGuardMax = 0;</STRING>
+          <STRING>  UpdateGroupsTimerGuard = INIT_UPDATE_GROUPS_TIMER * 4;</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_GUARD);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesPropsGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(guardState)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 1 : $temp_guard = &quot;Active&quot;;</STRING>
+          <STRING>    case 0 : $temp_guard = &quot;Inactive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,$temp_guard);</STRING>
+          <STRING>  $temp_guard = NbGuard + &quot; groups Guard and &quot; + NbGuardMax + &quot; groups max&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,$temp_guard);</STRING>
+          <STRING>  temp = GuardLevel * 13;</STRING>
+          <STRING>  $temp_guard = &quot;level &quot; + temp;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,$temp_guard);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListenersGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,&quot;invisible_GM_state_guard&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,&quot;invisible_GM_setNbGuard&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_guard&quot;);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de defender</STRING>
+          <STRING>destroyEntitiesGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;,&quot;invisible_GM_state_guard&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;,&quot;invisible_GM_setNbGuard&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;,&quot;invisible_GM_setBaseLevel_guard&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_GUARD);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de guard</STRING>
+          <STRING>spawnOneGuardGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuard++;</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_GUARD,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof_guard,$flag_spawn_mandatory_guard,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroupMl($group,$STATEMACHINE_GUARD,$spawnzone_group,GuardLevel,DispersionRadius);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//un groupe de guards a &#xE9;t&#xE9; tu&#xE9;</STRING>
+          <STRING>oneGuardDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbGuard--;</STRING>
+          <STRING>    if ( GuardEnd == 0 &amp;&amp; NbGuardMax &gt; NbGuard &amp;&amp; guardState == 1)</STRING>
+          <STRING>    {</STRING>
+          <STRING>     ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>    }</STRING>
+          <STRING> updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour de la distance d'aggro</STRING>
+          <STRING>updateAggroRangeGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  AggroRange = parent.GuardAggroRange;</STRING>
+          <STRING>  AggroUpdate = parent.GuardAggroUpdate;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des informations de faction</STRING>
+          <STRING>updateFactionsGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  $faction_guard = parent.$faction_guard;</STRING>
+          <STRING>  $ennemy_faction_guard = parent.$ennemy_faction_guard;</STRING>
+          <STRING>  $friend_faction_guard = parent.$friend_faction_guard;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement spawn ou despawn guard</STRING>
+          <STRING>invisible_GM_state_guard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;state&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( guardState != temp1_guard )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1_guard)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         endGuardSystem();</STRING>
+          <STRING>        }</STRING>
+          <STRING>        case 1 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         spawnAllGuard();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    guardState = temp1_guard;</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,1);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du nombre max de guard</STRING>
+          <STRING>invisible_GM_setNbGuard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param1&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    NbGuardMax = temp1_guard;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimerGuard,0);</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//changement du niveau des guards</STRING>
+          <STRING>invisible_GM_setBaseLevel_guard()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp_guard)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_GUARD,&quot;param2&quot;);</STRING>
+          <STRING>  (temp1_guard,temp2_guard)strtof($temp_guard);</STRING>
+          <STRING>  if ( temp2_guard != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    temp1_guard = temp1_guard/13;</STRING>
+          <STRING>    (temp1_guard)round(temp1_guard);</STRING>
+          <STRING></STRING>
+          <STRING>    if ( temp1_guard &lt; 1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_guard = 1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    else if ( temp1_guard &gt; 19 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      temp1_guard = 19;</STRING>
+          <STRING>    }</STRING>
+          <STRING>    GuardLevel = temp1_guard;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////</STRING>
+          <STRING>//fonctions pour Children</STRING>
+          <STRING>///////////////////////////////////////////////</STRING>
+          <STRING>livingbarrier()</STRING>
+          <STRING> {</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>    {</STRING>
+          <STRING>     livingbarrier();</STRING>
+          <STRING>    }</STRING>
+          <STRING> GuardEnd = parent.GuardEnd;</STRING>
+          <STRING> updateEntitiesPropsGuard();</STRING>
+          <STRING> }</STRING>
+          <STRING>//////////////////////      </STRING>
+          <STRING>retreat()</STRING>
+          <STRING> {</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>    {</STRING>
+          <STRING>     retreat();</STRING>
+          <STRING>    }</STRING>
+          <STRING>  GuardEnd = parent.GuardEnd;</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING> }</STRING>
+          <STRING>/////////////////////</STRING>
+          <STRING>assault() </STRING>
+          <STRING> {</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>    {</STRING>
+          <STRING>     assault();</STRING>
+          <STRING>    }</STRING>
+          <STRING>  GuardEnd = parent.GuardEnd;</STRING>
+          <STRING>  updateEntitiesPropsGuard();</STRING>
+          <STRING>  }</STRING>
+          <STRING> </STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>barrier_system_guard</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="18"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>//groupEliminated()</STRING>
+          <STRING>//{</STRING>
+          <STRING>//  parent.oneGuardDead();</STRING>
+          <STRING>//}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe de guard s'enfuit</STRING>
+          <STRING>retreat()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_retreat_oneof_guard,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe de guard prend a revers les joueurs</STRING>
+          <STRING>//et bloque l'acces</STRING>
+          <STRING>livingbarrier()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_living_barrier,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//le groupe donne l'assaut final</STRING>
+          <STRING>assault()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$flag_trap_oneof_guard,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//</STRING>
+          <STRING></STRING>
+          <STRING>///////////////////////////////////////////////////////////</STRING>
+          <STRING>$ennemy_faction_guard = parent.$ennemy_faction_guard;</STRING>
+          <STRING>$friend_faction_guard = parent.$friend_faction_guard;</STRING>
+          <STRING>$guard_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$current_zone =  $guard_zone;</STRING>
+          <STRING>$flag_living_barrier = parent.$flag_spawn_oneof_guard;</STRING>
+          <STRING>$flag_trap_oneof_guard = parent.$flag_trap_oneof_guard;</STRING>
+          <STRING>$flag_retreat_oneof_guard = parent.$flag_retreat_oneof_guard;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>DespawnTimeGuard = parent.DespawnTimeGuard;</STRING>
+          <STRING>$type = parent.$SUBTYPE_GUARD_SYSTEM;</STRING>
+          <STRING></STRING>
+          <STRING>()setDespawnTime(DespawnTimeGuard);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$friend_faction_guard);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction_guard);</STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()waitInZone($current_zone);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>barrier_guard</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="21"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>trap</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>hatchling()</STRING>
+          <STRING>{</STRING>
+          <STRING> (x,y)caller.getMidPos();</STRING>
+          <STRING> ()newNpcChildGroupPos(&quot;kitin_young&quot;,&quot;hatchling&quot;, x, y);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de defense</STRING>
+          <STRING>initEggSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbEgg = 0;</STRING>
+          <STRING>  NbEggMax = 35;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntitiesEgg();</STRING>
+          <STRING>  updateEntitiesPropsEgg();</STRING>
+          <STRING>  createEntitiesListenersEgg();</STRING>
+          <STRING>  updateEntitiesPropsEgg();</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_EGG);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesPropsEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(egg_state)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 1 : $temp = &quot;Active&quot;;</STRING>
+          <STRING>    case 0 : $temp = &quot;Inactive&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListenersEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;state&quot;,&quot;invisible_GM_state_egg&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de defender</STRING>
+          <STRING>destroyEntitiesEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;state&quot;,&quot;invisible_GM_state_egg&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM_EGG);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de defender</STRING>
+          <STRING>spawnOneEggGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>    NbEgg++;</STRING>
+          <STRING>    ($group)getGroupTemplateWithFlags(&quot;egg&quot;,&quot;&quot;);</STRING>
+          <STRING>    ($spawnzone_group)getZoneWithFlags(&quot;egg_zone&quot;,&quot;&quot;,&quot;&quot;);</STRING>
+          <STRING>    ()newNpcChildGroup($group,&quot;trap_egg&quot;,$spawnzone_group,);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//tuer tous les groupes de defender</STRING>
+          <STRING>killAllEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  NbEgg = 0;</STRING>
+          <STRING>  onchildren()</STRING>
+          <STRING>  {</STRING>
+          <STRING>   despawnEgg();</STRING>
+          <STRING>  }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//spawner tous les groupes de defender</STRING>
+          <STRING>spawnAllEgg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  while (NbEgg &lt; NbEggMax)</STRING>
+          <STRING>    {  </STRING>
+          <STRING>      spawnOneEggGroup();</STRING>
+          <STRING>    }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//changement spawn ou despawn defender</STRING>
+          <STRING>invisible_GM_state_egg()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($temp)getNamedEntityProp($NAME_FOR_ENTITY_SYSTEM_EGG,&quot;state&quot;);</STRING>
+          <STRING>  (temp1,temp2)strtof($temp);</STRING>
+          <STRING>  if ( temp2 != 0 )</STRING>
+          <STRING>  {</STRING>
+          <STRING>    if ( egg_state != temp1 )</STRING>
+          <STRING>    {</STRING>
+          <STRING>      switch(temp1)</STRING>
+          <STRING>      {</STRING>
+          <STRING>        case 0 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         killAllEgg();</STRING>
+          <STRING>        }</STRING>
+          <STRING>        case 1 : </STRING>
+          <STRING>        {</STRING>
+          <STRING>         spawnAllEgg();</STRING>
+          <STRING>        }</STRING>
+          <STRING>      }</STRING>
+          <STRING>    egg_state = temp1;</STRING>
+          <STRING>    }</STRING>
+          <STRING>  }</STRING>
+          <STRING>  updateEntitiesPropsEgg();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>invisible_GM_dummy()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesPropsEgg();</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>trap_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="29"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>hatchlingLevel = 15</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de guard</STRING>
+          <STRING>initSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING> </STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>hatchling()</STRING>
+          <STRING>{</STRING>
+          <STRING> (x,y)caller.getMidPos();</STRING>
+          <STRING> ()newNpcChildGroupPosMl(&quot;kitin_young_ml&quot;,&quot;hatchling&quot;, x, y,hatchlingLevel,5);</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>hatchling_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="30"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>NbEgg = parent.NbEgg;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de guard</STRING>
+          <STRING>trap()</STRING>
+          <STRING>{</STRING>
+          <STRING> parent.hatchling();</STRING>
+          <STRING> ()despawn(1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>egg_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="33"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme hatchling</STRING>
+          <STRING>initHatchling()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.hatchling(); </STRING>
+          <STRING>  ()despawn(1);</STRING>
+          <STRING>}</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>hatchling</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="32"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>initScript</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>  DESPAWNTIMEBOSS = 12000;</STRING>
+          <STRING>  INIT_UPDATE_BOSS_TIMER = 6000;</STRING>
+          <STRING>  $STATEMACHINE_BOSS = &quot;camp_boss&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_BOSS = &quot;high_chief&quot;;</STRING>
+          <STRING>  $SUBTYPE_BOSS_SYSTEM = &quot;Boss&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_BOSS = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_BOSS = &quot;kitin&quot;;</STRING>
+          <STRING>  SPAWN_BOSS = 0;</STRING>
+          <STRING>  LIVING_BOSS = 0;</STRING>
+          <STRING>  $ENNEMY_FACTION_BOSS = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_BOSS = &quot;&quot;;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_BOSS = &quot;Nexus kitin boss for kami&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_BOSS  = &quot;flag_spawn_boss_&quot; + parent.camp;  </STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  DESPAWNTIMEDEFENDER = 3000;</STRING>
+          <STRING>  $STATEMACHINE_DEFENDER = &quot;camp_defender&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_DEFENDER = &quot;warrior&quot;;</STRING>
+          <STRING>  $SUBTYPE_DEFENDER_SYSTEM = &quot;defender&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_DEFENDER = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_DEFENDER = &quot;kitin&quot;;</STRING>
+          <STRING>  $ENNEMY_FACTION_DEFENDER = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_DEFENDER = &quot;&quot;;</STRING>
+          <STRING>  INIT_NB_DEFENDER_MAX = 5;</STRING>
+          <STRING>  INIT_UPDATE_DEFENDER_TIMER = 100;</STRING>
+          <STRING>  DefenderLevel = 10;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_DEFENDER = &quot;Nexus kitin defender for kami&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_DEFENDER = &quot;defender_camp_&quot; + parent.camp;</STRING>
+          <STRING>  $deplacement = &quot;guard_camp_&quot; + parent.camp;  </STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  DESPAWNTIMEGUARD = 3000;</STRING>
+          <STRING>  $STATEMACHINE_GUARD = &quot;camp_guard&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_GUARD = &quot;fighter&quot;;</STRING>
+          <STRING>  $SUBTYPE_GUARD_SYSTEM = &quot;guard&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_GUARD = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_GUARD = &quot;kitin&quot;;</STRING>
+          <STRING>  $ENNEMY_FACTION_GUARD = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_GUARD = &quot;&quot;;</STRING>
+          <STRING>  INIT_NB_GUARD_MAX = 10;</STRING>
+          <STRING>  INIT_UPDATE_GUARD_TIMER = 100;</STRING>
+          <STRING>  GuardLevel = 10;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_GUARD = &quot;Nexus kitin guard for kami&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_GUARD = &quot;guard_camp_&quot; + parent.camp;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>kamiCampInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="22"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>  DESPAWNTIMEBOSS = 12000;</STRING>
+          <STRING>  INIT_UPDATE_BOSS_TIMER = 6000;</STRING>
+          <STRING>  $STATEMACHINE_BOSS = &quot;camp_boss&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_BOSS = &quot;high_chief&quot;;</STRING>
+          <STRING>  $SUBTYPE_BOSS_SYSTEM = &quot;Boss&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_BOSS = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_BOSS = &quot;kitin&quot;;</STRING>
+          <STRING>  SPAWN_BOSS = 0;</STRING>
+          <STRING>  LIVING_BOSS = 0;</STRING>
+          <STRING>  $ENNEMY_FACTION_BOSS = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_BOSS = &quot;&quot;;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_BOSS = &quot;Nexus kitin boss for karavan&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_BOSS  = &quot;flag_spawn_boss_&quot; + parent.camp;  </STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  DESPAWNTIMEDEFENDER = 3000;</STRING>
+          <STRING>  $STATEMACHINE_DEFENDER = &quot;camp_defender&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_DEFENDER = &quot;warrior&quot;;</STRING>
+          <STRING>  $SUBTYPE_DEFENDER_SYSTEM = &quot;defender&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_DEFENDER = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_DEFENDER = &quot;kitin&quot;;</STRING>
+          <STRING>  $ENNEMY_FACTION_DEFENDER = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_DEFENDER = &quot;&quot;;</STRING>
+          <STRING>  INIT_NB_DEFENDER_MAX = 5;</STRING>
+          <STRING>  INIT_UPDATE_DEFENDER_TIMER = 100;</STRING>
+          <STRING>  DefenderLevel = 10;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_DEFENDER = &quot;Nexus kitin defender for karavan&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_DEFENDER = &quot;defender_camp_&quot; + parent.camp;</STRING>
+          <STRING>  $deplacement = &quot;guard_camp_&quot; + parent.camp;  </STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>  DESPAWNTIMEGUARD = 3000;</STRING>
+          <STRING>  $STATEMACHINE_GUARD = &quot;camp_guard&quot;;</STRING>
+          <STRING>  $FLAG_GROUP_GUARD = &quot;fighter&quot;;</STRING>
+          <STRING>  $SUBTYPE_GUARD_SYSTEM = &quot;guard&quot;;    </STRING>
+          <STRING>  $FLAG_SPAWN_MANDATORY_GUARD = &quot;&quot;;</STRING>
+          <STRING>  $FACTION_GUARD = &quot;kitin&quot;;</STRING>
+          <STRING>  $ENNEMY_FACTION_GUARD = &quot;Player|karavan|kami&quot;;</STRING>
+          <STRING>  $FRIEND_FACTION_GUARD = &quot;&quot;;</STRING>
+          <STRING>  INIT_NB_GUARD_MAX = 10;</STRING>
+          <STRING>  INIT_UPDATE_GUARD_TIMER = 100;</STRING>
+          <STRING>  GuardLevel = 10;</STRING>
+          <STRING>  $NAME_FOR_ENTITY_SYSTEM_GUARD = &quot;Nexus kitin guard for karavan&quot;;</STRING>
+          <STRING>  $FLAG_SPAWN_ONEOF_GUARD = &quot;guard_camp_&quot; + parent.camp;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>karavanCampInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="23"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>INIT_NB_GUARD_GROUPS = 3;</STRING>
+          <STRING>INIT_BASE_LEVEL = 10;</STRING>
+          <STRING>INIT_UPDATE_GROUPS_TIMER = 50;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_GUARDS = &quot;type_outpost_guards&quot;;</STRING>
+          <STRING>$STATEMACHINE_GUARDS = &quot;outpost_guards&quot;;</STRING>
+          <STRING>$FLAG_GROUP_GUARDS_GOOD = &quot;karavan_guard&quot;;</STRING>
+          <STRING>$FLAG_GROUP_GUARDS_BAD = &quot;warrior&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_BOSS = &quot;type_outpost_boss&quot;;</STRING>
+          <STRING>$STATEMACHINE_BOSS = &quot;outpost_boss&quot;;</STRING>
+          <STRING>$FLAG_GROUP_BOSS_GOOD = &quot;karavan_officer&quot;;</STRING>
+          <STRING>$FLAG_GROUP_BOSS_BAD = &quot;high_chief&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$SIDE_KIND = &quot;side_kind&quot;;</STRING>
+          <STRING>$SIDE_MEAN = &quot;side_mean&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM = &quot;karavan Outpost&quot;;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>karavanOutpostInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="24"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>INIT_NB_GUARD_GROUPS = 3;</STRING>
+          <STRING>INIT_BASE_LEVEL = 10;</STRING>
+          <STRING>INIT_UPDATE_GROUPS_TIMER = 300;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_GUARDS = &quot;type_outpost_guards&quot;;</STRING>
+          <STRING>$STATEMACHINE_GUARDS = &quot;outpost_guards&quot;;</STRING>
+          <STRING>$FLAG_GROUP_GUARDS_GOOD = &quot;kami_guard&quot;;</STRING>
+          <STRING>$FLAG_GROUP_GUARDS_BAD = &quot;warrior&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_BOSS = &quot;type_outpost_boss&quot;;</STRING>
+          <STRING>$STATEMACHINE_BOSS = &quot;outpost_boss&quot;;</STRING>
+          <STRING>$FLAG_GROUP_BOSS_GOOD = &quot;kami_officer&quot;;</STRING>
+          <STRING>$FLAG_GROUP_BOSS_BAD = &quot;high_chief&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$SIDE_KIND = &quot;side_kind&quot;;</STRING>
+          <STRING>$SIDE_MEAN = &quot;side_mean&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM = &quot;kami Outpost&quot;;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>kamiOutpostInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="26"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>DISPERSION_RADIUS = 20;</STRING>
+          <STRING>INIT_BASE_LEVEL = 10;</STRING>
+          <STRING>INIT_AGGRO_RANGE = 20;</STRING>
+          <STRING>INIT_AGGRO_UPDATE = 12;</STRING>
+          <STRING>INIT_UPDATE_GROUPS_TIMER = 50;</STRING>
+          <STRING>INIT_WAVE_TIMER = 100;</STRING>
+          <STRING>INIT_NB_RAIDERS_GROUPS_BY_WAVE = 10;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_RAIDERS = &quot;type_raiders&quot;;</STRING>
+          <STRING>$STATEMACHINE_RAIDERS = &quot;raiders_raiders&quot;;</STRING>
+          <STRING>$FLAG_GROUP_RAIDERS = &quot;raider&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM = &quot;karavan Raiders&quot;;</STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM_RAIDERS = &quot;karavan Raiders init&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$zone_to_attack = &quot;fort_karavan&quot;;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>karavanRaiderInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="27"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>DISPERSION_RADIUS = 20;</STRING>
+          <STRING>INIT_BASE_LEVEL = 10;</STRING>
+          <STRING>INIT_AGGRO_RANGE = 20;</STRING>
+          <STRING>INIT_AGGRO_UPDATE = 12;</STRING>
+          <STRING>INIT_UPDATE_GROUPS_TIMER = 50;</STRING>
+          <STRING>INIT_WAVE_TIMER = 100;</STRING>
+          <STRING>INIT_NB_RAIDERS_GROUPS_BY_WAVE = 10;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_RAIDERS = &quot;type_raiders&quot;;</STRING>
+          <STRING>$STATEMACHINE_RAIDERS = &quot;raiders_raiders&quot;;</STRING>
+          <STRING>$FLAG_GROUP_RAIDERS = &quot;raider&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM = &quot;kami Raiders&quot;;</STRING>
+          <STRING>$NAME_FOR_ENTITY_SYSTEM_RAIDERS = &quot;kami Raiders init&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$zone_to_attack = &quot;fort_kami&quot;;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>kamiRaiderInitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="28"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

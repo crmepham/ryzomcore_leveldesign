@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <PARENT Filename="_c_ss.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="fyros shield"/>
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="CraftPlan" Value="bcfsea02_2.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="shield">
+      <ATOM Name="Skill" Value="SDSSFAE"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="Fy_Wea_Grand_bouclier.shape"/>
+      <ATOM Name="shape_female" Value="Fy_Wea_Grand_bouclier.shape"/>
+      <ATOM Name="map_variant" Value="Medium Quality"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Mon Aug 12 10:17:48 2002 (mauduit) .3d.map_variant = Low Quality
+Fri Feb 28 18:28:53 2003 (favre) .faber.Role Master = All
+Fri Feb 28 18:29:47 2003 (favre) .faber.Create.Cost = int ((&amp;amp;quot;Item STA High&amp;amp;quot;*0.7)/3)
+Fri Feb 28 18:29:47 2003 (favre) .faber.Create.Cost weight = 1.2
+Fri Feb 28 18:29:47 2003 (favre) .faber.Create.Difficulty = (&amp;amp;quot;basics.quality level&amp;amp;quot;-4+2)*10*(0.9-0.1*(&amp;amp;quot;#faber.Create.MP 1&amp;amp;quot;+&amp;amp;quot;#faber.Create.MP 2&amp;amp;quot;+&amp;amp;quot;#faber.Create.MP 3&amp;amp;quot;+&amp;amp;quot;#faber.Create.MP 4&amp;amp;quot;+&amp;amp;quot;#faber.Create.MP 5&amp;amp;quot;))
+Fri Feb 28 18:29:47 2003 (favre) .faber.Create.Difficulty weight = 1.2
+Fri Feb 28 18:29:47 2003 (favre) .faber.Create.Execution length = 10
+Mon Sep 22 11:54:13 2003 (coutelas) .basics.origin = fyros
+Mon Sep 22 11:55:33 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros_brick.tga
+Mon Sep 22 11:55:33 2003 (coutelas) .faber.Create.MP 1 Family = Wood
+Mon Sep 22 11:55:33 2003 (coutelas) .faber.Skill = fyros shield craft
+Mon Sep 22 12:06:37 2003 (coutelas) .basics.name = fyros shield
+Tue Feb 10 12:27:42 2004 (fleury) .shield.Skill = SDSSFAE</LOG>
+</FORM>

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.11 $" State="modified">
+  <PARENT Filename="_medium_armor.item"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <STRUCT Name="EquipmentInfo">
+        <STRUCT Name="EquipmentModifier">
+          <ARRAY Name="CharacteristicsModifier">
+            <ATOM Name="will" Value="will"/>
+          </ARRAY>
+          <ARRAY Name="ScoresModifier"/>
+          <ATOM Name="LevelMini" Value="$filename"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="map_variant" Value="Low Quality"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Skill" Value="make kamic clothes"/>
+      <ATOM Name="Job" Value="Faber - Sap Master"/>
+      <ATOM Name="Race" Value="Zorai"/>
+      <ATOM Name="Role Master" Value="Player guild"/>
+      <ATOM Name="Price" Value="0.1*Standart_prices*16"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="int ((&quot;Item STA High&quot;*0.6)/2)"/>
+        <ATOM Name="Cost weight" Value="0.3"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4+3)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+        <ATOM Name="Difficulty weight" Value="0.3"/>
+        <ATOM Name="Execution length" Value="15"/>
+        <ATOM Name="MP 3" Value="jungle_phytopsy_fiber.item"/>
+        <ATOM Name="Quantity 3" Value="1"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 06 12:08:42 2002 (mauduit) .3d.map_variant = Low Quality
+Tue Aug 06 16:34:48 2002 (mauduit) Form Parents = 
+Wed Feb 12 15:01:46 2003 (receveur) formName Pasted = 
+Wed Feb 26 13:45:13 2003 (favre) .faber.Race = Zorai
+Wed Feb 26 13:45:13 2003 (favre) .faber.Skill = make kamic clothes
+Fri Mar 07 14:56:30 2003 (receveur) formName Pasted = 
+Thu Jun 05 17:07:33 2003 (receveur) Form Parents = </LOG>
+</FORM>

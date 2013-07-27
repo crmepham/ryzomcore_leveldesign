@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Value="Legs"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="fy_HOM_civil01_pantabottes.shape"/>
+      <ATOM Name="shape_female" Value="fy_HOF_civil01_pantabottes.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon" Value="AR_pantabotte.tga"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:18:10 2002 (mauduit) .3d.shape = TR_HOM_civil01_pantabotte.shape
+Tue Jul 09 14:13:50 2002 (mauduit) .3d.shape_female = TR_HOF_civil01_pantabotte.shape
+Tue Jul 09 14:13:50 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Legs
+Tue Jul 09 14:13:50 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:13:50 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:13:50 2002 (mauduit) formName Resized = 1
+Mon Jul 15 14:10:51 2002 (mauduit) .3d.color = UserColor
+Mon Jul 15 15:26:11 2002 (mauduit) .3d.shape = TR_HOM_civil01_pantabottes.shape
+Mon Jul 15 15:26:11 2002 (mauduit) .3d.shape_female = TR_HOF_civil01_pantabottes.shape
+Thu Jul 25 17:03:31 2002 (mauduit) .3d.shape = fy_HOM_civil01_pantabottes.shape
+Thu Jul 25 17:03:31 2002 (mauduit) .3d.shape_female = fy_HOF_civil01_pantabottes.shape
+Thu Jul 25 17:03:31 2002 (mauduit) .basics.origin = fyros
+Wed Jul 31 09:32:48 2002 (mauduit) .3d.map_variant = High Quality
+Tue Aug 27 12:03:41 2002 (wuibout) .3d.icon = AR_pantabotte.tga
+Tue Aug 27 12:03:41 2002 (wuibout) .3d.icon background = BK_fyros.tga
+Wed Oct 02 16:31:52 2002 (favre) .basics.hit points = low
+Wed Oct 02 16:31:52 2002 (favre) .basics.weight = middle
+Wed Oct 02 16:47:31 2002 (favre) .basics.hit points = 
+Wed Oct 02 16:47:31 2002 (favre) .basics.weight = </LOG>
+</FORM>

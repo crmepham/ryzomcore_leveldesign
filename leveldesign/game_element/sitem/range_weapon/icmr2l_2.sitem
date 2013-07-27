@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <PARENT Filename="_c_r2l.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="matis launcher"/>
+      <ATOM Name="origin" Value="matis"/>
+      <ATOM Name="CraftPlan" Value="bcmrea03_2.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="Ma_Wea_lanceroquette.shape"/>
+      <ATOM Name="shape_female" Value="Ma_Wea_lanceroquette.shape"/>
+      <ATOM Name="map_variant" Value="Medium Quality"/>
+      <ATOM Name="icon background" Value="BK_matis.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AttackFX" Value="ma_wea_muzzle_1shot.ps"/>
+        <STRUCT Name="AttackFXOffset">
+          <ATOM Name="Z" Value="1.25"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Mon Aug 19 10:39:42 2002 (mauduit) .3d.map_variant = Low Quality
+Tue Oct 08 11:35:42 2002 (favre) .basics.name = matis launcher
+Fri Sep 19 18:29:29 2003 (coutelas) .basics.origin = matis
+Fri Sep 19 18:29:29 2003 (coutelas) .faber.Create.MP 1 Family = Plant
+Fri Sep 19 18:29:29 2003 (coutelas) .faber.Skill = matis launcher craft
+Fri Sep 19 18:29:29 2003 (coutelas) .range weapon.skill = launcher matis
+Fri Sep 19 18:29:39 2003 (coutelas) .AsBrick.Client.IconBack = BK_matis.tga
+Tue Sep 23 17:33:35 2003 (coutelas) .AsBrick.Client.IconBack = BK_matis_brick.tga
+Mon Dec 22 12:09:32 2003 (gatto) .3d.fx.AttackFX = ma_wea_muzzle_1shot.ps
+Mon Dec 22 12:10:37 2003 (gatto) .3d.fx.AttackFXOffset.Z = 1.25
+Fri Jan 09 10:42:54 2004 (gatto) .range weapon.RangeWeaponType = Missile
+Wed Jan 14 15:35:04 2004 (coutelas) .range weapon.MissileMinFactor = 1
+Wed Jan 14 15:35:04 2004 (coutelas) .range weapon.MissileRadius = 10</LOG>
+</FORM>

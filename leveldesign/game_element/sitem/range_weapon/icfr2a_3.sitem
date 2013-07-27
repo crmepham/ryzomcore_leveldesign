@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_c_r2a.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="fyros autolaunch"/>
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="CraftPlan" Value="bcfrea01_3.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="RangeWeaponType" Value="Gatlin"/>
+      <ATOM Name="GatlingHeight" Value="15"/>
+      <ATOM Name="GatlingBase" Value="5"/>
+      <ATOM Name="GatlingAngle" Value="45"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="fy_Wea_gatling.shape"/>
+      <ATOM Name="shape_female" Value="fy_Wea_gatling.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AttackFX" Value="fy_wea_muzzle_gatling.ps"/>
+        <STRUCT Name="AttackFXOffset">
+          <ATOM Name="X" Value="-0.1"/>
+          <ATOM Name="Z" Value="1.15"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 08 11:10:25 2002 (favre) .basics.name = fyros autolaunch
+Fri Sep 19 16:07:18 2003 (coutelas) .basics.origin = fyros
+Fri Sep 19 16:07:18 2003 (coutelas) .faber.Skill = fyros special autolaunch craft
+Fri Sep 19 16:07:18 2003 (coutelas) .range weapon.skill = autolaunch fyros
+Fri Sep 19 16:08:06 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros.tga
+Fri Sep 19 16:08:06 2003 (coutelas) .faber.Create.MP 1 Family = Wood
+Tue Sep 23 17:33:10 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros_brick.tga
+Mon Dec 22 11:15:27 2003 (gatto) .3d.fx.AttackFX = fy_wea_muzzle_gatling.ps
+Mon Dec 22 12:06:07 2003 (gatto) .3d.fx.AttackFXOffset.X = -0.1
+Mon Dec 22 12:06:07 2003 (gatto) .3d.fx.AttackFXOffset.Z = 1.15
+Thu Jan 08 16:02:30 2004 (gatto) .range weapon.RangeWeaponType = Missile
+Fri Jan 09 10:31:35 2004 (gatto) .range weapon.RangeWeaponType = Gatlin
+Wed Jan 14 15:35:47 2004 (coutelas) .range weapon.GatlingAngle = 20
+Wed Jan 14 15:35:47 2004 (coutelas) .range weapon.GatlingBase = 1
+Wed Jan 14 15:35:47 2004 (coutelas) .range weapon.GatlingHeight = 15</LOG>
+</FORM>

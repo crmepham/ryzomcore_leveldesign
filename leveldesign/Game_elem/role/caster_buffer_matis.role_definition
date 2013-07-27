@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="_career_caster_buffer.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_will"/>
+      <STRUCT Name="training_well_balanced"/>
+      <STRUCT Name="training_intelligence"/>
+      <STRUCT Name="training_hp_3"/>
+      <STRUCT Name="training_seve_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_stamina_4"/>
+      <STRUCT Name="training_magic_resist_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_impact_resist_3"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="medium_armour_wear"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="dagger"/>
+      <STRUCT Name="sword">
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="protecting_kamis_knowledge"/>
+      <STRUCT Name="shot_protect"/>
+      <STRUCT Name="spell_deletion"/>
+      <STRUCT Name="spell_protect"/>
+      <STRUCT Name="resistance">
+        <ATOM Name="Level minimum" Value="1"/>
+      </STRUCT>
+      <STRUCT Name="mirror">
+        <ATOM Name="Skill" Value="mirror"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="pain_share">
+        <ATOM Name="Skill" Value="pain share"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="strenght_gift">
+        <ATOM Name="Skill" Value="strenght gift"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="forest_kamis_knowledge">
+        <ATOM Name="Skill" Value="forest kamis knowledge"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="forest">
+        <ATOM Name="Skill" Value="forest"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="matis">
+        <ATOM Name="Skill" Value="matis"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="well_balanced" Value="well balanced"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="pistol">
+        <ATOM Name="Skill" Value="pistol"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="rondache">
+        <ATOM Name="Skill" Value="rondache"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Caster Buffer - Faker"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 14:40:38 2003 (favre) .Skills[21].Skill = mirror
+Tue Jan 28 14:40:38 2003 (favre) .Skills[22].Skill = pain share
+Tue Jan 28 14:40:38 2003 (favre) .Skills[23].Skill = strenght gift
+Tue Jan 28 14:40:38 2003 (favre) .Skills[24].Skill = forest kamis knowledge
+Tue Jan 28 14:40:38 2003 (favre) .Skills[24].Skill type for role = job
+Tue Jan 28 14:40:38 2003 (favre) .Skills[25].Skill = forest
+Tue Jan 28 14:40:38 2003 (favre) .Skills[25].Skill type for role = cultural
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Associated Characteristics[0] = well balanced
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Associated Characteristics[0] Renamed = well_balanced
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Associated Characteristics[1] = intelligence
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Associated Characteristics[1] Renamed = intelligence
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Skill = matis
+Tue Jan 28 14:40:38 2003 (favre) .Skills[26].Skill type for role = cultural
+Tue Jan 28 14:40:38 2003 (favre) formName Pasted = 
+Tue Jan 28 14:40:38 2003 (favre) formName Resized = 2
+Tue Jan 28 14:40:48 2003 (favre) .Skills[0] Renamed = training_will
+Tue Jan 28 14:43:57 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Tue Jan 28 14:43:57 2003 (favre) .Skills[11] Renamed = medium_armour_wear
+Tue Jan 28 14:43:57 2003 (favre) .Skills[12] Renamed = light_armour_wear
+Tue Jan 28 14:43:57 2003 (favre) .Skills[13] Renamed = dagger
+Tue Jan 28 14:43:57 2003 (favre) .Skills[14] Renamed = sword
+Tue Jan 28 14:43:57 2003 (favre) .Skills[15] Renamed = hand_to_hand
+Tue Jan 28 14:43:57 2003 (favre) .Skills[16] Renamed = protecting_kamis_knowledge
+Tue Jan 28 14:43:57 2003 (favre) .Skills[17] Renamed = shot_protect
+Tue Jan 28 14:43:57 2003 (favre) .Skills[18] Renamed = spell_deletion
+Tue Jan 28 14:43:57 2003 (favre) .Skills[19] Renamed = spell_protect
+Tue Jan 28 14:43:57 2003 (favre) .Skills[1] Renamed = training_well_balanced
+Tue Jan 28 14:43:57 2003 (favre) .Skills[20] Renamed = resistance
+Tue Jan 28 14:43:57 2003 (favre) .Skills[21] Renamed = mirror
+Tue Jan 28 14:43:57 2003 (favre) .Skills[22] Renamed = pain_share
+Tue Jan 28 14:43:57 2003 (favre) .Skills[23] Renamed = strenght_gift
+Tue Jan 28 14:43:57 2003 (favre) .Skills[24] Renamed = forest_kamis_knowledge
+Tue Jan 28 14:43:57 2003 (favre) .Skills[25] Renamed = forest
+Tue Jan 28 14:43:57 2003 (favre) .Skills[26] Renamed = matis
+Tue Jan 28 14:43:57 2003 (favre) .Skills[27] Renamed = first_aid
+Tue Jan 28 14:43:57 2003 (favre) .Skills[28] Renamed = pistol
+Tue Jan 28 14:43:57 2003 (favre) .Skills[29] Renamed = rondache
+Tue Jan 28 14:43:57 2003 (favre) .Skills[2] Renamed = training_intelligence
+Tue Jan 28 14:43:57 2003 (favre) .Skills[3] Renamed = training_hp_3
+Tue Jan 28 14:43:57 2003 (favre) .Skills[4] Renamed = training_seve_1
+Tue Jan 28 14:43:57 2003 (favre) .Skills[5] Renamed = training_stamina_4
+Tue Jan 28 14:43:57 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Tue Jan 28 14:43:57 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Tue Jan 28 14:43:57 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Tue Jan 28 14:43:57 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Wed Feb 12 17:01:26 2003 (favre) .Job = Caster Buffer - Faker
+Thu Mar 06 15:40:08 2003 (favre) .Skills[6] Renamed = training_magic_resist_1
+Thu Mar 06 15:40:08 2003 (favre) .Skills[7] Renamed = training_impact_resist_3
+Wed Apr 09 22:44:22 2003 (Cohen) .Skills[21].Skill type for role = job
+Wed Apr 09 22:44:29 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:44:36 2003 (Cohen) .Skills[23].Skill type for role = job
+Tue Apr 15 12:09:08 2003 (favre) .Skills[25].Skill type for role = generic
+Fri Apr 18 18:10:43 2003 (favre) .Skills[21].Skill type for role = master
+Fri Apr 18 18:10:43 2003 (favre) .Skills[22].Skill type for role = master
+Fri Apr 18 18:10:43 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 19:54:23 2003 (favre) .Skills[21].Level minimum = 5
+Fri Apr 18 19:54:23 2003 (favre) .Skills[22].Level minimum = 5
+Fri Apr 18 19:54:23 2003 (favre) .Skills[23].Level minimum = 5
+Tue Apr 29 17:17:36 2003 (favre) .Skills[14].Skill type for role = master
+Tue Apr 29 17:18:31 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 17:33:56 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 17:34:04 2003 (favre) .Skills[6].Skill type for role = job
+Thu Jun 05 19:38:46 2003 (favre) .Skills[20].Level minimum = 1
+Thu Jun 05 19:39:40 2003 (favre) .Skills[23].Level minimum = 3</LOG>
+</FORM>

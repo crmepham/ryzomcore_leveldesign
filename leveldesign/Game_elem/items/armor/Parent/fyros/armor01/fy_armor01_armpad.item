@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.3 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="arms" Value="Arms"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="fy_HOM_armor01_armpad.shape"/>
+      <ATOM Name="shape_female" Value="fy_HOF_armor01_armpad.shape"/>
+      <ATOM Name="icon" Value="AR_armpad.tga"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:16:36 2002 (mauduit) .3d.shape = TR_HOM_armor01_armpad.shape
+Tue Jul 09 14:14:49 2002 (mauduit) .3d.shape_female = TR_HOF_armor01_armpad.shape
+Tue Jul 09 14:14:49 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Arms
+Tue Jul 09 14:14:49 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:14:49 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:14:49 2002 (mauduit) formName Resized = 1
+Mon Jul 15 14:11:41 2002 (mauduit) .3d.color = UserColor
+Thu Jul 25 17:04:21 2002 (mauduit) .3d.shape = fy_HOM_armor01_armpad.shape
+Thu Jul 25 17:04:21 2002 (mauduit) .3d.shape_female = fy_HOF_armor01_armpad.shape
+Thu Jul 25 17:04:21 2002 (mauduit) .basics.origin = fyros
+Tue Aug 27 12:00:12 2002 (wuibout) .3d.icon = AR_armpad.tga
+Tue Aug 27 12:01:38 2002 (wuibout) .3d.icon background = BK_fyros.tga
+Wed Oct 02 16:29:23 2002 (favre) .basics.weight = heavy
+Wed Oct 02 16:49:02 2002 (favre) .basics.weight = 
+Tue Dec 10 11:08:50 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = arms</LOG>
+</FORM>

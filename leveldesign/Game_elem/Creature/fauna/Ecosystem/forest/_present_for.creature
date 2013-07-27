@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.4 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Ecosystem" Value="Forest"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="Ge_mission_Gift.shape"/>
+          <ATOM Name="Texture" Value="Jungle/High Quality/Old"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="int((&quot;Basics.PlayerHpLevel&quot;+4)/5)*0.4"/>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="Curativable" Value="false"/>
+      <ATOM Name="Turn" Value="false"/>
+    </STRUCT>
+    <ATOM Name="action_cfg" Value="0000f"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:23:13 2002 (corvazier) File converted from old format
+Thu Jun 20 10:20:39 2002 (gatto) .3d data.Equipment[0].Texture = Jungle/High Quality/Old
+Tue Jul 09 11:59:14 2002 (mauduit) .Basics.Equipment.Body.Texture = Jungle/High Quality/Old
+Mon Sep 30 11:07:06 2002 (favre) .Basics.Ecosystem = Forest
+Wed Oct 09 11:17:13 2002 (favre) .Loot.loot1 = 
+Wed Oct 09 11:17:13 2002 (favre) .Loot.loot2 = 
+Wed Oct 09 11:17:13 2002 (favre) .Loot.loot3 = 
+Mon Oct 20 16:48:18 2003 (monnerot) .3d data.Scale = int((&quot;Basics.PlayerHpLevel&quot;+4)/5)*0.5
+Mon Oct 20 16:55:28 2003 (monnerot) .3d data.Scale = int((&quot;Basics.PlayerHpLevel&quot;+4)/5)*0.4
+Fri Oct 24 17:30:29 2003 (monnerot) .Harvest.MP3.AssociatedItem = 
+Tue Nov 15 15:13:21 2005 (monnerot) .Properties.Curativable = false
+Tue Nov 15 15:13:21 2005 (monnerot) .Properties.Turn = false
+Wed Nov 16 14:51:37 2005 (tran) .Basics.Equipment.Body.Item = Ge_mission_Gift.shape
+Fri Nov 25 08:10:03 2005 (monnerot) Form Parents = 
+Thu Dec 01 08:21:22 2005 (monnerot) .action_cfg = 0000f</LOG>
+</FORM>

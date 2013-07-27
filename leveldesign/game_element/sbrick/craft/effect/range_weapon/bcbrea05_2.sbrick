@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="FamilyId" Value="BCBREA"/>
+      <ATOM Name="IndexInFamily" Value="14"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SCR 50"/>
+      <ATOM Name="Action Nature" Value="CRAFT"/>
+      <ATOM Name="Skill" Value="SCR1PEM"/>
+      <ATOM Name="CivRestriction" Value="common"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="RW_pistolarc.tga"/>
+      <ATOM Name="IconBack" Value="BK_training.tga"/>
+      <ATOM Name="IconOver" Value="FP_over.tga"/>
+      <ATOM Name="IconOver2"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Tool type" Value="RangeWeaponTool"/>
+      <ATOM Name="Durability Factor" Value="0.5"/>
+      <ATOM Name="Item Max Level" Value="250"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="icbr1b_2.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Barrel"/>
+        <ATOM Name="Quantity 1" Value="2"/>
+        <ATOM Name="MP 2" Value="Raw Material for Trigger"/>
+        <ATOM Name="Quantity 2" Value="2"/>
+        <ATOM Name="MP 3" Value="Raw Material for Firing pin"/>
+        <ATOM Name="Quantity 3" Value="2"/>
+        <ATOM Name="MP 4" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 4" Value="2"/>
+        <ATOM Name="MP 5"/>
+        <ATOM Name="Quantity 5" Value="0"/>
+      </STRUCT>
+      <ATOM Name="HpBonusPerLevel" Value="1"/>
+      <ATOM Name="RequiredCharac" Value="Strength"/>
+      <ATOM Name="MinRequiredCharacLevel" Value="60"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Mar 01 10:19:17 2005 (peloille) .faber.Durability Factor = 0.75
+Tue Mar 01 12:18:45 2005 (peloille) .faber.Durability Factor = 0.5
+Thu Mar 24 12:19:44 2005 (peloille) .Basics.CivRestriction = common
+Wed Mar 30 16:57:53 2005 (peloille) .Client.IconBack = BK_training.tga</LOG>
+</FORM>

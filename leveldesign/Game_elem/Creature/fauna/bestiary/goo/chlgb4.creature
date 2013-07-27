@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.89 $" State="modified">
+  <PARENT Filename="_vampignon_goo.creature"/>
+  <PARENT Filename="vampignon_attack.creature"/>
+  <PARENT Filename="_chlgb4_mp.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="PlayerSkillLevel" Value="5"/>
+      <ATOM Name="NbPlayers" Value="2"/>
+      <ATOM Name="PlayerHpLevel" Value="5"/>
+      <ATOM Name="NbHitToKillPlayer" Value="5.376"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.000666666666666667"/>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="2"/>
+        <ATOM Name="RunSpeed" Value="4"/>
+        <ATOM Name="GroupDispersion" Value="0.7"/>
+      </STRUCT>
+      <ATOM Name="life" Value="1290.9"/>
+      <ATOM Name="AttackSpeed" Value="3.5"/>
+      <ATOM Name="LifeRegen" Value="3.235338346"/>
+      <ATOM Name="AttackLevel" Value="39"/>
+      <ATOM Name="DefenseLevel" Value="39"/>
+      <ATOM Name="XPLevel" Value="39"/>
+      <ATOM Name="TauntLevel" Value="40"/>
+      <ATOM Name="MeleeReachValue" Value="0"/>
+      <ATOM Name="RegionForce" Value="2"/>
+      <ATOM Name="ForceLevel" Value="3"/>
+      <ATOM Name="LocalCode" Value="4"/>
+      <ATOM Name="DodgeAsDefense" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1.25"/>
+      <ATOM Name="SoundFamily" Value="0"/>
+      <ATOM Name="SoundVariation" Value="1"/>
+      <ATOM Name="ForceDisplayCreatureName" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP4">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP5">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP6">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP7">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP8">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP9">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP10">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="LootHarvestState" Value="Harvestable"/>
+      <ATOM Name="XPGainCoef" Value="1.5"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="AggroRadiusNotHungry" Value="15"/>
+      <ATOM Name="AggroRadiusHungry" Value="15"/>
+      <ATOM Name="AggroRadiusHunting" Value="15"/>
+      <ATOM Name="DistModulator" Value="0.2"/>
+      <ATOM Name="TargetModulator" Value="0.25"/>
+      <ATOM Name="LifeLevelModulator" Value="0.01"/>
+      <ATOM Name="CourageModulator" Value="1"/>
+      <ATOM Name="GroupCohesionModulator" Value="0.01"/>
+      <ATOM Name="AssistDist" Value="5"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingMax" Value="0"/>
+      <ATOM Name="PiercingFactor" Value="0"/>
+      <ATOM Name="SlashingMax" Value="292.5"/>
+      <ATOM Name="SlashingFactor" Value="50"/>
+      <ATOM Name="BluntMax" Value="0"/>
+      <ATOM Name="BluntFactor" Value="0"/>
+      <ATOM Name="RotMax" Value="292.5"/>
+      <ATOM Name="RotFactor" Value="100"/>
+      <ATOM Name="AcidMax" Value="0"/>
+      <ATOM Name="AcidFactor" Value="0"/>
+      <ATOM Name="ColdMax" Value="292.5"/>
+      <ATOM Name="ColdFactor" Value="75"/>
+      <ATOM Name="FireMax" Value="0"/>
+      <ATOM Name="FireFactor" Value="0"/>
+      <ATOM Name="PoisonMax" Value="292.5"/>
+      <ATOM Name="PoisonFactor" Value="30"/>
+      <ATOM Name="ElectricityMax" Value="0"/>
+      <ATOM Name="ElectricityFactor" Value="0"/>
+      <ATOM Name="ShockMax" Value="0"/>
+      <ATOM Name="ShockFactor" Value="0"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="39"/>
+      <ATOM Name="Sleep" Value="39"/>
+      <ATOM Name="Stun" Value="39"/>
+      <ATOM Name="Root" Value="39"/>
+      <ATOM Name="Blind" Value="39"/>
+      <ATOM Name="Snare" Value="32767"/>
+      <ATOM Name="Slow" Value="32767"/>
+      <ATOM Name="Acid" Value="39"/>
+      <ATOM Name="Cold" Value="39"/>
+      <ATOM Name="Electricity" Value="39"/>
+      <ATOM Name="Fire" Value="39"/>
+      <ATOM Name="Poison" Value="39"/>
+      <ATOM Name="Rot" Value="32767"/>
+    </STRUCT>
+    <STRUCT Name="Damage Shield">
+      <ATOM Name="Damage" Value="20"/>
+      <ATOM Name="Drained HP" Value="0"/>
+    </STRUCT>
+    <ATOM Name="ActionOnDeath" Value="vampignon_toxic_cloud.aiaction"/>
+    <ATOM Name="category" Value="H"/>
+    <ATOM Name="race_code" Value="L"/>
+    <ATOM Name="group_assist" Value="hlg"/>
+    <ATOM Name="group_attack" Value="ha,hb,hc,hd,he,hf,hg,hh,hi,hj,hk,hl,hm,hn,ho,hp,hq,hr,hs,ht,hu,hv,hw,hx,ca,cb,cc,cd,ce,cf,cg,ch,ci,cj,ck,cl,cm,cn,co,cp,ba,bb,bc,zp"/>
+    <ATOM Name="creature_level" Value="3.9"/>
+    <ATOM Name="group_id" Value="HLG"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

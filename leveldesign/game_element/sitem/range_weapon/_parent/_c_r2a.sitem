@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="autolaunch"/>
+      <ATOM Name="family" Value="range weapon"/>
+      <ATOM Name="ItemType" Value="Autolauch"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="two_hands" Value="Two Hands"/>
+        </ARRAY>
+        <ATOM Name="WearEquipmentMalus" Value="0.5"/>
+      </STRUCT>
+      <ATOM Name="Bulk" Value="30"/>
+      <ATOM Name="Time to Equip In Ticks" Value="50"/>
+      <ATOM Name="RequiredCharac" Value="WellBalanced"/>
+      <ATOM Name="RequiredCharacQualityFactor" Value="1"/>
+      <ATOM Name="RequiredCharacQualityOffset" Value="-10"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="category" Value="Heavy"/>
+      <ATOM Name="skill" Value="SFR2AAM"/>
+    </STRUCT>
+    <STRUCT Name="crafting tool">
+      <ATOM Name="type" Value="Tunneling Knife"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="RW_autolaunch.tga"/>
+      <ATOM Name="anim_set" Value="Gatling"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Aug 23 11:42:41 2002 (receveur) .basics.name = autolaunch
+Fri Aug 23 11:42:41 2002 (receveur) .basics.quality level = $filename
+Fri Aug 23 11:43:09 2002 (receveur) .range weapon.category = Heavy
+Fri Aug 23 11:43:09 2002 (receveur) .range weapon.skill = HeavyWeapon
+Wed Aug 28 17:24:50 2002 (wuibout) .3d.icon = RW_autolaunch.tga
+Tue Oct 08 10:53:51 2002 (favre) .basics.weight = very heavy
+Tue Oct 08 10:59:54 2002 (favre) .basics.family = range weapon
+Thu Dec 12 11:38:25 2002 (favre) formName Pasted = 
+Fri Jan 03 15:57:37 2003 (receveur) .range weapon.skill = heavy weapon
+Fri Feb 21 14:43:42 2003 (favre) .faber.Career = faber
+Wed Feb 26 17:42:23 2003 (favre) .faber.Tool type = Tunneling Knife
+Wed Feb 26 17:42:28 2003 (favre) .crafting tool.type = Tunneling Knife
+Mon Mar 03 18:09:36 2003 (receveur) .faber.Create.MP 1 = desert_resin.item
+Mon Mar 03 18:10:57 2003 (receveur) .faber.Create.MP 2 = green_mushrooms.item
+Thu Sep 18 19:01:09 2003 (coutelas) .AsBrick.Basics.FamilyId = RootFaber
+
+Fri Sep 19 11:42:43 2003 (coutelas) .AsBrick.Client.Icon = RW_autolaunch.tga
+Fri Sep 19 11:42:43 2003 (coutelas) .AsBrick.Client.IconOver = item_plan_over.tga
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Barrel
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Trigger
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 2 Property = Stiff
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 3 = Raw Material for Firing pin
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 3 Property = Dense
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 4 = Raw Material for Shaft
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.MP 4 Property = Stiff
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.Quantity 3 = 1
+Fri Sep 19 16:05:45 2003 (coutelas) .faber.Create.Quantity 4 = 1
+Fri Sep 19 16:05:45 2003 (coutelas) .range weapon.skill = autolaunch
+Fri Sep 19 16:06:04 2003 (coutelas) .AsBrick.Client.IconBack = RW_autolaunch.tga
+Fri Sep 19 16:07:46 2003 (coutelas) .AsBrick.Client.IconBack = 
+Fri Sep 19 16:11:47 2003 (coutelas) .basics.ItemType = Autolauch
+Tue Sep 23 17:22:50 2003 (coutelas) .faber.Skill = craft
+Thu Sep 25 12:15:13 2003 (coutelas) .3d.anim_set = ShotGun
+Fri Jan 30 11:13:09 2004 (coutelas) .basics.Bulk = 35
+Fri Feb 06 17:30:55 2004 (coutelas) .basics.Time to Equip In Ticks = 50
+Wed May 26 15:17:36 2004 (coutelas) .3d.anim_set = Gatling
+Thu Apr 21 14:47:21 2005 (peloille) .basics.RequiredCharac = WellBalanced
+Thu Apr 21 14:47:21 2005 (peloille) .basics.RequiredCharacQualityFactor = 1
+Thu Apr 21 14:47:21 2005 (peloille) .basics.RequiredCharacQualityOffset = -10</LOG>
+</FORM>

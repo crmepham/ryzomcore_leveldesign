@@ -1,0 +1,509 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="0"/>
+<!---->
+    <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>npc_manager_1</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_ladies_1</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>autoSpawn</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>group_ladies_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="4"/>
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="20234.359375" Y="-26802.328125" Z="0.000000"/>
+            <ANGLE VALUE="-2.719441"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>lady_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>mafa3_c</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="5"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>E_01</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>script</NAME>
+                <STRING># script generated from 'e_01_generation_1.primitive'</STRING>
+                <STRING></STRING>
+                <STRING>#mission tags and pre-requisites</STRING>
+                <STRING>replayable</STRING>
+                <STRING>solo</STRING>
+                <STRING>no_list</STRING>
+                <STRING>not_proposed</STRING>
+                <STRING>auto : E_01_MIS_DESC</STRING>
+                <STRING></STRING>
+                <STRING>#Variables declaration</STRING>
+                <STRING>decl : bot : giver</STRING>
+                <STRING>decl : bot : player</STRING>
+                <STRING>decl : item : icfjr</STRING>
+                <STRING>decl : item : icmjd</STRING>
+                <STRING>decl : item : m0064dxacc01</STRING>
+                <STRING>decl : bot : lady_1</STRING>
+                <STRING>decl : bot : lady_2</STRING>
+                <STRING>decl : bot : lady_3</STRING>
+                <STRING>decl : bot : group_ladies_1</STRING>
+                <STRING>decl : bot : group_prisonner_1</STRING>
+                <STRING>decl : place : place_arrival_from_terre</STRING>
+                <STRING>decl : bot : e_01_group_passeurs_1</STRING>
+                <STRING></STRING>
+                <STRING>#pre-requisites</STRING>
+                <STRING></STRING>
+                <STRING>#script</STRING>
+                <STRING>mission_title : E_01_MIS_DESC</STRING>
+                <STRING>mission_desc : E_01_MIS_DESC</STRING>
+                <STRING># t2_bot_1</STRING>
+                <STRING>talk_to : lady_1 : E_01_M_T2_BOT_1</STRING>
+                <STRING>bot_chat : tell : lady_1 : E_01_P_BC_BOT_1</STRING>
+                <STRING># give_bot_1</STRING>
+                <STRING>give_item : icfjr 1 50 : lady_1</STRING>
+                <STRING># dc_bot_1</STRING>
+                <STRING>jump_point : dc_bot_1</STRING>
+                <STRING>dyn_chat : lady_1 : E_01_P_DC_BOT_1 : jump_to_t2_bot_2 ANSWER_OK : jump_to_dc_bot_1_2 E_01_P_DA_AGAIN_1</STRING>
+                <STRING># jump_to_dc_bot_1_1</STRING>
+                <STRING>jump : dc_bot_1</STRING>
+                <STRING># jump_to_t2_bot_2</STRING>
+                <STRING>jump_point : jump_to_t2_bot_2</STRING>
+                <STRING>jump : t2_bot_2</STRING>
+                <STRING># jump_to_dc_bot_1_2</STRING>
+                <STRING>jump_point : jump_to_dc_bot_1_2</STRING>
+                <STRING>jump : dc_bot_1</STRING>
+                <STRING># t2_bot_2</STRING>
+                <STRING>jump_point : t2_bot_2</STRING>
+                <STRING>talk_to : lady_2 : E_01_M_T2_BOT_2</STRING>
+                <STRING>bot_chat : tell : lady_2 : E_01_P_BC_BOT_2</STRING>
+                <STRING># give_bot_2</STRING>
+                <STRING>give_item : icmjd 1 50 : lady_2</STRING>
+                <STRING># dc_bot_2</STRING>
+                <STRING>jump_point : dc_bot_2</STRING>
+                <STRING>dyn_chat : lady_2 : E_01_P_DC_BOT_2 : jump_to_t2_bot_3 ANSWER_OK : jump_to_dc_bot_2_2 E_01_P_DA_AGAIN_2</STRING>
+                <STRING># jump_to_dc_bot_2_1</STRING>
+                <STRING>jump : dc_bot_2</STRING>
+                <STRING># jump_to_t2_bot_3</STRING>
+                <STRING>jump_point : jump_to_t2_bot_3</STRING>
+                <STRING>jump : t2_bot_3</STRING>
+                <STRING># jump_to_dc_bot_2_2</STRING>
+                <STRING>jump_point : jump_to_dc_bot_2_2</STRING>
+                <STRING>jump : dc_bot_2</STRING>
+                <STRING># t2_bot_3</STRING>
+                <STRING>jump_point : t2_bot_3</STRING>
+                <STRING>talk_to : lady_3 : E_01_M_T2_BOT_3</STRING>
+                <STRING>bot_chat : tell : lady_3 : E_01_P_BC_BOT_3</STRING>
+                <STRING># give_bot_3</STRING>
+                <STRING>give_item : m0064dxacc01 1 50 : lady_3</STRING>
+                <STRING>ai_event : e_01_group_passeurs_1; 2</STRING>
+                <STRING># dc_bot_3</STRING>
+                <STRING>jump_point : dc_bot_3</STRING>
+                <STRING>dyn_chat : lady_3 : E_01_P_DC_BOT_3 : jump_to_visit_place_boss_1 ANSWER_OK : jump_to_dc_bot_3 E_01_P_DA_AGAIN_3</STRING>
+                <STRING># jump_to_dc_bot_3_1</STRING>
+                <STRING>jump : dc_bot_3</STRING>
+                <STRING># jump_to_visit_place_boss_1</STRING>
+                <STRING>jump_point : jump_to_visit_place_boss_1</STRING>
+                <STRING>jump : visit_place_boss_1</STRING>
+                <STRING># jump_to_dc_bot_3</STRING>
+                <STRING>jump_point : jump_to_dc_bot_3</STRING>
+                <STRING>jump : dc_bot_3</STRING>
+                <STRING># visit_place_boss_1</STRING>
+                <STRING>jump_point : visit_place_boss_1</STRING>
+                <STRING>visit : place_arrival_from_terre</STRING>
+                <STRING>end</STRING>
+                <STRING></STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="93"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_0</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="19"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>spawn</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="20"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>despawn</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>e_01_zone_passeurs_1</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>e_01_group_passeurs_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="56"/>
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="16298.505859" Y="-23932.208984" Z="0.000000"/>
+            <ANGLE VALUE="-1.433352"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>e_01_fy_passeur_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>fyfc3old</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="57"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>E_01_FY_PASSEUR_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>script</NAME>
+                <STRING># script generated from 'e_01_generation_1.primitive'</STRING>
+                <STRING></STRING>
+                <STRING>#mission tags and pre-requisites</STRING>
+                <STRING>replayable</STRING>
+                <STRING>solo</STRING>
+                <STRING>no_list</STRING>
+                <STRING>not_proposed</STRING>
+                <STRING>auto : E_01_FY_PASSEUR_1_M_T2_AUTO_1</STRING>
+                <STRING></STRING>
+                <STRING>#Variables declaration</STRING>
+                <STRING>decl : bot : giver</STRING>
+                <STRING>decl : bot : player</STRING>
+                <STRING></STRING>
+                <STRING>#pre-requisites</STRING>
+                <STRING></STRING>
+                <STRING>#script</STRING>
+                <STRING>mission_title : E_01_MIS_DESC</STRING>
+                <STRING>mission_desc : E_01_MIS_DESC</STRING>
+                <STRING># dyn_chat_teleport</STRING>
+                <STRING>dyn_chat : e_01_fy_passeur_1 : E_01_FY_PASSEUR_1_P_DC_TELEPORT_1 : step_No E_01_FY_PASSEUR_1_P_DA_NO_1 : step_Yes E_01_FY_PASSEUR_1_P_DA_YES_1</STRING>
+                <STRING># step_1</STRING>
+                <STRING>end</STRING>
+                <STRING># step_No</STRING>
+                <STRING>jump_point : step_No</STRING>
+                <STRING>bot_chat : tell : giver : E_01_FY_PASSEUR_1_P_BC_LATER_1</STRING>
+                <STRING>end</STRING>
+                <STRING># step_Yes</STRING>
+                <STRING>jump_point : step_Yes</STRING>
+                <STRING>teleport : spawn_karavan_region_knotofdementia</STRING>
+                <STRING>end</STRING>
+                <STRING></STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="94"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_0</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="62"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>spawn</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="63"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>despawn</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

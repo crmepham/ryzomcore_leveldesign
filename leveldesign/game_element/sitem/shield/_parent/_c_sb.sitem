@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="buckler"/>
+      <ATOM Name="family" Value="shield"/>
+      <ATOM Name="ItemType" Value="Buckler"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="left_hand" Value="Left Hand"/>
+        </ARRAY>
+        <ATOM Name="WearEquipmentMalus" Value="0.1"/>
+      </STRUCT>
+      <ATOM Name="Bulk" Value="5"/>
+      <ATOM Name="Time to Equip In Ticks" Value="20"/>
+    </STRUCT>
+    <STRUCT Name="shield">
+      <ATOM Name="Category" Value="small shield"/>
+    </STRUCT>
+    <STRUCT Name="crafting tool">
+      <ATOM Name="type" Value="Blacksmith tools"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="SH_buckler.tga"/>
+      <ATOM Name="anim_set" Value="Shield"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 27 15:17:59 2002 (wuibout) .3d.icon = SH_buckler.tga
+Fri Sep 27 17:18:35 2002 (favre) .basics.family = shield
+Fri Sep 27 17:18:35 2002 (favre) .basics.name = buckler
+Fri Sep 27 17:19:01 2002 (favre) .shield.Shield category and skill = small shield
+Fri Sep 27 17:19:01 2002 (favre) .shield.skill = Rondache
+Fri Sep 27 17:20:07 2002 (favre) .basics.quality level = $filename
+Tue Oct 08 14:26:31 2002 (favre) .basics.hit points = low
+Tue Oct 08 14:26:31 2002 (favre) .basics.weight = heavy
+Tue Dec 10 11:32:21 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] = Left Hand
+Tue Dec 10 11:32:21 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = left hand
+Tue Dec 10 11:32:21 2002 (receveur) formName Resized = 1
+Thu Dec 12 11:33:28 2002 (favre) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = left_hand
+Fri Jan 03 16:12:07 2003 (receveur) .shield.skill = rondache
+Fri Feb 21 14:00:05 2003 (favre) .faber.Career = faber
+Wed Feb 26 18:02:59 2003 (receveur) .faber.Create.MP 1 = pucetron_ducts.item
+Wed Feb 26 18:19:03 2003 (receveur) .faber.Create.MP 2 = desert_resin.item
+Fri Feb 21 14:00:05 2003 (favre) .faber.Career = faber
+Wed Feb 26 17:43:58 2003 (favre) .faber.Tool type = Blacksmith tools
+Wed Feb 26 17:44:02 2003 (favre) .crafting tool.type = Jewelry Hammer
+Wed Feb 26 17:44:07 2003 (favre) .crafting tool.type = Blacksmith tools
+Mon Sep 22 11:47:19 2003 (coutelas) .basics.ItemType = Buckler
+Mon Sep 22 11:47:19 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Armor shell
+Mon Sep 22 11:47:19 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Armor clip
+Mon Sep 22 11:47:19 2003 (coutelas) .faber.Create.MP 2 Property = Supple
+Mon Sep 22 11:47:19 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Mon Sep 22 11:47:19 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Mon Sep 22 11:50:02 2003 (coutelas) .AsBrick.Client.Icon = SH_buckler.tga
+Mon Sep 22 11:50:02 2003 (coutelas) .AsBrick.Client.IconOver = item_plan_over.tga
+Tue Sep 23 11:37:13 2003 (coutelas) .faber.Skill = craft
+Thu Sep 25 15:42:57 2003 (coutelas) .3d.anim_set = Shield
+Fri Jan 30 11:14:15 2004 (coutelas) .basics.Bulk = 10
+Fri Feb 06 17:31:53 2004 (coutelas) .basics.Time to Equip In Ticks = 20
+Tue Feb 10 12:14:47 2004 (fleury) .shield.Category = small shield</LOG>
+</FORM>

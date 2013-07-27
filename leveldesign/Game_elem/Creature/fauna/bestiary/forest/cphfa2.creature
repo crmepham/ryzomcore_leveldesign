@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.5 $" State="modified">
+  <PARENT Filename="_present_for.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="PlayerSkillLevel" Value="4"/>
+      <ATOM Name="NbPlayers" Value="1"/>
+      <ATOM Name="PlayerHpLevel" Value="1"/>
+      <ATOM Name="NbHitToKillPlayer" Value="30"/>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="0"/>
+        <ATOM Name="RunSpeed" Value="0"/>
+        <ATOM Name="GroupDispersion" Value="0.3"/>
+      </STRUCT>
+      <ATOM Name="life" Value="10"/>
+      <ATOM Name="AttackSpeed" Value="3"/>
+      <ATOM Name="LifeRegen" Value="0"/>
+      <ATOM Name="AttackLevel" Value="1"/>
+      <ATOM Name="DefenseLevel" Value="1"/>
+      <ATOM Name="XPLevel" Value="1"/>
+      <ATOM Name="TauntLevel" Value="1"/>
+      <ATOM Name="MeleeReachValue" Value="0"/>
+      <ATOM Name="RegionForce" Value="1"/>
+      <ATOM Name="ForceLevel" Value="1"/>
+      <ATOM Name="LocalCode" Value="2"/>
+      <ATOM Name="DodgeAsDefense" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1"/>
+      <ATOM Name="SoundFamily" Value="0"/>
+      <ATOM Name="SoundVariation" Value="0"/>
+      <ATOM Name="ForceDisplayCreatureName" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ARRAY Name="Loot Tables">
+        <ATOM Value="xmasgift_2.loot_table"/>
+      </ARRAY>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP2">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP4">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP5">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP6">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP7">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP8">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP9">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP10">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="LootHarvestState" Value="Lootable"/>
+      <ATOM Name="XPGainCoef" Value="0.1"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="AggroRadiusNotHungry" Value="15"/>
+      <ATOM Name="AggroRadiusHungry" Value="15"/>
+      <ATOM Name="AggroRadiusHunting" Value="15"/>
+      <ATOM Name="DistModulator" Value="0.2"/>
+      <ATOM Name="TargetModulator" Value="0.25"/>
+      <ATOM Name="LifeLevelModulator" Value="0.01"/>
+      <ATOM Name="CourageModulator" Value="1"/>
+      <ATOM Name="GroupCohesionModulator" Value="0.02"/>
+      <ATOM Name="AssistDist" Value="10"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingMax" Value="0"/>
+      <ATOM Name="PiercingFactor" Value="0"/>
+      <ATOM Name="SlashingMax" Value="75"/>
+      <ATOM Name="SlashingFactor" Value="12"/>
+      <ATOM Name="BluntMax" Value="0"/>
+      <ATOM Name="BluntFactor" Value="0"/>
+      <ATOM Name="RotMax" Value="0"/>
+      <ATOM Name="RotFactor" Value="0"/>
+      <ATOM Name="AcidMax" Value="75"/>
+      <ATOM Name="AcidFactor" Value="80"/>
+      <ATOM Name="ColdMax" Value="0"/>
+      <ATOM Name="ColdFactor" Value="0"/>
+      <ATOM Name="FireMax" Value="75"/>
+      <ATOM Name="FireFactor" Value="30"/>
+      <ATOM Name="PoisonMax" Value="0"/>
+      <ATOM Name="PoisonFactor" Value="0"/>
+      <ATOM Name="ElectricityMax" Value="0"/>
+      <ATOM Name="ElectricityFactor" Value="0"/>
+      <ATOM Name="ShockMax" Value="0"/>
+      <ATOM Name="ShockFactor" Value="0"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="32767"/>
+      <ATOM Name="Sleep" Value="1"/>
+      <ATOM Name="Stun" Value="1"/>
+      <ATOM Name="Root" Value="1"/>
+      <ATOM Name="Blind" Value="1"/>
+      <ATOM Name="Snare" Value="1"/>
+      <ATOM Name="Slow" Value="1"/>
+      <ATOM Name="Acid" Value="1"/>
+      <ATOM Name="Cold" Value="1"/>
+      <ATOM Name="Electricity" Value="1"/>
+      <ATOM Name="Fire" Value="1"/>
+      <ATOM Name="Poison" Value="0"/>
+      <ATOM Name="Rot" Value="1"/>
+    </STRUCT>
+    <STRUCT Name="Damage Shield">
+      <ATOM Name="Damage" Value="0"/>
+      <ATOM Name="Drained HP" Value="0"/>
+    </STRUCT>
+    <ATOM Name="category" Value="P"/>
+    <ATOM Name="race_code" Value="H"/>
+    <ATOM Name="creature_level" Value="1"/>
+    <ATOM Name="group_id" Value="PHF"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.AssociatedItem = ipmc03.sitem
+Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.MaxQuality = 3
+Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.MinQuality = 3
+Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.MinQuantity = 1
+Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.Name = conso vie
+Fri Dec 09 15:46:09 2005 (garnier) .Harvest.MP1.Quantity = 1
+Fri Dec 09 16:05:47 2005 (garnier) .Properties.LootHarvestState = Harvestable
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.AssociatedItem = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.MaxQuality = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.MinQuality = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.MinQuantity = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.Name = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.PresenceProbabilities = 
+Fri Dec 09 16:58:04 2005 (garnier) .Harvest.MP1.Quantity = 
+Fri Dec 09 16:58:04 2005 (garnier) .Properties.LootHarvestState = Lootable
+Fri Dec 09 17:11:26 2005 (garnier) .Loot.Loot Table = xmasgift_2.loot_table</LOG>
+</FORM>
+

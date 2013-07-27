@@ -1,0 +1,536 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="4"/>
+    <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>alias</NAME>
+        <STRING>16302938</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>imperialdunes_mission_elements</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>selected</NAME>
+        <STRING></STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="61"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>23141198</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_folder</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_01_19</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1227"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>56008884</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_zone</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>r_01_19_zone_merchant_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1310"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>56031280</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>autoSpawn</NAME>
+              <STRING>false</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>r_01_19_group_merchant_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="1231"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string_array">
+                <NAME>ai_profile_params</NAME>
+                <STRING>shape:rectangle</STRING>
+                <STRING>xsize:2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>grp_parameters</NAME>
+                <STRING>bot_attackable</STRING>
+                <STRING>escort range : 10</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18185.210938" Y="-24696.189453" Z="0.000000"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>56031281</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>r_01_19_merchant_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>tribe_corsair_soldier_t_h</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="1224"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18186.173828" Y="-24696.947266" Z="0.000000"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>56031282</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>r_01_19_mektoub_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>sheet_client</NAME>
+                <STRING>chjdb2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="1225"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_event_handler</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>event</NAME>
+                <STRING>group_despawned</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="4"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>begin_state</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>r_01_19_zone_merchant_1</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>begin_state</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>r_01_19_route_merchant_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimPath">
+          <PT X="18188.146484" Y="-24692.042969" Z="0.000000"/>
+          <PT X="18205.884766" Y="-24692.455078" Z="0.000000"/>
+          <PT X="18230.359375" Y="-24695.205078" Z="0.000000"/>
+          <PT X="18252.357422" Y="-24695.750000" Z="0.000000"/>
+          <PT X="18275.044922" Y="-24693.414063" Z="0.000000"/>
+          <PT X="18299.513672" Y="-24685.443359" Z="0.000000"/>
+          <PT X="18310.101563" Y="-24684.341797" Z="0.000000"/>
+          <PT X="18325.500000" Y="-24689.429688" Z="0.000000"/>
+          <PT X="18347.365234" Y="-24692.595703" Z="0.000000"/>
+          <PT X="18363.589844" Y="-24691.632813" Z="0.000000"/>
+          <PT X="18376.103516" Y="-24692.458984" Z="0.000000"/>
+          <PT X="18392.603516" Y="-24692.320313" Z="0.000000"/>
+          <PT X="18415.560547" Y="-24693.689453" Z="0.000000"/>
+          <PT X="18429.724609" Y="-24703.314453" Z="0.000000"/>
+          <PT X="18439.898438" Y="-24710.328125" Z="0.000000"/>
+          <PT X="18457.912109" Y="-24712.939453" Z="0.000000"/>
+          <PT X="18473.449219" Y="-24711.150391" Z="0.000000"/>
+          <PT X="18480.599609" Y="-24720.087891" Z="0.000000"/>
+          <PT X="18488.154297" Y="-24738.511719" Z="0.000000"/>
+          <PT X="18490.351563" Y="-24757.898438" Z="0.000000"/>
+          <PT X="18499.425781" Y="-24767.248047" Z="0.000000"/>
+          <PT X="18528.988281" Y="-24776.734375" Z="0.000000"/>
+          <PT X="18561.849609" Y="-24772.203125" Z="0.000000"/>
+          <PT X="18592.099609" Y="-24771.515625" Z="0.000000"/>
+          <PT X="18616.302734" Y="-24769.031250" Z="0.000000"/>
+          <PT X="18633.351563" Y="-24769.855469" Z="0.000000"/>
+          <PT X="18653.564453" Y="-24768.755859" Z="0.000000"/>
+          <PT X="18672.265625" Y="-24765.179688" Z="0.000000"/>
+          <PT X="18691.513672" Y="-24760.789063" Z="0.000000"/>
+          <PT X="18705.675781" Y="-24765.876953" Z="0.000000"/>
+          <PT X="18719.837891" Y="-24772.751953" Z="0.000000"/>
+          <PT X="18726.300781" Y="-24771.925781" Z="0.000000"/>
+          <PT X="18727.125000" Y="-24764.777344" Z="0.000000"/>
+          <PT X="18722.599609" Y="-24740.710938" Z="0.000000"/>
+          <PT X="18722.171875" Y="-24723.660156" Z="0.000000"/>
+          <PT X="18725.746094" Y="-24711.421875" Z="0.000000"/>
+          <PT X="18730.146484" Y="-24694.785156" Z="0.000000"/>
+          <PT X="18734.396484" Y="-24676.496094" Z="0.000000"/>
+          <PT X="18735.771484" Y="-24659.033203" Z="0.000000"/>
+          <PT X="18735.222656" Y="-24639.644531" Z="0.000000"/>
+          <PT X="18733.015625" Y="-24613.519531" Z="0.000000"/>
+          <PT X="18719.265625" Y="-24603.349609" Z="0.000000"/>
+          <PT X="18712.666016" Y="-24596.886719" Z="0.000000"/>
+          <PT X="18701.941406" Y="-24596.062500" Z="0.000000"/>
+          <PT X="18692.865234" Y="-24589.875000" Z="0.000000"/>
+          <PT X="18678.566406" Y="-24599.500000" Z="0.000000"/>
+          <PT X="18668.115234" Y="-24602.800781" Z="0.000000"/>
+          <PT X="18653.957031" Y="-24601.277344" Z="0.000000"/>
+          <PT X="18643.095703" Y="-24591.240234" Z="0.000000"/>
+          <PT X="18640.894531" Y="-24584.640625" Z="0.000000"/>
+          <PT X="18641.869141" Y="-24567.994141" Z="0.000000"/>
+          <PT X="18647.917969" Y="-24558.783203" Z="0.000000"/>
+          <PT X="18657.406250" Y="-24554.107422" Z="0.000000"/>
+          <PT X="18665.792969" Y="-24550.250000" Z="0.000000"/>
+          <PT X="18666.205078" Y="-24547.500000" Z="0.000000"/>
+          <PT X="18664.830078" Y="-24537.462891" Z="0.000000"/>
+          <PT X="18665.921875" Y="-24529.896484" Z="0.000000"/>
+          <PT X="18676.646484" Y="-24520.271484" Z="0.000000"/>
+          <PT X="18678.292969" Y="-24512.705078" Z="0.000000"/>
+          <PT X="18680.080078" Y="-24503.630859" Z="0.000000"/>
+          <PT X="18685.029297" Y="-24495.105469" Z="0.000000"/>
+          <PT X="18688.880859" Y="-24492.218750" Z="0.000000" SELECTED="true"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>ai_activity</NAME>
+            <STRING>escorted</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>ai_movement</NAME>
+            <STRING>follow_route</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>23514541</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_route</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>r_01_19_route_merchant_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1228"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>2306609</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>destination_reached_all</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="1229"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>send_message</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>EGS</STRING>
+                <STRING>R_01_19</STRING>
+                <STRING>end_escort</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_folder</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_05_34</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PT X="18263.994141" Y="-25262.783203" Z="0.000000"/>
+          <PT X="18227.693359" Y="-25272.683594" Z="0.000000"/>
+          <PT X="18217.792969" Y="-25304.583984" Z="0.000000"/>
+          <PT X="18257.392578" Y="-25318.884766" Z="0.000000"/>
+          <PT X="18281.593750" Y="-25303.484375" Z="0.000000" SELECTED="true"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>ai_activity</NAME>
+            <STRING>normal</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>ai_movement</NAME>
+            <STRING>wander</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>59266908</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_zone</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>r_05_34_zone_outpost_scout_leviers_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="1329"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>59300010</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>autoSpawn</NAME>
+              <STRING>false</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>bot_sheet_client</NAME>
+              <STRING>tribe_leviers_diplomat_f_h</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>r_05_34_group_outpost_scout_leviers_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="1236"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_group_parameters</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>parameters</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimPoint">
+              <PT X="18246.925781" Y="-25292.419922" Z="0.000000"/>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>59578072</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_bot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>r_05_34_outpost_scout_leviers_1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="1226"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

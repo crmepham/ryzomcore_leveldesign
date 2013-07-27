@@ -1,0 +1,3444 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="4"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>dialogues_lodge</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>urban_fyros_imperialdunes.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>LODGE_MASTER_PYR</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>&quot;En savoir plus sur les avant-postes.&quot; MENU</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>replayable</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>lodge_master_pyr</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>D1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Bienvenue, $self$ ! Je suis $givervar$, Ma&#xEE;tre de Loge des Compagnons de la Foreuse. Ma guilde a pour r&#xF4;le d'enseigner aux homins l'artisanat des avant-postes. Je suis ici pour r&#xE9;pondre &#xE0; tes questions, que souhaites-tu savoir ?&quot; D1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_outpost_story</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Je voudrais conna&#xEE;tre l'histoire des avant-postes&quot; D1_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Sage curiosit&#xE9; que la tienne. Les Compagnons ont retranscrit l'histoire des avant-postes sur leur enseigne. Il te suffit de lire les inscriptions figurant sur le panneau pour d&#xE9;couvrir les &#xE9;v&#xE9;nements du pass&#xE9; qui ont conduit &#xE0; la situation actuelle.&quot; D2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;J'ai une autre question &#xE0; vous poser.&quot; D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;Que veux-tu savoir, $self$ ?&quot; D5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost_story_2</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D2</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>guild</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D3</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>plans</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D4</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>thx_bye</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_bye_bye</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Merci de ces informations, au revoir.&quot; D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_guild_craft</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;J'aimerais en savoir plus sur votre guilde et sur votre artisanat.&quot; D1_2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;La guilde des Compagnons de la Foreuse est n&#xE9;e &#xE0; la fin du XXVe si&#xE8;cle, apr&#xE8;s la fermeture des foreuses pr&#xE9;sentes sur les avant-postes. Son but &#xE9;tait de rassembler les connaissances li&#xE9;es &#xE0; l'artisanat des avant-postes afin qu'elles ne disparaissent pas dans l'oubli.{break}La guilde a mis &#xE0; l'abri quelques stocks de ressources trait&#xE9;es par les foreuses pour poursuivre ses exp&#xE9;rimentations et faire &#xE9;voluer son art. Aujourd'hui, les Compagnons proposent aux homins de red&#xE9;couvrir cet artisanat.&quot; D3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>more_guild</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Dites-m'en davantage sur votre guilde.&quot; D3_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;La guilde est compos&#xE9;e d&#x2019;homins de tous les peuples. Elle est dirig&#xE9;e par une Grande loge de ma&#xEE;tres artisans. Actuellement, notre porte-parole est le Ma&#xEE;tre Seadun Mac'Dolen. Il est le fils d'un ancien Sculpteur de Vase qui lass&#xE9; de l'isolement dans les Vents du Songe est retourn&#xE9; vivre au sein de la f&#xE9;d&#xE9;ration tryker.{break}Peu apr&#xE8;s l'annonce des Puissances de rouvrir les avant-postes, nous avons install&#xE9; des comptoirs dans les capitales, afin de proposer notre savoir aux homins.&quot; D6</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step_dyn_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>D7</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>&quot;Cet artisanat repose sur l'utilisation de mat&#xE9;riaux trait&#xE9;s par les foreuses des Puissances, qu'elles soient kami ou karavan, dans le but de fabriquer des armes et des outils aux propri&#xE9;t&#xE9;s remarquables.{break}Il a &#xE9;t&#xE9; invent&#xE9; par la tribu tryker des Sculpteurs de Vase il y a plusieurs d&#xE9;cennies, lors de l'apparition des avant-postes et du d&#xE9;veloppement du commerce. Il n'est li&#xE9; aux Puissances que par l'utilisation de ressources issues de leurs foreuses.&quot; D7</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>plus_guilde</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D6</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>encore_question</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D5</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>byebye</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>another_question</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D5</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>merci_salut</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>craft_outpost</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;En quoi consiste l'artisanat des avant-postes ?&quot; D3_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D7</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_salut</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_plans</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Je souhaite acqu&#xE9;rir des plans de fabrication.&quot; D1_3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Tu m'en vois ravi ! Il te suffit dans ce cas de t'adresser aux artisans de ma guilde, ils mettront un point d'honneur &#xE0; t'enseigner le savoir les Compagnons.{break}L'artisan des grands tr&#xE9;pans est un sp&#xE9;cialiste des mati&#xE8;res modifi&#xE9;es par les foreuses de la Karavan. L'artisan des arbres-vrille est quant &#xE0; lui un expert dans l'art d'utiliser les ressources purifi&#xE9;es par les foreuses des Kamis.&quot; D4</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question_2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_allez</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ciao</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Je n'ai aucune question, au revoir.&quot; D1_4</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>fin</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>urban_matis_majesticgarden.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>LODGE_MASTER_YRKANIS</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>LODGE_MASTER_PYR_MENU</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>replayable</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>lodge_master_yrkanis</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>D1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>LODGE_MASTER_PYR_D1 $givervar$ $self$</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_outpost_story</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost_story_2</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D2</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>guild</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D3</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>plans</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D4</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>thx_bye</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_bye_bye</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_guild_craft</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>more_guild</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D6</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step_dyn_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>D7</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>LODGE_MASTER_PYR_D7</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>plus_guilde</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D6</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>encore_question</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D5</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>byebye</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>another_question</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D5</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>merci_salut</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>craft_outpost</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D7</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_salut</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_plans</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D4</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question_2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_allez</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ciao</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_4</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>fin</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>urban_tryker_libertylake.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>LODGE_MASTER_FAIRHAVEN</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>LODGE_MASTER_PYR_MENU</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>replayable</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>lodge_master_fairhaven</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>D1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>LODGE_MASTER_PYR_D1 $givervar$ $self$</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_outpost_story</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost_story_2</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D2</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>guild</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D3</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>plans</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D4</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>thx_bye</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_bye_bye</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_guild_craft</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>more_guild</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D6</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step_dyn_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>D7</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>LODGE_MASTER_PYR_D7</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>plus_guilde</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D6</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>encore_question</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D5</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>byebye</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>another_question</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D5</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>merci_salut</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>craft_outpost</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D7</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_salut</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_plans</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D4</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question_2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_allez</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ciao</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_4</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>fin</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>urban_zorai_citiesofintuition.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>LODGE_MASTER_ZORA</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>LODGE_MASTER_PYR_MENU</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>replayable</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>lodge_master_zora</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="4"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>D1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>LODGE_MASTER_PYR_D1 $givervar$ $self$</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_outpost_story</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost_story_2</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D2</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>guild</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D3</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>plans</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D4</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>thx_bye</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_bye_bye</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_guild_craft</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D3</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D3</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>more_guild</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>D6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>LODGE_MASTER_PYR_D6</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>ask_outpost</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step_dyn_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>D7</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>LODGE_MASTER_PYR_D7</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>plus_guilde</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D3_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D6</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>encore_question</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>D5</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>byebye</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>fin</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>another_question</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>D5</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>merci_salut</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>fin</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>craft_outpost</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D3_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D7</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_salut</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ask_plans</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>D4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>LODGE_MASTER_PYR_D4</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>other_question_2</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>D5</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>thx_allez</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>LODGE_MASTER_PYR_D2_2</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>fin</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>ciao</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>LODGE_MASTER_PYR_D1_4</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>fin</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>fin</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

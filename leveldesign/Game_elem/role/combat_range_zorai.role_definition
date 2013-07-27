@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.13 $" State="modified">
+  <PARENT Filename="_career_combat_range.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_agility">
+        <ARRAY Name="Associated Characteristics"/>
+      </STRUCT>
+      <STRUCT Name="training_perception">
+        <ARRAY Name="Associated Characteristics"/>
+      </STRUCT>
+      <STRUCT Name="training_hp_2">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_seve_4"/>
+      <STRUCT Name="training_stamina_2"/>
+      <STRUCT Name="training_magic_resist_3"/>
+      <STRUCT Name="training_impact_resist_2"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="medium_armour_wear"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="rondache"/>
+      <STRUCT Name="homin_consider"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="sword"/>
+      <STRUCT Name="rifle"/>
+      <STRUCT Name="camouflage"/>
+      <STRUCT Name="grenade"/>
+      <STRUCT Name="bow_pistol">
+        <ATOM Name="Skill" Value="bow pistol"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+          <ATOM Name="perception" Value="perception"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="pistol">
+        <ATOM Name="Skill" Value="pistol"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+          <ATOM Name="perception" Value="perception"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="bow_gun">
+        <ATOM Name="Skill" Value="bow gun"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+          <ATOM Name="perception" Value="perception"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="blind_shot">
+        <ATOM Name="Skill" Value="blind shot "/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="night_shot">
+        <ATOM Name="Skill" Value="night shot"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="far_shot">
+        <ATOM Name="Skill" Value="far shot"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="make_shift_repair">
+        <ATOM Name="Skill" Value="make shift repair"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+          <ATOM Name="perception" Value="perception"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="jungle">
+        <ATOM Name="Skill" Value="jungle"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="zorai">
+        <ATOM Name="Skill" Value="zorai"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Wind Child"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 17:03:06 2003 (favre) .Skills[0] Renamed = training_agility
+Tue Jan 28 17:03:06 2003 (favre) .Skills[10] Renamed = medium_armour_wear
+Tue Jan 28 17:03:06 2003 (favre) .Skills[11] Renamed = light_armour_wear
+Tue Jan 28 17:03:06 2003 (favre) .Skills[12] Renamed = rondache
+Tue Jan 28 17:03:06 2003 (favre) .Skills[13] Renamed = homin_consider
+Tue Jan 28 17:03:06 2003 (favre) .Skills[14] Renamed = hand_to_hand
+Tue Jan 28 17:03:06 2003 (favre) .Skills[15] Renamed = dagger
+Tue Jan 28 17:03:06 2003 (favre) .Skills[16] Renamed = rifle
+Tue Jan 28 17:03:06 2003 (favre) .Skills[17] Renamed = camouflage
+Tue Jan 28 17:03:06 2003 (favre) .Skills[18] Renamed = grenade
+Tue Jan 28 17:03:06 2003 (favre) .Skills[19] Renamed = bow_pistol
+Tue Jan 28 17:03:06 2003 (favre) .Skills[1] Renamed = training_perception
+Tue Jan 28 17:03:06 2003 (favre) .Skills[20] Renamed = pistol
+Tue Jan 28 17:03:06 2003 (favre) .Skills[21] Renamed = bow_gun
+Tue Jan 28 17:03:06 2003 (favre) .Skills[22] Renamed = blind_shot
+
+Tue Jan 28 17:03:06 2003 (favre) .Skills[23] Renamed = night_shot
+Tue Jan 28 17:03:06 2003 (favre) .Skills[24] Renamed = far_shot
+Tue Jan 28 17:03:06 2003 (favre) .Skills[25] Renamed = armour_and_weapon_smithing
+Tue Jan 28 17:03:06 2003 (favre) .Skills[26] Renamed = first_aid
+Tue Jan 28 17:03:06 2003 (favre) .Skills[27] Renamed = jungle
+Tue Jan 28 17:03:06 2003 (favre) .Skills[27].Associated Characteristics[0] = perception
+Tue Jan 28 17:03:06 2003 (favre) .Skills[27].Associated Characteristics[0] Renamed = perception
+Tue Jan 28 17:03:06 2003 (favre) .Skills[28] Renamed = zorai
+Tue Jan 28 17:03:06 2003 (favre) .Skills[2] Renamed = training_hp_3
+Tue Jan 28 17:03:06 2003 (favre) .Skills[3] Renamed = training_seve_4
+Tue Jan 28 17:03:06 2003 (favre) .Skills[4] Renamed = training_stamina_2
+Tue Jan 28 17:03:06 2003 (favre) .Skills[5] Renamed = training_magic_resist
+Tue Jan 28 17:03:06 2003 (favre) .Skills[6] Renamed = training_impact_resist
+Tue Jan 28 17:03:06 2003 (favre) .Skills[7] Renamed = training_disease_resist
+Tue Jan 28 17:03:06 2003 (favre) .Skills[8] Renamed = training_techno_resist
+Tue Jan 28 17:03:06 2003 (favre) .Skills[9] Renamed = training_fear_resist
+Tue Jan 28 17:03:06 2003 (favre) formName Pasted = 
+Tue Jan 28 17:03:06 2003 (favre) formName Resized = 29
+Wed Jan 29 11:39:22 2003 (favre) formName Pasted = 
+Wed Jan 29 11:39:22 2003 (favre) formName Resized = 0
+Wed Feb 12 17:04:24 2003 (favre) .Job = Wind Child
+Thu Mar 06 15:44:22 2003 (favre) .Skills[5] Renamed = training_magic_resist_3
+Thu Mar 06 15:44:22 2003 (favre) .Skills[6] Renamed = training_impact_resist_2
+Wed Apr 09 22:59:15 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:59:19 2003 (Cohen) .Skills[23].Skill type for role = job
+Wed Apr 09 22:59:24 2003 (Cohen) .Skills[24].Skill type for role = job
+Tue Apr 15 12:07:00 2003 (favre) .Skills[28].Skill type for role = cultural
+Fri Apr 18 18:03:23 2003 (favre) .Skills[22].Skill type for role = master
+
+
+Fri Apr 18 18:03:23 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 18:03:23 2003 (favre) .Skills[24].Skill type for role = master
+Fri Apr 18 19:05:41 2003 (favre) .Skills[22].Level minimum = 3
+Fri Apr 18 19:05:41 2003 (favre) .Skills[23].Level minimum = 3
+Fri Apr 18 19:05:41 2003 (favre) .Skills[24].Level minimum = 5
+Tue Apr 29 18:09:08 2003 (favre) .Skills[2].Skill type for role = job
+Wed May 14 14:40:10 2003 (favre) .Skills[25] Renamed = make_shift_repair
+Wed May 14 14:40:10 2003 (favre) formName Pasted = 
+Wed Jun 25 10:00:48 2003 (favre) .Skills[2] Renamed = training_hp_2
+Fri Jun 27 16:38:52 2003 (receveur) .Skills[15] Renamed = sword</LOG>
+</FORM>

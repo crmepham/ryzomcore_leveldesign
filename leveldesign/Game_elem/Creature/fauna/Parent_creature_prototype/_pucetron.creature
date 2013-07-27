@@ -1,0 +1,204 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.56 $" State="modified">
+  <PARENT Filename="_formuli.creature"/>
+  <PARENT Filename="_heavy_slashing_piercing_armor_set.creature"/>
+  <PARENT Filename="_ai_herbivore_craintif.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="pucetron"/>
+      <ATOM Name="DamageLocalisationTable" Value="kitin"/>
+      <ATOM Name="Size" Value="big"/>
+      <ATOM Name="Profile" Value="caster healer"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="Constitution" Value="35"/>
+        <ATOM Name="Intelligence" Value="35"/>
+        <ATOM Name="Strength" Value="35"/>
+        <ATOM Name="WellBalanced" Value="35"/>
+        <ATOM Name="Will" Value="35"/>
+      </STRUCT>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="low"/>
+        <ATOM Name="Sap" Value="very low"/>
+        <ATOM Name="Stamina" Value="very low"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="pucetron_heavy_slashing_piercing_chest.item"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_legs.item"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_arms.item"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_hands.item"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_feet.item"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_head.item"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="&quot;3d data.Scale&quot;*3.3"/>
+        <ATOM Name="RunSpeed" Value="&quot;3d data.Scale&quot;*10.99998"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="tr_mo_pucetron.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="Pucetron"/>
+      <ATOM Name="LodCharacterName" Value="TR_MO_pucetron_LOD"/>
+      <ATOM Name="LodCharacterDistance" Value="80.0"/>
+      <STRUCT Name="Shadow">
+        <ATOM Name="Shadow Bone 0" Value="Bip01 L Foot"/>
+        <ATOM Name="Shadow Size 0" Value="4.0"/>
+        <ATOM Name="Shadow Bone 1" Value="Bip01 R Foot"/>
+        <ATOM Name="Shadow Size 1" Value="4.0"/>
+        <ATOM Name="Shadow Bone 2" Value="Bip01 L Hand"/>
+        <ATOM Name="Shadow Size 2" Value="4.0"/>
+        <ATOM Name="Shadow Bone 3" Value="Bip01 R Hand"/>
+        <ATOM Name="Shadow Size 3" Value="4.0"/>
+        <ATOM Name="Shadow Bone 4" Value="Bip02 L Foot"/>
+        <ATOM Name="Shadow Size 4" Value="4.0"/>
+        <ATOM Name="Shadow Bone 5" Value="Bip02 R Foot"/>
+        <ATOM Name="Shadow Size 5" Value="4.0"/>
+        <ATOM Name="Shadow Bone 6" Value="Bip01"/>
+        <ATOM Name="Shadow Size 6" Value="5.0"/>
+      </STRUCT>
+      <ATOM Name="Scale" Value="int((&quot;Basics.PlayerHpLevel&quot;+4)/5)*0.2"/>
+      <ATOM Name="SoundVariation" Value="int(2.5-((&quot;3d data.Scale&quot;-0.2)*2.5))"/>
+      <ATOM Name="NamePosZLow" Value="3.2"/>
+      <ATOM Name="NamePosZNormal" Value="3.7"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="Name" Value="pucetron meat"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="Name" Value="pucetron ducts"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="Name" Value="pucetron milk"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="CollisionRadius" Value="2.2"/>
+      <ATOM Name="Length" Value="3.6"/>
+      <ATOM Name="Dist Bip01 to head" Value="1.55"/>
+      <ATOM Name="Dist Bip01 to front" Value="3.0"/>
+    </STRUCT>
+    <ATOM Name="attack_list1" Value="pucetron.attack_list"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:22:31 2002 (corvazier) File converted from old format
+Wed Jun 19 15:22:03 2002 (gatto) .3d data.AnimSetBaseName = Kitin
+Wed Jun 19 15:22:03 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_Pucetron.shape
+Wed Jun 19 15:22:03 2002 (gatto) .3d data.Equipment[0].Texture = Default
+Wed Jun 19 15:22:03 2002 (gatto) .3d data.Skel = tr_mo_Kitin.skel
+Wed Jun 19 15:22:03 2002 (gatto) formName Resized = 1
+Wed Jun 19 17:12:47 2002 (gatto) .3d data.AnimSetBaseName = Pucetron
+Thu Jun 27 09:48:06 2002 (mauduit) .3d data.AnimSetCombat = Pucetron_Combat.animation_set
+Thu Jun 27 09:48:06 2002 (mauduit) .3d data.AnimSetNormal = Pucetron_normal.animation_set
+Thu Jun 27 09:48:06 2002 (mauduit) .3d data.AnimSetPursuit = Pucetron_Poursuite.animation_set
+Thu Jun 27 14:04:16 2002 (mauduit) .3d data.Skel = tr_mo_pucetron.skel
+Thu Jun 27 17:42:32 2002 (mauduit) Form Parents = 
+Fri Jun 28 16:18:11 2002 (mauduit) .Basics.MovementSpeeds.RunSpeed = 10.83
+Fri Jun 28 16:18:11 2002 (mauduit) .Basics.MovementSpeeds.WalkSpeed = 3.33
+Tue Jul 02 15:09:34 2002 (mauduit) .Collision.CollisionRadius = 1.9
+Tue Jul 09 11:29:21 2002 (mauduit) .3d data.AnimSetBaseName = Pucetron
+
+Tue Jul 09 11:29:21 2002 (mauduit) .Basics.Equipment.Body.Item = TR_MO_Pucetron.shape
+Thu Jul 11 15:02:43 2002 (mauduit) formName Pasted = 
+Tue Jul 23 15:01:41 2002 (receveur) Form Parents = 
+Tue Jul 23 16:44:15 2002 (receveur) formName Pasted = 
+Tue Jul 23 18:55:42 2002 (receveur) formName Pasted = 
+Tue Jul 23 18:58:32 2002 (receveur) .AI.Fame[28].Weight = 600
+Wed Jul 24 10:34:20 2002 (receveur) formName Pasted = 
+Wed Jul 24 11:17:30 2002 (receveur) .AI.IsA[0].IsA.blessure_critique = 45
+Wed Jul 24 11:17:30 2002 (receveur) .AI.IsA[0].IsA.seuil_attaque = 90
+Wed Jul 24 11:17:30 2002 (receveur) .AI.IsA[0].IsA.seuil_belliqueux = 80
+Wed Jul 24 11:17:30 2002 (receveur) .AI.IsA[0].IsA.seuil_danger = 140
+Wed Jul 24 11:17:30 2002 (receveur) .AI.IsA[0].IsA.seuil_fuite = 170
+Wed Jul 24 11:17:30 2002 (receveur) formName Pasted = 
+Wed Jul 24 16:41:03 2002 (miller) Form Parents = 
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.CharacterName = 
+
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.DamageLocalisationTable = kitin
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.First Name = pucetron
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.Profile = melee warrior
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.Race = pucetron
+Thu Jul 25 10:36:13 2002 (receveur) .Basics.Size = big
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Agility = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Charisme = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Constitution = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Empathie = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Intelligence = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Perception = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Strength = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.WellBalanced = 35
+Thu Jul 25 10:37:02 2002 (receveur) .Basics.Characteristics.Will = 35
+Thu Jul 25 18:23:01 2002 (receveur) formName Pasted = 
+Thu Jul 25 20:37:32 2002 (receveur) .Basics.CharacterName = pucetron
+Thu Jul 25 20:37:32 2002 (receveur) .Basics.First Name = 
+Tue Jul 30 19:05:51 2002 (receveur) Form Parents = 
+Thu Aug 22 12:22:27 2002 (receveur) .Basics.Equipment.Sheath0RightHand.Item = light_slashing_creature_melee_weapon_lvl_01.item
+Thu Aug 22 12:22:50 2002 (receveur) .Basics.Equipment.Sheath1RightHand.Item = heavy_blunt_creature_melee_weapon_lvl_01.item
+Thu Aug 22 16:25:58 2002 (receveur) .Basics.Scores.HitPoints = low
+Thu Aug 22 16:25:58 2002 (receveur) .Basics.Scores.Sap = very low
+Thu Aug 22 16:25:58 2002 (receveur) .Basics.Scores.Stamina = very low
+Wed Aug 28 11:19:30 2002 (beaume) .Collision.Dist Bip01 to front = 1.9
+Wed Aug 28 11:19:30 2002 (beaume) .Collision.Dist Bip01 to head = 1.55
+Thu Aug 22 16:25:58 2002 (receveur) .Basics.Scores.Stamina = very low
+Tue Aug 27 20:17:01 2002 (receveur) .Harvest.Skill = Quartening
+Tue Aug 27 20:17:07 2002 (receveur) .Harvest.MP1.MaxQuality = $filename
+Tue Aug 27 20:17:11 2002 (receveur) .Harvest.MP2.MaxQuality = $filename
+Mon Sep 02 14:52:43 2002 (receveur) .AI.Fame[37].Name = _IA_player.player
+Mon Sep 02 14:52:43 2002 (receveur) .AI.Fame[37].Weight = -100.0
+Mon Sep 02 14:52:43 2002 (receveur) formName Resized = 38
+Mon Sep 02 14:52:49 2002 (receveur) .AI.Fame[37] Renamed = _IA_player.player
+Fri Sep 06 12:01:45 2002 (mauduit) .3d data.LodCharacterDistance = 80.0
+Fri Sep 06 12:01:45 2002 (mauduit) .3d data.LodCharacterName = TR_MO_pucetron_LOD
+Fri Sep 20 15:57:13 2002 (receveur) Form Parents = 
+Fri Sep 20 16:15:28 2002 (receveur) .AI = _ai_model_creature.dfn
+Fri Sep 20 16:15:36 2002 (receveur) .AI.Fame.pucetron      .Weight = 600
+Fri Sep 20 16:15:45 2002 (receveur) .AI.Fame.Kitinokto     .Weight = 600
+Fri Sep 20 16:15:50 2002 (receveur) .AI.Fame.Kitinega      .Weight = 600
+Fri Sep 20 16:15:59 2002 (receveur) .AI.Fame.kitinagan     .Weight = 600
+Fri Sep 20 16:16:02 2002 (receveur) .AI.Fame.Kitimandib    .Weight = 600
+Fri Sep 20 16:16:04 2002 (receveur) .AI.Fame.kitikil       .Weight = 600
+Fri Sep 20 16:16:07 2002 (receveur) .AI.Fame.Kitiharak     .Weight = 600
+Fri Sep 20 16:16:10 2002 (receveur) .AI.Fame.Kitihank      .Weight = 600
+Fri Sep 20 16:16:13 2002 (receveur) .AI.Fame.kitifly       .Weight = 600
+Fri Sep 20 17:59:02 2002 (receveur) .Harvest.MP1.AssociatedItem = pucetron_meat_lvl_01.item
+Fri Sep 20 17:59:02 2002 (receveur) .Harvest.MP1.Name = pucetron meat
+Fri Sep 20 17:59:12 2002 (receveur) .Harvest.MP2.AssociatedItem = pucetron_ducts_lvl_01.item
+Fri Sep 20 17:59:27 2002 (receveur) .Harvest.MP2.Name = pucetron ducts
+Fri Sep 20 17:59:43 2002 (receveur) .Harvest.MP3.AssociatedItem = forest_pucetron_milk_lvl_01.item
+Fri Sep 20 17:59:49 2002 (receveur) .Harvest.MP3.Name = pucetron milk
+Wed Sep 25 16:11:21 2002 (favre) .Basics.Equipment.Body.Item = pucetron_heavy_slashing_piercing_chest_lvl_01.item
+Thu Sep 26 13:59:51 2002 (favre) .Harvest.MP1.MaxQuality = "Basics.Level"
+Thu Sep 26 13:59:58 2002 (favre) .Harvest.MP2.MaxQuality = "Basics.Level"
+Fri Oct 25 14:39:16 2002 (receveur) .Basics.Profile = 
+Tue Oct 29 12:18:14 2002 (beaume) .Collision.Dist Bip01 to front = 3.0
+Tue Dec 17 11:51:58 2002 (mauduit) .3d data.Scale = int(("Basics.Level"+4)/5)*0.2
+Wed Feb 05 18:11:23 2003 (receveur) .Basics.Species = kitin
+Mon Mar 03 12:17:38 2003 (receveur) .Harvest.Skill = 
+Fri Mar 28 11:24:03 2003 (favre) .Basics.CharacterName = 
+Mon Aug 25 14:30:48 2003 (mory) .3d data.SoundVariation = int(2.5-(("3d data.Scale"-0.2)*2.5))
+Mon Oct 13 15:59:31 2003 (monnerot) .3d data.Scale = int(("Basics.PlayerHpLevel"+4)/5)*0.2
+Mon Oct 13 16:11:23 2003 (monnerot) .3d data.Scale = int(("Basics.PlayerHpLevel"+4)/5)*0.2
+Mon Oct 13 16:14:23 2003 (monnerot) .Harvest.MP1.AssociatedItem = 
+Mon Oct 13 16:14:23 2003 (monnerot) .Harvest.MP2.AssociatedItem = 
+Mon Oct 13 16:14:23 2003 (monnerot) .Harvest.MP3.AssociatedItem = 
+Wed Oct 15 15:08:53 2003 (monnerot) .3d data.Scale = int(("Basics.PlayerHpLevel"+4)/5)*0.4
+Mon Oct 20 16:24:03 2003 (monnerot) .3d data.Scale = int(("Basics.PlayerHpLevel"+4)/5)*0.2
+Fri Feb 20 13:59:29 2004 (ledorze) .Collision.CollisionRadius = 2.2
+Wed Feb 02 14:33:38 2005 (peloille) .3d data.NamePosZLow = 3.2
+Wed Feb 02 14:33:38 2005 (peloille) .3d data.NamePosZNormal = 3.7</LOG>
+</FORM>

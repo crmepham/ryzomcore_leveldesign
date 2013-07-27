@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.7 $" State="modified">
+  <PARENT Filename="_c_p2l.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="matis launcher ammo"/>
+      <ATOM Name="origin" Value="matis"/>
+      <ATOM Name="family" Value="ammo"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="ammo">
+      <ATOM Name="damage type" Value="undefined"/>
+      <ATOM Name="long range limit" Value="medium"/>
+      <ATOM Name="medium range limit" Value="0.5*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="short range limit" Value="0.3*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="rate of fire" Value="2"/>
+      <ATOM Name="latency" Value="6"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="BK_matis.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Nov 14 13:44:18 2002 (favre) .ammo.medium range limit = 0.5*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Thu Nov 14 13:44:18 2002 (favre) .ammo.short range limit = 0.3*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Mon Jan 27 10:26:17 2003 (favre) .ammo.weapon type = rocket
+Fri Sep 19 17:21:39 2003 (coutelas) .ammo.weapon type = launcher matis
+Fri Sep 19 17:22:08 2003 (coutelas) .faber.Skill = matis launcher ammo craft
+Fri Sep 19 17:22:39 2003 (coutelas) .faber.Create.MP 1 Family = Plant
+Fri Sep 19 17:22:39 2003 (coutelas) .faber.Create.MP 2 Property = GunPowder
+Fri Sep 19 17:22:39 2003 (coutelas) .faber.Create.MP 3 Property = GunPowder
+Fri Sep 19 17:23:01 2003 (coutelas) .AsBrick.Client.IconBack = BK_matis_brick.tga
+Mon Sep 27 14:05:39 2004 (peloille) .ammo.magazine = </LOG>
+</FORM>

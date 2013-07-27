@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.13 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="FamilyId" Value="BCBMEA"/>
+      <ATOM Name="IndexInFamily" Value="2"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SCM 50"/>
+      <ATOM Name="Action Nature" Value="CRAFT"/>
+      <ATOM Name="Skill" Value="SCM2AEM"/>
+      <ATOM Name="CivRestriction" Value="common"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="MW_2h_axe.tga"/>
+      <ATOM Name="IconBack" Value="BK_training.tga"/>
+      <ATOM Name="IconOver" Value="FP_over.tga"/>
+      <ATOM Name="IconOver2"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Tool type" Value="MeleeWeaponTool"/>
+      <ATOM Name="Durability Factor" Value="0.5"/>
+      <ATOM Name="Item Max Level" Value="250"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="icbm2sa_2.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Blade"/>
+        <ATOM Name="Quantity 1" Value="9"/>
+        <ATOM Name="MP 2" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 2" Value="8"/>
+        <ATOM Name="MP 3" Value="Raw Material for Grip"/>
+        <ATOM Name="Quantity 3" Value="8"/>
+        <ATOM Name="MP 4" Value="Raw Material for Counterweight"/>
+        <ATOM Name="Quantity 4" Value="8"/>
+        <ATOM Name="MP 5"/>
+        <ATOM Name="Quantity 5" Value="0"/>
+      </STRUCT>
+      <ATOM Name="HpBonusPerLevel" Value="1"/>
+      <ATOM Name="RequiredCharac" Value="Strength"/>
+      <ATOM Name="MinRequiredCharacLevel" Value="60"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Mon Oct 13 14:40:50 2003 (coutelas) .faber.Tool type = Sharpener
+Tue Aug 17 19:31:30 2004 (puzin) .faber.Create.Quantity 1 = 8
+Tue Aug 17 19:31:30 2004 (puzin) .faber.Create.Quantity 2 = 4
+Tue Aug 17 19:31:30 2004 (puzin) .faber.Create.Quantity 3 = 4
+Tue Aug 17 19:31:30 2004 (puzin) .faber.Create.Quantity 4 = 4
+Tue Mar 01 10:13:32 2005 (peloille) .faber.Durability Factor = 0.75
+Tue Mar 01 12:17:17 2005 (peloille) .faber.Durability Factor = 0.5
+Thu Mar 24 12:02:38 2005 (peloille) .Basics.CivRestriction = common
+Wed Mar 30 16:19:48 2005 (peloille) .Client.IconBack = BK_training.tga</LOG>
+</FORM>

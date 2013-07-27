@@ -1,0 +1,1160 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="989"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>property_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>property_xmas</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_fyros</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_fyros</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_matis</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_matis</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_tryker</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_tryker</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>zone_cadeau_zorai</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_cadeau_zorai</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>script_xmas2008</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>maxCadeauFyros = 118;</STRING>
+          <STRING>maxCadeauMatis = 127;</STRING>
+          <STRING>maxCadeauTryker = 151;</STRING>
+          <STRING>maxCadeauZorai = 117;</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>decrease_xmas()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == "fyros")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar("xmas2008State:fyrosXmasSpawn");</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar("xmas2008State:fyrosXmasSpawn",compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == "matis")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar("xmas2008State:matisXmasSpawn");</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar("xmas2008State:matisXmasSpawn",compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == "tryker")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar("xmas2008State:trykerXmasSpawn");</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar("xmas2008State:trykerXmasSpawn",compteurTemp);</STRING>
+          <STRING>	} else if ($peuple == "zorai")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(compteurTemp)dataGetVar("xmas2008State:zoraiXmasSpawn");</STRING>
+          <STRING>		compteurTemp--;</STRING>
+          <STRING>		()dataSetVar("xmas2008State:zoraiXmasSpawn",compteurTemp);</STRING>
+          <STRING>	}</STRING>
+          <STRING>	()dataSave();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>spawn_cadeau()</STRING>
+          <STRING>{</STRING>
+          <STRING>	$zone_spawn_template = "zone_cadeau_" + $peuple;</STRING>
+          <STRING>	$groupe_cadeau_template = "npc_cadeau_" + $peuple;</STRING>
+          <STRING>	$state_machine_template = "state_machine_cadeau";</STRING>
+          <STRING>	print("spawn des cadeaux : ",$zone_spawn_template,"  ",$groupe_cadeau_template,"   ",$state_machine_template);</STRING>
+          <STRING>	($zone_cadeau)getZoneWithFlags($zone_spawn_template, "", "");</STRING>
+          <STRING>	($group_cadeau)getGroupTemplateWithFlags($groupe_cadeau_template, "");</STRING>
+          <STRING>	()newNpcChildGroup($group_cadeau, $state_machine_template , $zone_cadeau);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>spawnStuff()</STRING>
+          <STRING>{</STRING>
+          <STRING>	compteur_spawn = 0;</STRING>
+          <STRING>	while(compteur_spawn &lt; maxCadeau)</STRING>
+          <STRING>	{</STRING>
+          <STRING>		spawn_cadeau();</STRING>
+          <STRING>		compteur_spawn++;</STRING>
+          <STRING>	}</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangePrimes()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = "";</STRING>
+          <STRING>	 $parameter = "";</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasPrimes)getNamedEntityProp("xmas2008_primes", "state");</STRING>
+          <STRING></STRING>
+          <STRING> 	 if ($stateXmasPrimes == "spawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING>		()xmas_tree_inchor.spawn();</STRING>
+          <STRING>		()xmas_tree_umbra.spawn();</STRING>
+          <STRING>		()xmas_tree_nexus.spawn();</STRING>
+          <STRING>		()xmas_tree_spring.spawn();</STRING>
+          <STRING>		()xmas_tree_waste.spawn();</STRING>
+          <STRING>		xmas_tree_inchor.bIsActive = 1;</STRING>
+          <STRING>		xmas_tree_umbra.bIsActive = 1;</STRING>
+          <STRING>		xmas_tree_nexus.bIsActive = 1;</STRING>
+          <STRING>		xmas_tree_spring.bIsActive = 1;</STRING>
+          <STRING>		xmas_tree_waste.bIsActive = 1;</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	()dataSetVar("xmas2008State:primesXmasSpawn", 1);</STRING>
+          <STRING> 	 	()dataSave();</STRING>
+          <STRING> 	 	()setNamedEntityProp("xmas2008_primes", "state", "spawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasPrimes == "despawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING>		()xmas_tree_inchor.despawn(1);</STRING>
+          <STRING>		()xmas_tree_umbra.despawn(1);</STRING>
+          <STRING>		()xmas_tree_nexus.despawn(1);</STRING>
+          <STRING>		()xmas_tree_spring.despawn(1);</STRING>
+          <STRING>		()xmas_tree_waste.despawn(1);</STRING>
+          <STRING>		xmas_tree_inchor.bIsActive = 0;</STRING>
+          <STRING>		xmas_tree_umbra.bIsActive = 0;</STRING>
+          <STRING>		xmas_tree_nexus.bIsActive = 0;</STRING>
+          <STRING>		xmas_tree_spring.bIsActive = 0;</STRING>
+          <STRING>		xmas_tree_waste.bIsActive = 0;</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	()setNamedEntityProp("xmas2008_primes", "state", "despawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasPrimes == "reset")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING>	 	()dataSetVar("xmas2008State:primesXmasSpawn", 0);</STRING>
+          <STRING> 	 	()dataSave();</STRING>
+          <STRING> 	 	()setNamedEntityProp("xmas2008_primes", "state", "reset_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != "ok")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp("xmas2008_primes", "state", "wrong parameters");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeFyros()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = "";</STRING>
+          <STRING>	 $parameter = "";</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = "fyros";</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasFyros)getNamedEntityProp("xmas2008_fyros", "state");</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasFyros);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasFyros,0,6);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasFyros == "spawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_fyros.spawn();</STRING>
+          <STRING> 	 	 ()xmas_tree_fyros.spawn();</STRING>
+          <STRING> 	 	 xmas_tree_fyros.bIsActive = 1;</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauFyros;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:fyrosXmasSpawn",maxCadeauFyros);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_fyros", "state", "spawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasFyros == "despawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()xmas_tree_fyros.despawn(1);</STRING>
+          <STRING> 	 	 xmas_tree_fyros.bIsActive = 0;</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_fyros", "state", "despawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasFyros == "reset")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:fyrosXmasSpawn", 0);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_fyros", "state", "reset_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == "refill")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasFyros,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_fyros)dataGetVar("xmas2008State:fyrosXmasSpawn");</STRING>
+          <STRING> 	 		()setNamedEntityProp("xmas2008_fyros", "state", "refill_ok");</STRING>
+          <STRING>	 		nb_spawn_fyros = nb_spawn_fyros + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar("xmas2008State:fyrosXmasSpawn",nb_spawn_fyros);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = "";</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != "ok")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp("xmas2008_fyros", "state", "wrong parameters");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeMatis()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = "";</STRING>
+          <STRING>	 $parameter = "";</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = "matis";</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasMatis)getNamedEntityProp("xmas2008_matis", "state");</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasMatis);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasMatis,0,6);</STRING>
+          <STRING> 	 	print("param saisi : ", $order);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasMatis == "spawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_matis.spawn();</STRING>
+          <STRING> 	 	 ()xmas_tree_matis.spawn();</STRING>
+          <STRING> 	 	 xmas_tree_matis.bIsActive = 1;</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauMatis;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:matisXmasSpawn",maxCadeauMatis);</STRING>
+          <STRING>	 	 ()setNamedEntityProp("xmas2008_matis", "state", "spawn_ok");</STRING>
+          <STRING>  	 	 ()dataSave();</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasMatis == "despawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()xmas_tree_matis.despawn(1);</STRING>
+          <STRING> 	 	 xmas_tree_matis.bIsActive = 0;</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_matis", "state", "despawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasMatis == "reset")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:matisXmasSpawn", 0);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_matis", "state", "reset_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == "refill")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasMatis,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_matis)dataGetVar("xmas2008State:matisXmasSpawn");</STRING>
+          <STRING>	 		nb_spawn_matis = nb_spawn_matis + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar("xmas2008State:matisXmasSpawn",nb_spawn_matis);</STRING>
+          <STRING> 	 		()setNamedEntityProp("xmas2008_matis", "state", "refill_ok");</STRING>
+          <STRING> 	 		()dataSave();</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = "";</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != "ok")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp("xmas2008_matis", "state", "wrong parameters");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeTryker()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = "";</STRING>
+          <STRING>	 $parameter = "";</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = "tryker";</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasTryker)getNamedEntityProp("xmas2008_tryker", "state");</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasTryker);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasTryker,0,6);</STRING>
+          <STRING> 	 	print("param de refill saisi : ",$order,"  ",$stateXmasTryker);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasTryker == "spawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_tryker.spawn();</STRING>
+          <STRING> 	 	 ()xmas_tree_tryker.spawn();</STRING>
+          <STRING> 	 	 xmas_tree_tryker.bIsActive = 1;</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauTryker;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:trykerXmasSpawn",maxCadeauTryker);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_tryker", "state", "spawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasTryker == "despawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()xmas_tree_tryker.despawn(1);</STRING>
+          <STRING> 	 	 xmas_tree_tryker.bIsActive = 0;</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_tryker", "state", "despawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasTryker == "reset")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:trykerXmasSpawn", 0);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_tryker", "state", "reset_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == "refill")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasTryker,6,3);</STRING>
+          <STRING> 	 	print("qte refill saisie : ",$countTmp,"  ",$stateXmasTryker);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_tryker)dataGetVar("xmas2008State:trykerXmasSpawn");</STRING>
+          <STRING>	 		nb_spawn_tryker = nb_spawn_tryker + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar("xmas2008State:trykerXmasSpawn",nb_spawn_tryker);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 		()setNamedEntityProp("xmas2008_tryker", "state", "refill_ok");</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = "";</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != "ok")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp("xmas2008_tryker", "state", "wrong parameters");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// =====================================</STRING>
+          <STRING>onXmasChangeZorai()</STRING>
+          <STRING>{</STRING>
+          <STRING>	 strLength = 0;</STRING>
+          <STRING>	 $stateSpawn = "";</STRING>
+          <STRING>	 $parameter = "";</STRING>
+          <STRING>	 nbRefill = 0;</STRING>
+          <STRING>	 $peuple = "zorai";</STRING>
+          <STRING></STRING>
+          <STRING>	 ($stateXmasZorai)getNamedEntityProp("xmas2008_zorai", "state");</STRING>
+          <STRING> 	 (strLength)strlen($stateXmasZorai);</STRING>
+          <STRING> 	 if (strLength &gt;= 6)</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	($order)substr($stateXmasZorai,0,6);</STRING>
+          <STRING> 	 }</STRING>
+          <STRING> 	 if ($stateXmasZorai == "spawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()sapins_zorai.spawn();</STRING>
+          <STRING> 	 	 ()xmas_tree_zorai.spawn();</STRING>
+          <STRING> 	 	 xmas_tree_zorai.bIsActive = 1;</STRING>
+          <STRING> 	 	 maxCadeau = maxCadeauZorai;</STRING>
+          <STRING> 	 	 spawnStuff();</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:zoraiXmasSpawn",maxCadeauZorai);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_zorai", "state", "spawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasZorai == "despawn")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 ()xmas_tree_zorai.despawn(1);</STRING>
+          <STRING> 	 	 xmas_tree_zorai.bIsActive = 0;</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_zorai", "state", "despawn_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>    	 if ($stateXmasZorai == "reset")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	 $parameter = "ok";</STRING>
+          <STRING> 	 	 ()dataSetVar("xmas2008State:zoraiXmasSpawn", 0);</STRING>
+          <STRING> 	 	 ()dataSave();</STRING>
+          <STRING> 	 	 ()setNamedEntityProp("xmas2008_zorai", "state", "reset_ok");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($order == "refill")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	 	$parameter = "ok";</STRING>
+          <STRING> 	 	($countTmp)substr($stateXmasZorai,6,3);</STRING>
+          <STRING> 	 	(nbRefill, isfloat, isfull)strtof($countTmp);</STRING>
+          <STRING> 	 	if (isfloat == 1 &amp;&amp; isfull == 1)</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING>	 		maxCadeau = nbRefill;</STRING>
+          <STRING>	 		spawnStuff();</STRING>
+          <STRING>	 		(nb_spawn_zorai)dataGetVar("xmas2008State:zoraiXmasSpawn");</STRING>
+          <STRING>	 		nb_spawn_zorai = nb_spawn_zorai + nbRefill;</STRING>
+          <STRING>	 		()dataSetVar("xmas2008State:zoraiXmasSpawn",nb_spawn_zorai);</STRING>
+          <STRING>	 		()dataSave();</STRING>
+          <STRING> 	 		()setNamedEntityProp("xmas2008_zorai", "state", "refill_ok");</STRING>
+          <STRING> 	 	} else</STRING>
+          <STRING> 	 	{</STRING>
+          <STRING> 	 		$parameter = "";</STRING>
+          <STRING> 	 	}</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>	 if ($parameter != "ok")</STRING>
+          <STRING> 	 {</STRING>
+          <STRING> 	  	 ()setNamedEntityProp("xmas2008_zorai", "state", "wrong parameters");</STRING>
+          <STRING> 	 }</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>// ================================</STRING>
+          <STRING>checkStateXmas()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == "primes")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar("xmas2008State:primesXmasSpawn");</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			()xmas_tree_inchor.spawn();</STRING>
+          <STRING>			()xmas_tree_umbra.spawn();</STRING>
+          <STRING>			()xmas_tree_nexus.spawn();</STRING>
+          <STRING>			()xmas_tree_spring.spawn();</STRING>
+          <STRING>			()xmas_tree_waste.spawn();</STRING>
+          <STRING>			()setNamedEntityProp("xmas2008_primes", "state", "spawn");</STRING>
+          <STRING>		}</STRING>
+          <STRING>	</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == "fyros")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar("xmas2008State:fyrosXmasSpawn");</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_fyros.spawn();</STRING>
+          <STRING>			()xmas_tree_fyros.spawn();</STRING>
+          <STRING>			()setNamedEntityProp("xmas2008_fyros", "state", "spawn");</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == "matis")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar("xmas2008State:matisXmasSpawn");</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			print("spawn des cdeaux apres data persistante : ",cadeauSpawn);</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_matis.spawn();</STRING>
+          <STRING>			()xmas_tree_matis.spawn();</STRING>
+          <STRING>			()setNamedEntityProp("xmas2008_matis", "state", "spawn");</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == "tryker")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar("xmas2008State:trykerXmasSpawn");</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_tryker.spawn();</STRING>
+          <STRING>			()xmas_tree_tryker.spawn();</STRING>
+          <STRING>			()setNamedEntityProp("xmas2008_tryker", "state", "spawn");</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	if ($peuple == "zorai")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		(cadeauSpawn)dataGetVar("xmas2008State:zoraiXmasSpawn");</STRING>
+          <STRING>		if (cadeauSpawn &gt; 0)</STRING>
+          <STRING>		{</STRING>
+          <STRING>			maxCadeau = cadeauSpawn;</STRING>
+          <STRING>			spawnStuff();</STRING>
+          <STRING>			()sapins_zorai.spawn();</STRING>
+          <STRING>			()xmas_tree_zorai.spawn();</STRING>
+          <STRING>			()setNamedEntityProp("xmas2008_zorai", "state", "spawn");</STRING>
+          <STRING>		}</STRING>
+          <STRING>	}</STRING>
+          <STRING>}</STRING>
+          <STRING>// ====================================================================== //</STRING>
+          <STRING>createEntity()</STRING>
+          <STRING>{</STRING>
+          <STRING>	if ($peuple == "primes")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity("xmas2008_primes");</STRING>
+          <STRING>		()addNamedEntityListener("xmas2008_primes", "state", "onXmasChangePrimes");</STRING>
+          <STRING>	} else 	if ($peuple == "fyros")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity("xmas2008_fyros");</STRING>
+          <STRING>		()addNamedEntityListener("xmas2008_fyros", "state", "onXmasChangeFyros");</STRING>
+          <STRING>	} else if ($peuple == "matis")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity("xmas2008_matis");</STRING>
+          <STRING>		()addNamedEntityListener("xmas2008_matis", "state", "onXmasChangeMatis");</STRING>
+          <STRING>	} else if ($peuple == "tryker")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity("xmas2008_tryker");</STRING>
+          <STRING>		()addNamedEntityListener("xmas2008_tryker", "state", "onXmasChangeTryker");</STRING>
+          <STRING>	} else if ($peuple == "zorai")</STRING>
+          <STRING>	{</STRING>
+          <STRING>		()createNamedEntity("xmas2008_zorai");</STRING>
+          <STRING>		()addNamedEntityListener("xmas2008_zorai", "state", "onXmasChangeZorai");</STRING>
+          <STRING>	}</STRING>
+          <STRING></STRING>
+          <STRING>	</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>// ====================================================================== //</STRING>
+          <STRING>print("creation des entites nommees",$peuple);</STRING>
+          <STRING>createEntity();</STRING>
+          <STRING>checkStateXmas();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_xmas_stuff</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="983"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>custom_loot_tables</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>custom_loot_tables_3</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>custom_loot_table</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>xmas_loot_150</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>25</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>25_mp_basic</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_basic.sitem 100 999</STRING>
+            <STRING>system_mp_basic.sitem 150 500</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>24</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>24_mp_fine</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_fine.sitem 50 999</STRING>
+            <STRING>system_mp_fine.sitem 150 500</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>2</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>02_louche</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>louche.sitem 150 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>50</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>50_catas</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ixpca01.sitem 50 999</STRING>
+            <STRING>ixpca01.sitem 150 500</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>51</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>51_catas</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ixpca01.sitem 100 999</STRING>
+            <STRING>ixpca01.sitem 150 500</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>5</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>05_candy_stick</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ic_candy_stick.sitem 150 1</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>custom_loot_table</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>xmas_loot_200</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>3</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>03_louche</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>louche.sitem 150 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>25</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>25_mp_basic</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_basic.sitem 50 990</STRING>
+            <STRING>system_mp_basic.sitem 100 660</STRING>
+            <STRING>system_mp_basic.sitem 150 440</STRING>
+            <STRING>system_mp_basic.sitem 200 220</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>24</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>24_mp_fine</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_fine.sitem 50 990</STRING>
+            <STRING>system_mp_fine.sitem 100 660</STRING>
+            <STRING>system_mp_fine.sitem 150 440</STRING>
+            <STRING>system_mp_fine.sitem 200 220</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>2</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>02_mp_xl</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_excellent.sitem 200 100</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>50</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>50_catas</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ixpca01.sitem 50 990</STRING>
+            <STRING>ixpca01.sitem 100 660</STRING>
+            <STRING>ixpca01.sitem 150 440</STRING>
+            <STRING>ixpca01.sitem 200 220</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>custom_loot_table</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>xmas_loot_250</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>2</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>02_yubo</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>teddyubo.sitem 250 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>25</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>25_mp_basic</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_basic.sitem 50 999</STRING>
+            <STRING>system_mp_basic.sitem 100 440</STRING>
+            <STRING>system_mp_basic.sitem 150 220</STRING>
+            <STRING>system_mp_basic.sitem 200 110</STRING>
+            <STRING>system_mp_basic.sitem 250 55</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>24</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>24_mp_fine</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_fine.sitem 50 999</STRING>
+            <STRING>system_mp_fine.sitem 100 440</STRING>
+            <STRING>system_mp_fine.sitem 150 220</STRING>
+            <STRING>system_mp_fine.sitem 200 110</STRING>
+            <STRING>system_mp_fine.sitem 250 55</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>3</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>03_bouclier</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>bouclier_pre_order 250 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>50</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>50_catas</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ixpca01.sitem 250 440</STRING>
+            <STRING>ixpca01.sitem 250 330</STRING>
+            <STRING>ixpca01.sitem 250 220</STRING>
+            <STRING>ixpca01.sitem 250 110</STRING>
+            <STRING>ixpca01.sitem 250 55</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>custom_loot_table</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>xmas_loot_pvp</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>50</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>50_catas</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ixpca01.sitem 50 999</STRING>
+            <STRING>ixpca01.sitem 50 999</STRING>
+            <STRING>ixpca01.sitem 50 999</STRING>
+            <STRING>ixpca01.sitem 100 999</STRING>
+            <STRING>ixpca01.sitem 100 999</STRING>
+            <STRING>ixpca01.sitem 100 999</STRING>
+            <STRING>ixpca01.sitem 150 999</STRING>
+            <STRING>ixpca01.sitem 150 999</STRING>
+            <STRING>ixpca01.sitem 200 999</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>25</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>25_mp_basic</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_basic.sitem 50 999</STRING>
+            <STRING>system_mp_basic.sitem 50 999</STRING>
+            <STRING>system_mp_basic.sitem 50 999</STRING>
+            <STRING>system_mp_basic.sitem 100 999</STRING>
+            <STRING>system_mp_basic.sitem 100 999</STRING>
+            <STRING>system_mp_basic.sitem 100 999</STRING>
+            <STRING>system_mp_basic.sitem 150 999</STRING>
+            <STRING>system_mp_basic.sitem 150 999</STRING>
+            <STRING>system_mp_basic.sitem 200 999</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>24</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>24_mp_fine</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_fine.sitem 50 999</STRING>
+            <STRING>system_mp_fine.sitem 50 999</STRING>
+            <STRING>system_mp_fine.sitem 50 999</STRING>
+            <STRING>system_mp_fine.sitem 100 999</STRING>
+            <STRING>system_mp_fine.sitem 100 999</STRING>
+            <STRING>system_mp_fine.sitem 100 999</STRING>
+            <STRING>system_mp_fine.sitem 150 999</STRING>
+            <STRING>system_mp_fine.sitem 150 999</STRING>
+            <STRING>system_mp_fine.sitem 200 999</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>01_mp_xl</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+            <STRING>system_mp_excellent.sitem 250 10</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>3</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>03_louche</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>louche.sitem 150 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>2</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>02_bouclier</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>bouclier_pre_order 250 1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>4</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>04_candy_stick</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>ic_candy_stick.sitem 250 1</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>custom_loot_table</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>xmas_super_loot</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>custom_loot_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>drop_proba</NAME>
+            <STRING>100</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>xmas_set</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>script</NAME>
+            <STRING>xmas_pant 50 1</STRING>
+            <STRING>xmas_vest 50 1</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

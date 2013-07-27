@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.7 $" State="modified">
+  <PARENT Filename="_heavy_armor.item"/>
+  <STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="map_variant" Value="High Quality"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="int ((&quot;Item STA High&quot;*0.6)/3)"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4+2)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+        <ATOM Name="MP 3" Value="lake_heelkelp_fruit.item"/>
+        <ATOM Name="Quantity 3" Value="2"/>
+        <ATOM Name="MP 4" Value="goo_sap_enslaver_fiber.item"/>
+        <ATOM Name="Quantity 4" Value="2"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 06 12:08:42 2002 (mauduit) .3d.map_variant = Low Quality
+Tue Aug 06 14:45:55 2002 (mauduit) .3d.map_variant = Medium Quality
+Tue Aug 06 14:46:33 2002 (mauduit) .3d.map_variant = High Quality
+Tue Aug 06 16:31:44 2002 (mauduit) Form Parents = 
+Wed Feb 26 13:48:48 2003 (favre) .faber.Job = 
+Thu Jun 05 17:11:14 2003 (receveur) Form Parents = </LOG>
+</FORM>

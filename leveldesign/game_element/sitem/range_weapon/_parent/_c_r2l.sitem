@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="launcher"/>
+      <ATOM Name="family" Value="range weapon"/>
+      <ATOM Name="ItemType" Value="Launcher"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="two_hands" Value="Two Hands"/>
+        </ARRAY>
+        <ATOM Name="WearEquipmentMalus" Value="0.5"/>
+      </STRUCT>
+      <ATOM Name="Bulk" Value="30"/>
+      <ATOM Name="Time to Equip In Ticks" Value="50"/>
+      <ATOM Name="RequiredCharac" Value="WellBalanced"/>
+      <ATOM Name="RequiredCharacQualityFactor" Value="1"/>
+      <ATOM Name="RequiredCharacQualityOffset" Value="-10"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="category" Value="Heavy"/>
+      <ATOM Name="skill" Value="SFR2ALM"/>
+      <ATOM Name="RangeWeaponType" Value="Missile"/>
+      <ATOM Name="MissileRadius" Value="10"/>
+      <ATOM Name="MissileMinFactor" Value="0.2"/>
+    </STRUCT>
+    <STRUCT Name="crafting tool">
+      <ATOM Name="type" Value="Tunneling Knife"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="RW_launcher.tga"/>
+      <ATOM Name="anim_set" Value="ShotGun"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Aug 23 11:38:51 2002 (receveur) .basics.name = launcher
+Fri Aug 23 11:38:51 2002 (receveur) .basics.quality level = $filename
+Fri Aug 23 11:39:26 2002 (receveur) .range weapon.category = Heavy
+Fri Aug 23 11:39:26 2002 (receveur) .range weapon.skill = Rocket
+Wed Aug 28 17:24:24 2002 (wuibout) .3d.icon = RW_launcher.tga
+Tue Oct 08 10:52:25 2002 (favre) .basics.weight = heavy
+Tue Oct 08 10:59:32 2002 (favre) .basics.family = range weapon
+Thu Nov 28 17:34:38 2002 (receveur) .basics.hit points = low
+Thu Nov 28 17:35:01 2002 (receveur) .basics.hit points = very low
+Thu Dec 12 11:37:51 2002 (favre) formName Pasted = 
+Thu Dec 12 11:37:51 2002 (favre) formName Resized = 1
+Fri Jan 03 15:59:14 2003 (receveur) .range weapon.skill = rocket
+Fri Feb 21 14:43:14 2003 (favre) .faber.Career = faber
+Wed Feb 26 17:41:40 2003 (favre) .faber.Tool type = Tunneling Knife
+Wed Feb 26 17:41:44 2003 (favre) .crafting tool.type = Tunneling Knife
+Mon Mar 03 18:08:31 2003 (receveur) .faber.Create.MP 1 = desert_log.item
+Mon Mar 03 18:08:53 2003 (receveur) .faber.Create.MP 2 = poisonous_roots.item
+Thu Sep 18 19:00:46 2003 (coutelas) .AsBrick.Basics.FamilyId = RootFaber
+Fri Sep 19 11:41:36 2003 (coutelas) .AsBrick.Client.IconOver = item_plan_over.tga
+Fri Sep 19 16:11:32 2003 (coutelas) .basics.ItemType = Launcher
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Barrel
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Trigger
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 2 Property = Stiff
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 3 = Raw Material for Firing pin
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 3 Property = Dense
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 4 = Raw Material for Shaft
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.MP 4 Property = Stiff
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.Quantity 3 = 1
+Fri Sep 19 18:22:03 2003 (coutelas) .faber.Create.Quantity 4 = 1
+Fri Sep 19 18:22:03 2003 (coutelas) .range weapon.skill = launcher
+Fri Sep 19 18:22:35 2003 (coutelas) .AsBrick.Client.Icon = RW_launcher.tga
+Tue Sep 23 17:23:22 2003 (coutelas) .faber.Skill = craft
+Thu Sep 25 12:14:53 2003 (coutelas) .3d.anim_set = ShotGun
+Fri Jan 30 11:12:40 2004 (coutelas) .basics.Bulk = 35
+Wed Feb 04 11:43:33 2004 (coutelas) .range weapon.MissileMinFactor = 0.2
+Wed Feb 04 11:43:33 2004 (coutelas) .range weapon.MissileRadius = 10
+Wed Feb 04 11:43:33 2004 (coutelas) .range weapon.RangeWeaponType = Missile
+Fri Feb 06 17:30:30 2004 (coutelas) .basics.Time to Equip In Ticks = 50
+Thu Apr 21 14:46:44 2005 (peloille) .basics.RequiredCharac = WellBalanced
+Thu Apr 21 14:46:44 2005 (peloille) .basics.RequiredCharacQualityFactor = 1
+Thu Apr 21 14:46:44 2005 (peloille) .basics.RequiredCharacQualityOffset = -10</LOG>
+</FORM>

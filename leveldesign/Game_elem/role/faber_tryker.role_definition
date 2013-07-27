@@ -1,0 +1,239 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="_career_faber.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_constitution"/>
+      <STRUCT Name="training_agility"/>
+      <STRUCT Name="training_strenght"/>
+      <STRUCT Name="training_hp_3"/>
+      <STRUCT Name="training_seve_4"/>
+      <STRUCT Name="training_stamina_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_magic_resist_2"/>
+      <STRUCT Name="training_impact_resist_2"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="medium_armour_wear"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="axe">
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="pistol"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="make_melee_weapon">
+        <ARRAY Name="Specialized Skills">
+          <STRUCT Name="make_axe">
+            <ATOM Name="Skill" Value="make axe"/>
+            <ATOM Name="Skill type for role" Value="job"/>
+          </STRUCT>
+          <STRUCT Name="make_mace">
+            <ATOM Name="Skill" Value="make mace"/>
+            <ATOM Name="Skill type for role" Value="job"/>
+          </STRUCT>
+          <STRUCT Name="make_lance">
+            <ATOM Name="Skill" Value="make lance"/>
+            <ATOM Name="Skill type for role" Value="job"/>
+          </STRUCT>
+        </ARRAY>
+      </STRUCT>
+      <STRUCT Name="make_2h_melee_weapon"/>
+      <STRUCT Name="make_range_weapon">
+        <ARRAY Name="Specialized Skills">
+          <STRUCT Name="make_pistolarc"/>
+          <STRUCT Name="make_pistol"/>
+          <STRUCT Name="make_grenade"/>
+        </ARRAY>
+      </STRUCT>
+      <STRUCT Name="make_2h_range_weapon"/>
+      <STRUCT Name="make_shield"/>
+      <STRUCT Name="make_heavy_armours"/>
+      <STRUCT Name="make_medium_armours">
+        <ARRAY Name="Specialized Skills">
+          <STRUCT Name="make_medium_boots">
+            <ATOM Name="Skill" Value="make medium boots"/>
+          </STRUCT>
+          <STRUCT Name="make_medium_vest"/>
+          <STRUCT Name="make_medium_sleeves"/>
+          <STRUCT Name="make_medium_gloves"/>
+          <STRUCT Name="make_medium_pants"/>
+        </ARRAY>
+      </STRUCT>
+      <STRUCT Name="make_clothes">
+        <ARRAY Name="Specialized Skills">
+          <STRUCT Name="make_light_boots">
+            <ATOM Name="Skill" Value="make light boots"/>
+          </STRUCT>
+          <STRUCT Name="make_light_vest"/>
+          <STRUCT Name="make_light_sleeves"/>
+          <STRUCT Name="make_light_gloves"/>
+          <STRUCT Name="make_light_pants"/>
+        </ARRAY>
+      </STRUCT>
+      <STRUCT Name="make_range_weapon_ammo">
+        <ARRAY Name="Specialized Skills">
+          <STRUCT Name="make_pistolarc_ammo"/>
+          <STRUCT Name="make_pistol_ammo"/>
+          <STRUCT Name="make_bowgun_ammo"/>
+          <STRUCT Name="make_rifle_ammo"/>
+          <STRUCT Name="amke_autolaunch_ammo"/>
+          <STRUCT Name="make_launcher_ammo"/>
+          <STRUCT Name="make_grenade_ammo">
+            <ATOM Name="Skill" Value="make grenade"/>
+            <ARRAY Name="Associated Characteristics">
+              <ATOM Name="constitution" Value="constitution"/>
+              <ATOM Name="agility" Value="agility"/>
+            </ARRAY>
+            <ATOM Name="Skill type for role" Value="job"/>
+          </STRUCT>
+        </ARRAY>
+      </STRUCT>
+      <STRUCT Name="make_tools"/>
+      <STRUCT Name="art_and_craft"/>
+      <STRUCT Name="make_jewels"/>
+      <STRUCT Name="make_survival_tools">
+        <ATOM Name="Skill" Value="make survival tools"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="constitution" Value="constitution"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="make_survival_weapons">
+        <ATOM Name="Skill" Value="make survival weapon"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="constitution" Value="constitution"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="make_harpoon_gun">
+        <ATOM Name="Skill" Value="make harpoon gun"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="constitution" Value="constitution"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+          <ATOM Name="perception" Value="perception"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="lake">
+        <ATOM Name="Skill" Value="lake"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="tryker">
+        <ATOM Name="Skill" Value="tryker"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Faber - Lake Master"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Feb 06 10:42:02 2003 (favre) formName Pasted = 
+Thu Feb 06 10:42:02 2003 (favre) formName Resized = 34
+Thu Feb 06 10:46:28 2003 (favre) .Skills[0] Renamed = training_constitution
+Thu Feb 06 10:46:28 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Thu Feb 06 10:46:28 2003 (favre) .Skills[11] Renamed = medium_armour_wear
+Thu Feb 06 10:46:28 2003 (favre) .Skills[12] Renamed = light_armour_wear
+Thu Feb 06 10:46:28 2003 (favre) .Skills[13] Renamed = axe
+Thu Feb 06 10:46:28 2003 (favre) .Skills[14] Renamed = pistol
+Thu Feb 06 10:46:28 2003 (favre) .Skills[15] Renamed = hand_to_hand
+Thu Feb 06 10:46:28 2003 (favre) .Skills[16] Renamed = make_melee_weapon
+Thu Feb 06 10:46:28 2003 (favre) .Skills[17] Renamed = make_2h_melee_weapon
+Thu Feb 06 10:46:28 2003 (favre) .Skills[18] Renamed = make_range_weapon
+Thu Feb 06 10:46:28 2003 (favre) .Skills[19] Renamed = make_21h_range_weapon
+Thu Feb 06 10:46:28 2003 (favre) .Skills[1] Renamed = training_agility
+Thu Feb 06 10:46:28 2003 (favre) .Skills[20] Renamed = make_shield
+Thu Feb 06 10:46:28 2003 (favre) .Skills[21] Renamed = make_heavy_armours
+Thu Feb 06 10:46:28 2003 (favre) .Skills[22] Renamed = make_medium_armours
+Thu Feb 06 10:46:28 2003 (favre) .Skills[23] Renamed = make_clothes
+Thu Feb 06 10:46:28 2003 (favre) .Skills[24] Renamed = make_range_weapon_ammo
+Thu Feb 06 10:46:28 2003 (favre) .Skills[25] Renamed = make_tools
+Thu Feb 06 10:46:28 2003 (favre) .Skills[26] Renamed = art_and_craft
+Thu Feb 06 10:46:28 2003 (favre) .Skills[27] Renamed = make_jewels
+Thu Feb 06 10:46:28 2003 (favre) .Skills[28] Renamed = make_survival_tools
+Thu Feb 06 10:46:28 2003 (favre) .Skills[29] Renamed = make_survival_armor
+Thu Feb 06 10:46:28 2003 (favre) .Skills[2] Renamed = training_strenght
+Thu Feb 06 10:46:28 2003 (favre) .Skills[30] Renamed = make_harpoon_gun
+Thu Feb 06 10:46:28 2003 (favre) .Skills[31] Renamed = first_aid
+Thu Feb 06 10:46:28 2003 (favre) .Skills[32] Renamed = lake
+Thu Feb 06 10:46:28 2003 (favre) .Skills[33] Renamed = tryker
+Thu Feb 06 10:46:28 2003 (favre) .Skills[3] Renamed = training_hp_3
+Thu Feb 06 10:46:28 2003 (favre) .Skills[4] Renamed = training_seve_4
+Thu Feb 06 10:46:28 2003 (favre) .Skills[5] Renamed = training_stamina_1
+Thu Feb 06 10:46:28 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Thu Feb 06 10:46:28 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Thu Feb 06 10:46:28 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Thu Feb 06 10:46:28 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Fri Feb 14 18:32:56 2003 (favre) .Job = Faber - Lake Master
+Thu Feb 27 11:04:54 2003 (favre) .Skills[29] Renamed = make_survival_weapons
+Thu Feb 27 11:04:54 2003 (favre) .Skills[29].Skill = make survival weapon
+Thu Mar 06 15:43:50 2003 (favre) .Skills[6] Renamed = training_magic_resist_2
+Thu Mar 06 15:43:50 2003 (favre) .Skills[7] Renamed = training_impact_resist_2
+Tue Apr 15 12:04:43 2003 (favre) .Skills[33].Skill type for role = cultural
+Tue Apr 29 18:05:29 2003 (favre) .Skills[5].Skill type for role = job
+Tue Apr 29 18:05:40 2003 (favre) .Skills[13].Skill type for role = master
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[0] Renamed = make_axe
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[0].Skill = make axe
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[1] Renamed = make_mace
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[1].Skill = make mace
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[2] Renamed = make_lance
+Wed May 14 18:47:47 2003 (favre) .Skills[16].Specialized Skills[2].Skill = make lance
+Wed May 14 18:47:47 2003 (favre) .Skills[18].Specialized Skills[0] Renamed = make_pistolarc
+Wed May 14 18:47:47 2003 (favre) .Skills[18].Specialized Skills[1] Renamed = make_pistol
+Wed May 14 18:47:47 2003 (favre) .Skills[18].Specialized Skills[2] Renamed = make_grenade
+Wed May 14 18:47:47 2003 (favre) .Skills[19] Renamed = make_2h_range_weapon
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[0] Renamed = make_medium_boots
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[0].Skill = make medium boots
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[1] Renamed = make_medium_vest
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[2] Renamed = make_medium_sleeves
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[3] Renamed = make_medium_gloves
+Wed May 14 18:47:47 2003 (favre) .Skills[22].Specialized Skills[4] Renamed = make_medium_pants
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[0] Renamed = make_light_boots
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[0].Skill = make light boots
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[1] Renamed = make_light_vest
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[2] Renamed = make_light_sleeves
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[3] Renamed = make_light_gloves
+Wed May 14 18:47:47 2003 (favre) .Skills[23].Specialized Skills[4] Renamed = make_light_pants
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[0] Renamed = make_pistolarc_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[1] Renamed = make_pistol_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[2] Renamed = make_bowgun_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[3] Renamed = make_rifle_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[4] Renamed = amke_autolaunch_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[5] Renamed = make_launcher_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6] Renamed = make_grenade_ammo
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Associated Characteristics[0] = constitution
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Associated Characteristics[0] Renamed = constitution
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Associated Characteristics[1] = agility
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Associated Characteristics[1] Renamed = agility
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Skill = make grenade
+Wed May 14 18:47:47 2003 (favre) .Skills[24].Specialized Skills[6].Skill type for role = job
+Wed May 14 18:47:47 2003 (favre) Array Insert = 2
+Wed May 14 18:47:47 2003 (favre) formName Deleted = 
+Wed May 14 18:47:47 2003 (favre) formName Pasted = 
+Wed May 14 18:47:47 2003 (favre) formName Resized = 2
+Thu Jun 05 17:00:26 2003 (favre) .Skills[16].Specialized Skills[0].Skill = make axe
+Thu Jun 05 17:00:26 2003 (favre) .Skills[16].Specialized Skills[1].Skill = make mace
+Thu Jun 05 17:00:26 2003 (favre) .Skills[16].Specialized Skills[2].Skill = make lance
+Thu Jun 05 17:00:26 2003 (favre) formName Deleted = 
+Thu Jun 05 17:00:26 2003 (favre) formName Pasted = </LOG>
+</FORM>

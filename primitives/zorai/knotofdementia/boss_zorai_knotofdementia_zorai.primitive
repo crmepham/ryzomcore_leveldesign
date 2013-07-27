@@ -1,0 +1,3345 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="0"/>
+    <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>BOSS_zorai_knotofdementia</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="416"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>bandit</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>init</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="417"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>autoSpawn</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>zkod_bandit_boss_master_group</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="418"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="8241.167969" Y="-1872.714600" Z="0.000000"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>zkod_bandit_boss_master</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>zorai_boss_a2_e</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="544"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>start_of_state</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="419"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>//////////////////////////////////////////////////</STRING>
+              <STRING>//on d&#xE9;finit les constantes de la machine a &#xE9;tat//</STRING>
+              <STRING>//////////////////////////////////////////////////</STRING>
+              <STRING></STRING>
+              <STRING>BOSS_MIN_SPAWN_TIME = 2*24*60*60*10; //en ticks</STRING>
+              <STRING>BOSS_MAX_SPAWN_TIME = 5*24*60*60*10+1; //en ticks</STRING>
+              <STRING></STRING>
+              <STRING>$SUBTYPE_BOSS = &quot;zkod_bandit_boss&quot;;</STRING>
+              <STRING>$SUBTYPE_GUARDIANS = &quot;zkod_bandit_guardians&quot;;</STRING>
+              <STRING>$SUBTYPE_ROAMING_GUARDS = &quot;zkod_bandit_roaming_guards&quot;;</STRING>
+              <STRING>$SUBTYPE_GOO_SPOTS = &quot;zkod_bandit_goo_spots&quot;;</STRING>
+              <STRING></STRING>
+              <STRING>INIT_NB_GUARDIANS = 18;</STRING>
+              <STRING>INIT_NB_ROAMING_GUARDS = 32;</STRING>
+              <STRING>INIT_NB_GOO_SPOTS = 10;</STRING>
+              <STRING></STRING>
+              <STRING>$FACTION_BANDIT = &quot;bandit_zkod&quot;;</STRING>
+              <STRING></STRING>
+              <STRING>$FLAG_GROUP_GUARDS = &quot;boss_zkod_bandit_guards_group&quot;;</STRING>
+              <STRING>$FLAG_GROUP_GOO_SPOTS = &quot;boss_zkod_bandit_goospot_group&quot;;</STRING>
+              <STRING>$FLAG_GROUP_BOSS = &quot;boss_zkod_bandit_boss_group&quot;;</STRING>
+              <STRING></STRING>
+              <STRING>$FLAG_ZONE_GOO_SPOTS = &quot;boss_zkod_bandit_goo_spots_zone&quot;;</STRING>
+              <STRING>$FLAG_ZONE_ROAMING_GUARDS = &quot;boss_zkod_bandit_roaming_guards_zone&quot;;</STRING>
+              <STRING>$FLAG_ZONE_GUARDIANS = &quot;boss_zkod_bandit_guardians_zone&quot;;</STRING>
+              <STRING>$FLAG_ZONE_BOSS = &quot;boss_zkod_bandit_boss_zone&quot;;</STRING>
+              <STRING></STRING>
+              <STRING>$STATE_MACHINE_BOSS = &quot;state_machine_zkod_boss_bandit_boss&quot;;</STRING>
+              <STRING>$STATE_MACHINE_GUARDIANS = &quot;state_machine_zkod_boss_bandit_guardians&quot;;</STRING>
+              <STRING>$STATE_MACHINE_ROAMING_GUARDS = &quot;state_machine_zkod_boss_bandit_roaming_guards&quot;;</STRING>
+              <STRING>$STATE_MACHINE_GOO_SPOTS = &quot;state_machine_zkod_boss_bandit_goo_spots&quot;;</STRING>
+              <STRING></STRING>
+              <STRING></STRING>
+              <STRING>/////////////////////////////////////////////////</STRING>
+              <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+              <STRING>/////////////////////////////////////////////////</STRING>
+              <STRING>BossSpawnTime = 0;</STRING>
+              <STRING></STRING>
+              <STRING>NbGuardiansMax = INIT_NB_GUARDIANS;</STRING>
+              <STRING>NbRoamingGuardsMax = INIT_NB_ROAMING_GUARDS;</STRING>
+              <STRING>NbGooSpotsMax = INIT_NB_GOO_SPOTS;</STRING>
+              <STRING>NbGuardiansCurrent = 0;</STRING>
+              <STRING>NbRoamingGuardsCurrent = 0;</STRING>
+              <STRING>NbGooSpotsCurrent = 0;</STRING>
+              <STRING></STRING>
+              <STRING>$spawnzone = &quot;&quot;;</STRING>
+              <STRING>$group = &quot;&quot;;</STRING>
+              <STRING></STRING>
+              <STRING>BossSpawned = 0;</STRING>
+              <STRING>BigFight = 0;</STRING>
+              <STRING></STRING>
+              <STRING></STRING>
+              <STRING>////////////////////////////////////////////////</STRING>
+              <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+              <STRING>////////////////////////////////////////////////</STRING>
+              <STRING></STRING>
+              <STRING>//on initialise le systeme</STRING>
+              <STRING>initSystem()</STRING>
+              <STRING>{</STRING>
+              <STRING>  BigFight = 0;</STRING>
+              <STRING>  spawnAll();</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//arret du systeme</STRING>
+              <STRING>endSystem()</STRING>
+              <STRING>{</STRING>
+              <STRING>  BigFight = 0;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//on commence la vraie attaque</STRING>
+              <STRING>bigFightEngaged()</STRING>
+              <STRING>{</STRING>
+              <STRING>  BigFight = 1;</STRING>
+              <STRING>  spawnAllGooSpots();</STRING>
+              <STRING>  ()setTimer(600,3);</STRING>
+              <STRING>  onchildren()</STRING>
+              <STRING>  {</STRING>
+              <STRING>    bigFightEngaged();</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//le combat est termin&#xE9;</STRING>
+              <STRING>bigFightDisengaged()</STRING>
+              <STRING>{</STRING>
+              <STRING>  BigFight = 0;</STRING>
+              <STRING>  onchildren()</STRING>
+              <STRING>  {</STRING>
+              <STRING>    bigFightDisengaged();</STRING>
+              <STRING>  }</STRING>
+              <STRING>  spawnAll();</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour trouver le temps de spawn al&#xE9;atoire</STRING>
+              <STRING>BossSpawnRndmTime()</STRING>
+              <STRING>{</STRING>
+              <STRING>  (BossSpawnTime)rndm(BOSS_MIN_SPAWN_TIME,BOSS_MAX_SPAWN_TIME);</STRING>
+              <STRING>  (BossSpawnTime)floor(BossSpawnTime);</STRING>
+              <STRING>  ()setTimer(1200,1);</STRING>
+              <STRING>  ()setTimer(600,2);</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour faire spawner le boss</STRING>
+              <STRING>spawnBoss()</STRING>
+              <STRING>{</STRING>
+              <STRING>  if ( BossSpawned == 0 )</STRING>
+              <STRING>  {</STRING>
+              <STRING>log(&quot;spawn en cours&quot;);</STRING>
+              <STRING>    ($spawnzone)getZoneWithFlags($FLAG_ZONE_BOSS,&quot;&quot;,&quot;&quot;);</STRING>
+              <STRING>    ($group)getGroupTemplateWithFlags($FLAG_GROUP_BOSS,&quot;&quot;);</STRING>
+              <STRING>    ()newNpcChildGroup($group,$STATE_MACHINE_BOSS,$spawnzone);</STRING>
+              <STRING>    BossSpawned = 1;</STRING>
+              <STRING>log(&quot;spawn termine&quot;);</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour faire spawner un guardian</STRING>
+              <STRING>spawnGuardian()</STRING>
+              <STRING>{</STRING>
+              <STRING>  ($spawnzone)getZoneWithFlags($FLAG_ZONE_GUARDIANS,&quot;&quot;,&quot;&quot;);</STRING>
+              <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_GUARDS,&quot;&quot;);</STRING>
+              <STRING>  ()newNpcChildGroup($group,$STATE_MACHINE_GUARDIANS,$spawnzone);</STRING>
+              <STRING>  NbGuardiansCurrent++;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour faire spawner un roaming guard</STRING>
+              <STRING>spawnRoamingGuard()</STRING>
+              <STRING>{</STRING>
+              <STRING>  ($spawnzone)getZoneWithFlags($FLAG_ZONE_GUARDIANS,&quot;&quot;,&quot;&quot;);</STRING>
+              <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_GUARDS,&quot;&quot;);</STRING>
+              <STRING>  ()newNpcChildGroup($group,$STATE_MACHINE_ROAMING_GUARDS,$spawnzone);</STRING>
+              <STRING>  NbRoamingGuardsCurrent++;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour faire spawner un spot de goo</STRING>
+              <STRING>spawnGooSpot()</STRING>
+              <STRING>{</STRING>
+              <STRING>  ($spawnzone)getZoneWithFlags($FLAG_ZONE_GOO_SPOTS,&quot;&quot;,&quot;&quot;);</STRING>
+              <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_GOO_SPOTS,&quot;&quot;);</STRING>
+              <STRING>  ()newNpcChildGroup($group,$STATE_MACHINE_GOO_SPOTS,$spawnzone);</STRING>
+              <STRING>  NbGooSpotsCurrent++;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode pour tout faire spawner au d&#xE9;part du truc</STRING>
+              <STRING>spawnAll()</STRING>
+              <STRING>{</STRING>
+              <STRING>log(&quot;debut du process&quot;);</STRING>
+              <STRING>log(&quot;on commence par le boss&quot;);</STRING>
+              <STRING>  if ( BossSpawned == 0 )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    spawnBoss();</STRING>
+              <STRING>  }</STRING>
+              <STRING>log(&quot;boss ok&quot;);</STRING>
+              <STRING>log(&quot;guardians maintenant&quot;);</STRING>
+              <STRING>  while ( NbGuardiansCurrent &lt; NbGuardiansMax )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    spawnGuardian();</STRING>
+              <STRING>  }</STRING>
+              <STRING>log(&quot;guardians ok&quot;);</STRING>
+              <STRING>log(&quot;guards maintenant&quot;);</STRING>
+              <STRING>  while ( NbRoamingGuardsCurrent &lt; NbRoamingGuardsMax )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    spawnRoamingGuard();</STRING>
+              <STRING>  }</STRING>
+              <STRING>log(&quot;guards ok&quot;);</STRING>
+              <STRING>log(&quot;process fini&quot;);</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//on spawne tous les spots de goo</STRING>
+              <STRING>spawnAllGooSpots()</STRING>
+              <STRING>{</STRING>
+              <STRING>  while ( NbGooSpotsCurrent &lt; NbGooSpotsMax )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    spawnGooSpot();</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//la m&#xE9;thode appel&#xE9;e par le boss lorsqu'il meurt</STRING>
+              <STRING>bossKilled()</STRING>
+              <STRING>{</STRING>
+              <STRING>  BossSpawned = 0;</STRING>
+              <STRING>  onchildren()</STRING>
+              <STRING>  {</STRING>
+              <STRING>    destroy();</STRING>
+              <STRING>  }</STRING>
+              <STRING>  BossSpawnRndmTime();</STRING>
+              <STRING>  ()setTimer(BossSpawnTime,0);</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//un groupe de guardians a &#xE9;t&#xE9; tu&#xE9;</STRING>
+              <STRING>oneGuardianDead()</STRING>
+              <STRING>{</STRING>
+              <STRING>  NbGuardiansCurrent--;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//un groupe de roaming guards a &#xE9;t&#xE9; tu&#xE9;</STRING>
+              <STRING>oneGuardDead()</STRING>
+              <STRING>{</STRING>
+              <STRING>  NbRoamingGuardsCurrent--;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//un spot de goo a &#xE9;t&#xE9; d&#xE9;truit</STRING>
+              <STRING>oneGooSpotDestroyed()</STRING>
+              <STRING>{</STRING>
+              <STRING>  NbGooSpotsCurrent--;</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//event timer_t0_triggered</STRING>
+              <STRING>//on a attendu suffisamment longtemps, on peut faire respawner le bordel</STRING>
+              <STRING>t0triggered()</STRING>
+              <STRING>{</STRING>
+              <STRING>  initSystem();</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//event timer_t1_triggered</STRING>
+              <STRING>//on spawne un nouveau groupe de guardians</STRING>
+              <STRING>t1triggered()</STRING>
+              <STRING>{</STRING>
+              <STRING>  if ( BossSpawned == 1 )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    while ( NbGuardiansCurrent &lt; NbGuardiansMax )</STRING>
+              <STRING>    {</STRING>
+              <STRING>      spawnGuardian();</STRING>
+              <STRING>    }</STRING>
+              <STRING>    ()setTimer(1200,1);</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//event timer_t2_triggered</STRING>
+              <STRING>//on spawne un nouveau groupe de roaming guards</STRING>
+              <STRING>t2triggered()</STRING>
+              <STRING>{</STRING>
+              <STRING>  if ( BossSpawned == 1 )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    while ( NbRoamingGuardsCurrent &lt; NbRoamingGuardsMax )</STRING>
+              <STRING>    {</STRING>
+              <STRING>      spawnRoamingGuard();</STRING>
+              <STRING>    }</STRING>
+              <STRING>    ()setTimer(600,2);</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING>//event timer_t3_triggered</STRING>
+              <STRING>//le timer qui redonne de la vie au boss suivant le nombre de spots de goo pr&#xE9;sents</STRING>
+              <STRING>t3triggered()</STRING>
+              <STRING>{</STRING>
+              <STRING>  if ( BossSpawned == 1 )</STRING>
+              <STRING>  {</STRING>
+              <STRING>    onchildren()</STRING>
+              <STRING>    {</STRING>
+              <STRING>      if ( $type == $SUBTYPE_BOSS )</STRING>
+              <STRING>      {</STRING>
+              <STRING>        temp = parent.NbGooSpotsCurrent / parent.NbGooSpotsMax;</STRING>
+              <STRING>        ()addHP(temp);</STRING>
+              <STRING>      }</STRING>
+              <STRING>    }</STRING>
+              <STRING>    ()setTimer(600,3);</STRING>
+              <STRING>  }</STRING>
+              <STRING>}</STRING>
+              <STRING></STRING>
+              <STRING></STRING>
+              <STRING>/////////////////////////////////////////////////</STRING>
+              <STRING></STRING>
+              <STRING>(BossSpawnTime)rndm(432000,864000);</STRING>
+              <STRING>(BossSpawnTime)floor(BossSpawnTime);</STRING>
+              <STRING></STRING>
+              <STRING>//BossSpawnRndmTime();</STRING>
+              <STRING>//BossSpawnTime = 10;</STRING>
+              <STRING>//()setTimer(BossSpawnTime,0);</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t0_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="420"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>t0triggered();</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t1_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="538"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>t1triggered();</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t2_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="539"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>t2triggered();</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>timer_t3_triggered</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="540"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>code</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>t3triggered();</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>state_machine_list</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>state_machine_list_zkod_boss_bandit</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>state_machine_zkod_boss_bandit_boss</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="421"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="422"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="423"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>$type = parent.$SUBTYPE_BOSS;</STRING>
+                <STRING>$faction = parent.$FACTION_BANDIT;</STRING>
+                <STRING>$zone = parent.$spawnzone;</STRING>
+                <STRING>BigFight = 0;</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>//on passe en position d'attaque</STRING>
+                <STRING>bigFightEngaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setActivity(&quot;faction&quot;);</STRING>
+                <STRING>  ()setAttackable(1);</STRING>
+                <STRING>  BigFight = 1;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//le combat est termin&#xE9;, on retourne en formation initiale</STRING>
+                <STRING>bigFightDisengaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setActivity(&quot;normal&quot;);</STRING>
+                <STRING>  ()setAttackable(0);</STRING>
+                <STRING>  BigFight = 0;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//la m&#xE9;thode d'annihilation de l'entit&#xE9;</STRING>
+                <STRING>destroy()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setDespawnTime(100);</STRING>
+                <STRING>  ()downScaleHP(0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event timer_t0_triggered</STRING>
+                <STRING>//la super astuce de la mort pour essayer de tenir le boss au meme endroit</STRING>
+                <STRING>t0Triggered()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()waitInZone($zone);</STRING>
+                <STRING>  ()setTimer(300,0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_eliminated</STRING>
+                <STRING>//le boss est mort, on arrete tout</STRING>
+                <STRING>groupEliminated()</STRING>
+                <STRING>{</STRING>
+                <STRING>  parent.bossKilled();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_under_end</STRING>
+                <STRING>//le boss est sous l'assaut des joueurs</STRING>
+                <STRING>beginAttack()</STRING>
+                <STRING>{</STRING>
+                <STRING>  BigFight = 1;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_attack_end</STRING>
+                <STRING>//le boss n'est plus attaqu&#xE9;,on va lancer un timer pour v&#xE9;rifier si c'est toujours bon</STRING>
+                <STRING>endAttack()</STRING>
+                <STRING>{</STRING>
+                <STRING>  BigFight = 0;</STRING>
+                <STRING>  ()setTimer(3000,1);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event timer_t1_triggered</STRING>
+                <STRING>//on v&#xE9;rifie que le boss n'est toujours pas attaqu&#xE9;</STRING>
+                <STRING>t1Triggered()</STRING>
+                <STRING>{</STRING>
+                <STRING>  if ( BigFight == 0 )</STRING>
+                <STRING>  {</STRING>
+                <STRING>    parent.bigFightDisengaged();</STRING>
+                <STRING>  }</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>()waitInZone($zone);</STRING>
+                <STRING>()setTimer(300,0);</STRING>
+                <STRING>()setTimer(3000,1);</STRING>
+                <STRING></STRING>
+                <STRING>()setAggro(20,12);</STRING>
+                <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+                <STRING>()setFactionProp(&quot;ennemyFaction&quot;,&quot;Player&quot;);</STRING>
+                <STRING>()setAttackable(0);</STRING>
+                <STRING></STRING>
+                <STRING>()setDespawnTime(3000);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t0_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="427"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>t0triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="532"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>groupEliminated();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="536"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>beginAttack();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_attack_end</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="535"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>endAttack();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t1_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="534"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>t1Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>state_machine_zkod_boss_bandit_guardians</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="424"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="425"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="426"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>$type = parent.$SUBTYPE_GUARDIANS;</STRING>
+                <STRING>$faction = parent.$FACTION_BANDIT;</STRING>
+                <STRING>$zone = parent.$spawnzone;</STRING>
+                <STRING>BigFight = 0;</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>//on passe en position d'attaque</STRING>
+                <STRING>bigFightEngaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setAttackable(1);</STRING>
+                <STRING>  BigFight = 1;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//le combat est termin&#xE9;, on retourne en formation initiale</STRING>
+                <STRING>bigFightDisengaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setAttackable(0);</STRING>
+                <STRING>  BigFight = 0;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//la m&#xE9;thode d'annihilation de l'entit&#xE9;</STRING>
+                <STRING>destroy()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setDespawnTime(100);</STRING>
+                <STRING>  ()downScaleHP(0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event timer_t0_triggered</STRING>
+                <STRING>//la super astuce de la mort pour essayer de tenir le groupe au meme endroit</STRING>
+                <STRING>t0Triggered()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()waitInZone($zone);</STRING>
+                <STRING>  ()setTimer(300,0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_eliminated</STRING>
+                <STRING>//le groupe est mort</STRING>
+                <STRING>groupEliminated()</STRING>
+                <STRING>{</STRING>
+                <STRING>  parent.oneGuardianDead();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_under_end</STRING>
+                <STRING>//le groupe engage le combat, on pr&#xE9;vient tout le monde</STRING>
+                <STRING>beginAttack()</STRING>
+                <STRING>{</STRING>
+                <STRING>  parent.bigFightEngaged();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>()waitInZone($zone);</STRING>
+                <STRING>()setTimer(300,0);</STRING>
+                <STRING></STRING>
+                <STRING>()setAggro(15,12);</STRING>
+                <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+                <STRING>()setFactionProp(&quot;ennemyFaction&quot;,&quot;Player&quot;);</STRING>
+                <STRING>()setActivity(&quot;faction&quot;);</STRING>
+                <STRING>()setAttackable(0);</STRING>
+                <STRING></STRING>
+                <STRING>()setDespawnTime(1000);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t0_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="428"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>t0triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="530"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>groupEliminated();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>bot_begin_fight</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="537"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>beginAttack();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>state_machine_zkod_boss_bandit_roaming_guards</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="518"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="519"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="520"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>$type = parent.$SUBTYPE_ROAMING_GUARDS;</STRING>
+                <STRING>$faction = parent.$FACTION_BANDIT;</STRING>
+                <STRING>$roaming_flag = parent.$FLAG_ZONE_ROAMING_GUARDS;</STRING>
+                <STRING>$current_zone = parent.$spawnzone;</STRING>
+                <STRING>$destination_zone = &quot;&quot;;</STRING>
+                <STRING>BigFight = 0;</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>//on passe en position d'attaque</STRING>
+                <STRING>bigFightEngaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setAttackable(1);</STRING>
+                <STRING>  BigFight = 1;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//le combat est termin&#xE9;, on retourne en formation initiale</STRING>
+                <STRING>bigFightDisengaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setAttackable(0);</STRING>
+                <STRING>  BigFight = 0;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//la m&#xE9;thode d'annihilation de l'entit&#xE9;</STRING>
+                <STRING>destroy()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setDespawnTime(100);</STRING>
+                <STRING>  ()downScaleHP(0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//le groupe roam dans le coin</STRING>
+                <STRING>roam()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$roaming_flag,&quot;&quot;);</STRING>
+                <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event destination_reached</STRING>
+                <STRING>//le groupe a atteint la case et on l'envoit sur une autre case</STRING>
+                <STRING>destinationReached()</STRING>
+                <STRING>{</STRING>
+                <STRING>  $current_zone = $destination_zone;</STRING>
+                <STRING>  ()waitInZone($current_zone);</STRING>
+                <STRING>  roam();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_eliminated</STRING>
+                <STRING>//le groupe est mort</STRING>
+                <STRING>groupEliminated()</STRING>
+                <STRING>{</STRING>
+                <STRING>  parent.oneGuardDead();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>()waitInZone($current_zone);</STRING>
+                <STRING>()setTimer(300,0);</STRING>
+                <STRING></STRING>
+                <STRING>()setAggro(25,12);</STRING>
+                <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+                <STRING>()setFactionProp(&quot;ennemyFaction&quot;,&quot;Player&quot;);</STRING>
+                <STRING>()setActivity(&quot;faction&quot;);</STRING>
+                <STRING>()setAttackable(0);</STRING>
+                <STRING></STRING>
+                <STRING>()setDespawnTime(1000);</STRING>
+                <STRING></STRING>
+                <STRING>roam();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>destination_reached</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="521"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>destinationReached();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="542"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>groupEliminated();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>state_machine_zkod_boss_bandit_goo_spots</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="526"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="527"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="528"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+                <STRING>/////////////////////////////////////////////////</STRING>
+                <STRING>$type = parent.$SUBTYPE_GOO_SPOT;</STRING>
+                <STRING>$faction = parent.$FACTION_BANDIT;</STRING>
+                <STRING>BigFight = 1;</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>//on passe en position d'attaque</STRING>
+                <STRING>bigFightEngaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  BigFight = 1;</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//le combat est termin&#xE9;, on retourne en formation initiale</STRING>
+                <STRING>bigFightDisengaged()</STRING>
+                <STRING>{</STRING>
+                <STRING>  BigFight = 0;</STRING>
+                <STRING>  destroy();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//la m&#xE9;thode d'annihilation de l'entit&#xE9;</STRING>
+                <STRING>destroy()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()setDespawnTime(100);</STRING>
+                <STRING>  ()downScaleHP(0);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>//event group_eliminated</STRING>
+                <STRING>//le groupe est mort</STRING>
+                <STRING>groupEliminated()</STRING>
+                <STRING>{</STRING>
+                <STRING>  parent.oneGooSpotDestroyed();</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>////////////////////////////////////////////////</STRING>
+                <STRING></STRING>
+                <STRING>()setAggro(30,12);</STRING>
+                <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+                <STRING>()setFactionProp(&quot;ennemyFaction&quot;,&quot;Player&quot;);</STRING>
+                <STRING>()setActivity(&quot;faction&quot;);</STRING>
+                <STRING></STRING>
+                <STRING>()setDespawnTime(100);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="533"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>groupEliminated();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>dynamic_system</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>continent_name</NAME>
+        <STRING>zorai</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>boss_zkod_bandit</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="429"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>dynamic_region</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>dynamic_region_2</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="430"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>group_descriptions</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>group descriptions</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="432"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>bandit_boss</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="447"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_a2_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_super_bandit__mega_boss</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_boss_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="448"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>bandit_guardians</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="433"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_nuker_h_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_nuker_h_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="434"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_nuker_h_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_nuker_h_2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="442"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_nuker_f_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_nuker_f</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="441"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_healer_h_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_healer_h</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="440"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_healer_f_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_healer_f_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="439"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_healer_f_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_healer_f_2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="438"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_healer2_h_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_mezzer_h</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="437"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_healer2_f_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_mezzer_f</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="436"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_melee_h_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_melee_h</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="435"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>zorai_boss_guardian_melee_f_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>zkod_bandit_guards_melee_f</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_guards_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="443"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>bandit_goospots</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="444"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>object_spot_goo_special_74_e</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>Goo Spot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>boss_zkod_bandit_goospot_group</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="445"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>cell_zones</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>cell zones</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="431"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>cell_zone</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>cell_zone_2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="469"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimZone">
+              <PT X="8319.979492" Y="-1760.023682" Z="0.000000"/>
+              <PT X="8159.998047" Y="-1759.989380" Z="0.000000"/>
+              <PT X="8159.998047" Y="-1919.970581" Z="0.000000"/>
+              <PT X="8319.979492" Y="-1919.970581" Z="0.000000" SELECTED="true"/>
+<!--@hidden-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>cell</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>cell_2</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>geom_items</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>geom items</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="471"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8211.679688" Y="-1797.100220" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_21</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="491"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8211.505859" Y="-1816.260620" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_20</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="490"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8223.001953" Y="-1806.332031" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_19</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="489"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8224.917969" Y="-1816.608887" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_18</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="488"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8240.768555" Y="-1800.758179" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_17</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="487"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8247.213867" Y="-1789.958618" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_16</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="486"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8259.406250" Y="-1798.319458" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_15</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="485"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8275.256836" Y="-1808.596436" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_14</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="484"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8244.601563" Y="-1816.783081" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_13</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="483"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8260.277344" Y="-1818.525024" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_12</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="482"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8276.127930" Y="-1827.582520" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_11</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="481"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8292.500977" Y="-1841.343140" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_10</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="480"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8272.644531" Y="-1849.529785" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_9</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="479"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8276.999023" Y="-1867.296631" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_8</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="478"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8246.516602" Y="-1864.683838" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_7</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_guardians_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="477"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8253.135742" Y="-1881.405640" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_guardians_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="476"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8258.883789" Y="-1870.432007" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_guardians_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="475"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="8243.833984" Y="-1874.947266" Z="0.000000"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_npc_zone_44</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+                    <STRING>boss_zkod_bandit_boss_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>5</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="545"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8214.291992" Y="-1816.783203" Z="0.000000"/>
+                  <PT X="8222.479492" Y="-1817.131592" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_19</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="492"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8223.175781" Y="-1808.944824" Z="0.000000"/>
+                  <PT X="8224.743164" Y="-1814.344604" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="493"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8213.421875" Y="-1798.493774" Z="0.000000"/>
+                  <PT X="8220.911133" Y="-1804.416016" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_21</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="494"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8212.202148" Y="-1812.602783" Z="0.000000"/>
+                  <PT X="8214.640625" Y="-1807.377197" Z="0.000000"/>
+                  <PT X="8211.679688" Y="-1799.713135" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_22</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="495"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8227.989258" Y="-1814.741821" Z="0.000000"/>
+                  <PT X="8232.866211" Y="-1812.390259" Z="0.000000"/>
+                  <PT X="8241.575195" Y="-1815.264404" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_23</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="496"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8226.595703" Y="-1806.729370" Z="0.000000"/>
+                  <PT X="8237.395508" Y="-1802.635986" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_24</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="497"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8242.708984" Y="-1803.420288" Z="0.000000"/>
+                  <PT X="8243.840820" Y="-1812.565063" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_25</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="498"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8244.885742" Y="-1792.620850" Z="0.000000"/>
+                  <PT X="8242.273438" Y="-1796.888428" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_26</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="499"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8249.850586" Y="-1792.011230" Z="0.000000"/>
+                  <PT X="8257.252930" Y="-1794.972412" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_27</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="500"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8244.711914" Y="-1800.197876" Z="0.000000"/>
+                  <PT X="8255.772461" Y="-1799.065674" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_28</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="501"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8248.108398" Y="-1816.484131" Z="0.000000"/>
+                  <PT X="8256.121094" Y="-1817.529297" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_29</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="502"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8259.343750" Y="-1801.765625" Z="0.000000"/>
+                  <PT X="8259.430664" Y="-1815.090698" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_30</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="503"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8261.520508" Y="-1801.591431" Z="0.000000"/>
+                  <PT X="8271.449219" Y="-1807.165283" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_31</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="504"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8264.045898" Y="-1818.748535" Z="0.000000"/>
+                  <PT X="8272.929688" Y="-1818.313110" Z="0.000000"/>
+                  <PT X="8276.152344" Y="-1811.955322" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_32</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="505"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8277.720703" Y="-1811.519409" Z="0.000000"/>
+                  <PT X="8278.678711" Y="-1824.583252" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_33</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="506"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8262.567383" Y="-1821.970459" Z="0.000000"/>
+                  <PT X="8272.669922" Y="-1825.018677" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_34</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="507"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8274.934570" Y="-1831.028076" Z="0.000000"/>
+                  <PT X="8271.972656" Y="-1845.398315" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_35</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="508"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8276.066406" Y="-1851.233398" Z="0.000000"/>
+                  <PT X="8284.166016" Y="-1849.578735" Z="0.000000"/>
+                  <PT X="8291.830078" Y="-1844.788574" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_36</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="509"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8276.937500" Y="-1830.592529" Z="0.000000"/>
+                  <PT X="8288.520508" Y="-1839.737305" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_37</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="510"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8274.063477" Y="-1852.278564" Z="0.000000"/>
+                  <PT X="8277.373047" Y="-1863.513428" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_38</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="511"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8260.563477" Y="-1874.051636" Z="0.000000"/>
+                  <PT X="8276.675781" Y="-1871.177612" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_39</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="512"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8259.693359" Y="-1866.648804" Z="0.000000"/>
+                  <PT X="8260.563477" Y="-1855.936401" Z="0.000000"/>
+                  <PT X="8268.837891" Y="-1849.056152" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_40</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="514"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8249.242188" Y="-1865.864990" Z="0.000000"/>
+                  <PT X="8255.512695" Y="-1868.826050" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_41</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="515"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8254.990234" Y="-1878.406250" Z="0.000000"/>
+                  <PT X="8256.906250" Y="-1872.832275" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_42</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="516"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8246.208008" Y="-1869.016724" Z="0.000000"/>
+                  <PT X="8249.439453" Y="-1879.260498" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_43</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="517"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8243.484375" Y="-1870.978027" Z="0.000000"/>
+                  <PT X="8243.368164" Y="-1866.347046" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_45</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="546"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="8245.799805" Y="-1877.692871" Z="0.000000"/>
+                  <PT X="8248.924805" Y="-1880.703003" Z="0.000000" SELECTED="true"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_46</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="547"/>
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="470"/>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>property_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>property_rep</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_boss_group</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_guards_group</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_goospot_group</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_boss_zone</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_guardians_zone</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_roaming_guards_zone</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>boss_zkod_bandit_goo_spots_zone</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

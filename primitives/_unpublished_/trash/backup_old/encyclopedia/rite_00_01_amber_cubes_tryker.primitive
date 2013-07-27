@@ -1,0 +1,1065 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="1"/>
+<!--@selected-->
+    <PROPERTY TYPE="string">
+      <NAME>selected</NAME>
+      <STRING></STRING>
+    </PROPERTY>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>missions_editor_1</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>80395362</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>npc_holder.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;En parlant au barman de la capitale, vous allez d&#xE9;couvrir le secret de la connaissance.&quot; MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>fairhaven_barman_1</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;Discovering the Wisdom Chest&quot; MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_00_01</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_place</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>place_1 = place_fairhaven</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>place_name</NAME>
+              <STRING>place_fairhaven</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>place_1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>fairhaven_intendant</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>npc_1</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>fairhaven_guard_chief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>npc_2</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>fairhaven_messenger_1_t1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>npc_3</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>fairhaven_sage</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>npc_4</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_faction</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>faction_name</NAME>
+              <STRING>tryker</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>faction_1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_faction/fame</NAME>
+            <STRING>tryker 100000</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_mission_not_done</NAME>
+            <STRING>R_00_01_MATIS</STRING>
+            <STRING>R_00_01_ZORAI</STRING>
+            <STRING>R_00_01_FYROS</STRING>
+            <STRING>R_00_01_TRYKER</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_mission_not_running</NAME>
+            <STRING>R_00_01_MATIS</STRING>
+            <STRING>R_00_01_ZORAI</STRING>
+            <STRING>R_00_01_FYROS</STRING>
+            <STRING>R_00_01_TRYKER</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>appel_joueur_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>add compass $giver$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$giver$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Vous voulez me voir ?&quot; M_T2_BARMAN_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_fail</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>linear_dyn_chat_fail_intro_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Bienvenue, $player$. J'aime faire la connaissance </STRING>
+            <STRING>de mes compatriotes. Je mets un point d'honneur </STRING>
+            <STRING>a &#xE9;tancher toutes les soifs, y compris la soif </STRING>
+            <STRING>de connaissance. Parlons ensemble quelques </STRING>
+            <STRING>instants.\n</STRING>
+            <STRING>J'ai entendu dire que tu avais l'esprit aventureux. </STRING>
+            <STRING>Nous avons besoin d'homins tels que toi pour </STRING>
+            <STRING>rebatir notre civilisation, et retrouver ce qui </STRING>
+            <STRING>a &#xE9;t&#xE9; perdu ! Afin accomplir cette tache noble </STRING>
+            <STRING>entre toutes, il est bon de connaitre ce nouveau </STRING>
+            <STRING>monde dans lequel nous vivons, et de se rem&#xE9;morer </STRING>
+            <STRING>les &#xE9;v&#xE9;nements pass&#xE9;s qui nous ont amen&#xE9;s ici. </STRING>
+            <STRING>Il existe un moyen pour acqu&#xE9;rir ce savoir si </STRING>
+            <STRING>pr&#xE9;cieux : rassembler les cubes d'ambre du </STRING>
+            <STRING>Coffre de la sagesse.\n</STRING>
+            <STRING>L'intendant de la cit&#xE9; t'en dira davantage sur </STRING>
+            <STRING>les cubes et le Coffre, va le voir de ma part. </STRING>
+            <STRING>Nous nous reverrons, $player$, car je fais partie </STRING>
+            <STRING>de ceux qui conservent le savoir, et si tu t'en </STRING>
+            <STRING>montres digne, je serai honor&#xE9; de te le </STRING>
+            <STRING>transmettre, comme un h&#xE9;ritage.&quot; P_T2_BARMAN_1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>set_desc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_description</NAME>
+                <STRING>&quot;Vous allez acqu&#xE9;rir un coffret de la sagesse </STRING>
+                <STRING>pour entamer votre longue quete de la </STRING>
+                <STRING>connaissance.&quot; MIS_DESC_2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>set_desc_1</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>add compass $npc_1$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$npc_1$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>talk_to $npc_1$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$npc_1$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>DEFAULT_SENT_ME_TALKMENU $giver$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_continue</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>linear_dyn_chat_continue_step_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$npc_1$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Salut a toi. Ainsi, homin, tu souhaites en </STRING>
+            <STRING>savoir plus sur le Coffre de la sagesse ?\n</STRING>
+            <STRING>Le Coffre est la somme de nos connaissances, </STRING>
+            <STRING>il est le grand r&#xE9;ceptacle recevant les cubes </STRING>
+            <STRING>d'ambre. La magie des cubes a &#xE9;t&#xE9; d&#xE9;couverte </STRING>
+            <STRING>par les anciens, il y a tres longtemps, alors </STRING>
+            <STRING>qu'ils cherchaient un moyen de pr&#xE9;server de </STRING>
+            <STRING>l'&#xE9;preuve du temps et du feu leur inestimable </STRING>
+            <STRING>savoir. Ils ont appris a fa&#xE7;onner l'ambre et a </STRING>
+            <STRING>enfermer leurs connaissances a l'int&#xE9;rieur, </STRING>
+            <STRING>comme un insecte qui se trouve emprisonn&#xE9; dans </STRING>
+            <STRING>la r&#xE9;sine.\n</STRING>
+            <STRING>L'homin qui cherche a accroitre ses connaissances </STRING>
+            <STRING>doit donc poss&#xE9;der un coffret,  son propre </STRING>
+            <STRING>Coffre de la sagesse, et y conserver les cubes </STRING>
+            <STRING>d'ambre qu'il re&#xE7;oit ou d&#xE9;couvre par lui-meme. </STRING>
+            <STRING>Si $giver$ t'a envoy&#xE9; a moi, c'est que tu es </STRING>
+            <STRING>l'un de ces homins a la recherche de savoir. De </STRING>
+            <STRING>par ma fonction, j'ai la garde de nombreux cubes, </STRING>
+            <STRING>comme d'autres initi&#xE9;s. Je partage ces cubes </STRING>
+            <STRING>avec ceux qui passent avec succes les &#xE9;preuves </STRING>
+            <STRING>impos&#xE9;es par les initi&#xE9;s. En effet, </STRING>
+            <STRING>la connaissance est une chose pr&#xE9;cieuse, et nous </STRING>
+            <STRING>devons veiller a ce qu'elle ne tombe pas en de </STRING>
+            <STRING>mauvaises mains.\n</STRING>
+            <STRING>Si tu veux en savoir plus sur ces &#xE9;preuves, tu </STRING>
+            <STRING>dois rencontrer le chef des gardes de la ville. </STRING>
+            <STRING>Dis-lui que c'est moi qui t'envoie. Bonne chance </STRING>
+            <STRING>dans ta quete de sagesse, $player$.&quot; P_T2_INTENDANT_1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>add compass npc_2</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$npc_2$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$npc_2$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>DEFAULT_SENT_ME_TALKMENU $npc_1$ </STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_continue</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>linear_dyn_chat_continue_step_2</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$npc_2$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Eh bien, voila un homin curieux d'en apprendre </STRING>
+            <STRING>plus sur le monde qui l'entoure ! Mais la </STRING>
+            <STRING>connaissance a un prix, $player$.\n</STRING>
+            <STRING>Les initi&#xE9;s donnent des cubes d'ambre a ceux </STRING>
+            <STRING>qu'ils jugent dignes de confiance, et d&#xE9;sireux </STRING>
+            <STRING>de progresser. Afin de tester leur valeur et </STRING>
+            <STRING>leur d&#xE9;termination, les initi&#xE9;s leur font passer </STRING>
+            <STRING>des &#xE9;preuves, des rites, ou leur confient des </STRING>
+            <STRING>missions importantes. S'ils r&#xE9;ussissent, les </STRING>
+            <STRING>homins m&#xE9;ritants re&#xE7;oivent des cubes d'ambre, </STRING>
+            <STRING>et se voient apprendre des techniques particulieres, </STRING>
+            <STRING>ou encore attribuer des privileges.\n</STRING>
+            <STRING>Avant de passer les &#xE9;preuves des initi&#xE9;s, les </STRING>
+            <STRING>homins doivent prouver leur attachement a la </STRING>
+            <STRING>communaut&#xE9;. Pour cela, l'usage veut qu'ils </STRING>
+            <STRING>accomplissent des taches confi&#xE9;es par des </STRING>
+            <STRING>membres de cette communaut&#xE9;. Ces taches peuvent </STRING>
+            <STRING>etre de toute nature, allant de l'artisanat a </STRING>
+            <STRING>la guerre, en passant par le forage ou </STRING>
+            <STRING>l'exploration.\n</STRING>
+            <STRING>Pour obtenir ton propre coffret de la sagesse </STRING>
+            <STRING>et ton premier cube d'ambre, tu n'auras pas </STRING>
+            <STRING>r&#xE9;ellement besoin de passer d'&#xE9;preuve. En </STRING>
+            <STRING>revanche, afin de respecter les traditions, il </STRING>
+            <STRING>serait bon que tu accomplisses une tache pour </STRING>
+            <STRING>notre peuple. Va trouver $npc_3$, il a </STRING>
+            <STRING>toujours besoin d'homins pour l'aider dans son </STRING>
+            <STRING>travail. Parmi les taches qu'il te proposera, </STRING>
+            <STRING>choisis celle qui te convient.&quot; P_T2_GUARDCHIEF_1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_any</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_any_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>overload_objective</NAME>
+            <STRING>&quot;Do one task gived by $npc_3$&quot; O_ANY_MESSENGER_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$npc_3$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31433</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission _1</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31434</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_2</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31435</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission 3</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31436</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_4</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31437</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_5</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31438</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_6</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31439</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_7</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31440</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_8</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31441</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_9</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>do_mission</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>hide_obj</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>mission_names</NAME>
+                <STRING>C006V001_31442</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>do_mission_10</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_3</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$npc_2$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;J'ai accompli la tache&quot; M_T2_GUARD_CHIEF_1</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_continue</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>linear_dyn_chat_continue_step_3</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$npc_2$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Tres bien, $player$ ! Peu d'homins comprennent que le </STRING>
+            <STRING>savoir est un v&#xE9;ritable tr&#xE9;sor, qui m&#xE9;rite que </STRING>
+            <STRING>l'on se batte pour lui, qui demande des </STRING>
+            <STRING>sacrifices, mais qui apporte une grande force a </STRING>
+            <STRING>ceux qui se montrent dignes de lui.\n</STRING>
+            <STRING>Je per&#xE7;ois une farouche volont&#xE9; chez toi, nul </STRING>
+            <STRING>doute que tu sauras passer des &#xE9;preuves avec </STRING>
+            <STRING>succes ! Dans ce cas je serai peut-etre l'initi&#xE9; </STRING>
+            <STRING>qui te r&#xE9;compensera.\n</STRING>
+            <STRING>Il est temps pour toi d'obtenir ton </STRING>
+            <STRING>coffret de la sagesse, afin de commencer ta </STRING>
+            <STRING>longue quete. $npc_4$, le sage de $place_1$, le </STRING>
+            <STRING>plus v&#xE9;n&#xE9;rable des initi&#xE9;s, te le donnera. </STRING>
+            <STRING>A bientot, homin !&quot; P_T2_GUARDCHIEF_2</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_4</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$npc_4$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$npc_4$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>DEFAULT_SENT_ME_TALKMENU $npc_2$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_retry</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>linear_dyn_chat_retry_end_1</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$npc_4$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Je pr&#xE9;sume que tu as d&#xE9;ja rencontr&#xE9; certains </STRING>
+            <STRING>initi&#xE9;s. Tu sembles d&#xE9;sireux d'avancer sur la </STRING>
+            <STRING>voie de la connaissance, et je ne peux que t'en f&#xE9;liciter.\n</STRING>
+            <STRING>En tant que gardien du savoir du peuple $faction_1$, </STRING>
+            <STRING>je te confie ce coffret de la sagesse. Tu conserveras </STRING>
+            <STRING>a l'int&#xE9;rieur les cubes d'ambre donn&#xE9;s par les </STRING>
+            <STRING>initi&#xE9;s. Prends &#xE9;galement ce premier cube, afin </STRING>
+            <STRING>de te souvenir de ce que tu as appris </STRING>
+            <STRING>aujourd'hui.\n</STRING>
+            <STRING>Bonne chance, $player$, puisses-tu trouver ce </STRING>
+            <STRING>que tu cherches sur les chemins de la sagesse !&quot; P_T2_SAGE_1</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_14</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>recv_fame</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>faction</NAME>
+                <STRING>tryker</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>value</NAME>
+                <STRING>20</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

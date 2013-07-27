@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.6 $" State="modified">
+  <PARENT Filename="_gfp2l.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="fyros launcher ammo slashing"/>
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="family" Value="ammo"/>
+      <ATOM Name="ItemType" Value="Launcher ammo"/>
+      <ATOM Name="CraftPlan" Value="bcfpea12.sbrick"/>
+    </STRUCT>
+    <STRUCT Name="ammo">
+      <ATOM Name="damage type" Value="Slashing"/>
+      <ATOM Name="long range limit" Value="medium"/>
+      <ATOM Name="medium range limit" Value="0.5*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="short range limit" Value="0.3*&quot;ammo.long range limit&quot;"/>
+      <ATOM Name="rate of fire" Value="2"/>
+      <ATOM Name="latency" Value="6"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Nov 14 12:15:20 2002 (favre) .ammo.medium range limit = 0.5*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Thu Nov 14 12:15:20 2002 (favre) .ammo.short range limit = 0.3*&amp;amp;quot;ammo.long range limit&amp;amp;quot;
+Mon Jan 27 10:27:01 2003 (favre) .ammo.weapon type = 
+Tue Sep 16 14:27:10 2003 (coutelas) .basics.ItemType = Launcher ammo
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Ammo jacket
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 1 Family = Wood
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Explosive
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 2 Property = BurnWithFlame
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 3 = Raw Material for Explosive
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.MP 3 Property = BurnWithFlame
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Create.Quantity 3 = 1
+Tue Sep 16 15:49:15 2003 (coutelas) .faber.Skill = fyros launcher ammo craft
+Tue Sep 16 18:18:24 2003 (coutelas) .ammo.damage type = Slashing
+Tue Sep 16 18:18:24 2003 (coutelas) .ammo.weapon type = autolaunch fyros
+Tue Sep 16 18:18:24 2003 (coutelas) .basics.name = fyros launcher ammo slashing
+Tue Sep 16 18:18:24 2003 (coutelas) .faber.Skill = fyros special launcher slashing ammo craft
+Fri Sep 19 17:19:10 2003 (coutelas) .ammo.weapon type = launcher fyros
+Mon Sep 27 14:13:55 2004 (peloille) .ammo.magazine = </LOG>
+</FORM>

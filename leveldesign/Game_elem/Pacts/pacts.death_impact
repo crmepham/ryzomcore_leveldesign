@@ -1,9 +1,110 @@
 <?xml version="1.0"?>
-<FORM Revision="" State="modified">
+<FORM Revision="$Revision: 1.5 $" State="modified">
+  <STRUCT>
+    <ARRAY Name="death_impact">
+      <STRUCT Name="Type1">
+        <ATOM Name="Name" Value="pact level 1"/>
+      </STRUCT>
+      <STRUCT Name="Type2">
+        <ATOM Name="HitPoints" Value="-1"/>
+        <ATOM Name="Stamina" Value="0"/>
+        <ATOM Name="Skills" Value="-1"/>
+        <ATOM Name="Duration" Value="300"/>
+        <ATOM Name="Name" Value="pact level 2"/>
+      </STRUCT>
+      <STRUCT Name="Type3">
+        <ATOM Name="HitPoints" Value="-2"/>
+        <ATOM Name="Stamina" Value="-1"/>
+        <ATOM Name="Sap" Value="0"/>
+        <ATOM Name="Skills" Value="-2"/>
+        <ATOM Name="Duration" Value="300"/>
+        <ATOM Name="Name" Value="pact level 3"/>
+      </STRUCT>
+      <STRUCT Name="Type4">
+        <ATOM Name="HitPoints" Value="-3"/>
+        <ATOM Name="Stamina" Value="-2"/>
+        <ATOM Name="Sap" Value="-1"/>
+        <ATOM Name="Skills" Value="-3"/>
+        <ATOM Name="Duration" Value="300"/>
+        <ATOM Name="Name" Value="pact level 4"/>
+      </STRUCT>
+      <STRUCT Name="Type5">
+        <ATOM Name="HitPoints" Value="-4"/>
+        <ATOM Name="Stamina" Value="-3"/>
+        <ATOM Name="Sap" Value="-2"/>
+        <ATOM Name="Skills" Value="-4"/>
+        <ATOM Name="Duration" Value="300"/>
+        <ATOM Name="Name" Value="pact level 5"/>
+      </STRUCT>
+      <STRUCT Name="Type6">
+        <ATOM Name="HitPoints" Value="-5"/>
+        <ATOM Name="Stamina" Value="-4"/>
+        <ATOM Name="Sap" Value="-3"/>
+        <ATOM Name="Skills" Value="-5"/>
+        <ATOM Name="Duration" Value="300"/>
+        <ATOM Name="Name" Value="pact level 6"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="icon" Value="CO_parchemin.tga"/>
+    <ATOM Name="icon_background" Value="BK_generic.tga"/>
+  </STRUCT>
   <STRUCT/>
   <STRUCT/>
   <STRUCT/>
   <STRUCT/>
-  <STRUCT/>
-  <LOG></LOG>
+  <LOG>Tue Jul 02 10:31:59 2002 (saffray) .death_impact[0] Renamed = Type1
+Tue Jul 02 10:31:59 2002 (saffray) .death_impact[1] Renamed = Type2
+Tue Jul 02 10:31:59 2002 (saffray) .death_impact[2] Renamed = Type3
+Tue Jul 02 10:31:59 2002 (saffray) .death_impact[3] Renamed = Type4
+Tue Jul 02 10:31:59 2002 (saffray) .death_impact[4] Renamed = Type5
+Tue Jul 02 10:31:59 2002 (saffray) .death_impact[5] Renamed = Type6
+Tue Jul 02 10:31:59 2002 (saffray) formName Resized = 6
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[1].HitPoints = -1
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[1].Skills = -1
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[1].Stamina = -0
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[2].HitPoints = -2
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[2].Sap = 0
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[2].Skills = -2
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[2].Stamina = -1
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[3].HitPoints = -3
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[3].Sap = -1
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[3].Skills = -3
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[3].Stamina = -2
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[4].HitPoints = -4
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[4].Sap = -2
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[4].Skills = -4
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[4].Stamina = -3
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[5].HitPoints = -5
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[5].Sap = -3
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[5].Skills = -5
+Tue Jul 02 11:03:55 2002 (saffray) .death_impact[5].Stamina = -4
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[1].Duration = 300
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[1].Stamina = 0
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[2].Duration = 300
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[3].Duration = 300
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[4].Duration = 300
+Tue Jul 02 23:03:24 2002 (saffray) .death_impact[5].Duration = 300
+Wed Jul 03 14:44:33 2002 (saffray) .death_impact[1].Duration = 5
+Wed Jul 03 14:44:33 2002 (saffray) .death_impact[2].Duration = 5
+Wed Jul 03 14:44:33 2002 (saffray) .death_impact[3].Duration = 5
+Wed Jul 03 14:44:33 2002 (saffray) .death_impact[4].Duration = 5
+Wed Jul 03 14:44:33 2002 (saffray) .death_impact[5].Duration = 5
+Wed Jul 03 18:20:23 2002 (saffray) .death_impact[1].Duration = 300
+Wed Jul 03 18:20:23 2002 (saffray) .death_impact[2].Duration = 300
+Wed Jul 03 18:20:23 2002 (saffray) .death_impact[3].Duration = 300
+Wed Jul 03 18:20:23 2002 (saffray) .death_impact[4].Duration = 300
+Wed Jul 03 18:20:23 2002 (saffray) .death_impact[5].Duration = 300
+Fri Feb 28 14:50:46 2003 (receveur) .death_impact[1].Name = pact level 1
+Fri Feb 28 14:50:46 2003 (receveur) .death_impact[2].Name = pact level 2
+Fri Feb 28 14:50:46 2003 (receveur) .death_impact[3].Name = pact level 3
+Fri Feb 28 14:50:46 2003 (receveur) .death_impact[4].Name = pact level 4
+Fri Feb 28 14:50:46 2003 (receveur) .death_impact[5].Name = pact level 5
+Fri Feb 28 14:51:42 2003 (receveur) .icon = CO_parchemin.tga
+Fri Feb 28 14:52:57 2003 (receveur) .icon_background = BK_generic.tga
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[0].Name = pact level 1
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[1].Name = pact level 2
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[2].Name = pact level 3
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[3].Name = pact level 4
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[4].Name = pact level 5
+Fri Feb 28 15:30:33 2003 (receveur) .death_impact[5].Name = pact level 6</LOG>
 </FORM>

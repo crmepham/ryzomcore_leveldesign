@@ -1,0 +1,723 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="1"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>MISSIONS_ZORAI_NEWBIELAND</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_remove_from_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>urban_newbieland.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>"Learn about magic" MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>"Magic tutorial" MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>NEWBIELAND_TUTORIAL_MAGIC_ZORAI</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>"En savoir plus sur la magie." P_AUTO_MENU</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>replayable</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_function</NAME>
+              <STRING>fct_sage</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>nb_zorai_leader</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_continue</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>INTRO</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>"Tout comme les artisans utilisent la chair et les os des animaux et les tr&#xE9;sors des plantes et de la terre, un vrai mage est un artisan des sorts." INTRO</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>QUESTION</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>"As tu d&#xE9;j&#xE0; essay&#xE9; ceci : as tu d&#xE9;j&#xE0; cr&#xE9;e tes propres sorts? \nAs-tu compris le processus de cr&#xE9;ation ?" QUESTION</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>RESUME1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>pre_actions</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission_objectives</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>objectives</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>talk_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>NEWBIELAND_HUNTERS_AND_PREY_RESUME $givervar$</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>actions</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>post_actions</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>QUESTION</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>YES</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>"Oui, je le connais" YES</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>linear_dyn_chat_continue</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>GRATS</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>"Ah, je suis ravi. \nC'est une connaissance importante, qui s'applique &#xE0; de nombreuses choses. \nTout comme tu peux cr&#xE9;er tes propres sorts, un combattant peut &#xE9;galement pr&#xE9;parer ses techniques utilis&#xE9;es en combat, un r&#xE9;colteur peut r&#xE9;gler les m&#xE9;thodes utilis&#xE9;es pour trouver et extraire les ressources, et un artisan peut d&#xE9;cider des sp&#xE9;cificit&#xE9;s de ses objets cr&#xE9;&#xE9;s." GRATS</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>end</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>NO</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>"Non, pas du tout" NO</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>QUESTION_START</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>"Bien, il est temps que tu apprennes. \nSais-tu au moins comment commencer la proc&#xE9;dure ?" QUESTION_START</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>RESUME2</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>actions</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>pre_actions</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>mission_objectives</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>objectives</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>talk_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>NEWBIELAND_HUNTERS_AND_PREY_RESUME $givervar$</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>actions</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>post_actions</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>QUESTION_START</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>YES</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>NEWBIELAND_TUTORIAL_MAGIC_ZORAI_OTHER_YES</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>QUESTION_PROBLEM</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>"Alors, quel est ton probl&#xE8;me ?" QUESTION_PROBLEM</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>RESUME3</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>actions</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>pre_actions</STRING>
+                        </PROPERTY>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>mission_objectives</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>objectives</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>talk_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>npc_name</NAME>
+                            <STRING>$givervar$</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string_array">
+                            <NAME>phrase</NAME>
+                            <STRING>NEWBIELAND_HUNTERS_AND_PREY_RESUME $givervar$</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>actions</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>post_actions</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>QUESTION_PROBLEM</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>PROBLEM_CANTCAST</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>"Je n'arrive pas &#xE0; lancer un sort." PROBLEM_CANTCAST</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>linear_dyn_chat_continue</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>PROBLEM_CANTCAST_ANS</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>"Ah, je vois. \nTu dois savoir que pour chaque option, il y'a un co&#xFB;t, et souvent plusieurs. Pour cr&#xE9;er un sort, tu dois d&#xE9;cider quel prix tu es pr&#xEA;t &#xE0; payer, et ajouter des cr&#xE9;dits jusqu'&#xE0; ce qu'ils &#xE9;galent le co&#xFB;t. \nDans certains cas, un sort fonctionnera avec plus de cr&#xE9;dits que pr&#xE9;vu, c'est un bonus de difficult&#xE9;.{break}Il est possible que tu n'aies pas encore assez de cr&#xE9;dits pour payer le co&#xFB;t n&#xE9;cessaire au pouvoir que tu d&#xE9;sires. \nLa patience, les &#xE9;tudes, et apprendre de nouvelles comp&#xE9;tences aupr&#xE8;s des entra&#xEE;neurs augmentera tes possibilit&#xE9;s, mon ami." PROBLEM_CANTCAST_ANS</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>OTHER_QUESTION</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>PROBLEM_SPELL</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>"Je n'arrive pas &#xE0; cr&#xE9;er un sort qui fait ce que je veux." PROBLEM_SPELL</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>linear_dyn_chat_continue</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>PROBLEM_SPELL_ANS</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>"La magie est puissante, mais elle ne peut pas tout faire, et chaque nouvelle t&#xE2;che demande un apprentissage difficile. \nPendant ton s&#xE9;jour ici, je pourrais t'apprendre &#xE0; manipuler le froid, l'acide, et l'enracinement. A infliger la peur &#xE0; tes ennemis, &#xE0; d&#xE9;tourner leur attention, o&#xF9; les figer sur place, et surtout &#xE0; soigner tes amis de leurs blessures et leur fatigue. \nIl y'a d'autres nombreux sorts que tu apprendras, mais tu seras loin de nous d'ici l&#xE0;. \nPour l'instant, profite des comp&#xE9;tences qui te sont accessibles." PROBLEM_SPELL_ANS</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>OTHER_QUESTION</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>NO</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>NEWBIELAND_TUTORIAL_MAGIC_ZORAI_OTHER_NO</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>linear_dyn_chat_continue</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>QUESTION_START_NO</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>"Tr&#xE8;s bien. Tu devrais commencer par examiner un sort existant. \nS&#xE9;lectionnes-en un que tu poss&#xE8;des d&#xE9;j&#xE0; dans ta barre d'action. \nPointe sur l'ic&#xF4;ne avec ta souris et clique avec le bouton droit et choisi '&#xE9;diter'. \nClique sur les diff&#xE9;rentes options et cr&#xE9;dits qui sont d&#xE9;j&#xE0; disponibles, et clique sur 'Ajouter option' et 'Ajouter cr&#xE9;dit'. \nExp&#xE9;rimente. \nCe qui est important c'est qu'en bas de la fen&#xEA;tre tu peux voir si tes cr&#xE9;dits &#xE9;galent ou exc&#xE8;dent le co&#xFB;t de tes options. \nPour cr&#xE9;er un nouveau sort, clique droit sur une case vide, et choisis 'Nouvelle Action'" QUESTION_START_NO</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>OTHER_QUESTION</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>BYE</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>"Je n'ai pas le temps. Au revoir." BYE</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>end</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>OTHER_QUESTION</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>"Veux tu que je r&#xE9;p&#xE8;te ?" OTHER_QUESTION</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>end</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>YES</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>"Oui." OTHER_YES</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>QUESTION</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>NO</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>"Non." OTHER_NO</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>end</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>end</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

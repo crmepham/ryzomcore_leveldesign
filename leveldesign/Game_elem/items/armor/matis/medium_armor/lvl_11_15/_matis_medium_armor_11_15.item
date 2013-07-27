@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <PARENT Filename="_medium_armor.item"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <STRUCT Name="EquipmentInfo">
+        <STRUCT Name="EquipmentModifier">
+          <ARRAY Name="ScoresModifier">
+            <STRUCT Name="stamina">
+              <ATOM Name="Score" Value="stamina"/>
+              <ATOM Name="Efficiency" Value="(&quot;basics.quality level&quot;/3)/10"/>
+            </STRUCT>
+          </ARRAY>
+          <ATOM Name="LevelMini" Value="$filename"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="map_variant" Value="Medium Quality"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Skill" Value="make floral pattern living clothes"/>
+      <ATOM Name="Job" Value="Faber - Flower Master"/>
+      <ATOM Name="Race" Value="Matis"/>
+      <ATOM Name="Role Master" Value="Player guild"/>
+      <ATOM Name="Price" Value="0.1*Standart_prices*16"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="int ((&quot;Item STA High&quot;*0.6)/2)"/>
+        <ATOM Name="Cost weight" Value="0.3"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4+3)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+        <ATOM Name="Difficulty weight" Value="0.3"/>
+        <ATOM Name="Execution length" Value="15"/>
+        <ATOM Name="MP 3" Value="forest_kitiharak_silk_glands.item"/>
+        <ATOM Name="Quantity 3" Value="2"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 06 12:08:42 2002 (mauduit) .3d.map_variant = Low Quality
+Tue Aug 06 13:41:11 2002 (mauduit) .3d.map_variant = Medium Quality
+Tue Aug 06 16:33:28 2002 (mauduit) Form Parents = 
+Wed Feb 12 11:24:34 2003 (receveur) .basics.EquipmentInfo.EquipmentModifier.LevelMini = $filename
+Wed Feb 12 11:28:53 2003 (receveur) .basics.EquipmentInfo.EquipmentModifier.Bonus = round(&quot;basics.quality level&quot;/2)
+Wed Feb 12 11:29:16 2003 (receveur) .basics.EquipmentInfo.EquipmentModifier.ScoresModifier[0] = hit points
+Wed Feb 12 11:29:16 2003 (receveur) .basics.EquipmentInfo.EquipmentModifier.ScoresModifier[0] Renamed = hp
+Wed Feb 12 11:29:16 2003 (receveur) formName Resized = 1
+Wed Feb 26 13:41:39 2003 (favre) .faber.Race = Matis
+Wed Feb 26 13:41:39 2003 (favre) .faber.Skill = make floral pattern living clothes
+Fri Mar 07 14:52:22 2003 (receveur) formName Pasted = 
+Thu Jun 05 17:13:34 2003 (receveur) Form Parents = </LOG>
+</FORM>

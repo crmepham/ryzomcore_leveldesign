@@ -1,0 +1,147 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.7 $" State="modified">
+  <PARENT Filename="_career_caster_attack.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_will"/>
+      <STRUCT Name="training_well_balanced"/>
+      <STRUCT Name="training_intelligence"/>
+      <STRUCT Name="training_hp_4"/>
+      <STRUCT Name="training_seve_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_sta_4"/>
+      <STRUCT Name="training_magic_resist_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_impact_resist_3"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="homin_consider_weapon"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="dagger">
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="pistol"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="attack_kami_knowledge"/>
+      <STRUCT Name="bleeding"/>
+      <STRUCT Name="slowing_life"/>
+      <STRUCT Name="slowing_breath"/>
+      <STRUCT Name="numb"/>
+      <STRUCT Name="visual_withering">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="hear_withering">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="tactile_withering">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="desert_kamis_knowledge">
+        <ATOM Name="Skill" Value="desert kamis knowledge"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="desert">
+        <ATOM Name="Skill" Value="desert"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="fyros">
+        <ATOM Name="Skill" Value="fyros"/>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Caster Attack - Witherer"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 13:49:11 2003 (favre) .Skills[0] Renamed = training_will
+Tue Jan 28 13:49:11 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Tue Jan 28 13:49:11 2003 (favre) .Skills[11] Renamed = homin_consider_weapon
+Tue Jan 28 13:49:11 2003 (favre) .Skills[12] Renamed = hand_to_hand
+Tue Jan 28 13:49:11 2003 (favre) .Skills[13] Renamed = dagger
+Tue Jan 28 13:49:11 2003 (favre) .Skills[14] Renamed = pistol
+Tue Jan 28 13:49:11 2003 (favre) .Skills[15] Renamed = light_armour_wear
+Tue Jan 28 13:49:11 2003 (favre) .Skills[16] Renamed = attack_kami_knowledge
+Tue Jan 28 13:49:11 2003 (favre) .Skills[17] Renamed = bleeding
+Tue Jan 28 13:49:11 2003 (favre) .Skills[18] Renamed = slowing_life
+Tue Jan 28 13:49:11 2003 (favre) .Skills[19] Renamed = slowing_breath
+Tue Jan 28 13:49:11 2003 (favre) .Skills[1] Renamed = training_well_balanced
+Tue Jan 28 13:49:11 2003 (favre) .Skills[20] Renamed = numb
+Tue Jan 28 13:49:11 2003 (favre) .Skills[21] Renamed = visual_withering
+Tue Jan 28 13:49:11 2003 (favre) .Skills[22] Renamed = hear_withering
+Tue Jan 28 13:49:11 2003 (favre) .Skills[23] Renamed = tactile_withering
+Tue Jan 28 13:49:11 2003 (favre) .Skills[24] Renamed = desert_kamis_knowledge
+Tue Jan 28 13:49:11 2003 (favre) .Skills[24].Associated Characteristics[0] = empathie
+Tue Jan 28 13:49:11 2003 (favre) .Skills[24].Associated Characteristics[0] Renamed = empathie
+Tue Jan 28 13:49:11 2003 (favre) .Skills[24].Skill = desert kamis knowledge
+Tue Jan 28 13:49:11 2003 (favre) .Skills[24].Skill type for role = job
+Tue Jan 28 13:49:11 2003 (favre) .Skills[25] Renamed = desert
+Tue Jan 28 13:49:11 2003 (favre) .Skills[25].Skill = desert
+Tue Jan 28 13:49:11 2003 (favre) .Skills[25].Skill type for role = generic
+Tue Jan 28 13:49:11 2003 (favre) .Skills[26] Renamed = fyros
+Tue Jan 28 13:49:11 2003 (favre) .Skills[26].Skill = fyros
+Tue Jan 28 13:49:11 2003 (favre) .Skills[26].Skill type for role = generic
+Tue Jan 28 13:49:11 2003 (favre) .Skills[2] Renamed = training_intelligence
+Tue Jan 28 13:49:11 2003 (favre) .Skills[3] Renamed = training_hp_4
+Tue Jan 28 13:49:11 2003 (favre) .Skills[4] Renamed = training_seve_1
+Tue Jan 28 13:49:11 2003 (favre) .Skills[5] Renamed = training_sta_4
+Tue Jan 28 13:49:11 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Tue Jan 28 13:49:11 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Tue Jan 28 13:49:11 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Tue Jan 28 13:49:11 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Tue Jan 28 13:49:11 2003 (favre) formName Deleted = 
+Tue Jan 28 13:49:11 2003 (favre) formName Resized = 1
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27] Renamed = first_aid
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Associated Characteristics[0] = perception
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Associated Characteristics[0] Renamed = perception
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Associated Characteristics[1] = agility
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Associated Characteristics[1] Renamed = agility
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Skill = first aid
+Tue Jan 28 13:51:21 2003 (favre) .Skills[27].Skill type for role = job
+Tue Jan 28 13:51:21 2003 (favre) formName Pasted = 
+Tue Jan 28 13:51:21 2003 (favre) formName Resized = 2
+Tue Jan 28 13:53:41 2003 (favre) .Skills[25].Skill type for role = cultural
+Tue Jan 28 13:53:41 2003 (favre) .Skills[26].Skill type for role = cultural
+Tue Jan 28 14:26:33 2003 (favre) formName Pasted = 
+Wed Feb 12 16:59:59 2003 (favre) .Job = Caster Attack - Witherer
+Thu Mar 06 15:41:01 2003 (favre) .Skills[6] Renamed = training_magic_resist_1
+Thu Mar 06 15:41:01 2003 (favre) .Skills[7] Renamed = training_impact_resist_3
+Wed Apr 09 22:34:03 2003 (Cohen) .Skills[21].Skill type for role = job
+Wed Apr 09 22:34:12 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:34:24 2003 (Cohen) .Skills[23].Skill type for role = job
+Tue Apr 15 12:10:07 2003 (favre) .Skills[25].Skill type for role = generic
+Fri Apr 18 18:08:14 2003 (favre) .Skills[21].Skill type for role = master
+Fri Apr 18 18:08:14 2003 (favre) .Skills[22].Skill type for role = master
+Fri Apr 18 18:08:14 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 19:44:00 2003 (favre) .Skills[21].Level minimum = 5
+Fri Apr 18 19:44:00 2003 (favre) .Skills[22].Level minimum = 5
+Fri Apr 18 19:44:00 2003 (favre) .Skills[23].Level minimum = 5
+Tue Apr 29 16:29:13 2003 (favre) .NbSkillMasterNeeded = 5
+Tue Apr 29 16:33:29 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 16:34:57 2003 (favre) .Skills[13].Skill type for role = master
+Tue Apr 29 17:32:05 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 17:32:11 2003 (favre) .Skills[6].Skill type for role = job</LOG>
+</FORM>

@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_creature_armor.item"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Value="Chest"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="armor">
+      <ATOM Name="Armor category" Value="Heavy"/>
+      <ARRAY Name="protection type">
+        <ATOM Name="p" Value="Piercing"/>
+        <ATOM Name="b" Value="Blunt"/>
+      </ARRAY>
+      <ATOM Name="protection" Value="Heavy"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="PR_MO_phytopsy_Boss.shape"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Thu Feb 06 11:22:42 2003 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] = Chest
+Thu Feb 06 11:22:42 2003 (receveur) formName Resized = 1
+Thu Feb 06 11:23:15 2003 (receveur) .armor.Armor category = Heavy
+Thu Feb 06 11:23:15 2003 (receveur) .armor.protection = Heavy
+Thu Feb 06 11:23:15 2003 (receveur) .armor.protection type[0] = Piercing
+Thu Feb 06 11:23:15 2003 (receveur) .armor.protection type[0] Renamed = p
+Thu Feb 06 11:23:15 2003 (receveur) .armor.protection type[1] = Blunt
+Thu Feb 06 11:23:15 2003 (receveur) .armor.protection type[1] Renamed = b
+Thu Feb 06 11:23:15 2003 (receveur) formName Resized = 2
+Thu Feb 27 15:25:55 2003 (tran) .3d.shape = PR_MO_phytopsy.shape</LOG>
+</FORM>

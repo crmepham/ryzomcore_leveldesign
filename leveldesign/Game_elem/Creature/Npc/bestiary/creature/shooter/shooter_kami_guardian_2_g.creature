@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="fkgkmb.creature"/>
+  <PARENT Filename="_fame_kami.creature"/>
+  <PARENT Filename="kami_guardian_2.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Level" Value="30"/>
+      <ATOM Name="PlayerSkillLevel" Value="300"/>
+      <ATOM Name="NbPlayers" Value="100"/>
+      <ATOM Name="PlayerHpLevel" Value="30"/>
+      <ATOM Name="NbHitToKillPlayer" Value="10"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.005769231"/>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="1.66"/>
+        <ATOM Name="RunSpeed" Value="6"/>
+      </STRUCT>
+      <ATOM Name="life" Value="1042500"/>
+      <ATOM Name="AttackSpeed" Value="3"/>
+      <ATOM Name="LifeRegen" Value="2673.076923"/>
+      <ATOM Name="AttackLevel" Value="300"/>
+      <ATOM Name="DefenseLevel" Value="290"/>
+      <ATOM Name="XPLevel" Value="30"/>
+      <ATOM Name="TauntLevel" Value="30"/>
+      <ATOM Name="RegionForce" Value="6"/>
+      <ATOM Name="ForceLevel" Value="8"/>
+      <ATOM Name="DodgeAsDefense" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1.3"/>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="XPGainCoef" Value="100"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="DistModulator" Value="0.1"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingFactor" Value="40"/>
+      <ATOM Name="SlashingFactor" Value="40"/>
+      <ATOM Name="BluntFactor" Value="40"/>
+      <ATOM Name="RotFactor" Value="15"/>
+      <ATOM Name="AcidFactor" Value="50"/>
+      <ATOM Name="ColdFactor" Value="50"/>
+      <ATOM Name="FireFactor" Value="20"/>
+      <ATOM Name="PoisonFactor" Value="20"/>
+      <ATOM Name="ElectricityFactor" Value="50"/>
+      <ATOM Name="ShockFactor" Value="20"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="32800"/>
+      <ATOM Name="Sleep" Value="320"/>
+      <ATOM Name="Stun" Value="320"/>
+      <ATOM Name="Root" Value="32800"/>
+      <ATOM Name="Blind" Value="32800"/>
+      <ATOM Name="Snare" Value="32800"/>
+      <ATOM Name="Slow" Value="300"/>
+      <ATOM Name="Acid" Value="300"/>
+      <ATOM Name="Cold" Value="300"/>
+      <ATOM Name="Electricity" Value="300"/>
+      <ATOM Name="Fire" Value="300"/>
+      <ATOM Name="Poison" Value="300"/>
+      <ATOM Name="Rot" Value="250"/>
+    </STRUCT>
+    <ATOM Name="action_cfg" Value="1010f"/>
+    <ATOM Name="item_right" Value=" .sitem"/>
+    <ATOM Name="item_left" Value=" .sitem"/>
+    <ATOM Name="creature_level" Value="30"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>

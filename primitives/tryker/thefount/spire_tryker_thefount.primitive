@@ -1,0 +1,120 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="13"/>
+    <CHILD TYPE="CPrimPoint">
+      <PT X="14969.369" Y="-34636.227" Z="0.000000"/>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>spire</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>effect</NAME>
+        <STRING>TotemStatsFoc</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>spire_thefount</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string_array">
+        <NAME>neighbours</NAME>
+        <STRING>spire_restingwater</STRING>
+        <STRING>spire_bountybeaches</STRING>
+
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>sheet_socle</NAME>
+        <STRING>spire_neutral</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string_array">
+        <NAME>sheet_spire</NAME>
+        <STRING>kami:object_spire_fx_ka_raise_dexterity</STRING>
+        <STRING>karavan:object_spire_fx_ca_raise_dexterity</STRING>
+
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="6"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_group_event_handler</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>event</NAME>
+          <STRING>start_of_state</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="7"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>action</NAME>
+            <STRING>code</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_event_handler_action</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>parameters</NAME>
+            <STRING>$region = &quot;thefount&quot;;</STRING>
+            <STRING>$continent = &quot;tryker&quot;;</STRING>
+            <STRING>()import(&quot;script_spire_start_of_state&quot;);</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_group_event_handler</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>event</NAME>
+          <STRING>user_event_1</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="8"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>action</NAME>
+            <STRING>code</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_event_handler_action</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>parameters</NAME>
+            <STRING>()import(&quot;script_spire_user_event_1&quot;);</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

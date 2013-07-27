@@ -1,0 +1,1943 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="1"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>missions_editor</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>missions_editor_1</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_fyros_dunesofexil.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>&quot;Passer des &#xE9;preuves destin&#xE9;es &#xE0; mieux connaitre $crea_kitin.pda$ $crea_kitin.p$&quot; MIS_DESC</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_rite</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>&quot;A la d&#xE9;couverte des $crea_kitin.p$&quot; MIS_TITLE</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_06_18</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>50000</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>fame_reward</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>300000</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>fame_requisit</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_sbrick</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sbrick_sheet</NAME>
+              <STRING>bthp12</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>brick_reward</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_function</NAME>
+              <STRING>fct_fb_guardchief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>dyron_guard_chief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>fyros_hunter_f3</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>chasseur</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_faction</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>faction_name</NAME>
+              <STRING>fyros</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>faction</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_place</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>place_name</NAME>
+              <STRING>region_imperialdunes</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>lieu_imperialdunes</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_place</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>place_name</NAME>
+              <STRING>region_thescorchedcorridor</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>lieu_scorchedcorridor</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitin</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kitin</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Pucetron</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kipee</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0590ckhcb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kipee</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitifly</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kizoar</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0606ckicb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kizoar</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitinokto</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kiban</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0580ckgcb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kiban</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitimandib</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kincher</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0585ckdcb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kincher</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitikil</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kipesta</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0593ckjcb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kipesta</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitinega</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kirosta</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_item</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>item_sheet</NAME>
+              <STRING>m0600ckfcb01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>mand_kirosta</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitinagan</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kipucka</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>Kitihank</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kinrey</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_race</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>race</NAME>
+              <STRING>race_c5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>crea_kidinak</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>qty</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>100</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>qly</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>require_encyclo_thema</NAME>
+            <STRING>06 18</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_faction/fame</NAME>
+            <STRING>$faction$ $fame_requisit$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_skill/min_level/max_level</NAME>
+            <STRING>SF 225 250</STRING>
+            <STRING>SM 225 250</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_fail</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>intro</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Bonjour. Il est temps pour vous de passer l'&#xE9;preuve des $crea_kitin.p$. Cette &#xE9;preuve se d&#xE9;roulera en trois &#xE9;tapes.{break}Dans un premier temps, vous irez voir $chasseur$, l'un de nos meilleurs chasseurs, c'est un expert en ce qui concerne $crea_kitin.pda$ $crea_kitin.p$. Il vous apprendra de nombreuses choses. Soyez tr&#xE8;s attentif &#xE0; son enseignement.{break}Dans un deuxi&#xE8;me temps vous passerez &#xE0; la pratique en allant chasser quelque sp&#xE9;cimens de $crea_kitin.p$ que vous aurez &#xE9;tudi&#xE9;s et me rapporterez leurs mandibules.{break}Enfin, je vous ferai passer un test oral afin de contr&#xF4;ler vos connaissances.{break}Pour commencer, allez voir $chasseur$, vous le trouverez dans la r&#xE9;gion de $lieu_imperialdunes$, au sud de Pyr. Si vous r&#xE9;ussissez cette mission, je vous entra&#xEE;nerai afin de vous rendre plus r&#xE9;sistant.&quot; P_LDC_INTRO</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>parler_chasseur</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>add_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_add</NAME>
+                <STRING>$chasseur$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>talk_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$chasseur$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Bonjour, $givervar$ m'envoie pour l'&#xE9;preuve des $crea_kitin.p$.&quot; P_T2_PARLER_CHASSEUR</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>remove_compass</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_to_remove</NAME>
+                <STRING>$chasseur$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>linear_dyn_chat_continue</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>reponse_chasseur</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$chasseur$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Tr&#xE8;s bien, commen&#xE7;ons la le&#xE7;on et soyez attentif car $givervar$ vous fera passer un test sur ce que vous aurez appris.{break}Tout d'abord, vous devez savoir qu'il existe 4 grandes classes de $crea_kitin.p$ : $crea_kitin.pda$ $crea_kitin.p$ ouvriers, $crea_kitin.pda$ $crea_kitin.p$ combattants, $crea_kitin.pda$ $crea_kitin.p$ d'&#xE9;lite et $crea_kitin.pda$ $crea_kitin.p$ royaux.{break}Les ouvriers ont pour fonctions la construction des nids et la collecte de mati&#xE8;res premi&#xE8;res. On trouve dans cette cat&#xE9;gorie : $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ et $crea_kiban.pda$ $crea_kiban.p$. Ces $crea_kitin.p$ ne sont pas de nature agressive mais se d&#xE9;fendent si vous les attaquez.{break}Nous avons ensuite les combattants qui eux aussi se trouvent au nombre de 3 : $crea_kincher.pda$ $crea_kincher.p$, $crea_kipesta.pda$ $crea_kipesta.p$ et $crea_kirosta.pda$ $crea_kirosta.p$. $crea_kincher.pda$ $crea_kincher.p$ sont des chasseurs, $crea_kipesta.pda$ $crea_kipesta.p$ des &#xE9;claireurs et $crea_kirosta.pda$ $crea_kirosta.p$ sont des guerriers charg&#xE9;s de prot&#xE9;ger la colonie. $crea_kitin.pda$ $crea_kitin.p$ combattants sont agressifs, ils attaquent &#xE0; vue.{break}Enfin, $crea_kitin.pda$ $crea_kitin.p$ royaux assurent la descendance de la race $crea_kitin$ et sont encadr&#xE9;s par $crea_kitin.pda$ $crea_kitin.p$ d'&#xE9;lite qui sont : $crea_kipucka.pda$ $crea_kipucka.p$, $crea_kinrey.pda$ $crea_kinrey.p$ et $crea_kidinak.pda$ $crea_kidinak.p$.{break}Voila, vous connaissez l'essentiel sur $crea_kitin.pda$ $crea_kitin.p$. Allez maintenant combattre $crea_kitin.ia$ $crea_kitin$ de chaque race d'ouvriers et de combattants dans la r&#xE9;gion de $lieu_scorchedcorridor$ et rapportez leurs mandibules &#xE0; $givervar$.&quot; P_BC_PARLER_CHASSEUR</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_ooo</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>chasse_kitins</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kipee$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kipee$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kizoar$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kizoar$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kiban$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kiban$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kincher$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kincher$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kipesta$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kipesta$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>kill</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>place</NAME>
+                <STRING>$lieu_scorchedcorridor$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>race/quantity</NAME>
+                <STRING>$crea_kirosta$ 1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>recv_item</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>item/quantity/quality</NAME>
+                  <STRING>$mand_kirosta$ $qty$ $qly$</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>rapporter_trophee</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>give_item</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>item/quantity/quality</NAME>
+                <STRING>$mand_kipee$ $qty$ $qly$</STRING>
+                <STRING>$mand_kizoar$ $qty$ $qly$</STRING>
+                <STRING>$mand_kiban$ $qty$ $qly$</STRING>
+                <STRING>$mand_kincher$ $qty$ $qly$</STRING>
+                <STRING>$mand_kipesta$ $qty$ $qly$</STRING>
+                <STRING>$mand_kirosta$ $qty$ $qly$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>bot_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Tr&#xE8;s bien, il ne vous reste plus qu'&#xE0; passer l'&#xE9;preuve orale : je vais vous poser 10 affirmations. A chaque fois, vous devrez me dire si elle est vraie ou fausse. Allons-y.&quot; P_BC_RAPPORTER_TROPHEE</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step_dyn_chat</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>question_01</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>npc_name</NAME>
+            <STRING>$givervar$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>phrase</NAME>
+            <STRING>&quot;Tr&#xE8;s bien, il ne vous reste plus qu'&#xE0; passer l'&#xE9;preuve orale : je vais vous poser 10 affirmations. A chaque fois, vous devrez me dire si elle est vraie ou fausse. Allons-y.{break}Il existe 4 grandes classes de $crea_kitin.p$&quot; P_QUESTION_01</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>no_answer</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>question_01</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>vrai_01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Vrai&quot; P_VRAI_01</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>step_dyn_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>question_02</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;$crea_kipee.pda$ $crea_kipee.p$ font partie de la classe des combattants&quot; P_QUESTION_02</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>no_answer</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>question_02</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>vrai_02</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Vrai&quot; P_VRAI_02</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>jump_to</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>target</NAME>
+                    <STRING>echec</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>dyn_answer</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>faux_02</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>phrase_answer</NAME>
+                  <STRING>&quot;Faux&quot; P_FAUX_02</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimNode">
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>step_dyn_chat</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>question_03</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>npc_name</NAME>
+                    <STRING>$givervar$</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>phrase</NAME>
+                    <STRING>&quot;$crea_kizoar.pda$ $crea_kizoar.p$ font partie de la classe des combattants&quot; P_QUESTION_03</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>no_answer</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>question_03</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>vrai_03</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>&quot;Vrai&quot; P_VRAI_03</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>jump_to</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>target</NAME>
+                        <STRING>echec</STRING>
+                      </PROPERTY>
+                    </CHILD>
+                  </CHILD>
+                  <CHILD TYPE="CPrimNode">
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>dyn_answer</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>faux_03</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string_array">
+                      <NAME>phrase_answer</NAME>
+                      <STRING>&quot;Faux&quot; P_FAUX_03</STRING>
+                    </PROPERTY>
+                    <CHILD TYPE="CPrimNode">
+                      <PROPERTY TYPE="string">
+                        <NAME>class</NAME>
+                        <STRING>step_dyn_chat</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>name</NAME>
+                        <STRING>question_04</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string">
+                        <NAME>npc_name</NAME>
+                        <STRING>$givervar$</STRING>
+                      </PROPERTY>
+                      <PROPERTY TYPE="string_array">
+                        <NAME>phrase</NAME>
+                        <STRING>&quot;$crea_kipesta.pda$ $crea_kipesta.p$ font partie de la classe des combattants&quot; P_QUESTION_04</STRING>
+                      </PROPERTY>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>no_answer</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>question_04</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>vrai_04</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>&quot;Vrai&quot; P_VRAI_04</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>step_dyn_chat</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>name</NAME>
+                            <STRING>question_05</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>npc_name</NAME>
+                            <STRING>$givervar$</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string_array">
+                            <NAME>phrase</NAME>
+                            <STRING>&quot;$crea_kipucka.pda$ $crea_kipucka.p$ font partie de la classe des combattants&quot; P_QUESTION_05</STRING>
+                          </PROPERTY>
+                          <CHILD TYPE="CPrimNode">
+                            <PROPERTY TYPE="string">
+                              <NAME>class</NAME>
+                              <STRING>no_answer</STRING>
+                            </PROPERTY>
+                            <PROPERTY TYPE="string">
+                              <NAME>name</NAME>
+                              <STRING>no_answer</STRING>
+                            </PROPERTY>
+                            <CHILD TYPE="CPrimNode">
+                              <PROPERTY TYPE="string">
+                                <NAME>class</NAME>
+                                <STRING>jump_to</STRING>
+                              </PROPERTY>
+                              <PROPERTY TYPE="string">
+                                <NAME>target</NAME>
+                                <STRING>question_05</STRING>
+                              </PROPERTY>
+                            </CHILD>
+                          </CHILD>
+                          <CHILD TYPE="CPrimNode">
+                            <PROPERTY TYPE="string">
+                              <NAME>class</NAME>
+                              <STRING>dyn_answer</STRING>
+                            </PROPERTY>
+                            <PROPERTY TYPE="string">
+                              <NAME>name</NAME>
+                              <STRING>vrai_05</STRING>
+                            </PROPERTY>
+                            <PROPERTY TYPE="string_array">
+                              <NAME>phrase_answer</NAME>
+                              <STRING>&quot;Vrai&quot; P_VRAI_05</STRING>
+                            </PROPERTY>
+                            <CHILD TYPE="CPrimNode">
+                              <PROPERTY TYPE="string">
+                                <NAME>class</NAME>
+                                <STRING>jump_to</STRING>
+                              </PROPERTY>
+                              <PROPERTY TYPE="string">
+                                <NAME>target</NAME>
+                                <STRING>echec</STRING>
+                              </PROPERTY>
+                            </CHILD>
+                          </CHILD>
+                          <CHILD TYPE="CPrimNode">
+                            <PROPERTY TYPE="string">
+                              <NAME>class</NAME>
+                              <STRING>dyn_answer</STRING>
+                            </PROPERTY>
+                            <PROPERTY TYPE="string">
+                              <NAME>name</NAME>
+                              <STRING>faux_05</STRING>
+                            </PROPERTY>
+                            <PROPERTY TYPE="string_array">
+                              <NAME>phrase_answer</NAME>
+                              <STRING>&quot;Faux&quot; P_FAUX_05</STRING>
+                            </PROPERTY>
+                            <CHILD TYPE="CPrimNode">
+                              <PROPERTY TYPE="string">
+                                <NAME>class</NAME>
+                                <STRING>step_dyn_chat</STRING>
+                              </PROPERTY>
+                              <PROPERTY TYPE="string">
+                                <NAME>name</NAME>
+                                <STRING>question_06</STRING>
+                              </PROPERTY>
+                              <PROPERTY TYPE="string">
+                                <NAME>npc_name</NAME>
+                                <STRING>$givervar$</STRING>
+                              </PROPERTY>
+                              <PROPERTY TYPE="string_array">
+                                <NAME>phrase</NAME>
+                                <STRING>&quot;Les ouvriers sont $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ et $crea_kiban.pda$ $crea_kiban.p$&quot; P_QUESTION_06</STRING>
+                              </PROPERTY>
+                              <CHILD TYPE="CPrimNode">
+                                <PROPERTY TYPE="string">
+                                  <NAME>class</NAME>
+                                  <STRING>no_answer</STRING>
+                                </PROPERTY>
+                                <PROPERTY TYPE="string">
+                                  <NAME>name</NAME>
+                                  <STRING>no_answer</STRING>
+                                </PROPERTY>
+                                <CHILD TYPE="CPrimNode">
+                                  <PROPERTY TYPE="string">
+                                    <NAME>class</NAME>
+                                    <STRING>jump_to</STRING>
+                                  </PROPERTY>
+                                  <PROPERTY TYPE="string">
+                                    <NAME>target</NAME>
+                                    <STRING>question_06</STRING>
+                                  </PROPERTY>
+                                </CHILD>
+                              </CHILD>
+                              <CHILD TYPE="CPrimNode">
+                                <PROPERTY TYPE="string">
+                                  <NAME>class</NAME>
+                                  <STRING>dyn_answer</STRING>
+                                </PROPERTY>
+                                <PROPERTY TYPE="string">
+                                  <NAME>name</NAME>
+                                  <STRING>vrai_06</STRING>
+                                </PROPERTY>
+                                <PROPERTY TYPE="string_array">
+                                  <NAME>phrase_answer</NAME>
+                                  <STRING>&quot;Vrai&quot; P_VRAI_06</STRING>
+                                </PROPERTY>
+                                <CHILD TYPE="CPrimNode">
+                                  <PROPERTY TYPE="string">
+                                    <NAME>class</NAME>
+                                    <STRING>step_dyn_chat</STRING>
+                                  </PROPERTY>
+                                  <PROPERTY TYPE="string">
+                                    <NAME>name</NAME>
+                                    <STRING>question_07</STRING>
+                                  </PROPERTY>
+                                  <PROPERTY TYPE="string">
+                                    <NAME>npc_name</NAME>
+                                    <STRING>$givervar$</STRING>
+                                  </PROPERTY>
+                                  <PROPERTY TYPE="string_array">
+                                    <NAME>phrase</NAME>
+                                    <STRING>&quot;$crea_kipesta.pda$ $crea_kipesta.p$ sont des chasseurs&quot; P_QUESTION_07</STRING>
+                                  </PROPERTY>
+                                  <CHILD TYPE="CPrimNode">
+                                    <PROPERTY TYPE="string">
+                                      <NAME>class</NAME>
+                                      <STRING>no_answer</STRING>
+                                    </PROPERTY>
+                                    <PROPERTY TYPE="string">
+                                      <NAME>name</NAME>
+                                      <STRING>no_answer</STRING>
+                                    </PROPERTY>
+                                    <CHILD TYPE="CPrimNode">
+                                      <PROPERTY TYPE="string">
+                                        <NAME>class</NAME>
+                                        <STRING>jump_to</STRING>
+                                      </PROPERTY>
+                                      <PROPERTY TYPE="string">
+                                        <NAME>target</NAME>
+                                        <STRING>question_07</STRING>
+                                      </PROPERTY>
+                                    </CHILD>
+                                  </CHILD>
+                                  <CHILD TYPE="CPrimNode">
+                                    <PROPERTY TYPE="string">
+                                      <NAME>class</NAME>
+                                      <STRING>dyn_answer</STRING>
+                                    </PROPERTY>
+                                    <PROPERTY TYPE="string">
+                                      <NAME>name</NAME>
+                                      <STRING>vrai_07</STRING>
+                                    </PROPERTY>
+                                    <PROPERTY TYPE="string_array">
+                                      <NAME>phrase_answer</NAME>
+                                      <STRING>&quot;Vrai&quot; P_VRAI_07</STRING>
+                                    </PROPERTY>
+                                    <CHILD TYPE="CPrimNode">
+                                      <PROPERTY TYPE="string">
+                                        <NAME>class</NAME>
+                                        <STRING>jump_to</STRING>
+                                      </PROPERTY>
+                                      <PROPERTY TYPE="string">
+                                        <NAME>target</NAME>
+                                        <STRING>echec</STRING>
+                                      </PROPERTY>
+                                    </CHILD>
+                                  </CHILD>
+                                  <CHILD TYPE="CPrimNode">
+                                    <PROPERTY TYPE="string">
+                                      <NAME>class</NAME>
+                                      <STRING>dyn_answer</STRING>
+                                    </PROPERTY>
+                                    <PROPERTY TYPE="string">
+                                      <NAME>name</NAME>
+                                      <STRING>faux_07</STRING>
+                                    </PROPERTY>
+                                    <PROPERTY TYPE="string_array">
+                                      <NAME>phrase_answer</NAME>
+                                      <STRING>&quot;Faux&quot; P_FAUX_07</STRING>
+                                    </PROPERTY>
+                                    <CHILD TYPE="CPrimNode">
+                                      <PROPERTY TYPE="string">
+                                        <NAME>class</NAME>
+                                        <STRING>step_dyn_chat</STRING>
+                                      </PROPERTY>
+                                      <PROPERTY TYPE="string">
+                                        <NAME>name</NAME>
+                                        <STRING>question_08</STRING>
+                                      </PROPERTY>
+                                      <PROPERTY TYPE="string">
+                                        <NAME>npc_name</NAME>
+                                        <STRING>$givervar$</STRING>
+                                      </PROPERTY>
+                                      <PROPERTY TYPE="string_array">
+                                        <NAME>phrase</NAME>
+                                        <STRING>&quot;$crea_kipesta.pda$ $crea_kipesta.p$ sont des &#xE9;claireurs&quot; P_QUESTION_08</STRING>
+                                      </PROPERTY>
+                                      <CHILD TYPE="CPrimNode">
+                                        <PROPERTY TYPE="string">
+                                          <NAME>class</NAME>
+                                          <STRING>no_answer</STRING>
+                                        </PROPERTY>
+                                        <PROPERTY TYPE="string">
+                                          <NAME>name</NAME>
+                                          <STRING>no_answer</STRING>
+                                        </PROPERTY>
+                                        <CHILD TYPE="CPrimNode">
+                                          <PROPERTY TYPE="string">
+                                            <NAME>class</NAME>
+                                            <STRING>jump_to</STRING>
+                                          </PROPERTY>
+                                          <PROPERTY TYPE="string">
+                                            <NAME>target</NAME>
+                                            <STRING>question_08</STRING>
+                                          </PROPERTY>
+                                        </CHILD>
+                                      </CHILD>
+                                      <CHILD TYPE="CPrimNode">
+                                        <PROPERTY TYPE="string">
+                                          <NAME>class</NAME>
+                                          <STRING>dyn_answer</STRING>
+                                        </PROPERTY>
+                                        <PROPERTY TYPE="string">
+                                          <NAME>name</NAME>
+                                          <STRING>vrai_08</STRING>
+                                        </PROPERTY>
+                                        <PROPERTY TYPE="string_array">
+                                          <NAME>phrase_answer</NAME>
+                                          <STRING>&quot;Vrai&quot; P_VRAI_08</STRING>
+                                        </PROPERTY>
+                                        <CHILD TYPE="CPrimNode">
+                                          <PROPERTY TYPE="string">
+                                            <NAME>class</NAME>
+                                            <STRING>step_dyn_chat</STRING>
+                                          </PROPERTY>
+                                          <PROPERTY TYPE="string">
+                                            <NAME>name</NAME>
+                                            <STRING>question_09</STRING>
+                                          </PROPERTY>
+                                          <PROPERTY TYPE="string">
+                                            <NAME>npc_name</NAME>
+                                            <STRING>$givervar$</STRING>
+                                          </PROPERTY>
+                                          <PROPERTY TYPE="string_array">
+                                            <NAME>phrase</NAME>
+                                            <STRING>&quot;Le r&#xF4;le des $crea_kitin.p$ d'&#xE9;lite est de d&#xE9;couvrir de nouveaux territoires&quot; P_QUESTION_09</STRING>
+                                          </PROPERTY>
+                                          <CHILD TYPE="CPrimNode">
+                                            <PROPERTY TYPE="string">
+                                              <NAME>class</NAME>
+                                              <STRING>no_answer</STRING>
+                                            </PROPERTY>
+                                            <PROPERTY TYPE="string">
+                                              <NAME>name</NAME>
+                                              <STRING>no_answer</STRING>
+                                            </PROPERTY>
+                                            <CHILD TYPE="CPrimNode">
+                                              <PROPERTY TYPE="string">
+                                                <NAME>class</NAME>
+                                                <STRING>jump_to</STRING>
+                                              </PROPERTY>
+                                              <PROPERTY TYPE="string">
+                                                <NAME>target</NAME>
+                                                <STRING>question_09</STRING>
+                                              </PROPERTY>
+                                            </CHILD>
+                                          </CHILD>
+                                          <CHILD TYPE="CPrimNode">
+                                            <PROPERTY TYPE="string">
+                                              <NAME>class</NAME>
+                                              <STRING>dyn_answer</STRING>
+                                            </PROPERTY>
+                                            <PROPERTY TYPE="string">
+                                              <NAME>name</NAME>
+                                              <STRING>vrai_09</STRING>
+                                            </PROPERTY>
+                                            <PROPERTY TYPE="string_array">
+                                              <NAME>phrase_answer</NAME>
+                                              <STRING>&quot;Vrai&quot; P_VRAI_09</STRING>
+                                            </PROPERTY>
+                                            <CHILD TYPE="CPrimNode">
+                                              <PROPERTY TYPE="string">
+                                                <NAME>class</NAME>
+                                                <STRING>jump_to</STRING>
+                                              </PROPERTY>
+                                              <PROPERTY TYPE="string">
+                                                <NAME>target</NAME>
+                                                <STRING>echec</STRING>
+                                              </PROPERTY>
+                                            </CHILD>
+                                          </CHILD>
+                                          <CHILD TYPE="CPrimNode">
+                                            <PROPERTY TYPE="string">
+                                              <NAME>class</NAME>
+                                              <STRING>dyn_answer</STRING>
+                                            </PROPERTY>
+                                            <PROPERTY TYPE="string">
+                                              <NAME>name</NAME>
+                                              <STRING>faux_09</STRING>
+                                            </PROPERTY>
+                                            <PROPERTY TYPE="string_array">
+                                              <NAME>phrase_answer</NAME>
+                                              <STRING>&quot;Faux&quot; P_FAUX_09</STRING>
+                                            </PROPERTY>
+                                            <CHILD TYPE="CPrimNode">
+                                              <PROPERTY TYPE="string">
+                                                <NAME>class</NAME>
+                                                <STRING>step_dyn_chat</STRING>
+                                              </PROPERTY>
+                                              <PROPERTY TYPE="string">
+                                                <NAME>name</NAME>
+                                                <STRING>question_10</STRING>
+                                              </PROPERTY>
+                                              <PROPERTY TYPE="string">
+                                                <NAME>npc_name</NAME>
+                                                <STRING>$givervar$</STRING>
+                                              </PROPERTY>
+                                              <PROPERTY TYPE="string_array">
+                                                <NAME>phrase</NAME>
+                                                <STRING>&quot;Tous $crea_kitin.pda$ $crea_kitin.p$ sans exceptions sont agressifs et attaquent &#xE0; vue&quot; P_QUESTION_10</STRING>
+                                              </PROPERTY>
+                                              <CHILD TYPE="CPrimNode">
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>class</NAME>
+                                                  <STRING>no_answer</STRING>
+                                                </PROPERTY>
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>name</NAME>
+                                                  <STRING>no_answer</STRING>
+                                                </PROPERTY>
+                                                <CHILD TYPE="CPrimNode">
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>class</NAME>
+                                                    <STRING>jump_to</STRING>
+                                                  </PROPERTY>
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>target</NAME>
+                                                    <STRING>question_10</STRING>
+                                                  </PROPERTY>
+                                                </CHILD>
+                                              </CHILD>
+                                              <CHILD TYPE="CPrimNode">
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>class</NAME>
+                                                  <STRING>dyn_answer</STRING>
+                                                </PROPERTY>
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>name</NAME>
+                                                  <STRING>vrai_10</STRING>
+                                                </PROPERTY>
+                                                <PROPERTY TYPE="string_array">
+                                                  <NAME>phrase_answer</NAME>
+                                                  <STRING>&quot;Vrai&quot; P_VRAI_10</STRING>
+                                                </PROPERTY>
+                                                <CHILD TYPE="CPrimNode">
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>class</NAME>
+                                                    <STRING>jump_to</STRING>
+                                                  </PROPERTY>
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>target</NAME>
+                                                    <STRING>echec</STRING>
+                                                  </PROPERTY>
+                                                </CHILD>
+                                              </CHILD>
+                                              <CHILD TYPE="CPrimNode">
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>class</NAME>
+                                                  <STRING>dyn_answer</STRING>
+                                                </PROPERTY>
+                                                <PROPERTY TYPE="string">
+                                                  <NAME>name</NAME>
+                                                  <STRING>faux_10</STRING>
+                                                </PROPERTY>
+                                                <PROPERTY TYPE="string_array">
+                                                  <NAME>phrase_answer</NAME>
+                                                  <STRING>&quot;Faux&quot; P_FAUX_10</STRING>
+                                                </PROPERTY>
+                                                <CHILD TYPE="CPrimNode">
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>class</NAME>
+                                                    <STRING>jump_to</STRING>
+                                                  </PROPERTY>
+                                                  <PROPERTY TYPE="string">
+                                                    <NAME>target</NAME>
+                                                    <STRING>debrief</STRING>
+                                                  </PROPERTY>
+                                                </CHILD>
+                                              </CHILD>
+                                            </CHILD>
+                                          </CHILD>
+                                        </CHILD>
+                                      </CHILD>
+                                      <CHILD TYPE="CPrimNode">
+                                        <PROPERTY TYPE="string">
+                                          <NAME>class</NAME>
+                                          <STRING>dyn_answer</STRING>
+                                        </PROPERTY>
+                                        <PROPERTY TYPE="string">
+                                          <NAME>name</NAME>
+                                          <STRING>faux_08</STRING>
+                                        </PROPERTY>
+                                        <PROPERTY TYPE="string_array">
+                                          <NAME>phrase_answer</NAME>
+                                          <STRING>&quot;Faux&quot; P_FAUX_08</STRING>
+                                        </PROPERTY>
+                                        <CHILD TYPE="CPrimNode">
+                                          <PROPERTY TYPE="string">
+                                            <NAME>class</NAME>
+                                            <STRING>jump_to</STRING>
+                                          </PROPERTY>
+                                          <PROPERTY TYPE="string">
+                                            <NAME>target</NAME>
+                                            <STRING>echec</STRING>
+                                          </PROPERTY>
+                                        </CHILD>
+                                      </CHILD>
+                                    </CHILD>
+                                  </CHILD>
+                                </CHILD>
+                              </CHILD>
+                              <CHILD TYPE="CPrimNode">
+                                <PROPERTY TYPE="string">
+                                  <NAME>class</NAME>
+                                  <STRING>dyn_answer</STRING>
+                                </PROPERTY>
+                                <PROPERTY TYPE="string">
+                                  <NAME>name</NAME>
+                                  <STRING>faux_06</STRING>
+                                </PROPERTY>
+                                <PROPERTY TYPE="string_array">
+                                  <NAME>phrase_answer</NAME>
+                                  <STRING>&quot;Faux&quot; P_FAUX_06</STRING>
+                                </PROPERTY>
+                                <CHILD TYPE="CPrimNode">
+                                  <PROPERTY TYPE="string">
+                                    <NAME>class</NAME>
+                                    <STRING>jump_to</STRING>
+                                  </PROPERTY>
+                                  <PROPERTY TYPE="string">
+                                    <NAME>target</NAME>
+                                    <STRING>echec</STRING>
+                                  </PROPERTY>
+                                </CHILD>
+                              </CHILD>
+                            </CHILD>
+                          </CHILD>
+                        </CHILD>
+                      </CHILD>
+                      <CHILD TYPE="CPrimNode">
+                        <PROPERTY TYPE="string">
+                          <NAME>class</NAME>
+                          <STRING>dyn_answer</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string">
+                          <NAME>name</NAME>
+                          <STRING>faux_04</STRING>
+                        </PROPERTY>
+                        <PROPERTY TYPE="string_array">
+                          <NAME>phrase_answer</NAME>
+                          <STRING>&quot;Faux&quot; P_FAUX_04</STRING>
+                        </PROPERTY>
+                        <CHILD TYPE="CPrimNode">
+                          <PROPERTY TYPE="string">
+                            <NAME>class</NAME>
+                            <STRING>jump_to</STRING>
+                          </PROPERTY>
+                          <PROPERTY TYPE="string">
+                            <NAME>target</NAME>
+                            <STRING>echec</STRING>
+                          </PROPERTY>
+                        </CHILD>
+                      </CHILD>
+                    </CHILD>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>dyn_answer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>faux_01</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>phrase_answer</NAME>
+              <STRING>&quot;Faux&quot; P_FAUX_01</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>jump_to</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>target</NAME>
+                <STRING>echec</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>echec</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>bot_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Visiblement vous n'&#xE9;tiez pas pr&#xEA;t pour ce test. C'est bien dommage ! Mais vous pourrez r&#xE9;essayer quand vous vous sentirez pr&#xEA;t.&quot; P_BC_ECHEC</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>fail</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>debrief</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>bot_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>npc_name</NAME>
+                <STRING>$givervar$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>&quot;Tr&#xE8;s bien. Vous commencez &#xE0; avoir de bonnes connaissances sur $crea_kitin.pda$ $crea_kitin.p$.{break}Vous avez pass&#xE9; cette &#xE9;preuve avec succ&#xE8;s. Voici maintenant la r&#xE9;compense qui vous est due.&quot; P_BC_DEBRIEF</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>recv_fame</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>faction</NAME>
+                <STRING>$faction$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>value</NAME>
+                <STRING>$fame_reward$</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string_array">
+                <NAME>bricks</NAME>
+                <STRING>$brick_reward$</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>learn_brick</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>1688077</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>automatic</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>mission_tree</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>giver_primitive</NAME>
+          <STRING>Urban_fyros_dunesofexil.primitive</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_description</NAME>
+          <STRING>UNLOCK_RITE_DEFAULT_TEXT</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_giver</NAME>
+          <STRING>$givervar@fullname$</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>mission_icon</NAME>
+          <STRING>generic_rite</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>mission_title</NAME>
+          <STRING>UNLOCK_RITE_DEFAULT_TEXT</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>R_06_18_UNLOCK</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>need_validation</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>not_in_journal</NAME>
+          <STRING>true</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>phrase_auto_menu</NAME>
+          <STRING>UNLOCK_RITE_M_AUTO</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>variables</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_npc</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_function</NAME>
+              <STRING>fct_fb_guardchief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>npc_name</NAME>
+              <STRING>dyron_guard_chief</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>givervar</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_integer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>value</NAME>
+              <STRING>300000</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>fame_requisit</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>var_faction</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>faction_name</NAME>
+              <STRING>fyros</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>var_name</NAME>
+              <STRING>faction</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>pre_requisite</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>require_encyclo_thema_neg</NAME>
+            <STRING>06 18</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_faction/fame</NAME>
+            <STRING>$faction$ $fame_requisit$</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>require_skill/min_level/max_level</NAME>
+            <STRING>SF 225 250</STRING>
+            <STRING>SM 225 250</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>step</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>step_4</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>pre_actions</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>bot_chat</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>phrase</NAME>
+                <STRING>UNLOCK_RITE_P_INTRO</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>album_thema</NAME>
+                <STRING>06 18</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>encyclo_unlock</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>mission_objectives</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>objectives</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>actions</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>post_actions</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

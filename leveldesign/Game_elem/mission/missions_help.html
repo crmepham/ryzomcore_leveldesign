@@ -1,0 +1,135 @@
+
+
+<h1>Missions</h1>
+
+<h2>Introduction</h2>
+<p>
+Les missions sont décrites en trois parties :<br>
+	- Alias (généré automatiquement)<br>
+	- Parameters<br>
+	- Steps<br>
+
+<h2>Parameters</h2>
+<p>
+les parametres sont rentrés de la manière suivante :<br>
+nom:valeur1:valeur2:valeur3:....<br>
+Les valeurs pouvant comprendre des espaces, il est impératif de ne pas en mettre entre les ':'<br>
+<br>
+Paramètres valides :<br>
+-name:nom de la mission<br>
+Ces paramètres sont obligatoires<br>
+
+
+<h2>Steps</h2>
+<p>
+Une mission peut comprendre plusieurs étapes.<br>
+Une étape commence par STEP, suivie de la liste des paramètres<br>
+Les étapes doivent être réalisées dans L'ordre de saisie<br>
+<br>
+exemple:<br>
+
+STEP<br>
+bot:dynamic mission giver<br>
+seeds:2500<br>
+<br>
+
+STEP<br>
+seeds:2500<br>
+bot:enys<br>
+kill:goo:8<br>
+<br>
+<br>
+<b>Paramètres obligatoire:</b><br>
+bot:nom du bot à aller voir en fin d'étape<br>
+<br>
+<b>Paramètres de reward: optionnels.</b><br>
+seeds:quantité de petite grine à donner si l'étape est réussie<br>
+fame:nom de la fame:valeur ( non implémenté )<br>
+sp:valeur<br>
+<br>
+<b>Paramètres spécifiques à l'étape :</b><br>
+Un et un seul de ces paramètre doit être entré. Si aucun n'est entré, l'étape est de type 'talk to'<br>
+<br>
+TUER UNE BESTIOLE:<FONT COLOR="#FF0000"> CODE OK </FONT><br>
+kill:fiche:quantity<br>
+<br>
+
+CIBLER: <FONT COLOR="#FF0000"> CODE OK </FONT><br>
+target:fiche<br>
+<br>
+
+PROGRESSER:<FONT COLOR="#FF0000"> CODE OK </FONT><br>
+prog:skill:xp à gagner<br>
+<br>
+
+ACHETER UN ITEM <FONT COLOR="#FF0000"> CODE OK</FONT><br>
+buyitem:fiche:quantity:quality:nom du vendeur<br>
+Si nom du vendeur n'est pas référencé, cela peut être acheté à n'importe qui<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+VENDRE UN ITEM <FONT COLOR="#FF0000"> CODE OK</FONT><br>
+sellitem:fiche:quantity:quality:nom de l'acheteur<br>
+Si nom de l'acheteur n'est pas référencé, cela peut être vendu à n'importe qui<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+ACHETER UNE ACTION<br>
+buyaction:fiche<br>
+Si nom du vendeur n'est pas référencé, cela peut être acheté à n'importe qui<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+CRAFTER<FONT COLOR="#FF0000"> CODE OK </FONT><br>
+craft:fiche:quantity<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+UTILISER UNE ACTION<br>
+useaction:type<br>
+type = 'magic' ou 'combat'
+<br>
+
+HARVEST<FONT COLOR="#FF0000"> CODE OK </FONT><br>
+harvest:fiche:quantity:quality<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+GIVE_ITEM<FONT COLOR="#FF0000"> CODE OK </FONT><br>
+giveitem:fiche:quantity:quality<br>
+fiche ne comprend pas l'extension de fichier<br>
+<br>
+
+
+<h2>Textes</h2>
+<p>
+Les textes sont construits à partir du nom de la mission.<br>
+nom_TITLE: texte de titre de la mission<br>
+nom_END: texte de fin de la mission<br>
+nom_STEP_1: texte de l'étape 1<br>
+nom_STEP_2: texte de l'étape 2<br>
+<br>
+Exemples : <br>
+<br>
+MISSION_1_TITLE (bot b)<br>
+{<br>
+	mission_1_title [mission newb donnée par $b$]<br>
+}<br>
+<br>
+MISSION_1_END (bot giver,bot current, bot previous, player p)<br>
+{<br>
+	mission_1_end [ moi $current$ te dis merci $p$ de la part de $previous$ et du giver $giver$]<br>
+}<br>
+<br>
+MISSION_1_STEP_1 (bot giver,bot current, bot previous, player p)<br>
+{<br>
+	mission_1_step_1 [ moi $current$ te dis merci $p$ de la part de $previous$ et du giver $giver$ qui sont les memes normalement]<br>
+}<br>
+<br>
+pour les paramètres : <br>
+- giver est le donneur de la mission<br>
+- current est le bot qui parle<br>
+- previous est le bot à qui le joueur a parlé durant l'étape précédente
+
+
+

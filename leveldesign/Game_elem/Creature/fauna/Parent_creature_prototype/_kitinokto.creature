@@ -1,0 +1,158 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.48 $" State="modified">
+  <PARENT Filename="_formuli.creature"/>
+  <PARENT Filename="_ai_predateur.creature"/>
+  <PARENT Filename="_heavy_slashing_piercing_armor_set.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="kitinokto"/>
+      <ATOM Name="DamageLocalisationTable" Value="kitin"/>
+      <ATOM Name="Size" Value="big"/>
+      <ATOM Name="Profile" Value="caster attack"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="very high"/>
+        <ATOM Name="Sap" Value="default"/>
+        <ATOM Name="Stamina" Value="very high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="kitinocto_heavy_slashing_piercing_chest.item"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_legs.item"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_arms.item"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_hands.item"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_feet.item"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Item" Value="heavy_slashing_piercing_head.item"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="&quot;3d data.Scale&quot;*3.3"/>
+        <ATOM Name="RunSpeed" Value="&quot;3d data.Scale&quot;*10.99998"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="TR_MO_Kitinokto.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="Kitinocto"/>
+      <ATOM Name="LodCharacterName" Value="TR_MO_kitinokto_LOD"/>
+      <ATOM Name="LodCharacterDistance" Value="80.0"/>
+      <STRUCT Name="Shadow">
+        <ATOM Name="Shadow Bone 0" Value="Bip01 L Foot"/>
+        <ATOM Name="Shadow Size 0" Value="4.0"/>
+        <ATOM Name="Shadow Bone 1" Value="Bip01 R Foot"/>
+        <ATOM Name="Shadow Size 1" Value="4.0"/>
+        <ATOM Name="Shadow Bone 2" Value="Bip01 L Hand"/>
+        <ATOM Name="Shadow Size 2" Value="4.0"/>
+        <ATOM Name="Shadow Bone 3" Value="Bip01 R Hand"/>
+        <ATOM Name="Shadow Size 3" Value="4.0"/>
+        <ATOM Name="Shadow Bone 4" Value="Bip02 L Foot"/>
+        <ATOM Name="Shadow Size 4" Value="4.0"/>
+        <ATOM Name="Shadow Bone 5" Value="Bip02 R Foot"/>
+        <ATOM Name="Shadow Size 5" Value="4.0"/>
+        <ATOM Name="Shadow Bone 6" Value="Bip01"/>
+        <ATOM Name="Shadow Size 6" Value="5.0"/>
+      </STRUCT>
+      <ATOM Name="NamePosZLow" Value="3.1"/>
+      <ATOM Name="NamePosZNormal" Value="4.0"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="Name" Value="kitinokto meat"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="Name" Value="kitinokto chitin"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="Name" Value="kitinokto ink"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="CollisionRadius" Value="2.2"/>
+      <ATOM Name="Length" Value="5.5"/>
+      <ATOM Name="Dist Bip01 to head" Value="2.4"/>
+      <ATOM Name="Dist Bip01 to front" Value="3.0"/>
+    </STRUCT>
+    <ATOM Name="attack_list1" Value="kitinokto.attack_list"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:22:30 2002 (corvazier) File converted from old format
+Wed Jun 19 15:21:35 2002 (gatto) .3d data.AnimSetBaseName = Kitin
+Wed Jun 19 15:21:35 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_Kitinocto.shape
+Wed Jun 19 15:21:35 2002 (gatto) .3d data.Equipment[0].Texture = Default
+Wed Jun 19 15:21:35 2002 (gatto) .3d data.Skel = tr_mo_Kitin.skel
+Wed Jun 19 15:21:35 2002 (gatto) formName Resized = 1
+Wed Jun 19 17:05:36 2002 (gatto) .3d data.AnimSetBaseName = Kitinocto
+Thu Jun 27 09:53:53 2002 (mauduit) .3d data.AnimSetCombat = Kitinocto_Combat.animation_set
+Thu Jun 27 09:53:53 2002 (mauduit) .3d data.AnimSetNormal = Kitinocto_normal.animation_set
+Thu Jun 27 09:53:53 2002 (mauduit) .3d data.AnimSetPursuit = Kitinocto_Poursuite.animation_set
+Thu Jun 27 14:03:27 2002 (mauduit) .3d data.Skel = tr_mo_Kitinokto.skel
+Thu Jun 27 17:42:52 2002 (mauduit) Form Parents = 
+Tue Jul 02 15:09:17 2002 (mauduit) .Collision.CollisionRadius = 2.4
+Tue Jul 09 11:49:07 2002 (mauduit) .3d data.AnimSetBaseName = Kitinocto
+Tue Jul 09 11:49:07 2002 (mauduit) .Basics.Equipment.Body.Item = TR_MO_Kitinocto.shape
+Thu Jul 11 15:15:05 2002 (mauduit) formName Pasted = 
+Mon Jul 22 19:20:00 2002 (gomes) .3d data.Skel = TR_MO_Kitinokto.skel
+Tue Jul 23 15:02:11 2002 (receveur) Form Parents = 
+Tue Jul 23 16:44:32 2002 (receveur) formName Pasted = 
+Wed Jul 24 10:35:16 2002 (receveur) formName Pasted = 
+Wed Jul 24 11:55:34 2002 (receveur) .Basics.Size = big
+Wed Jul 24 16:41:05 2002 (miller) Form Parents = 
+Thu Jul 25 18:30:11 2002 (receveur) formName Pasted = 
+Thu Jul 25 19:00:26 2002 (receveur) .Basics.DamageLocalisationTable = kitin
+Thu Jul 25 19:00:26 2002 (receveur) .Basics.Profile = melee warrior
+Thu Jul 25 19:00:26 2002 (receveur) .Basics.Race = kitinokto
+Thu Jul 25 20:38:17 2002 (receveur) .Basics.CharacterName = kitinokto
+Thu Aug 22 12:23:36 2002 (receveur) .Basics.Equipment.Sheath0RightHand.Item = medium_slashing_creature_melee_weapon_lvl_01.item
+Thu Aug 22 14:45:14 2002 (receveur) .Basics.Equipment.Sheath1RightHand.Item = light_creature_range_weapon_lvl_01.item
+Thu Aug 22 14:45:59 2002 (receveur) .Basics.Equipment.Sheath1Ammo0.Item = slashing_light_damage_short_range_creature_ammo_lvl_01.item
+Thu Aug 22 16:31:47 2002 (receveur) .Basics.Scores.Sap = default
+Thu Aug 22 16:31:47 2002 (receveur) .Basics.Scores.Stamina = default
+Wed Aug 28 11:17:38 2002 (beaume) .Collision.Dist Bip01 to front = 2.4
+Wed Aug 28 11:17:38 2002 (beaume) .Collision.Dist Bip01 to head = 2.4
+Wed Aug 28 11:17:38 2002 (beaume) .Collision.Length = 5.5
+Mon Sep 02 14:54:11 2002 (receveur) .AI.Fame[37].Name = _IA_player.player
+Mon Sep 02 14:54:11 2002 (receveur) formName Resized = 38
+Mon Sep 02 14:54:13 2002 (receveur) .AI.Fame[37].Weight = -100.0
+Mon Sep 02 14:54:18 2002 (receveur) .AI.Fame[37] Renamed = _IA_player.player
+Fri Sep 06 12:02:18 2002 (mauduit) .3d data.LodCharacterDistance = 80.0
+Fri Sep 06 12:02:18 2002 (mauduit) .3d data.LodCharacterName = TR_MO_kitinokto_LOD
+Fri Sep 20 15:58:06 2002 (receveur) Form Parents = 
+Fri Sep 20 16:17:34 2002 (receveur) .AI = _ai_model_creature.dfn
+Fri Sep 20 16:27:10 2002 (receveur) formName Pasted = 
+Mon Sep 23 19:19:07 2002 (favre) .Harvest.MP1.AssociatedItem = kitinokto_meat_lvl_01.item
+Mon Sep 23 19:19:07 2002 (favre) .Harvest.MP1.Name = kitinokto meat
+Mon Sep 23 19:19:21 2002 (favre) .Harvest.MP2.AssociatedItem = kitinokto_chitin_lvl_01.item
+Mon Sep 23 19:19:21 2002 (favre) .Harvest.MP2.Name = kitinokto chitin
+Mon Sep 23 19:19:34 2002 (favre) .Harvest.MP3.AssociatedItem = goo_kitinokto_ink_lvl_01.item
+Mon Sep 23 19:19:34 2002 (favre) .Harvest.MP3.Name = kitinokto ink
+Wed Sep 25 15:20:37 2002 (favre) Form Parents = 
+Wed Sep 25 16:16:58 2002 (favre) .Basics.Equipment.Body.Item = kitinocto_heavy_slashing_piercing_chest_lvl_01.item
+Fri Oct 25 14:39:41 2002 (receveur) .Basics.Profile = 
+Tue Oct 29 12:25:49 2002 (beaume) .Collision.Dist Bip01 to front = 3.0
+Wed Feb 05 18:12:10 2003 (receveur) .Basics.Species = kitin
+Fri Mar 28 11:24:54 2003 (favre) .Basics.CharacterName = 
+Mon Aug 25 11:41:21 2003 (saffray) .Basics.Scores.HitPoints = high
+Mon Aug 25 11:41:21 2003 (saffray) .Basics.Scores.Stamina = high
+Mon Aug 25 11:45:14 2003 (saffray) .Basics.Scores.HitPoints = very high
+Mon Aug 25 11:45:14 2003 (saffray) .Basics.Scores.Stamina = very high
+Tue Sep 23 16:57:05 2003 (ledorze) Form Parents = 
+Mon Oct 13 16:15:04 2003 (monnerot) .Harvest.MP1.AssociatedItem = 
+Mon Oct 13 16:15:04 2003 (monnerot) .Harvest.MP2.AssociatedItem = 
+Mon Oct 13 16:15:04 2003 (monnerot) .Harvest.MP3.AssociatedItem = 
+Thu Feb 12 16:39:26 2004 (gatto) .attack_list1 = kitinokto.attack_list
+Fri Feb 20 14:00:49 2004 (ledorze) .Collision.CollisionRadius = 2.2
+Wed Feb 02 14:29:36 2005 (peloille) .3d data.NamePosZLow = 3.1
+Wed Feb 02 14:29:36 2005 (peloille) .3d data.NamePosZNormal = 4.0</LOG>
+</FORM>

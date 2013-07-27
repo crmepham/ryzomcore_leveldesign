@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Value="Hands"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="TR_HOM_armor01_hand.shape"/>
+      <ATOM Name="shape_female" Value="TR_HOF_armor01_hand.shape"/>
+      <ATOM Name="icon" Value="AR_hand.tga"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:17:11 2002 (mauduit) .3d.shape = TR_HOM_armor01_hand.shape
+Tue Jul 09 14:15:29 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:15:29 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:15:29 2002 (mauduit) formName Resized = Hands
+Tue Jul 09 14:15:37 2002 (mauduit) .3d.shape_female = TR_HOF_armor01_hand.shape
+Tue Jul 09 14:16:23 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Hands
+Mon Jul 15 14:11:26 2002 (mauduit) .3d.color = UserColor
+Tue Aug 27 12:19:58 2002 (wuibout) .3d.icon = AR_hand.tga
+Tue Aug 27 12:19:58 2002 (wuibout) .3d.icon background = BK_tryker.tga</LOG>
+</FORM>

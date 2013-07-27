@@ -1,0 +1,161 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.15 $" State="modified">
+  <PARENT Filename="_formuli.creature"/>
+  <PARENT Filename="_ai_plante_craintive.creature"/>
+  <PARENT Filename="_heavy_blunt_piercing_armor_set.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="spitting_weeds"/>
+      <ATOM Name="Gender" Value="Neuter"/>
+      <ATOM Name="DamageLocalisationTable" Value="plant"/>
+      <ATOM Name="Size" Value="big"/>
+      <ATOM Name="Profile" Value="range fighter"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Sap" Value="default"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="spitting_weeds_heavy_blunt_slashing_piercing_chest.item"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Item" Value="heavy_Blunt_piercing_legs.item"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Item" Value="heavy_Blunt_piercing_arms.item"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Item" Value="heavy_Blunt_piercing_hands.item"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Item" Value="heavy_Blunt_piercing_feet.item"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Item" Value="heavy_Blunt_piercing_head.item"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="0.0"/>
+        <ATOM Name="RunSpeed" Value="0.0"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="FO_carnitree.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="carnitree"/>
+      <ATOM Name="LodCharacterName" Value="FO_carnitree_LOD"/>
+      <ATOM Name="LodCharacterDistance" Value="50"/>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="NotTraversable" Value="true"/>
+    </STRUCT>
+    <ATOM Name="attack_list1" Value="carnitree.attack_list"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:22:26 2002 (corvazier) File converted from old format
+Wed Jun 19 14:45:51 2002 (gatto) .3d data.AnimSetBaseName = pachyderme
+Wed Jun 19 14:45:51 2002 (gatto) .3d data.Equipment[0].Shape = FY_MO_Bul
+Wed Jun 19 14:45:51 2002 (gatto) .3d data.Equipment[0].Texture = Default
+Wed Jun 19 14:45:51 2002 (gatto) .3d data.Skel = tr_mo_pachyderme.skel
+Wed Jun 19 14:45:51 2002 (gatto) formName Resized = 1
+Wed Jun 19 14:46:04 2002 (gatto) .3d data.Equipment[0].Shape = FY_MO_Bul.shape
+Wed Jun 19 16:57:24 2002 (gatto) .3d data.AnimSetBaseName = bul
+Thu Jun 27 10:06:25 2002 (mauduit) .3d data.AnimSetCombat = bul_Combat.animation_set
+Thu Jun 27 10:06:25 2002 (mauduit) .3d data.AnimSetNormal = bul_normal.animation_set
+Thu Jun 27 10:06:25 2002 (mauduit) .3d data.AnimSetPursuit = bul_Poursuite.animation_set
+Thu Jun 27 13:57:52 2002 (mauduit) .3d data.Skel = tr_mo_bul.skel
+Thu Jun 27 17:44:48 2002 (mauduit) Form Parents = 
+Tue Jul 09 11:41:03 2002 (mauduit) .3d data.AnimSetBaseName = bul
+Tue Jul 09 11:41:03 2002 (mauduit) .Basics.Equipment.Body.Item = tr_mo_bul.shape
+Mon Jul 22 19:19:03 2002 (gomes) .3d data.Skel = TR_MO_bul.skel
+Tue Jul 23 15:04:19 2002 (receveur) Form Parents = 
+Tue Jul 23 17:08:04 2002 (receveur) formName Pasted = 
+Wed Jul 24 10:40:25 2002 (receveur) .AI.Fame[2].Weight = 600
+Wed Jul 24 10:40:25 2002 (receveur) formName Pasted = 
+Wed Jul 24 11:51:40 2002 (receveur) .Basics.Size = big
+Wed Jul 24 16:30:35 2002 (miller) .Basics.Scores.HitPoints = default
+Wed Jul 24 16:41:13 2002 (miller) Form Parents = 
+Thu Jul 25 18:24:20 2002 (receveur) formName Pasted = 
+
+Thu Jul 25 19:08:21 2002 (receveur) .Basics.DamageLocalisationTable = quadruped
+Thu Jul 25 19:08:21 2002 (receveur) .Basics.Profile = melee warrior
+Thu Jul 25 19:08:21 2002 (receveur) .Basics.Race = bul
+Thu Jul 25 20:42:15 2002 (receveur) .Basics.CharacterName = bul
+Thu Aug 22 12:04:55 2002 (receveur) .Basics.Equipment.Sheath0RightHand.Item = heavy_blunt_creature_melee_weapon_lvl_01.item
+Thu Aug 22 18:40:15 2002 (receveur) .Basics.Scores.HitPoints = high
+Thu Aug 22 18:40:15 2002 (receveur) .Basics.Scores.Sap = very low
+Thu Aug 22 18:40:15 2002 (receveur) .Basics.Scores.Stamina = high
+Mon Sep 02 15:18:40 2002 (receveur) .AI.Fame[37].Name = _IA_player.player
+Mon Sep 02 15:18:40 2002 (receveur) .AI.Fame[37].Weight = -100.0
+Mon Sep 02 15:18:40 2002 (receveur) formName Resized = 38
+Mon Sep 02 15:18:45 2002 (receveur) .AI.Fame[37] Renamed = _IA_player.player
+Fri Sep 20 16:06:57 2002 (receveur) .AI = _ai_model_creature.dfn
+Fri Sep 20 16:07:36 2002 (receveur) .AI.Fame.Bul           .Weight = 600
+Fri Sep 20 16:08:04 2002 (receveur) Form Parents = 
+Fri Sep 20 17:34:06 2002 (receveur) .Harvest.MP1.AssociatedItem = bul_meat_lvl_01.item
+Fri Sep 20 17:34:06 2002 (receveur) .Harvest.MP1.Name = bul meat
+Fri Sep 20 17:34:31 2002 (receveur) .Harvest.MP2.AssociatedItem = bul_horns_lvl_01.item
+
+Fri Sep 20 17:34:31 2002 (receveur) .Harvest.MP2.Name = bul horns
+Fri Sep 20 17:35:26 2002 (receveur) .Harvest.MP3.AssociatedItem = forest_bul_fat_lvl_01.item
+Fri Sep 20 17:35:31 2002 (receveur) .Harvest.MP3.Name = bul fat
+Wed Sep 25 15:30:10 2002 (favre) Form Parents = 
+Wed Sep 25 15:59:44 2002 (favre) .Basics.Equipment.Legs.Item = bul_heavy_Blunt_piercing_chest_lvl_01.item
+Mon Sep 30 10:35:55 2002 (favre) .Basics.Equipment.Body.Item = bul_heavy_Blunt_piercing_chest_lvl_01.item
+Fri Oct 25 14:43:18 2002 (receveur) .Basics.Profile = 
+Mon Dec 16 11:46:19 2002 (mauduit) .3d data.LodCharacterName = tr_mo_bul_LOD
+Tue Dec 17 11:51:22 2002 (mauduit) .3d data.Scale = int(("Basics.Level"+4)/5)*0.2
+Wed Dec 18 14:12:16 2002 (mauduit) .3d data.Scale = int(("Basics.Level"+4)/5)*0.5
+Thu Jan 30 18:08:10 2003 (receveur) .Basics.DamageLocalisationTable = plant
+Thu Jan 30 18:08:10 2003 (receveur) .Basics.First Name = spitting-weeds
+Thu Jan 30 18:08:10 2003 (receveur) .Basics.Gender = Neuter
+Thu Jan 30 18:08:10 2003 (receveur) .Basics.Profile = range fighter
+Thu Jan 30 18:08:10 2003 (receveur) .Basics.Race = spitting-weeds
+Thu Jan 30 18:08:28 2003 (receveur) .Basics.Scores.HitPoints = default
+Thu Jan 30 18:08:33 2003 (receveur) .Basics.Scores.Sap = default
+Thu Jan 30 18:08:38 2003 (receveur) .Basics.Scores.Stamina = default
+Thu Jan 30 18:08:56 2003 (receveur) .Basics.Equipment.Sheath0RightHand.Item = 
+Thu Jan 30 18:09:44 2003 (receveur) .Basics.Equipment.Sheath0RightHand.Item = medium_creature_range_weapon.item
+Thu Jan 30 18:09:56 2003 (receveur) .Basics.Equipment.Sheath0Ammo0.Item = slashing_heavy_damage_long_range_creature_ammo.item
+Thu Jan 30 18:10:50 2003 (receveur) .Basics.Equipment.Sheath0RightHand.Item = heavy_creature_range_weapon.item
+Thu Jan 30 18:11:00 2003 (receveur) .Basics.Equipment.Sheath0Ammo0.Item = piercing_heavy_damage_long_range_creature_ammo.item
+Thu Jan 30 18:11:16 2003 (receveur) .Basics.MovementSpeeds.RunSpeed = 0.0
+Thu Jan 30 18:11:16 2003 (receveur) .Basics.MovementSpeeds.WalkSpeed = 0.0
+Thu Jan 30 18:11:27 2003 (receveur) .3d data.AnimSetBaseName = 
+Thu Jan 30 18:11:27 2003 (receveur) .3d data.LodCharacterName = 
+Thu Jan 30 18:11:27 2003 (receveur) .3d data.Skel = 
+Thu Jan 30 18:11:41 2003 (receveur) .Harvest.MP3.AssociatedItem = 
+Thu Jan 30 18:11:41 2003 (receveur) .Harvest.MP3.Name = 
+Thu Jan 30 18:27:47 2003 (receveur) .Loot.loot1 = plante_loot_lvl_01_05.loot
+Thu Jan 30 18:27:47 2003 (receveur) .Loot.loot2 = plante_loot_lvl_01_05.loot
+Thu Jan 30 18:27:47 2003 (receveur) .Loot.loot3 = plante_loot_lvl_01_05.loot
+Fri Jan 31 10:22:37 2003 (receveur) .Loot.loot1 = 
+Fri Jan 31 10:22:37 2003 (receveur) .Loot.loot2 = 
+Fri Jan 31 10:22:37 2003 (receveur) .Loot.loot3 = 
+Tue Feb 04 10:57:29 2003 (receveur) .Basics.Species = plant
+Tue Feb 04 11:01:06 2003 (receveur) .Harvest.MP1.AssociatedItem = 
+Tue Feb 04 11:01:06 2003 (receveur) .Harvest.MP1.Name = 
+Tue Feb 04 11:04:03 2003 (receveur) Form Parents = 
+Tue Feb 04 11:50:42 2003 (receveur) .Harvest.MP2.AssociatedItem = 
+Tue Feb 04 11:50:42 2003 (receveur) .Harvest.MP2.Name = 
+Thu Feb 06 11:29:25 2003 (receveur) .Basics.Equipment.Body.Item = spitting_weeds_heavy_blunt_slashing_piercing_chest.item
+Thu Feb 27 15:43:06 2003 (tran) .3d data.AnimSetBaseName = carnitree
+Thu Feb 27 15:43:06 2003 (tran) .3d data.LodCharacterName = FO_S3_carnitree_LOD
+Thu Feb 27 15:43:06 2003 (tran) .3d data.Skel = FO_S3_carnitree.skel
+Fri Feb 28 18:02:36 2003 (tran) .3d data.Scale = 
+Tue Mar 04 14:59:42 2003 (receveur) .Basics.Equipment.Legs.Item = 
+Tue Mar 04 15:12:45 2003 (receveur) .Basics.Equipment.Legs.Item = heavy_Blunt_piercing_legs.item
+Mon Mar 10 19:38:47 2003 (tran) .3d data.LodCharacterName = FO_carnitree_LOD
+Mon Mar 10 19:38:47 2003 (tran) .3d data.Skel = FO_carnitree.skel
+Wed Mar 12 15:18:35 2003 (tran) .3d data.LodCharacterDistance = 50
+Fri Mar 28 11:41:23 2003 (favre) .Basics.CharacterName = 
+Wed Dec 17 11:58:45 2003 (monnerot) Form Parents = 
+Wed Jan 07 16:16:05 2004 (boucher) .Basics.Race = spitting_weeds
+Wed Dec 17 11:58:45 2003 (monnerot) Form Parents = 
+Mon Feb 16 12:05:46 2004 (gatto) .attack_list1 = carnitree.attack_list
+Thu May 12 16:40:59 2005 (monnerot) .Collision.NotTraversable = true</LOG>
+</FORM>

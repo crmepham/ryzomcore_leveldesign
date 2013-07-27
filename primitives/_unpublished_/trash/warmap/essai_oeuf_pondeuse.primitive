@@ -1,0 +1,2988 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="39"/>
+<!--@expanded-->
+    <PROPERTY TYPE="string">
+      <NAME>name</NAME>
+      <STRING></STRING>
+    </PROPERTY>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>initScript</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING></STRING>
+          <STRING>DISPERSION_RADIUS = 20;</STRING>
+          <STRING>INIT_BASE_LEVEL = 10;</STRING>
+          <STRING>INIT_AGGRO_RANGE = 1;</STRING>
+          <STRING>INIT_AGGRO_UPDATE = 12;</STRING>
+          <STRING>INIT_UPDATE_GROUPS_TIMER = 50;</STRING>
+          <STRING>INIT_WAVE_TIMER = 100;</STRING>
+          <STRING></STRING>
+          <STRING>$SUBTYPE_PONDEUSE = &quot;type_pondeuse&quot;;</STRING>
+          <STRING>$SUBTYPE_PONDEUSE_OEUF = &quot;type_pondeuse_oeuf&quot;;</STRING>
+          <STRING>$SUBTYPE_PONDEUSE_PETITS = &quot;type_pondeuse_petits&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>$STATEMACHINE_PONDEUSE = &quot;pondeuse_pondeuse&quot;;</STRING>
+          <STRING>$FLAG_GROUP_PONDEUSE = &quot;pondeuse_1&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>DespawnTimePondeuse = 200;</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>Pondeuse1InitScript</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="82"/>
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>script_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>pondeuse</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>//Les constantes a d&#xE9;clarer dans la machine a &#xE9;tat importeuse//</STRING>
+          <STRING>///////////////////////////////////////////////////////////////</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PONDEUSE_SYSTEM;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$group = &quot;&quot;;</STRING>
+          <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+          <STRING>BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>DespawnTime = parent.DespawnTimePondeuse;</STRING>
+          <STRING>$faction = parent.$faction_pondeuse;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction_pondeuse;</STRING>
+          <STRING>$friend_faction = parent.$friend_faction_pondeuse;</STRING>
+          <STRING>$flag_spawn_oneof = parent.$flag_spawn_oneof_pondeuse;</STRING>
+          <STRING>$flag_spawn_mandatory = parent.$flag_spawn_mandatory_pondeuse;</STRING>
+          <STRING></STRING>
+          <STRING>UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>UpdateGroupsTimer = parent.INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING></STRING>
+          <STRING>$regroup_zone = &quot;center_1&quot;;</STRING>
+          <STRING>$zone_to_pondre = &quot;nid_1&quot;;</STRING>
+          <STRING>NbChild = 0;</STRING>
+          <STRING>NbEggs = 0;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>temp = 0;</STRING>
+          <STRING>temp1 = 0;</STRING>
+          <STRING>temp2 = 0;</STRING>
+          <STRING>$temp = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>temp_pondeuse = 0;</STRING>
+          <STRING>temp1_pondeuse = 0;</STRING>
+          <STRING>temp2_pondeuse = 0;</STRING>
+          <STRING>$temp_pondeuse = &quot;&quot;;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//d&#xE9;marrage du systeme de raid</STRING>
+          <STRING>initSystem()</STRING>
+          <STRING>{</STRING>
+          <STRING>  BaseLevel = INIT_BASE_LEVEL;</STRING>
+          <STRING>  DispersionRadius = DISPERSION_RADIUS;</STRING>
+          <STRING>  AggroRange = INIT_AGGRO_RANGE;</STRING>
+          <STRING>  AggroUpdate = INIT_AGGRO_UPDATE;</STRING>
+          <STRING>  DespawnTime = parent.DespawnTimePondeuse;</STRING>
+          <STRING>  $faction = parent.$faction_pondeuse;</STRING>
+          <STRING>  $ennemy_faction = parent.$ennemy_faction_pondeuse;</STRING>
+          <STRING>  $friend_faction = parent.$friend_faction_pondeuse;</STRING>
+          <STRING>  $flag_spawn_oneof = parent.$flag_spawn_oneof_pondeuse;</STRING>
+          <STRING>  $flag_spawn_mandatory = parent.$flag_spawn_mandatory_pondeuse;</STRING>
+          <STRING>  $final_destination_zone = parent.$final_destination_zone_for_pondeuse;</STRING>
+          <STRING></STRING>
+          <STRING>  UpdateEntitiesTimer = parent.UPDATE_ENTITIES_TIMER;</STRING>
+          <STRING>  UpdateGroupsTimer = INIT_UPDATE_GROUPS_TIMER;</STRING>
+          <STRING></STRING>
+          <STRING>  createEntities();</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  createEntitiesListeners();</STRING>
+          <STRING></STRING>
+          <STRING>  ()setTimer(UpdateGroupsTimer,1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>  ()createNamedEntity($NAME_FOR_ENTITY_SYSTEM_PONDEUSE);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//mise a jour des parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>updateEntitiesProps()</STRING>
+          <STRING>{</STRING>
+          <STRING>  switch(etat_pondeuse)</STRING>
+          <STRING>  {</STRING>
+          <STRING>    case 0 : $temp = &quot;en attente&quot;;</STRING>
+          <STRING>    case 1 : $temp = &quot;en ponte&quot;;</STRING>
+          <STRING>    case 2 : $temp = &quot;en mouvement&quot;;</STRING>
+          <STRING>  }</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,$temp);</STRING>
+          <STRING>  $temp = NbEggs + &quot; oeufs&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,$temp);</STRING>
+          <STRING>  $temp = NbChild + &quot; groupes spawn&quot;;</STRING>
+          <STRING>  ()setNamedEntityProp($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,$temp);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;ation des Listeners associ&#xE9;s aux parametres des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>createEntitiesListeners()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()addNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//destruction des entit&#xE9;s nomm&#xE9;es relatives au systeme de raid</STRING>
+          <STRING>destroyEntities()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+          <STRING>  ()delNamedEntityListener($NAME_FOR_ENTITY_SYSTEM,&quot;state&quot;,&quot;invisble_GM_dummy&quot;);</STRING>
+          <STRING></STRING>
+          <STRING>  ()destroyNamedEntity($NAME_FOR_ENTITY_SYSTEM);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//cr&#xE9;er un groupe de raiders</STRING>
+          <STRING>spawnOnePondeuseGroup()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ($group)getGroupTemplateWithFlags($FLAG_GROUP_PONDEUSE,&quot;&quot;);</STRING>
+          <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof,$flag_spawn_mandatory,&quot;&quot;);</STRING>
+          <STRING>  ()newNpcChildGroup($group,$STATEMACHINE_PONDEUSE,$spawnzone_group,DispersionRadius);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>//event timer_t1_triggered</STRING>
+          <STRING>//mise a jour des informations des entit&#xE9;s nomm&#xE9;es</STRING>
+          <STRING>t1Triggered()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>  ()setTimer(UpdateEntitiesTimer,1);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les commandes GM invisibles (par entit&#xE9;s nomm&#xE9;es) de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>invisible_GM_dummy()</STRING>
+          <STRING>{</STRING>
+          <STRING>  updateEntitiesProps();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>//////////////Spawn des oeufs/////////////////</STRING>
+          <STRING></STRING>
+          <STRING>pondOeuf()</STRING>
+          <STRING>{</STRING>
+          <STRING> NbEggs++;</STRING>
+          <STRING> (x,y)caller.getMidPos();</STRING>
+          <STRING> print(&quot;eggs spawn !!!&quot;);</STRING>
+          <STRING>// ()newNpcChildGroupPosMl(&quot;kitin_egg&quot;,&quot;pondeuse_oeuf&quot;, x, y, 100);</STRING>
+          <STRING>()newNpcChildGroupPos(&quot;kitin_egg&quot;,&quot;pondeuse_oeuf&quot;, x, y);</STRING>
+          <STRING>print(&quot;post group&quot;);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////</STRING>
+          <STRING>//////////////Spawn des larves/////////////////</STRING>
+          <STRING></STRING>
+          <STRING>pondLarves()</STRING>
+          <STRING>{</STRING>
+          <STRING> NbEggs--;</STRING>
+          <STRING> NbChild++;</STRING>
+          <STRING> (x,y)caller.getMidPos();</STRING>
+          <STRING> print(&quot;Larvas spawn !!!&quot;);</STRING>
+          <STRING>// ()newNpcChildGroupPosMl(&quot;kitin_larva_ml&quot;,&quot;pondeuse_petits&quot;, x, y, 100);</STRING>
+          <STRING>()newNpcChildGroupPos(&quot;kitin_larva_ml&quot;,&quot;pondeuse_petits&quot;, x, y);</STRING>
+          <STRING></STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>/////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>spawnOnePondeuseGroup();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="41"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PONDEUSE;</STRING>
+          <STRING>$current_zone = parent.$spawnzone_group;</STRING>
+          <STRING>$destination_zone = &quot;&quot;;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING>$zone_to_pondre = parent.$zone_to_pondre;</STRING>
+          <STRING>NbOeuf = 0;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>timerT0Triggered()</STRING>
+          <STRING> {</STRING>
+          <STRING>   pondeusePond();</STRING>
+          <STRING>   NbOeuf++;</STRING>
+          <STRING>   if (NbOeuf &gt;= 19)</STRING>
+          <STRING>     {</STRING>
+          <STRING>      ()setTimer(50,1);</STRING>
+          <STRING>     }  </STRING>
+          <STRING>   else</STRING>
+          <STRING>     {</STRING>
+          <STRING>      ()setTimer(50,0);</STRING>
+          <STRING>     }    </STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>timerT1Triggered()</STRING>
+          <STRING> {</STRING>
+          <STRING>   behaviour();</STRING>
+          <STRING>   NbOeuf = 0;</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>pondeusePond()</STRING>
+          <STRING> {</STRING>
+          <STRING> if(NbOeuf &lt; 21)</STRING>
+          <STRING>    {</STRING>
+          <STRING>     parent.pondOeuf();</STRING>
+          <STRING>    }</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>PondeuseBouge()</STRING>
+          <STRING> {</STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$zone_to_pondre,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>  ()setTimer(50,0);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>onePondeuseGroupDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.onePondeuseGroupDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>behaviour()</STRING>
+          <STRING> {</STRING>
+          <STRING>   PondeuseBouge();</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(0,50);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+          <STRING>behaviour();</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_pondeuse</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="42"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@selected-->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PONDEUSE_OEUF;</STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>timerT0Triggered()</STRING>
+          <STRING> {</STRING>
+          <STRING>  parent.pondLarves();</STRING>
+          <STRING>  spawnFX();</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>timerT1Triggered()</STRING>
+          <STRING> {</STRING>
+          <STRING> ()despawn(1);</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>spawnFX()</STRING>
+          <STRING>{</STRING>
+          <STRING> ()aiActionSelf(&quot;direct_damage_shockwave_area_f.aiaction&quot;);</STRING>
+          <STRING> ()setTimer(50,1);</STRING>
+          <STRING>} </STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>()setTimer(600,0);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_oeuf</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>script</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>code</NAME>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les variables de la machine a &#xE9;tat//</STRING>
+          <STRING>/////////////////////////////////////////////////</STRING>
+          <STRING>$type = parent.$SUBTYPE_PONDEUSE_PETITS;</STRING>
+          <STRING>$destination_zone = &quot;&quot;;</STRING>
+          <STRING>AggroRange = parent.AggroRange;</STRING>
+          <STRING>AggroUpdate = parent.AggroUpdate;</STRING>
+          <STRING>$faction = parent.$faction;</STRING>
+          <STRING>$ennemy_faction = parent.$ennemy_faction;</STRING>
+          <STRING>$zone_to_regroup = parent.$zone_to_regroup;</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING>//on d&#xE9;finit les m&#xE9;thodes de la machine a &#xE9;tat//</STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>petitsAttacking()</STRING>
+          <STRING> {</STRING>
+          <STRING>  ($current_zone)getZoneWithFlags(&quot;nid_1&quot;, &quot;&quot;,&quot;&quot;); </STRING>
+          <STRING>  ($destination_zone)getNeighbourZoneWithFlags($current_zone,$zone_to_regroup,&quot;&quot;);</STRING>
+          <STRING>  ()moveToZone($current_zone,$destination_zone);</STRING>
+          <STRING>  $current_zone = $destination_zone;</STRING>
+          <STRING> }</STRING>
+          <STRING></STRING>
+          <STRING>//event destination_reached_all</STRING>
+          <STRING>destinationReached()</STRING>
+          <STRING>{</STRING>
+          <STRING>  ()waitInZone($current_zone);</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING>//event group_eliminated</STRING>
+          <STRING>onePetitsGroupDead()</STRING>
+          <STRING>{</STRING>
+          <STRING>  parent.onePetitsGroupDead();</STRING>
+          <STRING>}</STRING>
+          <STRING></STRING>
+          <STRING></STRING>
+          <STRING>////////////////////////////////////////////////</STRING>
+          <STRING></STRING>
+          <STRING>petitsAttacking();</STRING>
+          <STRING></STRING>
+          <STRING>()setAggro(AggroRange,AggroUpdate);</STRING>
+          <STRING>()setActivity(&quot;faction&quot;);</STRING>
+          <STRING>()setFactionProp(&quot;faction&quot;,$faction);</STRING>
+          <STRING>()setFactionProp(&quot;ennemyFaction&quot;,$ennemy_faction);</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_petits</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>state_machine_list</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>state_machine_list_pondeuse</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>25226051</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_system</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3036"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="3037"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3038"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()import(parent.$pondeuseInitScript);</STRING>
+                <STRING>()import(&quot;pondeuse_system&quot;);</STRING>
+                <STRING>initSystem();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t1_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3040"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>t1Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>25226054</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3134"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>onchildren()</STRING>
+                <STRING>{</STRING>
+                <STRING>  ()despawn(1);</STRING>
+                <STRING>}</STRING>
+                <STRING></STRING>
+                <STRING>destroyEntities();</STRING>
+                <STRING>()despawn(1);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>25226056</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_pondeuse</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3042"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="3043"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3044"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()import(&quot;pondeuse_pondeuse&quot;);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3045"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>groupEliminated();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>destination_reached_all</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3046"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>destinationReached();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>25226054</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3135"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()despawn(1); </STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t0_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="6"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>timerT0Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t1_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="7"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>timerT1Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>25226056</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_oeuf</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="12"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="13"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="14"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()import(&quot;pondeuse_oeuf&quot;);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>25226054</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="17"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()despawn(1); </STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t0_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="18"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>timerT0Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>timer_t1_triggered</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="39"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>timerT1Triggered();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>25226056</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>state_machine</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_petits</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="20"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>state</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>state_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="21"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="22"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()import(&quot;pondeuse_petits&quot;);</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>destination_reached_all</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="24"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>destinationReached();</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>25226054</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>state_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="25"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>()despawn(1); </STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>alias</NAME>
+        <STRING>11672125</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>dynamic_system</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>continent_name</NAME>
+        <STRING>matis</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>invasion_matis_raider</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="919"/>
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>11672140</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>dynamic_region</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>invasion_matis_raider_1</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="918"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>11672156</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>group_descriptions</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>group descriptions</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="917"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>11674140</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_0_25</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_25_50</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_50_75</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_75_100</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>family</NAME>
+              <STRING>kitin_invasion</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>spot_kitin</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="815"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>activity_boss</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>11674156</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>object_spot_kitin</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>count</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>exist_in_autumn</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>exist_in_spring</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>exist_in_summer</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>exist_in_winter</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>spot</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>spot_invasion_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_0_25</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_25_50</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_50_75</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_75_100</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="814"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>11674171</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>hole</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>object_spot_kitin</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="813"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>aggro_groups</NAME>
+              <STRING>zp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>2479411</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_0_25</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_25_50</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_50_75</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_75_100</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>family</NAME>
+              <STRING>kitin_invasion</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>kitin_pondeuse</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3426"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>activity_boss</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>2479412</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>ckcic4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>count</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>kitin_pondeuse_250</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>pondeuse_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_0_25</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_25_50</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_50_75</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_75_100</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="3435"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>2479413</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>kitin_pondeuse_event</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>ckeid7</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="3436"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>aggro_groups</NAME>
+              <STRING>zp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>2479411</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_0_25</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_25_50</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_50_75</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>energy_75_100</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>family</NAME>
+              <STRING>kitin_invasion</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>kitin_egg</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>activity_boss</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>2479412</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>ckcic4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>count</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>kitin_egg</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>egg_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_0_25</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_25_50</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_50_75</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_75_100</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="4"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>2479413</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>kitin_egg_event</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>object_kitin_egg</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="5"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>tribu_dyn_comp</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>family</NAME>
+              <STRING>kitin_invasion</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>kitins_larvas</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3398"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>activity_boss</NAME>
+                <STRING>true</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>2479412</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>bot_sheet_look</NAME>
+                <STRING>ckcic4</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>group_template_npc</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>count</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>kitin_larva_ml</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>properties</NAME>
+                <STRING>larva_1</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_0_25</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_25_50</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_50_75</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>weight_75_100</NAME>
+                <STRING>0</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="35"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>2479413</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>kitin_larva_event</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>ckbib1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="36"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>2479413</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>kitin_larva_event</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>ckbib1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="38"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>2479413</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>bot_template_npc</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>kitin_larva_event</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>sheet_look</NAME>
+                  <STRING>ckbib1</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="37"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>11674187</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>cell_zones</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>cell zones</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="794"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>11674203</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>cell_zone</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>raid1</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="793"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimZone">
+              <PT X="4204.581055" Y="-2899.884033" Z="0.000000"/>
+              <PT X="4221.071289" Y="-3372.745117" Z="0.000000" SELECTED="true"/>
+              <PT X="4471.562500" Y="-3445.755615" Z="0.000000"/>
+              <PT X="4465.591309" Y="-2899.950195" Z="0.000000"/>
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>alias</NAME>
+                <STRING>11674218</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>cell</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>cell_matis_raider_1</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimAlias">
+                <ALIAS VALUE="792"/>
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>alias</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+                <PROPERTY TYPE="string">
+                  <NAME>alias</NAME>
+                  <STRING>11674234</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>geom_items</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>geom items</STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="791"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4351.308594" Y="-3303.666504" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7315561</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>center</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING>center_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>60.000000</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="1090"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4297.873535" Y="-2982.257813" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7395923</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>nid</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING></STRING>
+                    <STRING>nid_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="1767"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4396.873535" Y="-2963.557861" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7395923</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>nid 7</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING></STRING>
+                    <STRING>nid_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="11"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4347.373535" Y="-2971.257813" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7395923</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>nid 6</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING></STRING>
+                    <STRING>nid_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="10"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4303.373535" Y="-2936.057617" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7395923</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>nid 5</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING></STRING>
+                    <STRING>nid_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="9"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPoint">
+                  <PT X="4253.873535" Y="-2962.457520" Z="0.000000"/>
+<!---->
+                  <PROPERTY TYPE="string">
+                    <NAME>alias</NAME>
+                    <STRING>7395923</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_npc_zone</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>nid 4</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string_array">
+                    <NAME>properties</NAME>
+                    <STRING></STRING>
+                    <STRING>nid_1</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>radius</NAME>
+                    <STRING>20</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="8"/>
+<!---->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4349.565430" Y="-2983.257324" Z="0.000000" SELECTED="true"/>
+                  <PT X="4367.714355" Y="-3268.157471" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_8</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="28"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4296.765625" Y="-2998.657227" Z="0.000000"/>
+                  <PT X="4323.714844" Y="-3270.357178" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_14</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="34"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4361.665527" Y="-2970.057373" Z="0.000000" SELECTED="true"/>
+                  <PT X="4393.015137" Y="-2968.957275" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_13</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="33"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4300.064941" Y="-2967.857422" Z="0.000000" SELECTED="true"/>
+                  <PT X="4302.814941" Y="-2946.957275" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_12</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="32"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4311.064941" Y="-2980.507324" Z="0.000000" SELECTED="true"/>
+                  <PT X="4337.464844" Y="-2977.207275" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_11</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="31"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4313.265137" Y="-2945.857422" Z="0.000000" SELECTED="true"/>
+                  <PT X="4338.015137" Y="-2965.107422" Z="0.000000"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_10</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="30"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+                <CHILD TYPE="CPrimPath">
+                  <PT X="4262.115234" Y="-2967.857422" Z="0.000000"/>
+                  <PT X="4284.115234" Y="-2979.407471" Z="0.000000" SELECTED="true"/>
+<!--@expanded-->
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>dyn_road</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>dyn_road_9</STRING>
+                  </PROPERTY>
+                  <CHILD TYPE="CPrimAlias">
+                    <ALIAS VALUE="29"/>
+<!--@expanded-->
+                    <PROPERTY TYPE="string">
+                      <NAME>class</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                    <PROPERTY TYPE="string">
+                      <NAME>name</NAME>
+                      <STRING>alias</STRING>
+                    </PROPERTY>
+                  </CHILD>
+                </CHILD>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>alias</NAME>
+        <STRING>25226085</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>invasion_matis_raider_1_manager</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1393"/>
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+<!--@expanded-->
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>25226086</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>invasion_matis_raider_1_state</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="1394"/>
+<!---->
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+          <PROPERTY TYPE="string">
+            <NAME>autoSpawn</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>invasion_matis_raider_1_group</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4331.692383" Y="-3009.859619" Z="0.000000"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>egg</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>object_kitin_egg</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3390"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="3347"/>
+<!---->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>start_of_state</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3348"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>multi_actions</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <CHILD TYPE="CPrimNode">
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>code</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING>///////////////////////////////////////</STRING>
+                  <STRING>///  d&#xE9;claration des constantes      //</STRING>
+                  <STRING>///////////////////////////////////////</STRING>
+                  <STRING></STRING>
+                  <STRING>$SUBTYPE_RAIDERS_SYSTEM = &quot;type_Pondeuse_system&quot;;</STRING>
+                  <STRING>UPDATE_ENTITIES_TIMER = 200;</STRING>
+                  <STRING></STRING>
+                  <STRING>$spawnzone_group = &quot;&quot;;</STRING>
+                  <STRING>$group = &quot;&quot;;</STRING>
+                  <STRING>DespawnTimePondeuse = 200;</STRING>
+                  <STRING></STRING>
+                  <STRING>$faction_pondeuse = &quot;invader&quot;;</STRING>
+                  <STRING>$ennemy_faction_pondeuse = &quot;Player|outpost&quot;;</STRING>
+                  <STRING>$friend_faction_pondeuse = &quot;&quot;;</STRING>
+                  <STRING></STRING>
+                  <STRING>$flag_spawn_mandatory_pondeuse = &quot;&quot;;</STRING>
+                  <STRING>$flag_spawn_oneof_pondeuse = &quot;nid_1&quot;;</STRING>
+                  <STRING>$zone_to_regroup = &quot;center_1&quot;;</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>$pondeuseInitScript = &quot;Pondeuse1InitScript&quot;;</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>/////////////////////////////////////////</STRING>
+                  <STRING>///  methodes pour raid/outpost/patrol //</STRING>
+                  <STRING>/////////////////////////////////////////</STRING>
+                  <STRING></STRING>
+                  <STRING>begin()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  beginPondeuseSystem();</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING>end()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  onchildren()</STRING>
+                  <STRING>  {</STRING>
+                  <STRING>    ()setEvent(9);</STRING>
+                  <STRING>  }</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING>beginPondeuseSystem()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  ($spawnzone_group)getZoneWithFlags($flag_spawn_oneof_pondeuse,&quot;&quot;,&quot;&quot;);</STRING>
+                  <STRING>  ($group)getGroupTemplateWithFlags(&quot;spot_invasion_1&quot;,&quot;&quot;);</STRING>
+                  <STRING>  ()newNpcChildGroup($group,&quot;pondeuse_system&quot;,$spawnzone_group);</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>////////////////////////////////////////////////</STRING>
+                </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+<!---->
+                <PROPERTY TYPE="string">
+                  <NAME>action</NAME>
+                  <STRING>code</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>npc_event_handler_action</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>parameters</NAME>
+                  <STRING></STRING>
+                  <STRING>updateEntitiesProp()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  ()setNamedEntityProp($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;state&quot;,$state_pondeuse_1);</STRING>
+                  <STRING>  ()setNamedEntityProp($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;param1&quot;,&quot;&quot;);</STRING>
+                  <STRING>  ()setNamedEntityProp($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;param2&quot;,&quot;&quot;);</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>/////////////////////////////</STRING>
+                  <STRING>invisible_GM_state_pondeuse_1()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  ($temp)getNamedEntityProp($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;state&quot;);</STRING>
+                  <STRING>  (temp1,temp2)strtof($temp);</STRING>
+                  <STRING>  if ( temp2 != 0 )</STRING>
+                  <STRING>  {</STRING>
+                  <STRING>    if ( state_pondeuse_1 != temp1 )</STRING>
+                  <STRING>    {</STRING>
+                  <STRING>      switch(temp1)</STRING>
+                  <STRING>      {</STRING>
+                  <STRING>        case 0 :</STRING>
+                  <STRING>        {</STRING>
+                  <STRING>          state_pondeuse_1 = temp1;</STRING>
+                  <STRING>          $state_pondeuse_1 = &quot;Inactive&quot;;</STRING>
+                  <STRING>          end();</STRING>
+                  <STRING>        }</STRING>
+                  <STRING>        case 1 :</STRING>
+                  <STRING>        {</STRING>
+                  <STRING>          state_pondeuse_1 = temp1;</STRING>
+                  <STRING>          $state_pondeuse_1 = &quot;Active&quot;;</STRING>
+                  <STRING>          begin();</STRING>
+                  <STRING>        }</STRING>
+                  <STRING>      }</STRING>
+                  <STRING>    }</STRING>
+                  <STRING>  }</STRING>
+                  <STRING>  updateEntitiesProp();</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING></STRING>
+                  <STRING>invisible_GM_dummy()</STRING>
+                  <STRING>{</STRING>
+                  <STRING>  updateEntitiesProp();</STRING>
+                  <STRING>}</STRING>
+                  <STRING></STRING>
+                  <STRING>////////////////////////////////////////////////////////////////////////////////</STRING>
+                  <STRING>////////////////////////////////////////////////////////////////////////////////</STRING>
+                  <STRING></STRING>
+                  <STRING>$ENTITY_NAME_GENERAL_PONDEUSE_1 = &quot;State of the pondeuse 1&quot;;</STRING>
+                  <STRING>state_pondeuse_1 = 0;</STRING>
+                  <STRING>$state_pondeuse_1 = &quot;Inactive&quot;;</STRING>
+                  <STRING></STRING>
+                  <STRING>()createNamedEntity($ENTITY_NAME_GENERAL_PONDEUSE_1);</STRING>
+                  <STRING></STRING>
+                  <STRING>updateEntitiesProp();</STRING>
+                  <STRING></STRING>
+                  <STRING>()addNamedEntityListener($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;state&quot;,&quot;invisible_GM_state_pondeuse_1&quot;);</STRING>
+                  <STRING>()addNamedEntityListener($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;param1&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+                  <STRING>()addNamedEntityListener($ENTITY_NAME_GENERAL_PONDEUSE_1,&quot;param2&quot;,&quot;invisible_GM_dummy&quot;);</STRING>
+                </PROPERTY>
+              </CHILD>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_9</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="3349"/>
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+<!---->
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>onchildren()</STRING>
+                <STRING> {</STRING>
+                <STRING> ()setEvent(9);</STRING>
+                <STRING> }</STRING>
+                <STRING></STRING>
+                <STRING>onchildren()</STRING>
+                <STRING> {</STRING>
+                <STRING> ()despawn(1);</STRING>
+                <STRING> }</STRING>
+                <STRING></STRING>
+                <STRING></STRING>
+                <STRING>()despawn(1); </STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimNode">
+<!--@expanded-->
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>property_rep</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>property_rep_matis</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>nid_1</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>center_1</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spot_invasion_1</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>pondeuse_1</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>larva_1</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+<!---->
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>property_name</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>egg_1</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

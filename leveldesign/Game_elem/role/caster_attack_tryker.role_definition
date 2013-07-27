@@ -1,0 +1,152 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.7 $" State="modified">
+  <PARENT Filename="_career_caster_attack.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_will"/>
+      <STRUCT Name="training_well_balanced"/>
+      <STRUCT Name="training_intelligence"/>
+      <STRUCT Name="training_hp_4"/>
+      <STRUCT Name="training_seve_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_sta_4"/>
+      <STRUCT Name="training_magic_resist_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_impact_resist_3"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="homin_consider_weapon"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="dagger">
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="pistol"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="attack_kamis_knowledge"/>
+      <STRUCT Name="bleeding"/>
+      <STRUCT Name="slowing_life"/>
+      <STRUCT Name="slowing_breath"/>
+      <STRUCT Name="numb"/>
+      <STRUCT Name="madness">
+        <ATOM Name="Skill" Value="madness"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="paralysis">
+        <ATOM Name="Skill" Value="paralysis"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="terror">
+        <ATOM Name="Skill" Value="terror"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="lake_kamis_knowledge">
+        <ATOM Name="Skill" Value="lake kamis knowledge"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="well_balanced" Value="well balanced"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="lake">
+        <ATOM Name="Skill" Value="lake"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="tryker">
+        <ATOM Name="Skill" Value="tryker"/>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Caster Attack - Disturber"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 13:59:55 2003 (favre) .Skills[21].Skill = madness
+Tue Jan 28 13:59:55 2003 (favre) .Skills[22].Skill = paralysis
+Tue Jan 28 13:59:55 2003 (favre) .Skills[23].Skill = terror
+Tue Jan 28 13:59:55 2003 (favre) .Skills[24].Associated Characteristics[0] = well balanced
+Tue Jan 28 13:59:55 2003 (favre) .Skills[24].Associated Characteristics[0] Renamed = well_balanced
+Tue Jan 28 13:59:55 2003 (favre) .Skills[24].Skill = lake kamis knowledge
+Tue Jan 28 13:59:55 2003 (favre) .Skills[24].Skill type for role = job
+Tue Jan 28 13:59:55 2003 (favre) .Skills[25].Skill = lake
+Tue Jan 28 13:59:55 2003 (favre) .Skills[25].Skill type for role = cultural
+Tue Jan 28 13:59:55 2003 (favre) .Skills[26].Skill = tryker
+Tue Jan 28 13:59:55 2003 (favre) .Skills[27].Associated Characteristics[0] Renamed = perception
+Tue Jan 28 13:59:55 2003 (favre) .Skills[27].Associated Characteristics[1] Renamed = agility
+Tue Jan 28 13:59:55 2003 (favre) .Skills[27].Skill = first aid
+Tue Jan 28 13:59:55 2003 (favre) .Skills[27].Skill type for role = job
+Tue Jan 28 13:59:55 2003 (favre) formName Resized = 0
+Tue Jan 28 14:03:51 2003 (favre) .Skills[0] Renamed = training_will
+Tue Jan 28 14:03:51 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Tue Jan 28 14:03:51 2003 (favre) .Skills[11] Renamed = homin_consider_weapon
+Tue Jan 28 14:03:51 2003 (favre) .Skills[12] Renamed = hand_to_hand
+Tue Jan 28 14:03:51 2003 (favre) .Skills[13] Renamed = dagger
+Tue Jan 28 14:03:51 2003 (favre) .Skills[14] Renamed = pistol
+Tue Jan 28 14:03:51 2003 (favre) .Skills[15] Renamed = light_armour_wear
+Tue Jan 28 14:03:51 2003 (favre) .Skills[16] Renamed = attack_kamis_knowledge
+Tue Jan 28 14:03:51 2003 (favre) .Skills[17] Renamed = bleeding
+Tue Jan 28 14:03:51 2003 (favre) .Skills[18] Renamed = slowing_life
+Tue Jan 28 14:03:51 2003 (favre) .Skills[19] Renamed = slowing_breath
+Tue Jan 28 14:03:51 2003 (favre) .Skills[1] Renamed = training_well_balanced
+Tue Jan 28 14:03:51 2003 (favre) .Skills[20] Renamed = numb
+Tue Jan 28 14:03:51 2003 (favre) .Skills[21] Renamed = madness
+Tue Jan 28 14:03:51 2003 (favre) .Skills[22] Renamed = paralysis
+Tue Jan 28 14:03:51 2003 (favre) .Skills[23] Renamed = terror
+Tue Jan 28 14:03:51 2003 (favre) .Skills[24] Renamed = lake_kamis_knowledge
+Tue Jan 28 14:03:51 2003 (favre) .Skills[25] Renamed = lake
+Tue Jan 28 14:03:51 2003 (favre) .Skills[26] Renamed = tryker
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27] Renamed = first_aid
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27].Associated Characteristics[0] = perception
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27].Associated Characteristics[0] Renamed = perception
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27].Associated Characteristics[1] = agility
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27].Associated Characteristics[1] Renamed = agility
+Tue Jan 28 14:03:51 2003 (favre) .Skills[27].Skill type for role = job
+Tue Jan 28 14:03:51 2003 (favre) .Skills[2] Renamed = training_intelligence
+Tue Jan 28 14:03:51 2003 (favre) .Skills[3] Renamed = training_hp_4
+Tue Jan 28 14:03:51 2003 (favre) .Skills[4] Renamed = training_seve_1
+Tue Jan 28 14:03:51 2003 (favre) .Skills[5] Renamed = training_sta_4
+Tue Jan 28 14:03:51 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Tue Jan 28 14:03:51 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Tue Jan 28 14:03:51 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Tue Jan 28 14:03:51 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Tue Jan 28 14:03:51 2003 (favre) formName Pasted = 
+Tue Jan 28 14:03:51 2003 (favre) formName Resized = 2
+Tue Jan 28 14:26:10 2003 (favre) formName Pasted = 
+Wed Feb 12 17:00:20 2003 (favre) .Job = Caster Attack - Disturber
+Thu Mar 06 15:40:40 2003 (favre) .Skills[6] Renamed = training_magic_resist_1
+Thu Mar 06 15:40:40 2003 (favre) .Skills[7] Renamed = training_impact_resist_3
+Wed Apr 09 22:40:56 2003 (Cohen) .Skills[21].Skill type for role = job
+Wed Apr 09 22:41:00 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:41:06 2003 (Cohen) .Skills[23].Skill type for role = job
+Tue Apr 15 12:10:38 2003 (favre) .Skills[25].Skill type for role = generic
+Tue Apr 15 12:10:38 2003 (favre) .Skills[26].Skill type for role = cultural
+Fri Apr 18 18:09:04 2003 (favre) .Skills[21].Skill type for role = master
+Fri Apr 18 18:09:04 2003 (favre) .Skills[22].Skill type for role = master
+Fri Apr 18 18:09:04 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 19:47:13 2003 (favre) .Skills[21].Level minimum = 5
+Fri Apr 18 19:47:13 2003 (favre) .Skills[22].Level minimum = 5
+Fri Apr 18 19:47:13 2003 (favre) .Skills[23].Level minimum = 5
+Tue Apr 29 16:39:47 2003 (favre) .Skills[13].Skill type for role = master
+Tue Apr 29 16:39:55 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 17:32:50 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 17:32:57 2003 (favre) .Skills[6].Skill type for role = job</LOG>
+</FORM>

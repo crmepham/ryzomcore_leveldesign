@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.3 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="legs" Value="Legs"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="fy_HOM_armor01_pantabottes.shape"/>
+      <ATOM Name="shape_female" Value="fy_HOF_armor01_pantabottes.shape"/>
+      <ATOM Name="icon" Value="AR_pantabotte.tga"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:17:22 2002 (mauduit) .3d.shape = TR_HOM_armor01_pantabotte.shape
+Tue Jul 09 14:15:54 2002 (mauduit) .3d.shape_female = TR_HOF_armor01_pantabotte.shape
+Tue Jul 09 14:15:54 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:15:54 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:16:00 2002 (mauduit) formName Resized = Legs
+Tue Jul 09 14:16:04 2002 (mauduit) formName Resized = Legs
+Tue Jul 09 14:16:12 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Legs
+Wed Jul 10 12:15:58 2002 (mauduit) .3d.shape = TR_HOM_armor01_pantabottes.shape
+Wed Jul 10 12:15:58 2002 (mauduit) .3d.shape_female = TR_HOF_armor01_pantabottes.shape
+Mon Jul 15 14:11:21 2002 (mauduit) .3d.color = UserColor
+Thu Jul 25 17:04:32 2002 (mauduit) .3d.shape = fy_HOM_armor01_pantabottes.shape
+Thu Jul 25 17:04:32 2002 (mauduit) .3d.shape_female = fy_HOF_armor01_pantabottes.shape
+Thu Jul 25 17:04:32 2002 (mauduit) .basics.origin = fyros
+Tue Aug 27 12:02:48 2002 (wuibout) .3d.icon = AR_pantabotte.tga
+Tue Aug 27 12:02:48 2002 (wuibout) .3d.icon background = BK_fyros.tga
+Wed Oct 02 16:29:08 2002 (favre) .basics.weight = heavy
+Wed Oct 02 16:48:25 2002 (favre) .basics.weight = 
+Tue Dec 10 11:09:23 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = legs</LOG>
+</FORM>

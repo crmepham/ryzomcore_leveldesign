@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="_vampignon.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="goo vampignon"/>
+      <ATOM Name="Ecosystem" Value="Goo"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="goo_vampignon_heavy_blunt_chest.item"/>
+          <ATOM Name="Texture" Value="Lacustre/Low Quality/Young"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="LodCharacterName" Value="GO_MO_vampignon_LOD"/>
+      <ATOM Name="Scale" Value="int((&quot;Basics.Level&quot;+4)/5)*0.4"/>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ATOM Name="loot1" Value=""/>
+      <ATOM Name="loot2" Value=""/>
+      <ATOM Name="loot3" Value=""/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:23:15 2002 (corvazier) File converted from old format
+Tue Jul 09 12:12:39 2002 (mauduit) .Basics.Equipment.Body.Texture = goo
+Thu Sep 26 14:34:22 2002 (favre) .Harvest.MP3.AssociatedItem = goo_vampignon_fungus_lvl_01.item
+Mon Sep 30 11:08:57 2002 (favre) .Basics.Ecosystem = Goo
+Wed Oct 09 11:20:38 2002 (favre) .Loot.loot1 = 
+Wed Oct 09 11:20:38 2002 (favre) .Loot.loot2 = 
+Wed Oct 09 11:20:38 2002 (favre) .Loot.loot3 = 
+Wed Mar 05 17:04:58 2003 (mauduit) .Basics.Equipment.Body.Item = goo_vampignon_heavy_blunt_chest.item
+Wed Mar 05 17:08:04 2003 (mauduit) .Basics.Equipment.Body.Texture = Jungle/High Quality/Old
+Mon Oct 20 18:28:47 2003 (monnerot) .3d data.Scale = int((&quot;Basics.Level&quot;+4)/5)*0.4
+Tue Nov 04 17:46:21 2003 (tran) .3d data.LodCharacterName = GO_MO_vampignon_LOD
+Thu Mar 11 18:24:29 2004 (tran) .Basics.Equipment.Body.Texture = Lacustre/Low Quality/Young
+Wed Apr 14 17:23:18 2004 (mea) .Harvest.MP3.AssociatedItem = 
+Tue Jun 15 11:39:16 2004 (monnerot) .Basics.Race = goo vampignon
+Mon Jul 12 14:08:07 2004 (monnerot) .Basics.Equipment.Body.Texture = goo
+Tue Aug 10 15:18:43 2004 (tran) .Basics.Equipment.Body.Texture = Lacustre/Low Quality/Young</LOG>
+</FORM>

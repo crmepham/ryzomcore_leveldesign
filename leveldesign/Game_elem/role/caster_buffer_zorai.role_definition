@@ -1,0 +1,157 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="_career_caster_buffer.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_will"/>
+      <STRUCT Name="training_well_balanced"/>
+      <STRUCT Name="training_intelligence"/>
+      <STRUCT Name="training_hp_3"/>
+      <STRUCT Name="training_seve_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_sta_4"/>
+      <STRUCT Name="training_magic_resist_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_impact_resist_3"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="medium_armour_wear"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="dagger"/>
+      <STRUCT Name="sword">
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="protecting_kamis_level"/>
+      <STRUCT Name="shot_protect"/>
+      <STRUCT Name="spell_deletion"/>
+      <STRUCT Name="spell_protect"/>
+      <STRUCT Name="resistance">
+        <ATOM Name="Level minimum" Value="1"/>
+      </STRUCT>
+      <STRUCT Name="sap_armor">
+        <ATOM Name="Skill" Value="sap armor"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="life_gift">
+        <ATOM Name="Skill" Value="life gift"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="sap_gift">
+        <ATOM Name="Skill" Value="sap gift"/>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="5"/>
+      </STRUCT>
+      <STRUCT Name="jungle_kamis_knowledge">
+        <ATOM Name="Skill" Value="jungle kamis knowledge"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="jungle">
+        <ATOM Name="Skill" Value="jungle"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="zorai">
+        <ATOM Name="Skill" Value="zorai"/>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="pistol">
+        <ATOM Name="Skill" Value="pistol"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="rondache">
+        <ATOM Name="Skill" Value="rondache"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Caster Buffer - Kamic Guardian"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 14:54:02 2003 (favre) .Skills[0] Renamed = training_will
+Tue Jan 28 14:54:02 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Tue Jan 28 14:54:02 2003 (favre) .Skills[11] Renamed = medium_armour_wear
+Tue Jan 28 14:54:02 2003 (favre) .Skills[12] Renamed = light_armour_wear
+Tue Jan 28 14:54:02 2003 (favre) .Skills[13] Renamed = dagger
+Tue Jan 28 14:54:02 2003 (favre) .Skills[14] Renamed = sword
+Tue Jan 28 14:54:02 2003 (favre) .Skills[15] Renamed = hand_to_hand
+Tue Jan 28 14:54:02 2003 (favre) .Skills[16] Renamed = protecting_kamis_level
+Tue Jan 28 14:54:02 2003 (favre) .Skills[17] Renamed = shot_protect
+Tue Jan 28 14:54:02 2003 (favre) .Skills[18] Renamed = spell_deletion
+Tue Jan 28 14:54:02 2003 (favre) .Skills[19] Renamed = spell_protect
+Tue Jan 28 14:54:02 2003 (favre) .Skills[1] Renamed = training_well_balanced
+Tue Jan 28 14:54:02 2003 (favre) .Skills[20] Renamed = resistance
+Tue Jan 28 14:54:02 2003 (favre) .Skills[21] Renamed = sap_armor
+Tue Jan 28 14:54:02 2003 (favre) .Skills[21].Skill = sap armor
+Tue Jan 28 14:54:02 2003 (favre) .Skills[22] Renamed = life_gift
+Tue Jan 28 14:54:02 2003 (favre) .Skills[22].Skill = life gift
+Tue Jan 28 14:54:02 2003 (favre) .Skills[23] Renamed = sap_gift
+Tue Jan 28 14:54:02 2003 (favre) .Skills[23].Skill = sap gift
+Tue Jan 28 14:54:02 2003 (favre) .Skills[24] Renamed = jungle_kamis_knowledge
+Tue Jan 28 14:54:02 2003 (favre) .Skills[24].Skill = jungle kamis knowledge
+Tue Jan 28 14:54:02 2003 (favre) .Skills[25] Renamed = jungle
+Tue Jan 28 14:54:02 2003 (favre) .Skills[25].Skill = jungle
+Tue Jan 28 14:54:02 2003 (favre) .Skills[26] Renamed = zorai
+Tue Jan 28 14:54:02 2003 (favre) .Skills[26].Skill = zorai
+Tue Jan 28 14:54:02 2003 (favre) .Skills[27] Renamed = first_aid
+Tue Jan 28 14:54:02 2003 (favre) .Skills[28] Renamed = pistol
+Tue Jan 28 14:54:02 2003 (favre) .Skills[29] Renamed = rondache
+Tue Jan 28 14:54:02 2003 (favre) .Skills[2] Renamed = training_intelligence
+Tue Jan 28 14:54:02 2003 (favre) .Skills[3] Renamed = training_hp_3
+Tue Jan 28 14:54:02 2003 (favre) .Skills[4] Renamed = training_seve_1
+Tue Jan 28 14:54:02 2003 (favre) .Skills[5] Renamed = training_sta_4
+Tue Jan 28 14:54:02 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Tue Jan 28 14:54:02 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Tue Jan 28 14:54:02 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Tue Jan 28 14:54:02 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Tue Jan 28 14:54:02 2003 (favre) formName Pasted = 
+Tue Jan 28 14:54:02 2003 (favre) formName Resized = 30
+Wed Feb 12 17:01:02 2003 (favre) .Job = Caster Buffer - Kamic Guardian
+Thu Mar 06 15:47:36 2003 (favre) .Skills[6] Renamed = training_magic_resist_1
+Thu Mar 06 15:47:36 2003 (favre) .Skills[7] Renamed = training_impact_resist_3
+Wed Apr 09 22:46:48 2003 (Cohen) .Skills[21].Skill type for role = job
+Wed Apr 09 22:46:56 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:47:01 2003 (Cohen) .Skills[23].Skill type for role = job
+Tue Apr 15 12:09:28 2003 (favre) .Skills[25].Skill type for role = generic
+Fri Apr 18 18:09:49 2003 (favre) .Skills[21].Skill type for role = master
+Fri Apr 18 18:09:49 2003 (favre) .Skills[22].Skill type for role = master
+Fri Apr 18 18:09:49 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 19:54:35 2003 (favre) .Skills[21].Level minimum = 5
+Fri Apr 18 19:54:35 2003 (favre) .Skills[22].Level minimum = 5
+Fri Apr 18 19:54:35 2003 (favre) .Skills[23].Level minimum = 5
+Tue Apr 29 17:26:32 2003 (favre) .Skills[14].Skill type for role = master
+Tue Apr 29 17:27:50 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 17:34:41 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 17:34:48 2003 (favre) .Skills[6].Skill type for role = job
+Thu Jun 05 19:38:29 2003 (favre) .Skills[20].Level minimum = 1
+Thu Jun 05 19:40:13 2003 (favre) .Skills[21].Level minimum = 3</LOG>
+</FORM>

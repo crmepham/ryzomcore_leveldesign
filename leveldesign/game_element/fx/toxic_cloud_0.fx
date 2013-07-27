@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<FORM Revision="" State="modified">
+<FORM Revision="$Revision: 1.1 $" State="modified">
   <STRUCT>
     <ARRAY Name="PS_List">
       <STRUCT>
@@ -15,5 +15,9 @@
   <STRUCT/>
   <STRUCT/>
   <STRUCT/>
-  <LOG></LOG>
+  <LOG>Wed Dec 17 15:31:06 2003 (cado) .PS_List[0].PS = MP_Bark.ps
+Wed Dec 17 15:31:06 2003 (cado) formName Resized = 1
+Thu Dec 18 17:53:00 2003 (cado) .PS_List[0].PS = FOR_gaz.ps
+Tue Dec 23 17:38:25 2003 (cado) .PS_List[0].standard.User Param 0 = 0.0
+Tue Dec 23 17:38:25 2003 (cado) .PS_List[0].standard.User Param 1 = 0.0</LOG>
 </FORM>

@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_c_r2a.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="tryker autolaunch"/>
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="CraftPlan" Value="bctrea01_3.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="RangeWeaponType" Value="Gatlin"/>
+      <ATOM Name="GatlingHeight" Value="15"/>
+      <ATOM Name="GatlingBase" Value="5"/>
+      <ATOM Name="GatlingAngle" Value="45"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="tr_Wea_gatling.shape"/>
+      <ATOM Name="shape_female" Value="tr_Wea_gatling.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AttackFX" Value="tr_wea_muzzle_gatling.ps"/>
+        <STRUCT Name="AttackFXOffset">
+          <ATOM Name="Z" Value="1.35"/>
+        </STRUCT>
+        <STRUCT Name="AttackFXRot">
+          <ATOM Name="X" Value="-90"/>
+          <ATOM Name="Y" Value="0"/>
+          <ATOM Name="Z" Value="0"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 08 11:08:59 2002 (favre) .basics.name =  tryker autolaunch
+Tue Oct 08 15:06:37 2002 (favre) .basics.name = tryker autolaunch
+Fri Sep 19 16:23:37 2003 (coutelas) .AsBrick.Client.IconBack = BK_tryker_brick.tga
+Fri Sep 19 16:23:37 2003 (coutelas) .basics.origin = tryker
+Fri Sep 19 16:23:37 2003 (coutelas) .faber.Create.MP 1 Family = Shell
+Fri Sep 19 16:23:37 2003 (coutelas) .faber.Skill = tryker autolaunch craft
+Fri Sep 19 16:23:37 2003 (coutelas) .range weapon.skill = autolaunch tryker
+Mon Dec 22 12:15:00 2003 (gatto) .3d.fx.AttackFX = tr_wea_muzzle_gatling.ps
+Mon Dec 22 12:15:15 2003 (gatto) .3d.fx.AttackFXOffset.Z = 1.35
+Fri Jan 09 10:54:27 2004 (gatto) .range weapon.RangeWeaponType = Gatlin
+Fri Jan 09 15:13:52 2004 (gatto) .3d.fx.AttackFXRot.Z = -180
+Fri Jan 09 15:13:56 2004 (gatto) .3d.fx.AttackFXRot.Z = 180
+Fri Jan 09 15:14:29 2004 (gatto) .3d.fx.AttackFXRot.Y = 180
+Fri Jan 09 15:34:11 2004 (gatto) .3d.fx.AttackFXRot.Y = 0
+Fri Jan 09 15:34:11 2004 (gatto) .3d.fx.AttackFXRot.Z = 0
+Fri Jan 09 15:34:37 2004 (gatto) .3d.fx.AttackFXRot.Z = -90
+Fri Jan 09 15:35:02 2004 (gatto) .3d.fx.AttackFXRot.X = -90
+Fri Jan 09 15:35:02 2004 (gatto) .3d.fx.AttackFXRot.Z = 0
+Wed Jan 14 15:35:35 2004 (coutelas) .range weapon.GatlingAngle = 20
+Wed Jan 14 15:35:35 2004 (coutelas) .range weapon.GatlingBase = 1
+Wed Jan 14 15:35:35 2004 (coutelas) .range weapon.GatlingHeight = 15</LOG>
+</FORM>

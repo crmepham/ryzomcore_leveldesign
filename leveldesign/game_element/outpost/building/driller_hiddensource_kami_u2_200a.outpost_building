@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <PARENT Filename="_kami_driller.outpost_building"/>
+  <STRUCT>
+    <ATOM Name="type" Value="Driller"/>
+    <ATOM Name="name" Value="driller_hiddensource_kami_u2_200a"/>
+    <ATOM Name="name_when_constructing" Value="driller_hiddensource_kami_u2_200a_const"/>
+    <ATOM Name="cost_dapper" Value="5200000"/>
+    <ATOM Name="cost_time" Value="3600"/>
+    <ATOM Name="icon overlay" Value="PW_4.tga"/>
+    <ARRAY Name="upgrade">
+      <ATOM Value="placeholder_hiddensource_a.outpost_building"/>
+    </ARRAY>
+    <STRUCT Name="driller">
+      <ATOM Name="quality_050" Value="0"/>
+      <ATOM Name="quality_100" Value="0.01"/>
+      <ATOM Name="quality_150" Value="0.01"/>
+      <ATOM Name="quality_200" Value="0.9"/>
+      <ATOM Name="quality_250" Value="0.08"/>
+      <STRUCT Name="mp0">
+        <ATOM Name="name" Value="m0748dxacc01.sitem"/>
+        <ATOM Name="quantity" Value="1"/>
+      </STRUCT>
+      <STRUCT Name="mp1">
+        <ATOM Name="name" Value="ipoc_int.sitem"/>
+        <ATOM Name="quantity" Value="24"/>
+      </STRUCT>
+      <STRUCT Name="mp2">
+        <ATOM Name="name" Value="ixpca01.sitem"/>
+        <ATOM Name="quantity" Value="18000"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Wed Sep 21 10:13:36 2005 (besson) .shape = object_runic_circle.creature
+Wed Sep 21 10:44:07 2005 (besson) .shape = object_construction_site.creature
+Mon Oct 03 18:47:34 2005 (besson) .icon = construction.tga
+Wed Oct 05 11:14:40 2005 (besson) .shape = object_tower_ruin.creature
+Wed Oct 26 12:12:27 2005 (garnier) .shape = </LOG>
+</FORM>

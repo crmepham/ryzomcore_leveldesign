@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="shield"/>
+      <ATOM Name="origin" Value="common"/>
+      <ATOM Name="family" Value="shield"/>
+      <ATOM Name="ItemType" Value="Shield"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Name="left_hand" Value="Left Hand"/>
+        </ARRAY>
+        <ATOM Name="WearEquipmentMalus" Value="0.5"/>
+      </STRUCT>
+      <ATOM Name="Bulk" Value="10"/>
+      <ATOM Name="Time to Equip In Ticks" Value="20"/>
+    </STRUCT>
+    <STRUCT Name="shield">
+      <ATOM Name="Category" Value="large shield"/>
+    </STRUCT>
+    <STRUCT Name="crafting tool">
+      <ATOM Name="type" Value="Blacksmith tools"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="SH_large_shield.tga"/>
+      <ATOM Name="icon overlay"/>
+      <ATOM Name="anim_set" Value="Shield"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 27 15:17:45 2002 (wuibout) .3d.icon = SH_large_shield.tga
+Tue Aug 27 15:18:52 2002 (wuibout) .3d.icon overlay = PW_medium.tga
+Fri Sep 27 17:17:12 2002 (favre) .basics.family = shield
+Fri Sep 27 17:17:12 2002 (favre) .basics.name = shield
+Fri Sep 27 17:17:12 2002 (favre) .basics.origin = unknown
+Fri Sep 27 17:17:12 2002 (favre) .basics.quality level = $filename
+Fri Sep 27 17:17:20 2002 (favre) .shield.Shield category and skill = large shield
+Fri Sep 27 17:17:20 2002 (favre) .shield.skill = Shield
+Fri Sep 27 17:17:33 2002 (favre) formName Resized = 1
+Fri Sep 27 17:18:00 2002 (favre) .shield.protection type[0] = Piercing
+Fri Sep 27 17:18:00 2002 (favre) formName Resized = 2
+Fri Sep 27 17:18:04 2002 (favre) .shield.protection type[1] = Slashing
+Fri Sep 27 17:18:43 2002 (favre) formName Resized = 0
+Tue Oct 08 14:26:02 2002 (favre) .basics.hit points = high
+Tue Oct 08 14:26:02 2002 (favre) .basics.weight = very heavy
+Tue Dec 10 11:32:43 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] = Left Hand
+Tue Dec 10 11:32:43 2002 (receveur) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = left hand
+Tue Dec 10 11:32:43 2002 (receveur) formName Resized = 1
+Thu Dec 12 11:33:14 2002 (favre) .basics.EquipmentInfo.EquipmentSlots[0] Renamed = left_hand
+Fri Jan 03 16:11:52 2003 (receveur) .shield.skill = shield
+Fri Feb 21 14:00:14 2003 (favre) .faber.Career = faber
+Wed Feb 26 18:03:06 2003 (receveur) .faber.Create.MP 1 = bul_horns.item
+Wed Feb 26 18:18:53 2003 (receveur) .faber.Create.MP 2 = desert_resin.item
+Fri Feb 21 14:00:14 2003 (favre) .faber.Career = faber
+Wed Feb 26 17:44:14 2003 (favre) .crafting tool.type = Blacksmith tools
+Wed Feb 26 17:44:18 2003 (favre) .faber.Tool type = Blacksmith tools
+Mon Sep 22 11:48:24 2003 (coutelas) .basics.family = shield
+Mon Sep 22 11:48:24 2003 (coutelas) .faber.Create.MP 1 = Raw Material for Armor shell
+Mon Sep 22 11:48:24 2003 (coutelas) .faber.Create.MP 2 = Raw Material for Armor clip
+Mon Sep 22 11:48:24 2003 (coutelas) .faber.Create.MP 2 Property = Supple
+Mon Sep 22 11:48:24 2003 (coutelas) .faber.Create.Quantity 1 = 1
+Mon Sep 22 11:48:24 2003 (coutelas) .faber.Create.Quantity 2 = 1
+Mon Sep 22 11:49:04 2003 (coutelas) .AsBrick.Client.Icon = SH_large_shield.tga
+Mon Sep 22 11:49:20 2003 (coutelas) .AsBrick.Client.IconOver = item_plan_over.tga
+Mon Sep 22 11:54:37 2003 (coutelas) .basics.ItemType = Shield
+Tue Sep 23 11:35:50 2003 (coutelas) .basics.origin = common
+Tue Sep 23 11:37:04 2003 (coutelas) .faber.Skill = craft
+Thu Sep 25 15:43:04 2003 (coutelas) .3d.anim_set = Shield
+Fri Jan 30 11:14:23 2004 (coutelas) .basics.Bulk = 20
+Fri Feb 06 17:31:48 2004 (coutelas) .basics.Time to Equip In Ticks = 20
+Tue Feb 10 12:15:05 2004 (fleury) .shield.Category = large shield</LOG>
+</FORM>

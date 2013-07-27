@@ -1,0 +1,368 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="0">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>alias</NAME>
+        <STRING>540352785</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>test_escort</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimZone">
+        <PT X="22707.259766" Y="-26721.535156" Z="0.000000"/>
+        <PT X="22701.494141" Y="-26704.316406" Z="0.000000"/>
+        <PT X="22692.681641" Y="-26709.033203" Z="0.000000"/>
+        <PT X="22699.314453" Y="-26720.656250" Z="0.000000" SELECTED="true"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>stand_on_vertices</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>540362798</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_zone_1</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>540378091</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>npc_group_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="22698.769531" Y="-26712.720703" Z="0.000000"/>
+            <ANGLE VALUE="-3.112140"/>
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>540389040</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>escorted_npc_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>fyfa1mid</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="22698.734375" Y="-26711.929688" Z="0.000000"/>
+            <ANGLE VALUE="-3.112140"/>
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>540404126</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>escorted_npc_2</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>chjfb2</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>alias</NAME>
+              <STRING>540662704</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>user_event_0</STRING>
+            </PROPERTY>
+            <CHILD EXPANDED="false" TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>begin_state</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>npc_route_2</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPath">
+        <PT X="22697.001953" Y="-26713.595703" Z="0.000000"/>
+        <PT X="22673.425781" Y="-26712.486328" Z="0.000000" SELECTED="true"/>
+        <PT X="22672.699219" Y="-26691.595703" Z="0.000000"/>
+        <PT X="22690.082031" Y="-26695.630859" Z="0.000000"/>
+        <PROPERTY TYPE="string">
+          <NAME>ai_activity</NAME>
+          <STRING>escorted</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>ai_movement</NAME>
+          <STRING>follow_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>ai_profile_params</NAME>
+          <STRING>shape: rectangle</STRING>
+          <STRING>ratio: 2</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>alias</NAME>
+          <STRING>540454563</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_route</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>npc_route_2</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>selected</NAME>
+          <STRING></STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>540700783</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>player_target_npc</STRING>
+          </PROPERTY>
+          <CHILD EXPANDED="false" TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>npc_zone_1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>ai_type</NAME>
+            <STRING>NPC_EVENT</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>543721005</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>user_event_1</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>begin_state</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>ai_type</NAME>
+              <STRING>NPC_EVENT_ACTION</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>npc_zone_1</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>weight</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>ai_type</NAME>
+            <STRING>NPC_EVENT</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>86093093</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>escort_away</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>npc_state_event_handler_1</STRING>
+          </PROPERTY>
+          <CHILD EXPANDED="false" TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>say</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>ai_type</NAME>
+              <STRING>NPC_EVENT_ACTION</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>escort: ESCORT_AWAY</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>weight</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>ai_type</NAME>
+            <STRING>NPC_EVENT</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>86127780</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>escort_back</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>npc_state_event_handler_2</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>say</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>ai_type</NAME>
+              <STRING>NPC_EVENT_ACTION</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>escort: ESCORT_BACK</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>weight</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>ai_type</NAME>
+            <STRING>NPC_EVENT</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>alias</NAME>
+            <STRING>543670126</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_state_event_handler</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>event</NAME>
+            <STRING>group_under_attack</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>npc_state_event_handler_3</STRING>
+          </PROPERTY>
+          <CHILD EXPANDED="false" TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>action</NAME>
+              <STRING>say</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>ai_type</NAME>
+              <STRING>NPC_EVENT_ACTION</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_event_handler_action</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>parameters</NAME>
+              <STRING>escort: ESCORTED_UNDER_ATTACK</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>weight</NAME>
+              <STRING>1</STRING>
+            </PROPERTY>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

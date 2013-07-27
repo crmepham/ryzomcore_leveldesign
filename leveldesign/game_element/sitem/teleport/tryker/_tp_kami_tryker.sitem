@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <PARENT Filename="_tp_kami.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="kami teleport aeden aqueous"/>
+      <ATOM Name="origin" Value="tryker"/>
+    </STRUCT>
+    <STRUCT Name="mp">
+      <ATOM Name="Ecosystem" Value="Lacustre"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Wed Dec 18 17:50:25 2002 (receveur) .basics.origin = fyros
+Wed Dec 18 17:55:52 2002 (receveur) .basics.origin = tryker
+Thu Dec 19 13:40:24 2002 (wuibout) .3d.icon background = BK_tryker.tga
+Tue Mar 18 23:47:22 2003 (Belgarath) .mp.Ecosystem = Lacustre</LOG>
+</FORM>

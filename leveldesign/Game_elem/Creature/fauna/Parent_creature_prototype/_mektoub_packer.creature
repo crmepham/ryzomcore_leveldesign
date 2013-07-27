@@ -1,0 +1,171 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.38 $" State="modified">
+  <PARENT Filename="_formuli.creature"/>
+  <PARENT Filename="_ai_herbivore_craintif.creature"/>
+  <PARENT Filename="_medium_slashing_armor_set.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="mektoub Packer"/>
+      <ATOM Name="DamageLocalisationTable" Value="quadruped"/>
+      <ATOM Name="Profile" Value="melee fighter"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="default"/>
+        <ATOM Name="Sap" Value="default"/>
+        <ATOM Name="Stamina" Value="default"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="mektoub_packer_medium_slashing_chest.item"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Item" Value="medium_slashing_legs.item"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Item" Value="medium_slashing_arms.item"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Item" Value="medium_slashing_hands.item"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Item" Value="medium_slashing_feet.item"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Item" Value="medium_slashing_head.item"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="&quot;3d data.Scale&quot;*1.4"/>
+        <ATOM Name="RunSpeed" Value="&quot;3d data.Scale&quot;*3.111915"/>
+      </STRUCT>
+      <ATOM Name="type" Value="pet"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="TR_MO_mektoub.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="mektoubpacker"/>
+      <ATOM Name="LodCharacterName" Value="TR_MO_mektoub_pack_LOD"/>
+      <ATOM Name="LodCharacterDistance" Value="50"/>
+      <STRUCT Name="Shadow">
+        <ATOM Name="Shadow Bone 0" Value="Bip01 L Foot"/>
+        <ATOM Name="Shadow Size 0" Value="2.0"/>
+        <ATOM Name="Shadow Bone 1" Value="Bip01 R Foot"/>
+        <ATOM Name="Shadow Size 1" Value="2.0"/>
+        <ATOM Name="Shadow Bone 2" Value="Bip01 L Hand"/>
+        <ATOM Name="Shadow Size 2" Value="2.0"/>
+        <ATOM Name="Shadow Bone 3" Value="Bip01 R Hand"/>
+        <ATOM Name="Shadow Size 3" Value="2.0"/>
+        <ATOM Name="Shadow Bone 4" Value="Bip01 Spine1"/>
+        <ATOM Name="Shadow Size 4" Value="2.0"/>
+        <ATOM Name="Shadow Bone 5" Value="Bip01 Spine"/>
+        <ATOM Name="Shadow Size 5" Value="3.0"/>
+      </STRUCT>
+      <ATOM Name="NamePosZLow" Value="2.7"/>
+      <ATOM Name="NamePosZNormal" Value="2.7"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="Name" Value="mektoub packer meat"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="Name" Value="mektoub packer claws"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="Name" Value="mektoub packer trunk"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="CollisionRadius" Value="1.13"/>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="Attackable" Value="false"/>
+      <ATOM Name="Curativable" Value="false"/>
+    </STRUCT>
+    <ATOM Name="attack_list1" Value="mektoub_packer.attack_list"/>
+    <STRUCT Name="animal_bag">
+      <ATOM Name="bag" Value="pack_animal_inventory.sitem"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:22:31 2002 (corvazier) File converted from old format
+Wed Jun 19 12:38:24 2002 (gatto) .3d data.AnimSetBaseName = mektoub
+Wed Jun 19 12:38:24 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_mektoub.shape
+Wed Jun 19 12:38:24 2002 (gatto) .3d data.Equipment[0].Texture = Default
+Wed Jun 19 12:38:24 2002 (gatto) .3d data.Skel = TR_MO_mektoub.skel
+Wed Jun 19 12:38:24 2002 (gatto) formName Resized = 1
+Wed Jun 19 14:52:12 2002 (gatto) .3d data.AnimSetBaseName = cheval
+Wed Jun 19 14:52:12 2002 (gatto) .3d data.Skel = TR_MO_cheval.skel
+Wed Jun 19 17:13:05 2002 (gatto) .3d data.AnimSetBaseName = mektoub
+Thu Jun 27 09:36:35 2002 (mauduit) .3d data.AnimSetCombat = mektoub_combat.animation_set
+Thu Jun 27 09:36:35 2002 (mauduit) .3d data.AnimSetNormal = mektoub_normal.animation_set
+Thu Jun 27 09:36:35 2002 (mauduit) .3d data.AnimSetPursuit = mektoub_poursuite.animation_set
+Thu Jun 27 14:03:54 2002 (mauduit) .3d data.Skel = TR_MO_mektoub.skel
+Thu Jun 27 17:42:29 2002 (mauduit) Form Parents = 
+Tue Jul 09 11:49:52 2002 (mauduit) .3d data.AnimSetBaseName = mektoub
+Tue Jul 09 11:49:52 2002 (mauduit) .Basics.Equipment.Body.Item = TR_MO_mektoub.shape
+Thu Jul 11 16:31:31 2002 (mauduit) formName Pasted = 
+Tue Jul 23 15:01:46 2002 (receveur) Form Parents = 
+Tue Jul 23 16:44:21 2002 (receveur) formName Pasted = 
+Wed Jul 24 10:47:33 2002 (receveur) .AI.Fame[27].Weight = 600
+Wed Jul 24 10:47:33 2002 (receveur) formName Pasted = 
+Wed Jul 24 16:40:57 2002 (miller) Form Parents = 
+Thu Jul 25 18:23:40 2002 (receveur) formName Pasted = 
+Thu Jul 25 18:57:26 2002 (receveur) .Basics.DamageLocalisationTable = quadruped
+Thu Jul 25 18:57:26 2002 (receveur) .Basics.Profile = melee warrior
+Thu Jul 25 18:57:26 2002 (receveur) .Basics.Race = mektoub
+Thu Jul 25 20:37:55 2002 (receveur) .Basics.CharacterName = mektoub
+Thu Aug 22 15:07:23 2002 (receveur) .Basics.Equipment.Sheath0RightHand.Item = light_slashing_creature_melee_weapon_lvl_01.item
+Thu Aug 22 15:07:56 2002 (receveur) .Basics.Equipment.Sheath1RightHand.Item = medium_blunt_creature_melee_weapon_lvl_01.item
+Thu Aug 22 16:26:19 2002 (receveur) .Basics.Scores.HitPoints = low
+Thu Aug 22 16:26:19 2002 (receveur) .Basics.Scores.Sap = default
+Thu Aug 22 16:26:19 2002 (receveur) .Basics.Scores.Stamina = default
+Thu Aug 22 16:30:51 2002 (receveur) .Basics.Scores.HitPoints = default
+Wed Aug 28 18:39:46 2002 (receveur) .Basics.Race = mektoub_pack
+Wed Aug 28 18:48:38 2002 (receveur) .Basics.Race = mektoub_packer
+Wed Aug 28 19:43:04 2002 (receveur) .Basics.Race = mektoub packer
+Mon Sep 02 11:05:12 2002 (receveur) .AI.ClassName = PetCreature
+Mon Sep 02 14:53:12 2002 (receveur) .AI.Fame[37] Renamed = _IA_player.player
+Mon Sep 02 14:53:12 2002 (receveur) .AI.Fame[37].Name = _IA_player.player
+Mon Sep 02 14:53:12 2002 (receveur) .AI.Fame[37].Weight = -100.0
+Mon Sep 02 14:53:12 2002 (receveur) formName Resized = 38
+Fri Sep 20 15:57:26 2002 (receveur) Form Parents = 
+Fri Sep 20 16:16:30 2002 (receveur) .AI = _ai_model_creature.dfn
+Fri Sep 20 16:16:35 2002 (receveur) .AI.Fame.Mektoub packer.Weight = 600
+Fri Sep 20 16:16:38 2002 (receveur) .AI.Fame.Mektoub       .Weight = 600
+Fri Sep 20 18:10:07 2002 (receveur) .Harvest.MP1.AssociatedItem = mektoub_packer_meat_lvl_01.item
+Fri Sep 20 18:10:07 2002 (receveur) .Harvest.MP1.Name = mektoub packer meat
+Fri Sep 20 18:10:27 2002 (receveur) .Harvest.MP2.AssociatedItem = mektoub_packer_claws_lvl_01.item
+Fri Sep 20 18:10:27 2002 (receveur) .Harvest.MP2.Name = mektoub packer claws
+Wed Sep 25 15:19:18 2002 (favre) Form Parents = 
+Wed Sep 25 16:12:09 2002 (favre) .Basics.Equipment.Body.Item = mektoub_medium_slashing_chest_lvl_01.item
+Thu Sep 26 14:02:26 2002 (favre) .Harvest.MP3.AssociatedItem = _forest_mektoub_packer_trunk.item
+Thu Sep 26 14:02:26 2002 (favre) .Harvest.MP3.Name = mektoub packer trunk
+Fri Oct 25 14:39:21 2002 (receveur) .Basics.Profile = 
+Fri Nov 22 17:54:55 2002 (mauduit) .Harvest.MP3.AssociatedItem = forest_mektoub_packer_trunk.item
+Wed Feb 05 18:11:34 2003 (receveur) .Basics.Species = mektoub
+Wed Feb 26 15:10:09 2003 (tran) .3d data.LodCharacterDistance = 50
+Wed Feb 26 15:10:09 2003 (tran) .3d data.LodCharacterName = TR_MO_mektoub_LOD
+Wed Feb 26 16:53:04 2003 (tran) .Basics.Equipment.Body.Item = mektoub_packer_medium_slashing_chest.item
+Wed Feb 26 17:52:31 2003 (tran) .3d data.AnimSetBaseName = mektoub_packer
+Tue Mar 11 15:18:37 2003 (puzin) .3d data.AnimSetBaseName = mektoubpacker
+Tue Mar 11 15:53:52 2003 (tran) .3d data.LodCharacterName = TR_MO_mektoub_pack_LOD
+Wed Mar 12 13:03:19 2003 (tran) .3d data.AnimSetBaseName = mektoub_packer
+Mon Mar 17 14:31:17 2003 (favre) .Basics.Price = 0.1*Standart_prices*16
+Mon Mar 17 14:44:21 2003 (favre) .Basics.Price = 
+Wed Mar 19 17:19:05 2003 (tran) .3d data.AnimSetBaseName = mektoubpacker
+Fri Mar 28 11:24:09 2003 (favre) .Basics.CharacterName = 
+Fri Mar 28 11:24:46 2003 (favre) .Basics.Race = mektoub Packer
+Fri Jun 06 14:41:19 2003 (mauduit) .Basics.type = pet
+Mon Aug 25 11:40:47 2003 (saffray) .Basics.Scores.HitPoints = default
+Mon Oct 13 16:14:35 2003 (monnerot) .Harvest.MP1.AssociatedItem = 
+Mon Oct 13 16:14:35 2003 (monnerot) .Harvest.MP2.AssociatedItem = 
+Mon Oct 13 16:14:35 2003 (monnerot) .Harvest.MP3.AssociatedItem = 
+Tue Feb 17 14:42:56 2004 (monnerot) .Properties.Attackable = false
+Tue Feb 17 14:42:56 2004 (monnerot) .Properties.Curativable = false
+Tue Feb 17 14:42:56 2004 (monnerot) .animal_bag.bag = pack_animal_inventory.sitem
+Fri Feb 20 13:59:48 2004 (ledorze) .Collision.CollisionRadius = 1.13
+Wed Feb 02 15:55:15 2005 (peloille) .3d data.NamePosZLow = 2.7
+Wed Feb 02 15:55:15 2005 (peloille) .3d data.NamePosZNormal = 2.7</LOG>
+</FORM>

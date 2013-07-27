@@ -1,0 +1,156 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <PARENT Filename="_career_combat_melee.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_strenght">
+        <ARRAY Name="Associated Characteristics"/>
+      </STRUCT>
+      <STRUCT Name="training_constitution">
+        <ARRAY Name="Associated Characteristics"/>
+      </STRUCT>
+      <STRUCT Name="training_hp_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_seve_4"/>
+      <STRUCT Name="training_sta_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_magic_resist_3"/>
+      <STRUCT Name="training_impact_resist_1"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="heavy_armour_wear">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="medium_armour_wear"/>
+      <STRUCT Name="dagger">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="two_hands_sword"/>
+      <STRUCT Name="sword"/>
+      <STRUCT Name="homin_consider"/>
+      <STRUCT Name="shield"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="first_aid"/>
+      <STRUCT Name="pike">
+        <ATOM Name="Skill" Value="pike"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="strenght" Value="strength"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+      </STRUCT>
+      <STRUCT Name="two_handed_combat">
+        <ATOM Name="Skill" Value="two handed combat"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="strenght" Value="strength"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="left_handed_attack">
+        <ATOM Name="Skill" Value="left handed attack"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="strenght" Value="strength"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="left_handed_parry">
+        <ATOM Name="Skill" Value="left handed parry"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="strenght" Value="strength"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="make_shift_repair">
+        <ATOM Name="Skill" Value="make shift repair"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="forest">
+        <ATOM Name="Skill" Value="forest"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="matis">
+        <ATOM Name="Skill" Value="matis"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Blade Bearer"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 13:35:04 2003 (favre) Form Parents = 
+Tue Jan 28 16:07:46 2003 (favre) Form Parents = 
+Tue Jan 28 16:12:07 2003 (favre) .Skills[0] Renamed = training_strenght
+Tue Jan 28 16:12:07 2003 (favre) .Skills[10] Renamed = heavy_armour_wear
+Tue Jan 28 16:12:07 2003 (favre) .Skills[11] Renamed = light_armour_wear
+Tue Jan 28 16:12:07 2003 (favre) .Skills[12] Renamed = medium_armour_wear
+Tue Jan 28 16:12:07 2003 (favre) .Skills[13] Renamed = dagger
+Tue Jan 28 16:12:07 2003 (favre) .Skills[14] Renamed = two_hands_sword
+Tue Jan 28 16:12:07 2003 (favre) .Skills[15] Renamed = sword
+Tue Jan 28 16:12:07 2003 (favre) .Skills[16] Renamed = homin_consider
+Tue Jan 28 16:12:07 2003 (favre) .Skills[17] Renamed = shield
+Tue Jan 28 16:12:07 2003 (favre) .Skills[18] Renamed = hand_to_hand
+Tue Jan 28 16:12:07 2003 (favre) .Skills[19] Renamed = first_aid
+Tue Jan 28 16:12:07 2003 (favre) .Skills[1] Renamed = training_constitution
+Tue Jan 28 16:12:07 2003 (favre) .Skills[20] Renamed = spear
+Tue Jan 28 16:12:07 2003 (favre) .Skills[21] Renamed = two_handed_combat
+Tue Jan 28 16:12:07 2003 (favre) .Skills[22] Renamed = left_handed_attack
+Tue Jan 28 16:12:07 2003 (favre) .Skills[23] Renamed = left_handed_parry
+Tue Jan 28 16:12:07 2003 (favre) .Skills[24] Renamed = make_shift_repair
+Tue Jan 28 16:12:07 2003 (favre) .Skills[25] Renamed = matis
+Tue Jan 28 16:12:07 2003 (favre) .Skills[2] Renamed = training_hp_1
+Tue Jan 28 16:12:07 2003 (favre) .Skills[3] Renamed = training_seve_4
+Tue Jan 28 16:12:07 2003 (favre) .Skills[4] Renamed = training_sta_1
+Tue Jan 28 16:12:07 2003 (favre) .Skills[5] Renamed = training_magic_resist
+Tue Jan 28 16:12:07 2003 (favre) .Skills[6] Renamed = training_impact_resist
+Tue Jan 28 16:12:07 2003 (favre) .Skills[7] Renamed = training_disease_resist
+Tue Jan 28 16:12:07 2003 (favre) .Skills[8] Renamed = training_techno_resist
+Tue Jan 28 16:12:07 2003 (favre) .Skills[9] Renamed = training_fear_resist
+Tue Jan 28 16:12:07 2003 (favre) Array Insert = 24
+Tue Jan 28 16:12:07 2003 (favre) formName Pasted = 
+Tue Jan 28 16:12:07 2003 (favre) formName Resized = 26
+Wed Jan 29 11:42:39 2003 (favre) formName Pasted = 
+Wed Feb 12 17:02:53 2003 (favre) .Job = Blade Bearer
+Thu Mar 06 15:45:35 2003 (favre) .Skills[5] Renamed = training_magic_resist_3
+Thu Mar 06 15:45:35 2003 (favre) .Skills[6] Renamed = training_impact_resist_1
+Wed Apr 09 15:33:29 2003 (favre) .Skills[10].Skill type for role = job
+Wed Apr 09 22:52:12 2003 (Cohen) .Skills[22].Skill type for role = job
+Wed Apr 09 22:52:16 2003 (Cohen) .Skills[23].Skill type for role = job
+Thu Apr 10 18:40:52 2003 (favre) .Skills[20].Skill type for role = job
+Thu Apr 10 18:41:52 2003 (favre) .Skills[20] Renamed = pike
+Thu Apr 10 18:41:52 2003 (favre) .Skills[20].Skill = pike
+Thu Apr 10 18:41:52 2003 (favre) .Skills[20].Skill type for role = master
+Tue Apr 15 12:07:28 2003 (favre) .Skills[25].Skill type for role = generic
+Fri Apr 18 18:02:21 2003 (favre) .Skills[21].Skill type for role = master
+Fri Apr 18 18:02:21 2003 (favre) .Skills[22].Skill type for role = master
+Fri Apr 18 18:02:21 2003 (favre) .Skills[23].Skill type for role = master
+Fri Apr 18 18:30:43 2003 (favre) .Skills[21].Level minimum = 3
+Fri Apr 18 18:30:43 2003 (favre) .Skills[22].Level minimum = 3
+Fri Apr 18 18:30:43 2003 (favre) .Skills[23].Level minimum = 3
+Tue Apr 29 16:17:30 2003 (favre) .Skills[13].Skill type for role = master
+Tue Apr 29 16:17:42 2003 (favre) .NbSkillMasterNeeded = 5
+Tue Apr 29 16:32:50 2003 (favre) .NbSkillMasterNeeded = 4
+Tue Apr 29 17:00:10 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 17:30:51 2003 (favre) .Skills[2].Skill type for role = job
+Tue Apr 29 17:31:02 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 18:12:01 2003 (favre) .Skills[13].Skill type for role = job</LOG>
+</FORM>

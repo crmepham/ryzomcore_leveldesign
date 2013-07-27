@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.9 $" State="modified">
+  <PARENT Filename="_career_caster_healer.role_definition"/>
+  <STRUCT>
+    <ARRAY Name="Skills">
+      <STRUCT Name="training_empathie"/>
+      <STRUCT Name="training_well_balanced"/>
+      <STRUCT Name="training_intelligence"/>
+      <STRUCT Name="training_hp_3"/>
+      <STRUCT Name="training_seve_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_sta_4"/>
+      <STRUCT Name="training_magic_resist_1">
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="training_impact_resist_3"/>
+      <STRUCT Name="training_disease_resist"/>
+      <STRUCT Name="training_techno_resist"/>
+      <STRUCT Name="training_fear_resist"/>
+      <STRUCT Name="light_armour_wear"/>
+      <STRUCT Name="spear"/>
+      <STRUCT Name="hand_to_hand"/>
+      <STRUCT Name="healing_jamis_knowledge"/>
+      <STRUCT Name="minor_life_heal"/>
+      <STRUCT Name="minor_sap_heal"/>
+      <STRUCT Name="minor_tiredness_heal"/>
+      <STRUCT Name="major_tiredness_heal">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="major_tiredness_regen">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="9"/>
+      </STRUCT>
+      <STRUCT Name="tirednes_alchemy">
+        <ATOM Name="Skill type for role" Value="master"/>
+        <ATOM Name="Level minimum" Value="3"/>
+      </STRUCT>
+      <STRUCT Name="desert_kamis_knowledge">
+        <ATOM Name="Skill" Value="desert kamis knowledge"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="empathie" Value="empathie"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+      <STRUCT Name="desert">
+        <ATOM Name="Skill" Value="desert"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="intelligence" Value="intelligence"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="generic"/>
+      </STRUCT>
+      <STRUCT Name="fyros">
+        <ATOM Name="Skill" Value="fyros"/>
+        <ATOM Name="Skill type for role" Value="cultural"/>
+      </STRUCT>
+      <STRUCT Name="first_aid">
+        <ATOM Name="Skill" Value="first aid"/>
+        <ARRAY Name="Associated Characteristics">
+          <ATOM Name="perception" Value="perception"/>
+          <ATOM Name="agility" Value="agility"/>
+        </ARRAY>
+        <ATOM Name="Skill type for role" Value="job"/>
+      </STRUCT>
+    </ARRAY>
+    <ATOM Name="Job" Value="Caster Healer - Second Breath"/>
+    <ATOM Name="NbSkillMasterNeeded" Value="3"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Jan 28 14:57:27 2003 (favre) formName Deleted = 
+Tue Jan 28 14:57:27 2003 (favre) formName Pasted = 
+Tue Jan 28 14:57:27 2003 (favre) formName Resized = 25
+Tue Jan 28 15:06:29 2003 (favre) .Skills[0] Renamed = training_empathie
+Tue Jan 28 15:06:29 2003 (favre) .Skills[10] Renamed = training_fear_resist
+Tue Jan 28 15:06:29 2003 (favre) .Skills[11] Renamed = light_armour_wear
+Tue Jan 28 15:06:29 2003 (favre) .Skills[12] Renamed = dagger
+Tue Jan 28 15:06:29 2003 (favre) .Skills[13] Renamed = hand_to_hand
+Tue Jan 28 15:06:29 2003 (favre) .Skills[14] Renamed = healing_jamis_knowledge
+Tue Jan 28 15:06:29 2003 (favre) .Skills[15] Renamed = minor_life_heal
+Tue Jan 28 15:06:29 2003 (favre) .Skills[16] Renamed = minor_sap_heal
+Tue Jan 28 15:06:29 2003 (favre) .Skills[17] Renamed = minor_tiredness_heal
+Tue Jan 28 15:06:29 2003 (favre) .Skills[18] Renamed = major_tiredness_heal
+Tue Jan 28 15:06:29 2003 (favre) .Skills[19] Renamed = major_tiredness_regen
+Tue Jan 28 15:06:29 2003 (favre) .Skills[1] Renamed = training_well_balanced
+Tue Jan 28 15:06:29 2003 (favre) .Skills[20] Renamed = tirednes_alchemy
+Tue Jan 28 15:06:29 2003 (favre) .Skills[21] Renamed = desert_kamis_knowledge
+Tue Jan 28 15:06:29 2003 (favre) .Skills[22] Renamed = desert
+Tue Jan 28 15:06:29 2003 (favre) .Skills[23] Renamed = fyros
+Tue Jan 28 15:06:29 2003 (favre) .Skills[24] Renamed = first_aid
+Tue Jan 28 15:06:29 2003 (favre) .Skills[2] Renamed = training_intelligence
+Tue Jan 28 15:06:29 2003 (favre) .Skills[3] Renamed = training_hp_4
+Tue Jan 28 15:06:29 2003 (favre) .Skills[4] Renamed = training_seve_1
+Tue Jan 28 15:06:29 2003 (favre) .Skills[5] Renamed = training_sta_4
+Tue Jan 28 15:06:29 2003 (favre) .Skills[6] Renamed = training_magic_resist
+Tue Jan 28 15:06:29 2003 (favre) .Skills[7] Renamed = training_impact_resist
+Tue Jan 28 15:06:29 2003 (favre) .Skills[8] Renamed = training_disease_resist
+Tue Jan 28 15:06:29 2003 (favre) .Skills[9] Renamed = training_techno_resist
+Wed Feb 12 17:02:06 2003 (favre) .Job = Caster Healer - Second Breath
+Thu Mar 06 15:47:27 2003 (favre) .Skills[6] Renamed = training_magic_resist_1
+Thu Mar 06 15:47:27 2003 (favre) .Skills[7] Renamed = training_impact_resist_3
+Wed Apr 09 22:47:53 2003 (Cohen) .Skills[18].Skill type for role = job
+Wed Apr 09 22:47:59 2003 (Cohen) .Skills[19].Skill type for role = job
+Wed Apr 09 22:48:05 2003 (Cohen) .Skills[20].Skill type for role = job
+Tue Apr 15 12:08:19 2003 (favre) .Skills[22].Skill type for role = generic
+Fri Apr 18 18:11:31 2003 (favre) .Skills[18].Skill type for role = master
+Fri Apr 18 18:11:31 2003 (favre) .Skills[19].Skill type for role = master
+Fri Apr 18 18:11:31 2003 (favre) .Skills[20].Skill type for role = master
+Fri Apr 18 20:00:38 2003 (favre) .Skills[18].Level minimum = 3
+Fri Apr 18 20:00:38 2003 (favre) .Skills[19].Level minimum = 9
+Fri Apr 18 20:00:38 2003 (favre) .Skills[20].Level minimum = 3
+Tue Apr 29 16:47:04 2003 (favre) .NbSkillMasterNeeded = 3
+Tue Apr 29 17:35:00 2003 (favre) .Skills[4].Skill type for role = job
+Tue Apr 29 17:35:05 2003 (favre) .Skills[6].Skill type for role = job
+Thu Jun 26 16:43:32 2003 (favre) .Skills[3] Renamed = training_hp_3
+Thu Jun 26 18:19:28 2003 (favre) .Skills[12] Renamed = spear</LOG>
+</FORM>
