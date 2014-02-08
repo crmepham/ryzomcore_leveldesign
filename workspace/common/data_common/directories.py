@@ -38,6 +38,7 @@ CommonPath = "common/" + CommonName
 # Copy dir directories
 CopyDirectSourceDirectories = [ ]
 CopyDirectSourceDirectories += [ DataCommonDirectory ]
+CopyDirectSourceDirectories += [ LeveldesignDataCommonDirectory ]
 CopyDirectSourceFiles = [ ]
 
 
