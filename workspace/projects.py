@@ -46,9 +46,13 @@ ProjectsToProcess += [ "common/fonts" ]
 ProjectsToProcess += [ "common/gamedev" ]
 ProjectsToProcess += [ "common/leveldesign" ]
 ProjectsToProcess += [ "common/data_common" ]
-ProjectsToProcess += [ "common/data_shard" ]
 ProjectsToProcess += [ "common/exedll" ]
 ProjectsToProcess += [ "common/cfg" ]
+
+# Shard specific
+ProjectsToProcess += [ "shard/data_shard" ]
+ProjectsToProcess += [ "shard/data_language" ]
+ProjectsToProcess += [ "shard/data_game_share" ]
 
 # Ecosystem projects
 ProjectsToProcess += [ "ecosystems/desert" ]
@@ -66,17 +70,42 @@ ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other contin
 
 
 InstallShardDataDirectories = [ ]
-InstallShardDataDirectories += [ "data_shard" ]
+InstallShardDataDirectories += [ "data_game_share" ]
 InstallShardDataDirectories += [ "data_common" ]
+InstallShardDataDirectories += [ "data_language" ]
 
-InstallShardDataCollisionsDirectory = "data_shard/collisions"
-InstallShardDataCollisionsDirectories = [ ]
-InstallShardDataCollisionsDirectories += [ "newbieland_ai" ]
-InstallShardDataCollisionsDirectories += [ "newbieland_ig" ]
-InstallShardDataCollisionsDirectories += [ "newbieland_pacs" ]
-InstallShardDataCollisionsDirectories += [ "indoors_ai" ]
-InstallShardDataCollisionsDirectories += [ "indoors_ig" ]
-InstallShardDataCollisionsDirectories += [ "indoors_pacs" ]
+# [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under install
+InstallShardDataMultiDirectories = [ ]
+InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
+
+# [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under primitives
+InstallShardDataPrimitivesDirectories = [ ]
+InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
+
+# [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
+InstallShardDataExecutables = [ ]
+# Unifier
+InstallShardDataExecutables += [ [ "service_ryzom_admin_service", [ "ryzom_admin_service", "ryzom_admin_service" ], [ "ryzom_as.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_shard_unifier_service", [ "shard_unifier_service", "ryzom_shard_unifier_service" ], [ "shard_unifier_service.cfg" ], [ "data_shard/reserved_names.xml", "data_shard/dev_gm_names.xml", "data_shard/invalid_entity_names.txt" ] ] ]
+InstallShardDataExecutables += [ [ "service_mail_forum_service", [ "mail_forum_service", "ryzom_mail_forum_service" ], [ "mail_forum_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_logger_service", [ "logger_service", "ryzom_logger_service" ], [ "logger_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_backup_service", [ "backup_service", "ryzom_backup_service" ], [ "backup_service.cfg" ], [ ] ] ]
+# Mainland
+InstallShardDataExecutables += [ [ "service_ryzom_naming_service", [ "ryzom_naming_service", "ryzom_naming_service" ], [ "naming_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_ryzom_welcome_service", [ "ryzom_welcome_service", "ryzom_welcome_service" ], [ "welcome_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_tick_service", [ "tick_service", "ryzom_tick_service" ], [ "tick_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_mirror_service", [ "mirror_service", "ryzom_mirror_service" ], [ "mirror_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_input_output_service", [ "input_output_service", "ryzom_ios_service" ], [ "input_output_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_gpm_service", [ "gpm_service", "ryzom_gpm_service" ], [ "gpm_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_session_browser_server", [ "session_browser_server", "ryzom_session_browser_service" ], [ ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_game_service", "ryzom_entities_game_service" ], [ "entities_game_service.cfg" ], [ "data_shard/shop_category.cfg", "data_shard/client_commands_privileges.txt", "data_shard/named_items.txt", "data_shard/mission_queues.txt", "data_shard/game_event.txt" ] ] ]
+InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] ] ]
 
 
 InstallClientData = [ ]

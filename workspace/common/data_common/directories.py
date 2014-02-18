@@ -40,6 +40,7 @@ CopyDirectSourceDirectories = [ ]
 CopyDirectSourceDirectories += [ DataCommonDirectory ]
 CopyDirectSourceDirectories += [ LeveldesignDataCommonDirectory ]
 CopyDirectSourceFiles = [ ]
+CopyDirectSourceFiles += [ ExportBuildDirectory + "/" + "common/leveldesign/visual_slot_tab/visual_slot.tab" ]
 
 
 # *** SOURCE DIRECTORIES IN LEVELDESIGN ***
