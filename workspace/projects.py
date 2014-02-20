@@ -25,6 +25,10 @@
 # 
 
 
+from buildsite import *
+import os
+
+
 ProductName = "ryzom"
 
 
@@ -52,7 +56,7 @@ ProjectsToProcess += [ "common/cfg" ]
 # Shard specific
 ProjectsToProcess += [ "shard/data_shard" ]
 ProjectsToProcess += [ "shard/data_language" ]
-ProjectsToProcess += [ "shard/data_game_share" ]
+ProjectsToProcess += [ "shard/data_leveldesign" ]
 
 # Ecosystem projects
 ProjectsToProcess += [ "ecosystems/desert" ]
@@ -73,14 +77,24 @@ InstallShardDataDirectories = [ ]
 InstallShardDataDirectories += [ "data_game_share" ]
 InstallShardDataDirectories += [ "data_common" ]
 InstallShardDataDirectories += [ "data_language" ]
+InstallShardDataDirectories += [ "data_leveldesign" ]
+InstallShardDataDirectories += [ "data_www" ] # TODO
 
-# [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under install
+# [ [ "<target_package>", [ "<source_file>", "<source_file>" ] ] ] target_package under shard data, source_file under install
+InstallShardDataFiles = [ ]
+
+# [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_package under shard data, source_dir under install
 InstallShardDataMultiDirectories = [ ]
 InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_r2_desert", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_forest", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_jungle", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_lakes", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_roots", [ ] ] ] # TODO
 
 # [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under primitives
 InstallShardDataPrimitivesDirectories = [ ]
@@ -88,6 +102,22 @@ InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", 
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
 
 # [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
+psFileList = os.listdir(InstallDirectory + "/data_shard")
+psDatasets = [ "data_shard/datasets.packed_sheets" ]
+psIOS = [ "data_shard/ios_sheets.packed_sheets" ]
+psGPMS = [ "data_shard/gpms.packed_sheets" ]
+psContinents = [ "data_shard/continents.packed_sheets" ]
+psEGS = [ ]
+for fileName in psFileList:
+	if fileName != ".svn" and fileName != ".." and fileName != "." and fileName != "*.*":
+		if ("egs_" in fileName) or ("egs." in fileName):
+			psEGS += [ "data_shard/" + fileName ]
+psLightCycles = [ "data_shard/light_cycles.packed_sheets" ]
+psAIS = [ ]
+for fileName in psFileList:
+	if fileName != ".svn" and fileName != ".." and fileName != "." and fileName != "*.*":
+		if ("ais_" in fileName) or ("ais." in fileName):
+			psAIS += [ "data_shard/" + fileName ]
 InstallShardDataExecutables = [ ]
 # Unifier
 InstallShardDataExecutables += [ [ "service_ryzom_admin_service", [ "ryzom_admin_service", "ryzom_admin_service" ], [ "ryzom_as.cfg" ], [ ] ] ]
@@ -98,14 +128,14 @@ InstallShardDataExecutables += [ [ "service_backup_service", [ "backup_service",
 # Mainland
 InstallShardDataExecutables += [ [ "service_ryzom_naming_service", [ "ryzom_naming_service", "ryzom_naming_service" ], [ "naming_service.cfg" ], [ ] ] ]
 InstallShardDataExecutables += [ [ "service_ryzom_welcome_service", [ "ryzom_welcome_service", "ryzom_welcome_service" ], [ "welcome_service.cfg" ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_tick_service", [ "tick_service", "ryzom_tick_service" ], [ "tick_service.cfg" ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_mirror_service", [ "mirror_service", "ryzom_mirror_service" ], [ "mirror_service.cfg" ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_input_output_service", [ "input_output_service", "ryzom_ios_service" ], [ "input_output_service.cfg" ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_gpm_service", [ "gpm_service", "ryzom_gpm_service" ], [ "gpm_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_tick_service", [ "tick_service", "ryzom_tick_service" ], [ "tick_service.cfg" ], [ ] + psDatasets ] ]
+InstallShardDataExecutables += [ [ "service_mirror_service", [ "mirror_service", "ryzom_mirror_service" ], [ "mirror_service.cfg" ], [ ] + psDatasets ] ]
+InstallShardDataExecutables += [ [ "service_input_output_service", [ "input_output_service", "ryzom_ios_service" ], [ "input_output_service.cfg" ], [ ] + psDatasets + psIOS ] ]
+InstallShardDataExecutables += [ [ "service_gpm_service", [ "gpm_service", "ryzom_gpm_service" ], [ "gpm_service.cfg" ], [ ] + psDatasets + psGPMS + psContinents ] ]
 InstallShardDataExecutables += [ [ "service_session_browser_server", [ "session_browser_server", "ryzom_session_browser_service" ], [ ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_game_service", "ryzom_entities_game_service" ], [ "entities_game_service.cfg" ], [ "data_shard/shop_category.cfg", "data_shard/client_commands_privileges.txt", "data_shard/named_items.txt", "data_shard/mission_queues.txt", "data_shard/game_event.txt" ] ] ]
-InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ ] ] ]
-InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_game_service", "ryzom_entities_game_service" ], [ "entities_game_service.cfg" ], [ "data_shard/shop_category.cfg", "data_shard/client_commands_privileges.txt", "data_shard/named_items.txt", "data_shard/mission_queues.txt", "data_shard/game_event.txt" ] + psEGS + psDatasets + psLightCycles ] ]
+InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ ] + psAIS + psDatasets + psLightCycles ] ]
+InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] + psDatasets ] ]
 
 
 InstallClientData = [ ]

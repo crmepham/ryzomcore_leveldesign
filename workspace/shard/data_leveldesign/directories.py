@@ -28,7 +28,7 @@ from buildsite import *
 import os
 
 # *** COMMON NAMES AND PATHS ***
-CommonName = "data_game_share"
+CommonName = "data_leveldesign"
 CommonPath = "shard/" + CommonName
 
 
@@ -36,19 +36,14 @@ CommonPath = "shard/" + CommonName
 
 # Copy dir directories
 CopyDirectSourceDirectories = [ ]
-CopyDirectSourceFiles = [ ]
-fileList = os.listdir(DataShardDirectory + "/mirror_sheets")
-for fileName in fileList:
-	if fileName != ".svn" and fileName != ".." and fileName != "." and fileName != "*.*":
-		if fileName.endswith(".dataset"):
-			CopyDirectSourceFiles += [ DataShardDirectory + "/mirror_sheets/" + fileName ]
+CopyDirectSourceFiles = [ WorldEditorFilesDirectory + "/world_editor_classes.xml" ]
 
 
 # *** SOURCE DIRECTORIES IN LEVELDESIGN ***
-CopyLeveldesignSourceDirectories = [ ]
-CopyLeveldesignSourceFiles = [ ]
+CopyLeveldesignSourceDirectories = [ "DFN" ]
+CopyLeveldesignSourceFiles = [ "game_elem/sheet_id.bin", "game_elem/localisation.localisation_table" ]
 CopyLeveldesignWorldSourceDirectories = [ ]
-CopyLeveldesignWorldSourceFiles = [ ]
+CopyLeveldesignWorldSourceFiles = [ "ryzom.light_cycle" ]
 CopyLeveldesignDfnSourceDirectories = [ ]
 CopyLeveldesignDfnSourceFiles = [ ]
 

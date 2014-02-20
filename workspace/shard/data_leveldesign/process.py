@@ -32,7 +32,7 @@ ProcessToComplete += [ "copy" ]
 
 
 # *** COMMON NAMES AND PATHS ***
-CommonName = "data_game_share"
+CommonName = "data_leveldesign"
 CommonPath = "shard/" + CommonName
 
 
