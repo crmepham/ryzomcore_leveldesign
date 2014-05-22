@@ -109,6 +109,7 @@ CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_dsound_win_r.dll" ]
 CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_fmod_win_r.dll" ]
 CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_openal_win_r.dll" ]
 CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_opengl_win_r.dll" ]
+CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_opengl3_win_r.dll" ]
 CopyWindowsExeDllCfgSourceFiles += [ "nel_drv_xaudio2_win_r.dll" ]
 
 CopyWindowsExeDllCfgSourceFiles += [ "client_ryzom_r.exe" ]
