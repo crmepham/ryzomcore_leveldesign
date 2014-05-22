@@ -140,20 +140,6 @@ RbankZoneDr = "77_CS"
 # Output names
 RbankRbankName = LandscapeName
 
-# Import ig pathes
-#RbankIgPaths = [ ] # ExportBuildDirectory/...
-#RbankIgPaths += [ "continents/" + ContinentName + "/ig_other" ]
-#RbankIgPaths += [ "continents/" + ContinentName + "/ig_land" ]
-
-# Import shape pathes
-#RbankShapePaths = [ ] # ExportBuildDirectory/...
-#RbankShapePaths += [ "continents/" + ContinentName + "/shape" ]
-#RbankShapePaths += [ "continents/" + ContinentName + "/shape_with_coarse_mesh_builded" ]
-#RbankShapePaths += [ "ecosystems/" + EcosystemName + "/shape" ]
-#RbankShapePaths += [ "ecosystems/" + EcosystemName + "/shape_with_coarse_mesh_builded" ]
-#RbankShapePaths += [ "common/sfx/ps" ]
-# RbankShapePaths += [ "l:/leveldesign/world_edit_files" ]
-
 # *** MAPS OPTIONS ***
 ReduceBitmapFactor = 0
 # list all panoply files

@@ -30,11 +30,11 @@
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
 ProcessToComplete += [ "properties" ]
-#ProcessToComplete += [ "ligo" ] # Disabled for backflush
-#ProcessToComplete += [ "zone" ] # Disabled for backflush
-#ProcessToComplete += [ "ig" ] # Disabled for backflush
+ProcessToComplete += [ "ligo" ]
+ProcessToComplete += [ "zone" ]
+ProcessToComplete += [ "ig" ]
 ProcessToComplete += [ "zone_light" ]
-#ProcessToComplete += [ "rbank" ] # Disabled for backflush
+ProcessToComplete += [ "rbank" ]
 ProcessToComplete += [ "ig_light" ]
 ProcessToComplete += [ "ps" ]
 ProcessToComplete += [ "ai_wmap" ]
@@ -137,20 +137,6 @@ RbankZoneDr = "170_FP"
 
 # Output names
 RbankRbankName = LandscapeName
-
-# Import ig pathes
-#RbankIgPaths = [ ] # ExportBuildDirectory/...
-#RbankIgPaths += [ "continents/" + ContinentName + "/ig_other" ]
-#RbankIgPaths += [ "continents/" + ContinentName + "/ig_land" ]
-
-# Import shape pathes
-#RbankShapePaths = [ ] # ExportBuildDirectory/...
-#RbankShapePaths += [ "continents/" + ContinentName + "/shape" ]
-#RbankShapePaths += [ "continents/" + ContinentName + "/shape_with_coarse_mesh_builded" ]
-#RbankShapePaths += [ "ecosystems/" + EcosystemName + "/shape" ]
-#RbankShapePaths += [ "ecosystems/" + EcosystemName + "/shape_with_coarse_mesh_builded" ]
-#RbankShapePaths += [ "common/sfx/ps" ]
-# RbankShapePaths += [ "l:/leveldesign/world_edit_files" ]
 
 # *** MAPS OPTIONS ***
 ReduceBitmapFactor = 0
