@@ -107,6 +107,8 @@ ShapeLookupDirectories += [ ContinentPath + "/shape_with_coarse_mesh" ]
 # ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
 ShapeLookupDirectories += [ "ecosystems/lacustre/shape_clodtex_build" ] # additional
 ShapeLookupDirectories += [ "ecosystems/lacustre/shape_with_coarse_mesh" ] # additional
+ShapeLookupDirectories += [ "continents/fyros/shape_clodtex_build" ] # additional
+ShapeLookupDirectories += [ "continents/fyros/shape_with_coarse_mesh" ] # additional
 
 # Map lookup directories used by shape
 MapLookupDirectories = [ ]
@@ -120,6 +122,8 @@ MapLookupDirectories += [ ContinentPath + "/map_export" ]
 MapLookupDirectories += [ ContinentPath + "/map_uncompressed" ]
 MapLookupDirectories += [ "ecosystems/lacustre/map_export" ] # additional
 MapLookupDirectories += [ "ecosystems/lacustre/map_uncompressed" ] # additional
+MapLookupDirectories += [ "continents/fyros/map_export" ] # additional
+MapLookupDirectories += [ "continents/fyros/map_uncompressed" ] # additional
 
 # PacsPrim lookup directories used by ai_wmap
 PacsPrimLookupDirectories = [ ]
