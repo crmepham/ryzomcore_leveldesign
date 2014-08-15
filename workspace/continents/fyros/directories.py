@@ -139,6 +139,7 @@ PropertiesExportBuildSearchPaths = [ ]
 PropertiesExportBuildSearchPaths += IgLookupDirectories
 PropertiesExportBuildSearchPaths += ShapeLookupDirectories
 PropertiesExportBuildSearchPaths += MapLookupDirectories
+PropertiesExportBuildSearchPaths += PacsPrimLookupDirectories
 
 
 # *** EXPORT DIRECTORIES FOR THE BUILD PIPELINE ***
