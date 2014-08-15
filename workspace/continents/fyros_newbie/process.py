@@ -107,10 +107,10 @@ BankTileBankName = EcosystemName
 # *** LIGO OPTIONS ***
 LigoExportLand = ContinentName + ".land"
 LigoExportOnePass = 0
-LigoExportColormap = "colormap_" + ContinentName + ".png"
-LigoExportHeightmap1 = "big_" + ContinentName + ".png"
+LigoExportColormap = "colormap_" + ContinentName + ".tga"
+LigoExportHeightmap1 = "big_" + ContinentName + ".tga"
 LigoExportZFactor1 = "1.0"
-LigoExportHeightmap2 = "noise_" + ContinentName + ".png"
+LigoExportHeightmap2 = "noise_" + ContinentName + ".tga"
 LigoExportZFactor2 = "0.5"
 LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + EcosystemName + ".bank"
 

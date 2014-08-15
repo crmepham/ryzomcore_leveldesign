@@ -96,10 +96,10 @@ BankTileBankName = EcosystemName
 # *** LIGO OPTIONS ***
 LigoExportLand = ContinentName + ".land"
 LigoExportOnePass = 0
-LigoExportColormap = "colormap_" + ContinentName + ".png"
-LigoExportHeightmap1 = "big_" + ContinentName + ".png"
+LigoExportColormap = "colormap_" + ContinentName + ".tga"
+LigoExportHeightmap1 = "big_" + ContinentName + ".tga"
 LigoExportZFactor1 = "1.0"
-LigoExportHeightmap2 = "noise_" + ContinentName + ".png"
+LigoExportHeightmap2 = "noise_" + ContinentName + ".tga"
 LigoExportZFactor2 = "0.5"
 LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + EcosystemName + ".bank"
 
@@ -142,3 +142,6 @@ AiWmapContinentName = ContinentName
 AiWmapVerbose = 0
 AiWmapStartPoints = [ ]
 AiWmapStartPoints += [ ContinentName + " 18080 -25430" ]
+AiWmapStartPoints += [ ContinentName + " 18546 -24449 -21" ] # Trainers Basement
+AiWmapStartPoints += [ ContinentName + " 18626 -24508 12" ] # Guardhouse 1st Floor
+AiWmapStartPoints += [ ContinentName + " 18623 -24515 19" ] # Guardhouse 2nd Floor
