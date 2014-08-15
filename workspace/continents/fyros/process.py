@@ -31,6 +31,15 @@
 ProcessToComplete = [ ]
 ProcessToComplete += [ "map" ]
 ProcessToComplete += [ "shape" ]
+ProcessToComplete += [ "properties" ]
+ProcessToComplete += [ "ligo" ]
+ProcessToComplete += [ "zone" ]
+ProcessToComplete += [ "ig" ]
+ProcessToComplete += [ "zone_light" ]
+ProcessToComplete += [ "rbank" ]
+ProcessToComplete += [ "ig_light" ]
+ProcessToComplete += [ "ps" ]
+ProcessToComplete += [ "ai_wmap" ]
 
 
 # *** ECOSYSTEM AND CONTINENT NAMES ***
@@ -41,6 +50,13 @@ ContinentName = "fyros"
 ContinentPath = "continents/" + ContinentName
 CommonName = ContinentName
 CommonPath = ContinentPath
+
+
+# *** LANDSCAPE NAME ***
+LandscapeName = ContinentName
+
+# *** CONTINENT FILE ***
+ContinentFile = "legranddesert(fyros)/" + ContinentName + ".continent"
 
 
 # *** SHAPE EXPORT OPTIONS ***
@@ -73,9 +89,56 @@ MultipleTilesPostfix += [ "_su" ]
 MultipleTilesPostfix += [ "_au" ]
 MultipleTilesPostfix += [ "_wi" ]
 
+# Name of the tilebank to use
+BankTileBankName = EcosystemName
+
+
+# *** LIGO OPTIONS ***
+LigoExportLand = ContinentName + ".land"
+LigoExportOnePass = 0
+LigoExportColormap = "colormap_" + ContinentName + ".png"
+LigoExportHeightmap1 = "big_" + ContinentName + ".png"
+LigoExportZFactor1 = "1.0"
+LigoExportHeightmap2 = "noise_" + ContinentName + ".png"
+LigoExportZFactor2 = "0.5"
+LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + EcosystemName + ".bank"
+
+# *** ZONE REGIONS ( up-left, down-right ) ***
+ZoneRegions = [ ] 
+ZoneRegions += [ [ "149_ac" ] + [ "170_ez" ] ]
+
+
+# *** RBANK OPTIONS ***
+
+# Options
+RBankVerbose = 1
+RBankConsistencyCheck = 0
+RbankReduceSurfaces = 1
+RbankSmoothBorders = 1
+RbankComputeElevation = 0
+RbankComputeLevels = 1
+RbankLinkElements = 1
+RbankCutEdges = 1
+RbankUseZoneSquare = 0
+
+# Region to compute ( ALPHA UPPER CASE! )
+RbankZoneUl = "149_AC"
+RbankZoneDr = "170_EZ"
+
+# Output names
+RbankRbankName = LandscapeName
+
+
 # *** MAPS OPTIONS ***
 ReduceBitmapFactor = 0
 # list all panoply files
 MapPanoplyFileList = None
 # name of the .hlsbank to build.
 MapHlsBankFileName = None
+
+
+# *** AI WMAP OPTIONS ***
+AiWmapContinentName = ContinentName
+AiWmapVerbose = 0
+AiWmapStartPoints = [ ]
+AiWmapStartPoints += [ ContinentName + " 18080 -25430" ]

@@ -60,6 +60,10 @@ LigoMaxSourceDirectory = LigoBaseSourceDirectory + "/max"
 # Zone directories
 ZoneSourceDirectory = [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
 
+# ZoneLight directories
+WaterMapSourceDirectories = [ ]
+WaterMapSourceDirectories += [ "landscape/water/meshes/" + EcosystemName ]
+
 # RBank directories
 RBankCmbSourceDirectories = [ ]
 
@@ -151,7 +155,6 @@ LigoEcosystemTagExportDirectory = EcosystemPath + "/ligo_es_tag"
 
 # Zone directories
 ZoneExportDirectory = ContinentPath + "/zone"
-WaterMapSourceDirectories = [ ]
 
 # RBank directories
 RBankCmbExportDirectory = CommonPath + "/rbank_cmb_export"
