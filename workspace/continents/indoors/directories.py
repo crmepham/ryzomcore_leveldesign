@@ -102,25 +102,25 @@ IgLookupDirectories += [ ContinentPath + "/ig_other" ]
 # Shape lookup directories used by rbank
 ShapeLookupDirectories = [ ]
 ShapeLookupDirectories += [ "common/sfx/ps" ]
-ShapeLookupDirectories += [ "common/sfx/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "common/sfx/shape_optimized" ]
 ShapeLookupDirectories += [ "common/sfx/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "common/construction/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "common/construction/shape_optimized" ]
 ShapeLookupDirectories += [ "common/construction/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "ecosystems/desert/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "ecosystems/desert/shape_optimized" ]
 ShapeLookupDirectories += [ "ecosystems/desert/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "ecosystems/jungle/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "ecosystems/jungle/shape_optimized" ]
 ShapeLookupDirectories += [ "ecosystems/jungle/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "ecosystems/lacustre/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "ecosystems/lacustre/shape_optimized" ]
 ShapeLookupDirectories += [ "ecosystems/lacustre/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ ContinentPath + "/shape_clodtex_build" ]
+ShapeLookupDirectories += [ ContinentPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "continents/fyros/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "continents/fyros/shape_optimized" ]
 ShapeLookupDirectories += [ "continents/fyros/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "continents/matis/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "continents/matis/shape_optimized" ]
 ShapeLookupDirectories += [ "continents/matis/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "continents/zorai/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "continents/zorai/shape_optimized" ]
 ShapeLookupDirectories += [ "continents/zorai/shape_with_coarse_mesh" ]
-ShapeLookupDirectories += [ "continents/tryker/shape_clodtex_build" ]
+ShapeLookupDirectories += [ "continents/tryker/shape_optimized" ]
 ShapeLookupDirectories += [ "continents/tryker/shape_with_coarse_mesh" ]
 
 # Map lookup directories not yet used
@@ -203,6 +203,7 @@ PsExportDirectory = CommonPath + "/ps"
 
 # Shape directories
 ShapeClodtexBuildDirectory = CommonPath + "/shape_clodtex_build"
+ShapeOptimizedBuildDirectory = CommonPath + "/shape_optimized"
 ShapeWithCoarseMeshBuildDirectory = CommonPath + "/shape_with_coarse_mesh_builded"
 ShapeLightmapBuildDirectory = CommonPath + "/shape_lightmap"
 ShapeLightmap16BitsBuildDirectory = CommonPath + "/shape_lightmap_16_bits"

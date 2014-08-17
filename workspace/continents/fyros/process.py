@@ -145,3 +145,4 @@ AiWmapStartPoints += [ ContinentName + " 18080 -25430" ]
 AiWmapStartPoints += [ ContinentName + " 18546 -24449 -21" ] # Trainers Basement
 AiWmapStartPoints += [ ContinentName + " 18626 -24508 12" ] # Guardhouse 1st Floor
 AiWmapStartPoints += [ ContinentName + " 18623 -24515 19" ] # Guardhouse 2nd Floor
+AiWmapStartPoints += [ ContinentName + " 18572 -24607 -6" ] # Forge Ground Floor
