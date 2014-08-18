@@ -72,6 +72,7 @@ ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map exp
 ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
+ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 

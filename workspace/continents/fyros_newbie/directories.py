@@ -45,11 +45,9 @@ ContinentLeveldesignWorldDirectory = ContinentName
 
 # Shape directories
 ShapeSourceDirectories = [ ]
-ShapeSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
 
 # Maps directories
 MapSourceDirectories = [ ]
-MapSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
 
 MapUncompressedSourceDirectories = [ ]
 
@@ -71,7 +69,6 @@ RBankCmbSourceDirectories = [ ]
 IgLandSourceDirectories = [ ]
 # IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
 IgOtherSourceDirectories = [ ]
-IgOtherSourceDirectories += [ "stuff/" + ContinentName + "/sky" ] # The canopee in the sky
 IgPrimitiveSourceDirectories = [ ]
 IgPrimitiveSourceDirectories += [ "primitive/" + ContinentName ] # Contains plants (trees, etc) primitive made with world editor
 
