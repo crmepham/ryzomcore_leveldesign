@@ -69,7 +69,9 @@ ProjectsToProcess += [ "continents/fyros" ] # Note: dummy for shape and map expo
 ProjectsToProcess += [ "continents/matis" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/zorai" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
-ProjectsToProcess += [ "continents/fyros_newbie" ]
+ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
+ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
+ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 
