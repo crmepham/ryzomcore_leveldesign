@@ -117,7 +117,7 @@ LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + Ecosystem
 
 # *** ZONE REGIONS ( up-left, down-right ) ***
 ZoneRegions = [ ] 
-ZoneRegions += [ [ "185_fc" ] + [ "192_go" ] ]
+ZoneRegions += [ [ "207_fa" ] + [ "219_fp" ] ]
 
 # *** RBANK OPTIONS ***
 
@@ -133,8 +133,8 @@ RbankCutEdges = 1
 RbankUseZoneSquare = 0
 
 # Region to compute ( ALPHA UPPER CASE! )
-RbankZoneUl = "185_FC"
-RbankZoneDr = "192_GO"
+RbankZoneUl = "207_FA"
+RbankZoneDr = "219_FP"
 
 # Output names
 RbankRbankName = LandscapeName
