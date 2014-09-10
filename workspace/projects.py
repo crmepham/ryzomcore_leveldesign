@@ -71,9 +71,9 @@ ProjectsToProcess += [ "continents/zorai" ] # Note: dummy for shape and map expo
 ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
+# ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
+# ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 
@@ -91,7 +91,7 @@ InstallShardDataFiles = [ ]
 InstallShardDataMultiDirectories = [ ]
 InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
-InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyros_newbie_ig", "fyros_newbie_pacs", "fyros_ai", "fyros_ig", "fyros_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyros_newbie_ig", "fyros_newbie_pacs", "fyros_island_ai", "fyros_island_ig", "fyros_island_pacs", "fyros_ai", "fyros_ig", "fyros_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
@@ -145,6 +145,7 @@ InstallShardDataExecutables += [ [ "service_session_browser_server", [ "session_
 InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_game_service", "ryzom_entities_game_service" ], [ "entities_game_service.cfg" ], [ "data_shard/shop_category.cfg", "data_shard/client_commands_privileges.txt", "data_shard/named_items.txt", "data_shard/mission_queues.txt", "data_shard/game_event.txt" ] + psEGS + psDatasets + psLightCycles ] ]
 InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ ] + psAIS + psDatasets + psLightCycles ] ]
 InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] + psDatasets ] ]
+InstallShardDataExecutables += [ [ "service_pd_support_service", [ "pd_support_service", "ryzom_pd_support_service" ], [ ], [ ] ] ]
 
 
 InstallClientData = [ ]
