@@ -69,8 +69,8 @@ ProjectsToProcess += [ "continents/fyros" ] # Note: dummy for shape and map expo
 ProjectsToProcess += [ "continents/matis" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/zorai" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
-ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
+# ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
+# ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
 # ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
 # ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
@@ -132,8 +132,10 @@ InstallShardDataExecutables = [ ]
 InstallShardDataExecutables += [ [ "service_ryzom_admin_service", [ "ryzom_admin_service", "ryzom_admin_service" ], [ "ryzom_as.cfg" ], [ ] ] ]
 InstallShardDataExecutables += [ [ "service_shard_unifier_service", [ "shard_unifier_service", "ryzom_shard_unifier_service" ], [ "shard_unifier_service.cfg" ], [ "data_shard/reserved_names.xml", "data_shard/dev_gm_names.xml", "data_shard/invalid_entity_names.txt" ] ] ]
 InstallShardDataExecutables += [ [ "service_mail_forum_service", [ "mail_forum_service", "ryzom_mail_forum_service" ], [ "mail_forum_service.cfg" ], [ ] ] ]
+# Backup
 InstallShardDataExecutables += [ [ "service_logger_service", [ "logger_service", "ryzom_logger_service" ], [ "logger_service.cfg" ], [ ] ] ]
 InstallShardDataExecutables += [ [ "service_backup_service", [ "backup_service", "ryzom_backup_service" ], [ "backup_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_pd_support_service", [ "pd_support_service", "ryzom_pd_support_service" ], [ ], [ ] ] ]
 # Mainland
 InstallShardDataExecutables += [ [ "service_ryzom_naming_service", [ "ryzom_naming_service", "ryzom_naming_service" ], [ "naming_service.cfg" ], [ ] ] ]
 InstallShardDataExecutables += [ [ "service_ryzom_welcome_service", [ "ryzom_welcome_service", "ryzom_welcome_service" ], [ "welcome_service.cfg" ], [ ] ] ]
@@ -145,7 +147,13 @@ InstallShardDataExecutables += [ [ "service_session_browser_server", [ "session_
 InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_game_service", "ryzom_entities_game_service" ], [ "entities_game_service.cfg" ], [ "data_shard/shop_category.cfg", "data_shard/client_commands_privileges.txt", "data_shard/named_items.txt", "data_shard/mission_queues.txt", "data_shard/game_event.txt" ] + psEGS + psDatasets + psLightCycles ] ]
 InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ ] + psAIS + psDatasets + psLightCycles ] ]
 InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] + psDatasets ] ]
-InstallShardDataExecutables += [ [ "service_pd_support_service", [ "pd_support_service", "ryzom_pd_support_service" ], [ ], [ ] ] ]
+
+
+WorldEditEcosystems = [ ]
+WorldEditEcosystems += [ [ "desert", [ "r2_desert" ] ] ]
+WorldEditEcosystems += [ [ "jungle", [ "indoors", "newbieland" ] ] ]
+WorldEditEcosystems += [ [ "primes_racines", [ ] ] ]
+WorldEditEcosystems += [ [ "lacustre", [ ] ] ]
 
 
 InstallClientData = [ ]
