@@ -165,8 +165,14 @@ RBankCmbTagExportDirectory = CommonPath + "/rbank_cmb_tag_export"
 # Smallbank directories
 SmallbankExportDirectory = EcosystemPath + "/smallbank"
 
+# Farbank directories
+FarbankBuildDirectory = EcosystemPath + "/farbank"
+
 # Tiles directories
 DisplaceExportDirectory = EcosystemPath + "/diplace"
+
+# Tiles directories
+TilesExportDirectory = EcosystemPath + "/tiles"
 
 # Ig directories
 IgStaticLandExportDirectory = ContinentPath + "/ig_static_land" # Landscape IG eported from 3dsmax not elevated by the heightmap
@@ -238,6 +244,9 @@ PackedZoneCacheBuildDirectory = CommonPath + "/pz_cache_zone"
 PackedZoneCWMapCacheBuildDirectory = CommonPath + "/pz_cache_cwmap"
 PackedZoneBuildDirectory = CommonPath + "/pz_col_meshes"
 
+# Cartographer directories
+CartographerBuildDirectory = CommonPath + "/cartographer"
+
 
 # *** INSTALL DIRECTORIES IN THE CLIENT DATA ***
 
@@ -267,5 +276,8 @@ PsInstallDirectory = CommonName + "_ig"
 # AI Wmap directory
 AiWmapInstallDirectory = CommonName + "_ai"
 
-# R2 Collision directory
+# PZ directory
 PackedZoneInstallDirectory = CommonName + "_pz"
+
+# Cartographer directory
+CartographerInstallDirectory = MapInstallDirectory
