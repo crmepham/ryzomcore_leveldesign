@@ -233,6 +233,11 @@ RbankOutputBuildDirectory = CommonPath + "/rbank_output"
 AiWmapBuildDirectory = CommonPath + "/ai_wmap"
 AiWmapBuildTagDirectory = CommonPath + "/ai_wmap_tag"
 
+# Packed zone directories
+PackedZoneCacheBuildDirectory = CommonPath + "/pz_cache_zone"
+PackedZoneCWMapCacheBuildDirectory = CommonPath + "/pz_cache_cwmap"
+PackedZoneBuildDirectory = CommonPath + "/pz_col_meshes"
+
 
 # *** INSTALL DIRECTORIES IN THE CLIENT DATA ***
 
@@ -261,3 +266,6 @@ PsInstallDirectory = CommonName + "_ig"
 
 # AI Wmap directory
 AiWmapInstallDirectory = CommonName + "_ai"
+
+# R2 Collision directory
+PackedZoneInstallDirectory = CommonName + "_pz"
