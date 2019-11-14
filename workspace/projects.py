@@ -44,6 +44,7 @@ ProjectsToProcess += [ "common/outgame" ]
 ProjectsToProcess += [ "common/sky" ]
 ProjectsToProcess += [ "common/characters" ]
 ProjectsToProcess += [ "common/characters_maps_hr" ]
+ProjectsToProcess += [ "common/sound" ]
 
 # Common client data and leveldesign projects
 ProjectsToProcess += [ "common/fonts" ]
