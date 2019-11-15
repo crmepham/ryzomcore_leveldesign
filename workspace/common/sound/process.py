@@ -28,7 +28,7 @@
 
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
-ProcessToComplete += [ "samplebank" ]
+ProcessToComplete += [ "sound", "samplebank", "soundbank" ]
 
 
 # *** COMMON NAMES AND PATHS ***

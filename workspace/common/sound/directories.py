@@ -43,12 +43,12 @@ SoundSamplebanksSourceDirectory = "samplebanks"
 # *** EXPORT DIRECTORIES FOR THE BUILD PIPELINE ***
 
 # Sound directories
-# Nothing here
+SoundExportDirectory = CommonPath + "/sound_export"
 
 
 # *** BUILD DIRECTORIES FOR THE BUILD PIPELINE ***
 
-# Interface directories
+# Sound directories
 SoundSamplebanksBuildDirectory = CommonPath + "/sound_samplebanks_build"
 SoundSheetsBuildDirectory = CommonPath + "/sound_sheets_build"
 
