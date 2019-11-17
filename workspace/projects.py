@@ -346,27 +346,27 @@ ICCharacter["Packages"] += [ [ "characters_swt", [ ] ] ]
 ICCharacter["Packages"] += [ [ "characters_skeletons", [ ] ] ]
 ICCharacter["Packages"] += [ [ "characters_shapes", [ ] ] ]
 ICCharacter["Packages"] += [ [ "characters_animations", [ ] ] ]
-# ICCharacterMapsConditions = [ ]
-# for armor in ICCharacterArmors:
-# 	ICCharacterMapsConditions += [ "-ifnot" ]
-# 	ICCharacterMapsConditions += [ armor + "*" ]
-# ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_hr.bnp" ] + ICCharacterMapsConditions, "characters.hlsbank" ] ]
-# for armor in ICCharacterArmors:
-# 	ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_" + armor + "_hr.bnp", "-if", armor + "*" ], "characters.hlsbank" ] ]
-ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_hlsbank.bnp", "-if", "*.hlsbank" ] ] ]
+ICCharacterMapsConditions = [ ]
+for armor in ICCharacterArmors:
+	ICCharacterMapsConditions += [ "-ifnot" ]
+	ICCharacterMapsConditions += [ armor + "*" ]
+ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_hr.bnp" ] + ICCharacterMapsConditions, "characters.hlsbank" ] ]
+for armor in ICCharacterArmors:
+	ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_" + armor + "_hr.bnp", "-if", armor + "*" ], "characters.hlsbank" ] ]
+# ICCharacter["Packages"] += [ [ "characters_maps_hr", [ "characters_hlsbank.bnp", "-if", "*.hlsbank" ] ] ]
 ICCharacter["Refs"] = [ ]
 InstallClientData += [ ICCharacter ]
 
-ICCharacterMaps = { }
-ICCharacterMaps["Name"] = "character_maps"
-ICCharacterMaps["UnpackTo"] = None
-ICCharacterMaps["IsOptional"] = 0
-ICCharacterMaps["IsIncremental"] = 1
-ICCharacterMaps["StreamedPackages"] = True
-ICCharacterMaps["Packages"] = [ ]
-ICCharacterMaps["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_hr.snp", "-ifnot", "*.hlsbank" ] ] ]
-ICCharacterMaps["Refs"] = [ ]
-InstallClientData += [ ICCharacterMaps ]
+# ICCharacterMaps = { }
+# ICCharacterMaps["Name"] = "character_maps"
+# ICCharacterMaps["UnpackTo"] = None
+# ICCharacterMaps["IsOptional"] = 0
+# ICCharacterMaps["IsIncremental"] = 1
+# ICCharacterMaps["StreamedPackages"] = True
+# ICCharacterMaps["Packages"] = [ ]
+# ICCharacterMaps["Packages"] += [ [ "characters_maps_hr", [ "characters_maps_hr.snp", "-ifnot", "*.hlsbank" ] ] ]
+# ICCharacterMaps["Refs"] = [ ]
+# InstallClientData += [ ICCharacterMaps ]
 
 ICEsPrimesRacines = { }
 ICEsPrimesRacines["Name"] = "es_primes_racines"
