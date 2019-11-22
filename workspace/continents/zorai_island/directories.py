@@ -72,7 +72,7 @@ RBankCmbSourceDirectories = [ ]
 
 # Ig directories
 IgLandSourceDirectories = [ ]
-# IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
+#IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
 IgOtherSourceDirectories = [ ]
 #IgOtherSourceDirectories += [ "stuff/" + ContinentName + "/sky" ] # The canopee in the sky
 IgPrimitiveSourceDirectories = [ ]
@@ -169,8 +169,14 @@ RBankCmbTagExportDirectory = CommonPath + "/rbank_cmb_tag_export"
 # Smallbank directories
 SmallbankExportDirectory = EcosystemPath + "/smallbank"
 
+# Farbank directories
+FarbankBuildDirectory = EcosystemPath + "/farbank"
+
 # Tiles directories
 DisplaceExportDirectory = EcosystemPath + "/diplace"
+
+# Tiles directories
+TilesExportDirectory = EcosystemPath + "/tiles"
 
 # Ig directories
 IgStaticLandExportDirectory = ContinentPath + "/ig_static_land" # Landscape IG eported from 3dsmax not elevated by the heightmap
