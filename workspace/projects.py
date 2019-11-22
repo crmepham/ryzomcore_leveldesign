@@ -66,12 +66,13 @@ ProjectsToProcess += [ "ecosystems/primes_racines" ]
 ProjectsToProcess += [ "ecosystems/lacustre" ]
 
 # Continent projects
-ProjectsToProcess += [ "continents/fyros" ] # Note: dummy for shape and map export
+ProjectsToProcess += [ "continents/fyros" ]
 ProjectsToProcess += [ "continents/matis" ] # Note: dummy for shape and map export
-ProjectsToProcess += [ "continents/zorai" ] # Note: dummy for shape and map export
+ProjectsToProcess += [ "continents/zorai" ]
 ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
+ProjectsToProcess += [ "continents/zorai_island" ] # Depends on continents/zorai
 # ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
 # ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
@@ -93,6 +94,7 @@ InstallShardDataMultiDirectories = [ ]
 InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyros_newbie_ig", "fyros_newbie_pacs", "fyros_island_ai", "fyros_island_ig", "fyros_island_pacs", "fyros_ai", "fyros_ig", "fyros_pacs" ] ] ]
+# TODO: data_zorai
 InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
@@ -107,6 +109,7 @@ InstallShardDataPrimitivesDirectories = [ ]
 InstallShardDataPrimitivesDirectories += [ [ "data_game_share", [ "" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "indoors" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros", "fyros/nland", "fyros/dunesofexil", "fyros/frahartowers", "fyros/imperialdunes", "fyros/oflovaksoasis", "fyros/outlawcanyon", "fyros/sawdustmines", "fyros/thesavagedunes", "fyros/thescorchedcorridor" ] ] ]
+# TODO: data_zorai_primitives
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
 
 # [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
@@ -155,8 +158,8 @@ InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynami
 
 
 WorldEditEcosystems = [ ]
-WorldEditEcosystems += [ [ "desert", [ "r2_desert" ] ] ]
-WorldEditEcosystems += [ [ "jungle", [ "indoors", "newbieland" ] ] ]
+WorldEditEcosystems += [ [ "desert", [ "fyros", "fyros_island", "fyros_newbie", "r2_desert" ] ] ]
+WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "newbieland" ] ] ]
 WorldEditEcosystems += [ [ "primes_racines", [ ] ] ]
 WorldEditEcosystems += [ [ "lacustre", [ ] ] ]
 
