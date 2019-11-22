@@ -56,7 +56,8 @@ CommonPath = ContinentPath
 LandscapeName = ContinentName
 
 # *** CONTINENT FILE ***
-ContinentFile = "lepaysmalade(zorai)/" + ContinentName + ".continent"
+ContinentSheet = "lepaysmalade"
+ContinentFile = "lepaysmalade(zorai)/" + ContinentSheet + ".continent"
 
 
 # *** SHAPE EXPORT OPTIONS ***

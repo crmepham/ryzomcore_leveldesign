@@ -56,7 +56,8 @@ CommonPath = ContinentPath
 LandscapeName = ContinentName
 
 # *** CONTINENT FILE ***
-ContinentFile = "legranddesert(fyros)/" + ContinentName + ".continent"
+ContinentSheet = ContinentName
+ContinentFile = "legranddesert(fyros)/" + ContinentSheet + ".continent"
 
 
 # *** SHAPE EXPORT OPTIONS ***
