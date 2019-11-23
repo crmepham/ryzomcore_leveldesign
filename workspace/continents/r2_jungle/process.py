@@ -155,7 +155,24 @@ MapHlsBankFileName = None
 AiWmapContinentName = ContinentName
 AiWmapVerbose = 0
 AiWmapStartPoints = [ ]
-# AiWmapStartPoints += [ ContinentName + " 21508 -1332" ] # TODO
+
+AiWmapStartPoints += [ ContinentName + " 31300 -11100" ]
+AiWmapStartPoints += [ ContinentName + " 32203 -11283" ]
+AiWmapStartPoints += [ ContinentName + " 33100 -11200" ]
+AiWmapStartPoints += [ ContinentName + " 33840 -11000" ]
+AiWmapStartPoints += [ ContinentName + " 33768 -11278" ]
+AiWmapStartPoints += [ ContinentName + " 34426 -11339" ]
+AiWmapStartPoints += [ ContinentName + " 35300 -11200" ]
+AiWmapStartPoints += [ ContinentName + " 36200 -11200" ]
+AiWmapStartPoints += [ ContinentName + " 36694 -11144" ]
+AiWmapStartPoints += [ ContinentName + " 37600 -11200" ]
+AiWmapStartPoints += [ ContinentName + " 38400 -11200" ]
+AiWmapStartPoints += [ ContinentName + " 39235 -11288" ]
+AiWmapStartPoints += [ ContinentName + " 40000 -11200" ]
+#AiWmapStartPoints += [ ContinentName + " 40700 -11200" ]
+
+AiWmapStartPoints += [ ContinentName + " 31300 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 32200 -12000" ]
 
 # *** PZ OPTIONS ***
 PackedZoneCWMap = ContinentName + "_0.cwmap2"
