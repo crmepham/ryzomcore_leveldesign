@@ -138,8 +138,8 @@ RbankCutEdges = 1
 RbankUseZoneSquare = 0
 
 # Region to compute ( ALPHA UPPER CASE! )
-RbankZoneUl = "69_HM"
-RbankZoneDr = "130_JV"
+RbankZoneUl = "68_HL"
+RbankZoneDr = "131_JV"
 
 # Output names
 RbankRbankName = LandscapeName

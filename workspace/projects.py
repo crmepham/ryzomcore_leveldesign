@@ -67,17 +67,21 @@ ProjectsToProcess += [ "ecosystems/lacustre" ]
 
 # Continent projects
 ProjectsToProcess += [ "continents/fyros" ]
-ProjectsToProcess += [ "continents/matis" ] # Note: dummy for shape and map export
+ProjectsToProcess += [ "continents/matis" ]
 ProjectsToProcess += [ "continents/zorai" ]
 ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/zorai_island" ] # Depends on continents/zorai
+ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros (maybe)
+ProjectsToProcess += [ "continents/zorai_island" ] # Depends on continents/zorai (maybe)
+ProjectsToProcess += [ "continents/matis_island" ] # Depends on continents/matis (maybe)
 # ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
-ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros
-ProjectsToProcess += [ "continents/r2_jungle" ] # Depends on continents/zorai
-# ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
+ProjectsToProcess += [ "continents/nexus" ] # Depends on continents/matis (maybe)
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
+ProjectsToProcess += [ "continents/corrupted_moor" ] # Depends on continents/matis (maybe)
+ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros (maybe)
+ProjectsToProcess += [ "continents/r2_jungle" ] # Depends on continents/zorai (maybe)
+ProjectsToProcess += [ "continents/r2_forest" ] # Depends on continents/matis (maybe)
+# ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 
 
@@ -96,12 +100,15 @@ InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyros_newbie_ig", "fyros_newbie_pacs", "fyros_island_ai", "fyros_island_ig", "fyros_island_pacs", "fyros_ai", "fyros_ig", "fyros_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_zorai", [ "zorai_island_ai", "zorai_island_ig", "zorai_island_pacs", "zorai_ai", "zorai_ig", "zorai_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_matis", [ "matis_island_ai", "matis_island_ig", "matis_island_pacs", "matis_ai", "matis_ig", "matis_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_nexus", [ "nexus_ai", "nexus_ig", "nexus_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_corrupted_moor", [ "corrupted_moor_ai", "corrupted_moor_ig", "corrupted_moor_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_desert", [ "r2_desert_ai", "r2_desert_ig", "r2_desert_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_jungle", [ "r2_jungle_ai", "r2_jungle_ig", "r2_jungle_pacs" ] ] ]
-InstallShardDataMultiDirectories += [ [ "data_r2_forest", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_forest", [ "r2_forest_ai", "r2_forest_ig", "r2_forest_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_lakes", [ ] ] ] # TODO
 InstallShardDataMultiDirectories += [ [ "data_r2_roots", [ ] ] ] # TODO
 
@@ -111,6 +118,7 @@ InstallShardDataPrimitivesDirectories += [ [ "data_game_share", [ "" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "indoors" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros", "fyros/nland", "fyros/dunesofexil", "fyros/frahartowers", "fyros/imperialdunes", "fyros/oflovaksoasis", "fyros/outlawcanyon", "fyros/sawdustmines", "fyros/thesavagedunes", "fyros/thescorchedcorridor" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_zorai_primitives", [ "zorai", "zorai/nland", "zorai/citiesofintuition", "zorai/groveofumbra", "zorai/havenofpurity", "zorai/knotofdementia", "zorai/maidengrove", "zorai/thevoid" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
 
 # [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
@@ -160,7 +168,7 @@ InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynami
 
 WorldEditEcosystems = [ ]
 WorldEditEcosystems += [ [ "desert", [ "fyros", "fyros_island", "fyros_newbie", "r2_desert" ] ] ]
-WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "newbieland", "r2_jungle" ] ] ]
+WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "matis", "matis_island", "nexus", "newbieland", "corrupted_moor", "r2_jungle" ] ] ]
 WorldEditEcosystems += [ [ "primes_racines", [ ] ] ]
 WorldEditEcosystems += [ [ "lacustre", [ ] ] ]
 
@@ -626,6 +634,22 @@ ICNewbieland["Packages"] += [ [ "newbieland_maps", [ ] ] ]
 ICNewbieland["Packages"] += [ [ "newbieland_ig", [ ] ] ]
 ICNewbieland["Refs"] = [ ]
 InstallClientData += [ ICNewbieland ]
+
+ICCorruptedMoor = { }
+ICCorruptedMoor["Name"] = "corrupted_moor"
+ICCorruptedMoor["UnpackTo"] = None
+ICCorruptedMoor["IsOptional"] = 1
+ICCorruptedMoor["IsIncremental"] = 1
+ICCorruptedMoor["StreamedPackages"] = False
+ICCorruptedMoor["Packages"] = [ ]
+ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_zones", [ ] ] ]
+ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_shapes", [ ] ] ]
+ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_pacs", [ ] ] ]
+ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_maps", [ ] ] ]
+# ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_lightmaps", [ ] ] ]
+ICCorruptedMoor["Packages"] += [ [ "corrupted_moor_ig", [ ] ] ]
+ICCorruptedMoor["Refs"] = [ ]
+InstallClientData += [ ICCorruptedMoor ]
 
 ICIndoors = { }
 ICIndoors["Name"] = "indoors"
