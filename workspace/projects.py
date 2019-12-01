@@ -120,6 +120,7 @@ InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros",
 InstallShardDataPrimitivesDirectories += [ [ "data_zorai_primitives", [ "zorai", "zorai/nland", "zorai/citiesofintuition", "zorai/groveofumbra", "zorai/havenofpurity", "zorai/knotofdementia", "zorai/maidengrove", "zorai/thevoid" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_corrupted_moor_primitives", [ "_unpublished_/corrupted_moor" ] ] ]
 
 # [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
 psFileList = [ ]
