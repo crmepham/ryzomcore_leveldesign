@@ -155,7 +155,6 @@ MapHlsBankFileName = None
 AiWmapContinentName = ContinentName
 AiWmapVerbose = 0
 AiWmapStartPoints = [ ]
-
 AiWmapStartPoints += [ ContinentName + " 31300 -11100" ]
 AiWmapStartPoints += [ ContinentName + " 32203 -11283" ]
 AiWmapStartPoints += [ ContinentName + " 33100 -11200" ]
@@ -169,10 +168,27 @@ AiWmapStartPoints += [ ContinentName + " 37600 -11200" ]
 AiWmapStartPoints += [ ContinentName + " 38400 -11200" ]
 AiWmapStartPoints += [ ContinentName + " 39235 -11288" ]
 AiWmapStartPoints += [ ContinentName + " 40000 -11200" ]
-#AiWmapStartPoints += [ ContinentName + " 40700 -11200" ]
-
+AiWmapStartPoints += [ ContinentName + " 40700 -11200" ]
 AiWmapStartPoints += [ ContinentName + " 31300 -12000" ]
 AiWmapStartPoints += [ ContinentName + " 32200 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 33000 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 34000 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 35000 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 35800 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 36600 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 37400 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 38200 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 39000 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 39723 -12066" ]
+AiWmapStartPoints += [ ContinentName + " 40600 -12000" ]
+AiWmapStartPoints += [ ContinentName + " 31200 -12700" ]
+AiWmapStartPoints += [ ContinentName + " 31600 -12550" ]
+AiWmapStartPoints += [ ContinentName + " 31753 -12934" ]
+AiWmapStartPoints += [ ContinentName + " 32318 -12599" ]
+AiWmapStartPoints += [ ContinentName + " 33149 -12874" ]
+AiWmapStartPoints += [ ContinentName + " 33700 -12700" ]
+AiWmapStartPoints += [ ContinentName + " 34300 -13000" ]
+AiWmapStartPoints += [ ContinentName + " 35200 -13000" ]
 
 # *** PZ OPTIONS ***
 PackedZoneCWMap = ContinentName + "_0.cwmap2"
