@@ -29,9 +29,9 @@
 
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
+ProcessToComplete += [ "properties" ]
 ProcessToComplete += [ "map" ]
 ProcessToComplete += [ "shape" ]
-ProcessToComplete += [ "properties" ]
 ProcessToComplete += [ "ligo" ]
 ProcessToComplete += [ "zone" ]
 ProcessToComplete += [ "ig" ]

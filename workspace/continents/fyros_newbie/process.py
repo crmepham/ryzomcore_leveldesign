@@ -30,6 +30,8 @@
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
 ProcessToComplete += [ "properties" ]
+#ProcessToComplete += [ "map" ]
+#ProcessToComplete += [ "shape" ]
 ProcessToComplete += [ "ligo" ]
 ProcessToComplete += [ "zone" ]
 ProcessToComplete += [ "ig" ]
@@ -48,6 +50,9 @@ ContinentName = "fyros_newbie"
 ContinentPath = "continents/" + ContinentName
 CommonName = ContinentName
 CommonPath = ContinentPath
+
+ParentName = "fyros"
+ParentPath = "continents/" + ParentName
 
 
 # *** LANDSCAPE NAME ***

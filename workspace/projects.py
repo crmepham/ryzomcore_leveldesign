@@ -67,21 +67,22 @@ ProjectsToProcess += [ "ecosystems/lacustre" ]
 
 # Continent projects
 ProjectsToProcess += [ "continents/fyros" ]
+ProjectsToProcess += [ "continents/tryker" ]
 ProjectsToProcess += [ "continents/matis" ]
 ProjectsToProcess += [ "continents/zorai" ]
-ProjectsToProcess += [ "continents/tryker" ] # Note: dummy for shape and map export
 ProjectsToProcess += [ "continents/fyros_newbie" ] # Depends on continents/fyros
 ProjectsToProcess += [ "continents/fyros_island" ] # Depends on continents/fyros (maybe)
+ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
+ProjectsToProcess += [ "continents/tryker_island" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/zorai_island" ] # Depends on continents/zorai (maybe)
 ProjectsToProcess += [ "continents/matis_island" ] # Depends on continents/matis (maybe)
-# ProjectsToProcess += [ "continents/tryker_newbie" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/nexus" ] # Depends on continents/matis (maybe)
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 ProjectsToProcess += [ "continents/corrupted_moor" ] # Depends on continents/matis (maybe)
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros (maybe)
+ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker (maybe)
 ProjectsToProcess += [ "continents/r2_jungle" ] # Depends on continents/zorai (maybe)
 ProjectsToProcess += [ "continents/r2_forest" ] # Depends on continents/matis (maybe)
-# ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 
 
@@ -99,6 +100,7 @@ InstallShardDataMultiDirectories = [ ]
 InstallShardDataMultiDirectories += [ [ "cfg", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_www", [ ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyros_newbie_ig", "fyros_newbie_pacs", "fyros_island_ai", "fyros_island_ig", "fyros_island_pacs", "fyros_ai", "fyros_ig", "fyros_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_tryker", [ "tryker_newbie_ai", "tryker_newbie_ig", "tryker_newbie_pacs", "tryker_island_ai", "tryker_island_ig", "tryker_island_pacs", "tryker_ai", "tryker_ig", "tryker_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_zorai", [ "zorai_island_ai", "zorai_island_ig", "zorai_island_pacs", "zorai_ai", "zorai_ig", "zorai_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_matis", [ "matis_island_ai", "matis_island_ig", "matis_island_pacs", "matis_ai", "matis_ig", "matis_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_roots", [ "nexus_ai", "nexus_ig", "nexus_pacs" ] ] ]
@@ -107,16 +109,18 @@ InstallShardDataMultiDirectories += [ [ "data_corrupted_moor", [ "corrupted_moor
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_desert", [ "r2_desert_ai", "r2_desert_ig", "r2_desert_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_r2_lakes", [ "r2_lakes_ai", "r2_lakes_ig", "r2_lakes_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_jungle", [ "r2_jungle_ai", "r2_jungle_ig", "r2_jungle_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_forest", [ "r2_forest_ai", "r2_forest_ig", "r2_forest_pacs" ] ] ]
-InstallShardDataMultiDirectories += [ [ "data_r2_lakes", [ ] ] ] # TODO
 InstallShardDataMultiDirectories += [ [ "data_r2_roots", [ ] ] ] # TODO
 
 # [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under primitives
 InstallShardDataPrimitivesDirectories = [ ]
 InstallShardDataPrimitivesDirectories += [ [ "data_game_share", [ "" ] ] ]
-InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "indoors" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "indoors", "test" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_r2_common_primitives", [ "r2" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros", "fyros/nland", "fyros/dunesofexil", "fyros/frahartowers", "fyros/imperialdunes", "fyros/oflovaksoasis", "fyros/outlawcanyon", "fyros/sawdustmines", "fyros/thesavagedunes", "fyros/thescorchedcorridor" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_tryker_primitives", [ "tryker", "tryker/nland", "tryker/bountybeaches", "tryker/dewdrops", "tryker/enchantedisle", "tryker/lagoonsofloria", "tryker/libertylake", "tryker/restingwater", "tryker/thefount", "tryker/windsofmuse" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_zorai_primitives", [ "zorai", "zorai/nland", "zorai/citiesofintuition", "zorai/groveofumbra", "zorai/havenofpurity", "zorai/knotofdementia", "zorai/maidengrove", "zorai/thevoid" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_roots_primitives", [ "primeroots", "primeroots/nexus" ] ] ]
@@ -170,9 +174,9 @@ InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynami
 
 WorldEditEcosystems = [ ]
 WorldEditEcosystems += [ [ "desert", [ "fyros", "fyros_island", "fyros_newbie", "r2_desert" ] ] ]
-WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "matis", "matis_island", "nexus", "newbieland", "corrupted_moor", "r2_jungle" ] ] ]
+WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "matis", "matis_island", "nexus", "newbieland", "corrupted_moor", "r2_jungle", "r2_forest" ] ] ]
 WorldEditEcosystems += [ [ "primes_racines", [ ] ] ]
-WorldEditEcosystems += [ [ "lacustre", [ ] ] ]
+WorldEditEcosystems += [ [ "lacustre", [ "tryker", "tryker_island", "tryker_newbie", "r2_lakes" ] ] ]
 
 
 InstallClientData = [ ]

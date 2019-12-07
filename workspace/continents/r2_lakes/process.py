@@ -4,6 +4,8 @@
 # \brief Process configuration
 # \date 2010-05-24 06:30GMT
 # \author Jan Boon (Kaetemi)
+# \date 2001-2005
+# \author Nevrax
 # Python port of game data build pipeline.
 # Process configuration.
 # 
@@ -29,8 +31,9 @@
 
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
-ProcessToComplete += [ "shape" ]
 ProcessToComplete += [ "properties" ]
+#ProcessToComplete += [ "map" ]
+ProcessToComplete += [ "shape" ]
 ProcessToComplete += [ "ligo" ]
 ProcessToComplete += [ "zone" ]
 ProcessToComplete += [ "ig" ]
@@ -49,6 +52,9 @@ ContinentName = "r2_lakes"
 ContinentPath = "continents/" + ContinentName
 CommonName = ContinentName
 CommonPath = ContinentPath
+
+ParentName = "tryker"
+ParentPath = "continents/" + ParentName
 
 
 # *** LANDSCAPE NAME ***

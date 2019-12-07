@@ -49,11 +49,12 @@ ContinentLeveldesignWorldDirectory = ContinentName
 # Shape directories
 ShapeSourceDirectories = [ ]
 #ShapeSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
+#ShapeSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 
 # Maps directories
 MapSourceDirectories = [ ]
 #MapSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
-
+#MapSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 MapUncompressedSourceDirectories = [ ]
 
 # Ligo directories
@@ -75,6 +76,7 @@ IgLandSourceDirectories = [ ]
 #IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
 IgOtherSourceDirectories = [ ]
 #IgOtherSourceDirectories += [ "stuff/" + ContinentName + "/sky" ] # The canopee in the sky
+#IgOtherSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 IgPrimitiveSourceDirectories = [ ]
 IgPrimitiveSourceDirectories += [ "primitive/" + ContinentName ] # Contains plants (trees, etc) primitive made with world editor
 
@@ -107,9 +109,11 @@ ShapeLookupDirectories += [ EcosystemPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ EcosystemPath + "/shape_with_coarse_mesh" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_with_coarse_mesh" ]
-# ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
+#ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
 ShapeLookupDirectories += [ ParentPath + "/shape_optimized" ] # additional
 ShapeLookupDirectories += [ ParentPath + "/shape_with_coarse_mesh" ] # additional
+#ShapeLookupDirectories += [ "ecosystems/lacustre/shape_optimized" ] # additional
+#ShapeLookupDirectories += [ "ecosystems/lacustre/shape_with_coarse_mesh" ] # additional
 
 # Map lookup directories used by shape
 MapLookupDirectories = [ ]
@@ -119,12 +123,12 @@ MapLookupDirectories += [ "common/construction/map_export" ]
 MapLookupDirectories += [ "common/construction/map_uncompressed" ]
 MapLookupDirectories += [ EcosystemPath + "/map_export" ]
 MapLookupDirectories += [ EcosystemPath + "/map_uncompressed" ]
-MapLookupDirectories += [ ContinentPath + "/map_export" ]
-MapLookupDirectories += [ ContinentPath + "/map_uncompressed" ]
-MapLookupDirectories += [ "ecosystems/lacustre/map_export" ] # additional
-MapLookupDirectories += [ "ecosystems/lacustre/map_uncompressed" ] # additional
+#MapLookupDirectories += [ ContinentPath + "/map_export" ]
+#MapLookupDirectories += [ ContinentPath + "/map_uncompressed" ]
 MapLookupDirectories += [ ParentPath + "/map_export" ] # additional
 MapLookupDirectories += [ ParentPath + "/map_uncompressed" ] # additional
+#MapLookupDirectories += [ "ecosystems/lacustre/map_export" ] # additional
+#MapLookupDirectories += [ "ecosystems/lacustre/map_uncompressed" ] # additional
 
 # PacsPrim lookup directories used by ai_wmap
 PacsPrimLookupDirectories = [ ]

@@ -4,6 +4,8 @@
 # \brief Process configuration
 # \date 2010-05-24 06:30GMT
 # \author Jan Boon (Kaetemi)
+# \date 2001-2005
+# \author Nevrax
 # Python port of game data build pipeline.
 # Process configuration.
 # 
@@ -29,9 +31,9 @@
 
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
+ProcessToComplete += [ "properties" ]
 ProcessToComplete += [ "map" ]
 ProcessToComplete += [ "shape" ]
-ProcessToComplete += [ "properties" ]
 ProcessToComplete += [ "ligo" ]
 ProcessToComplete += [ "zone" ]
 ProcessToComplete += [ "ig" ]
@@ -60,28 +62,41 @@ ContinentSheet = "lecarrefour"
 ContinentFile = "lecarrefour/" + ContinentSheet + ".continent"
 
 
+
 # *** SHAPE EXPORT OPTIONS ***
+
 # Compute lightmaps ?
 ShapeExportOptExportLighting = "true"
+
 # Cast shadow in lightmap ?
 ShapeExportOptShadow = "true"
+
 # Lighting limits. 0 : normal, 1 : soft shadows
 ShapeExportOptLightingLimit = 0
+
 # Lightmap lumel size
 ShapeExportOptLumelSize = "0.25"
+
 # Oversampling value. Can be 1, 2, 4 or 8
 ShapeExportOptOversampling = 1
+
 # Does the lightmap must be generated in 8 bits format ?
 ShapeExportOpt8BitsLightmap = "false"
+
 # Does the lightmaps export must generate logs ?
 ShapeExportOptLightmapLog = "true"
+
 # Coarse mesh texture mul size
 TextureMulSizeValue = "1.5"
+
 BuildShadowSkinEnabled = False
+
 ClodConfigFile = ""
 
 # *** COARSE MESH TEXTURE NAME ***
 CoarseMeshTextureNames = [ ]
+
+# *** BANK EXPORT OPTIONS ***
 
 # *** POSTFIX USED BY THE MULTIPLE TILES SYSTEM ***
 MultipleTilesPostfix = [ ]
@@ -108,7 +123,6 @@ LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + Ecosystem
 ZoneRegions = [ ] 
 ZoneRegions += [ [ "39_bx" ] + [ "52_ci" ] ]
 
-
 # *** RBANK OPTIONS ***
 
 # Options
@@ -129,14 +143,12 @@ RbankZoneDr = "52_CI"
 # Output names
 RbankRbankName = LandscapeName
 
-
 # *** MAPS OPTIONS ***
 ReduceBitmapFactor = 0
 # list all panoply files
 MapPanoplyFileList = None
 # name of the .hlsbank to build.
 MapHlsBankFileName = None
-
 
 # *** AI WMAP OPTIONS ***
 AiWmapContinentName = ContinentName

@@ -51,6 +51,9 @@ ContinentPath = "continents/" + ContinentName
 CommonName = ContinentName
 CommonPath = ContinentPath
 
+ParentName = "matis"
+ParentPath = "continents/" + ParentName
+
 
 # *** LANDSCAPE NAME ***
 LandscapeName = ContinentName

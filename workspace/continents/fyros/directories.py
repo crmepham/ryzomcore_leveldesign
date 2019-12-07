@@ -45,17 +45,19 @@ ContinentLeveldesignWorldDirectory = ContinentName
 
 # Shape directories
 ShapeSourceDirectories = [ ]
-ShapeSourceDirectories += [ "stuff/fyros/decors/constructions" ]
+ShapeSourceDirectories += [ "stuff/" + ContinentName + "/decors/constructions" ]
 ShapeSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
 ShapeSourceDirectories += [ "landscape/water/meshes/" + EcosystemName ]
+#ShapeSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 ShapeSourceDirectories += [ "stuff/fyros/city" ]
 ShapeSourceDirectories += [ "stuff/fyros/decors/constructions/fy_cn_mairie" ]
 
 # Maps directories
 MapSourceDirectories = [ ]
-MapSourceDirectories += [ "stuff/fyros/decors/_textures/batiments" ]
+MapSourceDirectories += [ "stuff/" + ContinentName + "/decors/_textures/batiments" ]
 MapSourceDirectories += [ "stuff/" + ContinentName + "/sky" ]
 MapSourceDirectories += [ "landscape/water/meshes/" + EcosystemName ]
+#MapSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 MapSourceDirectories += [ "stuff/fyros/city/_textures" ]
 MapUncompressedSourceDirectories = [ ]
 
@@ -75,11 +77,12 @@ RBankCmbSourceDirectories = [ ]
 
 # Ig directories
 IgLandSourceDirectories = [ ]
-# IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
+#IgLandSourceDirectories += [ "landscape/zones/" + ContinentName ] # For old snowballs style landscape when not using ligo
 IgOtherSourceDirectories = [ ]
-IgOtherSourceDirectories += [ "stuff/fyros/decors/constructions" ]
+IgOtherSourceDirectories += [ "stuff/" + ContinentName + "/decors/constructions" ]
 IgOtherSourceDirectories += [ "stuff/" + ContinentName + "/sky" ] # The canopee in the sky
 IgOtherSourceDirectories += [ "landscape/water/meshes/" + EcosystemName ]
+#IgOtherSourceDirectories += [ "landscape/water/meshes/" + EcosystemName + "/" + ContinentName ]
 IgOtherSourceDirectories += [ "stuff/fyros/city" ]
 IgPrimitiveSourceDirectories = [ ]
 IgPrimitiveSourceDirectories += [ "primitive/" + ContinentName ] # Contains plants (trees, etc) primitive made with world editor
@@ -113,7 +116,7 @@ ShapeLookupDirectories += [ EcosystemPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ EcosystemPath + "/shape_with_coarse_mesh" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_with_coarse_mesh" ]
-# ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
+#ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
 ShapeLookupDirectories += [ "ecosystems/lacustre/shape_optimized" ] # additional
 ShapeLookupDirectories += [ "ecosystems/lacustre/shape_with_coarse_mesh" ] # additional
 
@@ -173,8 +176,14 @@ RBankCmbTagExportDirectory = CommonPath + "/rbank_cmb_tag_export"
 # Smallbank directories
 SmallbankExportDirectory = EcosystemPath + "/smallbank"
 
+# Farbank directories
+FarbankBuildDirectory = EcosystemPath + "/farbank"
+
 # Tiles directories
 DisplaceExportDirectory = EcosystemPath + "/diplace"
+
+# Tiles directories
+TilesExportDirectory = EcosystemPath + "/tiles"
 
 # Ig directories
 IgStaticLandExportDirectory = ContinentPath + "/ig_static_land" # Landscape IG eported from 3dsmax not elevated by the heightmap
