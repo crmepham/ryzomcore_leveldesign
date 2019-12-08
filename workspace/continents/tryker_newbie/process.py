@@ -157,4 +157,4 @@ MapHlsBankFileName = None
 AiWmapContinentName = ContinentName
 AiWmapVerbose = 0
 AiWmapStartPoints = [ ]
-# AiWmapStartPoints += [ ContinentName + " 22000 -33950" ] # CRASH
+AiWmapStartPoints += [ ContinentName + " 22000 -33950" ]
