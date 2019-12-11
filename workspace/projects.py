@@ -87,6 +87,7 @@ ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros (m
 ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker (maybe)
 ProjectsToProcess += [ "continents/r2_jungle" ] # Depends on continents/zorai (maybe)
 ProjectsToProcess += [ "continents/r2_forest" ] # Depends on continents/matis (maybe)
+ProjectsToProcess += [ "continents/r2_roots" ]
 ProjectsToProcess += [ "continents/indoors" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
 
 
@@ -116,7 +117,7 @@ InstallShardDataMultiDirectories += [ [ "data_r2_desert", [ "r2_desert_ai", "r2_
 InstallShardDataMultiDirectories += [ [ "data_r2_lakes", [ "r2_lakes_ai", "r2_lakes_ig", "r2_lakes_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_jungle", [ "r2_jungle_ai", "r2_jungle_ig", "r2_jungle_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_r2_forest", [ "r2_forest_ai", "r2_forest_ig", "r2_forest_pacs" ] ] ]
-InstallShardDataMultiDirectories += [ [ "data_r2_roots", [ ] ] ] # TODO
+InstallShardDataMultiDirectories += [ [ "data_r2_roots", [  "r2_roots_ai", "r2_roots_ig", "r2_roots_pacs" ] ] ]
 
 # [ [ "<target_package>", [ "<source_dir>", "<source_dir>" ] ] ] target_dir under shard data, source_dir under primitives
 InstallShardDataPrimitivesDirectories = [ ]
@@ -180,7 +181,7 @@ InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynami
 WorldEditEcosystems = [ ]
 WorldEditEcosystems += [ [ "desert", [ "fyros", "fyros_island", "fyros_newbie", "r2_desert" ] ] ]
 WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "matis", "matis_island", "nexus", "newbieland", "corrupted_moor", "r2_jungle", "r2_forest" ] ] ]
-WorldEditEcosystems += [ [ "primes_racines", [ "bagne", "route_gouffre", "terre", "sources" ] ] ] # TODO: r2_roots
+WorldEditEcosystems += [ [ "primes_racines", [ "bagne", "route_gouffre", "terre", "sources", "r2_roots" ] ] ]
 WorldEditEcosystems += [ [ "lacustre", [ "tryker", "tryker_island", "tryker_newbie", "r2_lakes" ] ] ]
 
 
