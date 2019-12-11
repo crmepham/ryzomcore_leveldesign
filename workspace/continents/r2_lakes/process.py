@@ -42,6 +42,8 @@ ProcessToComplete += [ "rbank" ]
 ProcessToComplete += [ "ig_light" ]
 ProcessToComplete += [ "ps" ]
 ProcessToComplete += [ "ai_wmap" ]
+ProcessToComplete += [ "pz" ]
+ProcessToComplete += [ "cartographer" ]
 
 
 # *** ECOSYSTEM AND CONTINENT NAMES ***
@@ -171,3 +173,9 @@ AiWmapStartPoints += [ ContinentName + " 31341 -2077" ]
 AiWmapStartPoints += [ ContinentName + " 32187 -2200" ]
 AiWmapStartPoints += [ ContinentName + " 32983 -2200" ]
 AiWmapStartPoints += [ ContinentName + " 33465 -2164" ]
+
+# *** PZ OPTIONS ***
+PackedZoneCWMap = ContinentName + "_0.cwmap2"
+
+# *** CARTOGRAPHER OPTIONS ***
+CartographerContinent = ContinentName

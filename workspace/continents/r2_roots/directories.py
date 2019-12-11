@@ -128,6 +128,8 @@ MapLookupDirectories += [ EcosystemPath + "/map_export" ]
 MapLookupDirectories += [ EcosystemPath + "/map_uncompressed" ]
 #MapLookupDirectories += [ ContinentPath + "/map_export" ]
 #MapLookupDirectories += [ ContinentPath + "/map_uncompressed" ]
+MapLookupDirectories += [ "ecosystems/jungle/map_export" ] # additional
+MapLookupDirectories += [ "ecosystems/jungle/map_uncompressed" ] # additional
 
 # PacsPrim lookup directories used by ai_wmap
 PacsPrimLookupDirectories = [ ]
@@ -246,6 +248,14 @@ RbankOutputBuildDirectory = CommonPath + "/rbank_output"
 AiWmapBuildDirectory = CommonPath + "/ai_wmap"
 AiWmapBuildTagDirectory = CommonPath + "/ai_wmap_tag"
 
+# Packed zone directories
+PackedZoneCacheBuildDirectory = CommonPath + "/pz_cache_zone"
+PackedZoneCWMapCacheBuildDirectory = CommonPath + "/pz_cache_cwmap"
+PackedZoneBuildDirectory = CommonPath + "/pz_col_meshes"
+
+# Cartographer directories
+CartographerBuildDirectory = CommonPath + "/cartographer"
+
 
 # *** INSTALL DIRECTORIES IN THE CLIENT DATA ***
 
@@ -274,3 +284,9 @@ PsInstallDirectory = CommonName + "_ig"
 
 # AI Wmap directory
 AiWmapInstallDirectory = CommonName + "_ai"
+
+# PZ directory
+PackedZoneInstallDirectory = CommonName + "_pz"
+
+# Cartographer directory
+CartographerInstallDirectory = MapInstallDirectory
