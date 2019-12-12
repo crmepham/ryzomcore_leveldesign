@@ -121,7 +121,7 @@ LigoTileBankFile = "landscape/_texture_tiles/" + EcosystemName + "/" + Ecosystem
 
 # *** ZONE REGIONS ( up-left, down-right ) ***
 ZoneRegions = [ ] 
-ZoneRegions += [ [ "83_ab" ] + [ "99_as" ] ]
+ZoneRegions += [ [ "83_ab" ] + [ "109_as" ] ] # 99_as
 
 # *** RBANK OPTIONS ***
 
@@ -138,7 +138,7 @@ RbankUseZoneSquare = 0
 
 # Region to compute ( ALPHA UPPER CASE! )
 RbankZoneUl = "83_AB"
-RbankZoneDr = "99_AS"
+RbankZoneDr = "109_AS" # 99_AS
 
 # Output names
 RbankRbankName = LandscapeName
@@ -155,3 +155,4 @@ AiWmapContinentName = ContinentName
 AiWmapVerbose = 0
 AiWmapStartPoints = [ ]
 AiWmapStartPoints += [ ContinentName + " 2249 -14272" ]
+AiWmapStartPoints += [ ContinentName + " 2349 -16961" ] # Kitiniere
