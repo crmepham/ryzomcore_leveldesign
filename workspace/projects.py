@@ -82,6 +82,7 @@ ProjectsToProcess += [ "continents/route_gouffre" ]
 ProjectsToProcess += [ "continents/terre" ]
 ProjectsToProcess += [ "continents/sources" ]
 ProjectsToProcess += [ "continents/newbieland" ] # Note: must be after other continents due to dependencies on fy/ma/zo/tr
+ProjectsToProcess += [ "continents/kitiniere" ] # Depends on continents/terre
 ProjectsToProcess += [ "continents/corrupted_moor" ] # Depends on continents/matis (maybe)
 ProjectsToProcess += [ "continents/r2_desert" ] # Depends on continents/fyros (maybe)
 ProjectsToProcess += [ "continents/r2_lakes" ] # Depends on continents/tryker (maybe)
@@ -108,8 +109,9 @@ InstallShardDataMultiDirectories += [ [ "data_fyros", [ "fyros_newbie_ai", "fyro
 InstallShardDataMultiDirectories += [ [ "data_tryker", [ "tryker_newbie_ai", "tryker_newbie_ig", "tryker_newbie_pacs", "tryker_island_ai", "tryker_island_ig", "tryker_island_pacs", "tryker_ai", "tryker_ig", "tryker_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_zorai", [ "zorai_island_ai", "zorai_island_ig", "zorai_island_pacs", "zorai_ai", "zorai_ig", "zorai_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_matis", [ "matis_island_ai", "matis_island_ig", "matis_island_pacs", "matis_ai", "matis_ig", "matis_pacs" ] ] ]
-InstallShardDataMultiDirectories += [ [ "data_roots", [ "nexus_ai", "nexus_ig", "nexus_pacs", "bagne_ai", "bagneig", "bagne_pacs", "route_gouffre_ai", "route_gouffre_ig", "route_gouffre_pacs", "terre_ai", "terre_ig", "terre_pacs", "sources_ai", "sources_ig", "sources_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_roots", [ "nexus_ai", "nexus_ig", "nexus_pacs", "bagne_ai", "bagne_ig", "bagne_pacs", "route_gouffre_ai", "route_gouffre_ig", "route_gouffre_pacs", "terre_ai", "terre_ig", "terre_pacs", "sources_ai", "sources_ig", "sources_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_newbieland", [ "newbieland_ai", "newbieland_ig", "newbieland_pacs" ] ] ]
+InstallShardDataMultiDirectories += [ [ "data_kitiniere", [ "kitiniere_ai", "kitiniere_ig", "kitiniere_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_corrupted_moor", [ "corrupted_moor_ai", "corrupted_moor_ig", "corrupted_moor_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_indoors", [ "indoors_ai", "indoors_ig", "indoors_pacs" ] ] ]
 InstallShardDataMultiDirectories += [ [ "data_pacs_prim", [ "desert_pacs_prim", "jungle_pacs_prim", "lacustre_pacs_prim", "primes_racines_pacs_prim" ] ] ]
@@ -130,8 +132,8 @@ InstallShardDataPrimitivesDirectories += [ [ "data_zorai_primitives", [ "zorai",
 InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_roots_primitives", [ "primeroots", "primeroots/nexus", "primeroots/forbidden_depths", "primeroots/gate_of_obscurity", "primeroots/the_abyss_of_ichor", "primeroots/the_elusive_forest", "primeroots/the_land_of_continuty", "primeroots/the_sunken_city", "primeroots/the_trench_of_trials", "primeroots/the_under_spring", "primeroots/the_windy_gate" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
-InstallShardDataPrimitivesDirectories += [ [ "data_corrupted_moor_primitives", [ "_unpublished_/corrupted_moor" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_kitiniere_primitives", [ "_unpublished_/kitinieres/kitiniere_250" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_corrupted_moor_primitives", [ "_unpublished_/corrupted_moor" ] ] ]
 
 # [ [ "<target_package>", [ "<target_executable>", "<source_executable>" ], [ "<default_config>", "<default_config>" ], [ "<data_file>", "<data_file>" ] ] ]
 psFileList = [ ]
@@ -181,7 +183,7 @@ InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynami
 WorldEditEcosystems = [ ]
 WorldEditEcosystems += [ [ "desert", [ "fyros", "fyros_island", "fyros_newbie", "r2_desert" ] ] ]
 WorldEditEcosystems += [ [ "jungle", [ "indoors", "zorai", "zorai_island", "matis", "matis_island", "nexus", "newbieland", "corrupted_moor", "r2_jungle", "r2_forest" ] ] ]
-WorldEditEcosystems += [ [ "primes_racines", [ "bagne", "route_gouffre", "terre", "sources", "r2_roots" ] ] ]
+WorldEditEcosystems += [ [ "primes_racines", [ "bagne", "route_gouffre", "terre", "sources", "kitiniere", "r2_roots" ] ] ]
 WorldEditEcosystems += [ [ "lacustre", [ "tryker", "tryker_island", "tryker_newbie", "r2_lakes" ] ] ]
 
 
@@ -646,6 +648,22 @@ ICNewbieland["Packages"] += [ [ "newbieland_maps", [ ] ] ]
 ICNewbieland["Packages"] += [ [ "newbieland_ig", [ ] ] ]
 ICNewbieland["Refs"] = [ ]
 InstallClientData += [ ICNewbieland ]
+
+ICKitiniere = { }
+ICKitiniere["Name"] = "kitiniere"
+ICKitiniere["UnpackTo"] = None
+ICKitiniere["IsOptional"] = 1
+ICKitiniere["IsIncremental"] = 1
+ICKitiniere["StreamedPackages"] = False
+ICKitiniere["Packages"] = [ ]
+ICKitiniere["Packages"] += [ [ "kitiniere_zones", [ ] ] ]
+ICKitiniere["Packages"] += [ [ "kitiniere_shapes", [ ] ] ]
+ICKitiniere["Packages"] += [ [ "kitiniere_pacs", [ ] ] ]
+ICKitiniere["Packages"] += [ [ "kitiniere_maps", [ ] ] ]
+ICKitiniere["Packages"] += [ [ "kitiniere_lightmaps", [ ] ] ]
+ICKitiniere["Packages"] += [ [ "kitiniere_ig", [ ] ] ]
+ICKitiniere["Refs"] = [ ]
+InstallClientData += [ ICKitiniere ]
 
 ICCorruptedMoor = { }
 ICCorruptedMoor["Name"] = "corrupted_moor"
