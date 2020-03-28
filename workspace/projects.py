@@ -177,7 +177,7 @@ InstallShardDataExecutables += [ [ "service_entities_game_service", [ "entities_
 InstallShardDataExecutables += [ [ "service_ai_service", [ "ai_service", "ryzom_ai_service" ], [ "ai_service.cfg" ], [ "data_shard/shop_category.cfg" ] + psAIS + psDatasets + psLightCycles ] ]
 InstallShardDataExecutables += [ [ "service_frontend_service", [ "frontend_service", "ryzom_frontend_service" ], [ "frontend_service.cfg" ], [ ] + psDatasets ] ]
 # Ring
-InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynamic_scenario_service", "ryzom_dynamic_scenario_service" ], [ "dynamic_scenario_service.cfg" ], [ ] ] ]
+InstallShardDataExecutables += [ [ "service_dynamic_scenario_service", [ "dynamic_scenario_service", "ryzom_dynamic_scenario_service" ], [ "dynamic_scenario_service.cfg" ], [ "r2_desert_pz/r2_desert_islands.xml", "r2_lakes_pz/r2_lakes_islands.xml", "r2_jungle_pz/r2_jungle_islands.xml", "r2_forest_pz/r2_forest_islands.xml", "r2_roots_pz/r2_roots_islands.xml" ] ] ]
 
 
 WorldEditEcosystems = [ ]

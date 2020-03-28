@@ -42,8 +42,8 @@ ProcessToComplete += [ "rbank" ]
 ProcessToComplete += [ "ig_light" ]
 ProcessToComplete += [ "ps" ]
 ProcessToComplete += [ "ai_wmap" ]
-ProcessToComplete += [ "pz" ]
 ProcessToComplete += [ "cartographer" ]
+ProcessToComplete += [ "pz" ]
 
 
 # *** ECOSYSTEM AND CONTINENT NAMES ***
@@ -192,3 +192,4 @@ PackedZoneCWMap = ContinentName + "_0.cwmap2"
 
 # *** CARTOGRAPHER OPTIONS ***
 CartographerContinent = ContinentName
+IslandsXmlFile = ContinentName + "_islands.xml"
