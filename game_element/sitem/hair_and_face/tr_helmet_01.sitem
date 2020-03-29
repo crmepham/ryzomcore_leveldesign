@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.1 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="family" Value="armor"/>
+      <STRUCT Name="EquipmentInfo">
+        <ARRAY Name="EquipmentSlots">
+          <ATOM Value="Head"/>
+        </ARRAY>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="tr_HOM_casque01.shape"/>
+      <ATOM Name="shape_female" Value="tr_HOF_casque01.shape"/>
+      <ATOM Name="icon" Value="AR_helmet.tga"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+      <ATOM Name="color" Value="UserColor"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Fri Jul 05 10:15:26 2002 (mauduit) .3d.shape = TR_HOM_cheveux_shave01.shape
+Tue Jul 09 14:12:02 2002 (mauduit) .3d.shape_female = TR_HOF_cheveux_shave01.shape
+Tue Jul 09 14:12:02 2002 (mauduit) .basics.EquipmentInfo.EquipmentSlots[0] = Head
+Tue Jul 09 14:12:02 2002 (mauduit) .basics.family = armor
+Tue Jul 09 14:12:02 2002 (mauduit) .basics.origin = tryker
+Tue Jul 09 14:12:02 2002 (mauduit) formName Resized = 1
+Thu Jul 11 09:34:54 2002 (mauduit) .3d.shape = FY_HOM_HELMET_01.shape
+Thu Jul 11 09:34:54 2002 (mauduit) .3d.shape_female = FY_HOM_HELMET_01.shape
+Thu Jul 11 10:36:47 2002 (mauduit) .3d.shape = FY_HOM_casque01.shape
+Thu Jul 11 10:36:47 2002 (mauduit) .3d.shape_female = FY_HOF_casque01
+Thu Jul 11 10:38:55 2002 (mauduit) .3d.shape_female = FY_HOF_casque01.shape
+Mon Jul 15 14:13:38 2002 (mauduit) .3d.color = UserColor
+Tue Jul 23 16:13:34 2002 (mauduit) .3d.shape_female = FY_HOM_casque01.shape
+Wed Jul 24 10:58:42 2002 (mauduit) .3d.shape = FY_HOM_armor01_casque.shape
+Wed Jul 24 10:58:42 2002 (mauduit) .3d.shape_female = FY_HOF_armor01_casque.shape
+Thu Jul 25 10:46:39 2002 (mauduit) .3d.shape = FY_HOM_casque01.shape
+Thu Jul 25 10:46:39 2002 (mauduit) .3d.shape_female = FY_HOF_casque01.shape
+Thu Jul 25 17:01:32 2002 (mauduit) .basics.origin = fyros
+Wed Aug 07 11:00:59 2002 (mauduit) .3d.shape = tr_HOM_casque01.shape
+Wed Aug 07 11:00:59 2002 (mauduit) .3d.shape_female = tr_HOF_casque01.shape
+Tue Aug 27 12:23:33 2002 (wuibout) .3d.icon = AR_helmet.tga
+Tue Aug 27 12:23:33 2002 (wuibout) .3d.icon background = BK_tryker.tga
+Tue Oct 15 11:39:56 2002 (saffray) .basics.origin = tryker</LOG>
+</FORM>

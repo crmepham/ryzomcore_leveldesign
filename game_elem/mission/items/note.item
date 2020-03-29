@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.3 $" State="modified">
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="note"/>
+      <ATOM Name="Drop or Sell" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="CO_parchemin.tga"/>
+      <ATOM Name="icon background" Value="BK_matis.tga"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="HP Default"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Wed Mar 19 15:05:45 2003 (mauduit) .3d.icon = CO_parchemin.tga
+Wed Mar 19 15:05:45 2003 (mauduit) .basics.name = note
+Wed Mar 19 15:06:41 2003 (mauduit) .3d.icon background = BK_matis.tga
+Wed Jul 23 17:58:20 2003 (brigand) .basics.Drop or Sell = false</LOG>
+</FORM>

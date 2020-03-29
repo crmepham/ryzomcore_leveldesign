@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.8 $" State="modified">
+  <PARENT Filename="_c_r1b.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="waving pistolarc"/>
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="CraftPlan" Value="bctrea08.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="skill" Value="SFR1APM"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="tr_Wea_pistolarc.shape"/>
+      <ATOM Name="shape_female" Value="tr_Wea_pistolarc.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AdvantageFX" Value="Tr_Wea_pistolarc.ps"/>
+        <ATOM Name="AttackFX" Value="tr_wea_muzzle_1shot.ps"/>
+        <STRUCT Name="AttackFXOffset">
+          <ATOM Name="X" Value="-0.2"/>
+          <ATOM Name="Z" Value="0.1"/>
+        </STRUCT>
+        <STRUCT Name="AttackFXRot">
+          <ATOM Name="Z" Value="-90"/>
+        </STRUCT>
+      </STRUCT>
+      <ATOM Name="has_fx" Value="true"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 08 11:50:15 2002 (favre) .basics.name =  tryker pistolarc
+Tue Oct 08 11:50:18 2002 (favre) .basics.name = tryker pistolarc
+Tue Oct 08 15:09:55 2002 (favre) .basics.name = tryker tryker pistolarc
+Tue Oct 08 15:10:00 2002 (favre) .basics.name = tryker pistolarc
+Thu Sep 18 15:21:08 2003 (coutelas) .basics.origin = tryker
+Thu Sep 18 15:21:08 2003 (coutelas) .faber.Create.MP 1 Family = Shell
+Thu Sep 18 15:21:08 2003 (coutelas) .faber.Skill = tryker bowpistol craft
+Thu Sep 18 15:21:08 2003 (coutelas) .range weapon.skill = bowpistol tryker
+Fri Sep 19 14:13:49 2003 (coutelas) .AsBrick.Client.IconBack = BK_tryker_brick.tga
+Mon Dec 22 12:15:55 2003 (gatto) .3d.fx.AttackFX = tr_wea_muzzle_1shot.ps
+Mon Dec 22 12:15:55 2003 (gatto) .3d.fx.AttackFXOffset.X = -0.2
+Mon Dec 22 12:15:55 2003 (gatto) .3d.fx.AttackFXOffset.Z = 0.1
+Mon Dec 29 15:29:10 2003 (coutelas) .3d.fx.AdvantageFX = Tr_Wea_pistolarc.ps
+Fri Jan 09 15:36:30 2004 (gatto) .3d.fx.AttackFXRot.Z = -90
+Tue Feb 03 12:13:06 2004 (coutelas) .basics.Saleable = false
+Tue Apr 27 17:17:18 2004 (coutelas) .3d.has_fx = true</LOG>
+</FORM>

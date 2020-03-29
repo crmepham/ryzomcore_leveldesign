@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.5 $" State="modified">
+  <PARENT Filename="_tryker_medium_armor_21_25.item"/>
+  <PARENT Filename="tr_civil01_hand.item"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="tryker electroalgs gloves"/>
+      <ATOM Name="origin" Value="tryker"/>
+      <ATOM Name="weight" Value="light"/>
+      <ATOM Name="hit points" Value="very low"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="icon" Value="AR_hand.tga"/>
+      <ATOM Name="icon background" Value="BK_tryker.tga"/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Specialization" Value="make medium gloves"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Cost" Value="int ((&quot;Item STA High&quot;*0.6)/3)"/>
+        <ATOM Name="Difficulty" Value="(&quot;basics.quality level&quot;-4+2)*10*(0.9-0.1*(&quot;#faber.Create.MP 1&quot;+&quot;#faber.Create.MP 2&quot;+&quot;#faber.Create.MP 3&quot;+&quot;#faber.Create.MP 4&quot;+&quot;#faber.Create.MP 5&quot;))"/>
+      </STRUCT>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 06 16:28:47 2002 (mauduit) Form Parents = 
+Fri Sep 27 12:04:46 2002 (favre) .basics.name = tryker electroalgs gloves
+Wed Oct 02 18:07:22 2002 (favre) .basics.hit points = very low
+Wed Oct 02 18:07:22 2002 (favre) .basics.weight = light
+Tue Apr 01 14:04:12 2003 (mauduit) Form Parents = 
+Thu Apr 10 11:14:44 2003 (favre) .3d.icon = AR_hand.tga
+Thu Apr 10 11:14:44 2003 (favre) .3d.icon background = BK_tryker.tga
+Thu Jul 03 14:58:40 2003 (receveur) .basics.origin = tryker</LOG>
+</FORM>

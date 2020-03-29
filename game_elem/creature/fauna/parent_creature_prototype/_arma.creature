@@ -1,0 +1,167 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.51 $" State="modified">
+  <PARENT Filename="_formuli.creature"/>
+  <PARENT Filename="_heavy_blunt_piercing_slashing_armor_set.creature"/>
+  <PARENT Filename="_ai_herbivore_hargneux.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Race" Value="arma"/>
+      <ATOM Name="DamageLocalisationTable" Value="quadruped"/>
+      <ATOM Name="Size" Value="big"/>
+      <ATOM Name="Profile" Value="harvester"/>
+      <ATOM Name="Level" Value="$filename"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Sap" Value="very low"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Item" Value="arma_heavy_blunt_slashing_piercing_chest.item"/>
+        </STRUCT>
+        <STRUCT Name="Legs">
+          <ATOM Name="Item" Value="heavy_blunt_slashing_piercing_legs.item"/>
+        </STRUCT>
+        <STRUCT Name="Arms">
+          <ATOM Name="Item" Value="heavy_blunt_slashing_piercing_arms.item"/>
+        </STRUCT>
+        <STRUCT Name="Hands">
+          <ATOM Name="Item" Value="heavy_blunt_slashing_piercing_hands.item"/>
+        </STRUCT>
+        <STRUCT Name="Feet">
+          <ATOM Name="Item" Value="heavy_blunt_slashing_piercing_feet.item"/>
+        </STRUCT>
+        <STRUCT Name="Head">
+          <ATOM Name="Item" Value="heavy_blunt_slashing_piercing_head.item"/>
+        </STRUCT>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="&quot;3d data.Scale&quot;*0.901592"/>
+        <ATOM Name="RunSpeed" Value="&quot;3d data.Scale&quot;*3.420276"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Skel" Value="TR_MO_Arma.skel"/>
+      <ATOM Name="AnimSetBaseName" Value="arma"/>
+      <ATOM Name="LodCharacterName" Value="TR_MO_arma_LOD"/>
+      <ATOM Name="LodCharacterDistance" Value="50"/>
+      <ATOM Name="Scale" Value="int((&quot;Basics.Level&quot;+4)/5)*0.4"/>
+      <ATOM Name="NamePosZLow" Value="1.9"/>
+      <ATOM Name="NamePosZNormal" Value="2.2"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="Name" Value="arma thick hide"/>
+        <ATOM Name="MinQuantity" Value="1"/>
+        <ATOM Name="Quantity" Value="1"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="Name" Value="arma meat"/>
+        <ATOM Name="MinQuantity" Value="1"/>
+        <ATOM Name="Quantity" Value="1"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="Name" Value="arma powder"/>
+        <ATOM Name="MinQuantity" Value="1"/>
+        <ATOM Name="Quantity" Value="1"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Collision">
+      <ATOM Name="CollisionRadius" Value="1.4"/>
+      <ATOM Name="Dist Bip01 to back" Value="-&quot;Collision.Length&quot;+&quot;Collision.Dist Bip01 to front&quot;"/>
+    </STRUCT>
+    <ATOM Name="attack_list1" Value="arma.attack_list"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:22:26 2002 (corvazier) File converted from old format
+Wed Jun 19 11:36:29 2002 (gatto) .3d data.AnimSetBaseName = arma
+Wed Jun 19 11:36:29 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_Arma.shape
+Wed Jun 19 11:36:29 2002 (gatto) .3d data.Equipment[0].Texture = Default
+Wed Jun 19 11:36:29 2002 (gatto) .3d data.Skel = TR_MO_Arma.skel
+Wed Jun 19 11:36:29 2002 (gatto) formName Resized = 1
+Wed Jun 19 14:44:36 2002 (gatto) .3d data.AnimSetBaseName = pachyderme
+Wed Jun 19 14:44:36 2002 (gatto) .3d data.Skel = tr_mo_pachyderme.skel
+Wed Jun 19 15:51:45 2002 (gatto) .3d data.Skel = tr_mo_pachyderme.skel
+Wed Jun 19 16:12:48 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_Arma.shapetest
+Wed Jun 19 16:15:23 2002 (gatto) .3d data.Equipment[0].Shape = test
+
+Wed Jun 19 16:15:23 2002 (gatto) Array Insert = 0
+Wed Jun 19 16:15:57 2002 (gatto) .3d data.Equipment[0].Shape = TR_MO_Arma.shape
+Wed Jun 19 16:15:57 2002 (gatto) formName Deleted = 
+Wed Jun 19 16:53:08 2002 (gatto) .3d data.AnimSetBaseName = Arma
+
+Thu Jun 27 10:07:30 2002 (mauduit) .3d data.AnimSetCombat = arma_Combat.animation_set
+
+Thu Jun 27 10:07:30 2002 (mauduit) .3d data.AnimSetNormal = arma_normal.animation_set
+Thu Jun 27 10:07:30 2002 (mauduit) .3d data.AnimSetPursuit = arma_Poursuite.animation_set
+Thu Jun 27 13:57:19 2002 (mauduit) .3d data.Skel = tr_mo_arma.skel
+Thu Jun 27 17:44:58 2002 (mauduit) Form Parents = 
+Tue Jul 09 11:40:01 2002 (mauduit) .3d data.AnimSetBaseName = arma
+Tue Jul 09 11:40:01 2002 (mauduit) .Basics.Equipment.Body.Item = TR_MO_Arma.shape
+Mon Jul 22 18:59:04 2002 (gomes) .3d data.Skel = TR_MO_Arma.skel
+Tue Jul 23 14:53:39 2002 (receveur) Form Parents = 
+Tue Jul 23 15:02:38 2002 (receveur) Form Parents = 
+Tue Jul 23 16:45:05 2002 (receveur) formName Pasted = 
+Wed Jul 24 10:39:30 2002 (receveur) .AI.Fame[0].Weight = 600
+Wed Jul 24 10:39:30 2002 (receveur) formName Pasted = 
+Wed Jul 24 11:51:25 2002 (receveur) .Basics.Size = big
+Wed Jul 24 16:30:35 2002 (miller) .Basics.Level = 10
+Wed Jul 24 16:30:35 2002 (miller) .Basics.Scores.HitPoints = default
+Wed Jul 24 16:31:05 2002 (miller) .Basics.Level = $filename
+Wed Jul 24 16:41:10 2002 (miller) Form Parents = 
+Thu Jul 25 18:15:04 2002 (receveur) .AI.Foods[0].Name = _ai_herbe.dfn
+Thu Jul 25 18:15:04 2002 (receveur) formName Resized = 1
+Thu Jul 25 18:16:38 2002 (receveur) .AI.Foods[0] Renamed = herbivore
+Thu Jul 25 18:45:15 2002 (receveur) .Basics.DamageLocalisationTable = quadruped
+Thu Jul 25 18:45:15 2002 (receveur) .Basics.Profile = melee warrior
+Thu Jul 25 18:45:15 2002 (receveur) .Basics.Race = arma
+Thu Jul 25 20:35:53 2002 (receveur) .Basics.CharacterName = arma
+Tue Jul 30 18:41:43 2002 (receveur) Form Parents = 
+Thu Aug 22 11:35:07 2002 (receveur) .Basics.Equipment.Sheath0RightHand.Item = heavy_blunt_creature_melee_weapon_lvl_01.item
+Thu Aug 22 16:22:25 2002 (receveur) .Basics.Scores.HitPoints = high
+Thu Aug 22 16:22:25 2002 (receveur) .Basics.Scores.Sap = very low
+Thu Aug 22 16:22:25 2002 (receveur) .Basics.Scores.Stamina = high
+
+Thu Aug 29 16:25:58 2002 (saffray) .Collision.Dist Bip01 to back = "Collision.Length"+"Collision.Dist Bip01 to front"
+Mon Sep 02 15:19:06 2002 (receveur) .AI.Fame[37].Name = _IA_player.player
+Mon Sep 02 15:19:06 2002 (receveur) formName Resized = 38
+Mon Sep 02 15:19:09 2002 (receveur) .AI.Fame[37].Weight = -100
+Mon Sep 02 15:19:13 2002 (receveur) .AI.Fame[37] Renamed = _IA_player.player
+Fri Sep 20 15:45:18 2002 (receveur) Form Parents = 
+Fri Sep 20 16:36:27 2002 (receveur) .AI = _ai_model_creature.dfn
+Fri Sep 20 16:36:34 2002 (receveur) .AI.Fame.Arma          .Weight = 600
+Fri Sep 20 17:09:42 2002 (receveur) .Harvest.MP1.Name = arma thick hide
+Fri Sep 20 17:10:20 2002 (receveur) .Harvest.MP1.AssociatedItem = arma_thick_hide_lvl_01.item
+Fri Sep 20 17:10:52 2002 (receveur) .Harvest.MP1.MinQuantity = 1
+Fri Sep 20 17:10:52 2002 (receveur) .Harvest.MP1.Quantity = 1
+Fri Sep 20 17:11:20 2002 (receveur) .Harvest.MP2.Name = Arma meat
+Fri Sep 20 17:11:31 2002 (receveur) .Harvest.MP2.MinQuantity = 1
+Fri Sep 20 17:11:31 2002 (receveur) .Harvest.MP2.Name = arma meat
+Fri Sep 20 17:11:31 2002 (receveur) .Harvest.MP2.Quantity = 1
+Fri Sep 20 17:11:40 2002 (receveur) .Harvest.MP2.AssociatedItem = arma_meat_lvl_01.item
+Fri Sep 20 17:12:00 2002 (receveur) .Harvest.MP3.MinQuantity = 1
+Fri Sep 20 17:12:00 2002 (receveur) .Harvest.MP3.Name = arma powder
+Fri Sep 20 17:12:00 2002 (receveur) .Harvest.MP3.Quantity = 1
+Fri Sep 20 17:12:29 2002 (receveur) .Harvest.MP3.AssociatedItem = forest_arma_powder_lvl_01.item
+Wed Sep 25 15:15:25 2002 (favre) Form Parents = 
+Wed Sep 25 16:02:00 2002 (favre) .Basics.Equipment.Body.Item = arma_heavy_blunt_slashing_piercing_chest_lvl_01.item
+Fri Oct 25 14:37:01 2002 (receveur) .Basics.Profile = 
+Tue Dec 17 11:51:10 2002 (mauduit) .3d data.Scale = int(("Basics.Level"+4)/5)*0.2
+Wed Dec 18 14:12:00 2002 (mauduit) .3d data.Scale = int(("Basics.Level"+4)/5)*0.5
+Wed Feb 05 18:10:20 2003 (receveur) .Basics.Species = arma
+Wed Feb 26 11:50:59 2003 (tran) .3d data.LodCharacterName = TR_MO_arma_LOD
+Wed Feb 26 14:11:01 2003 (tran) .3d data.LodCharacterDistance = 50
+Fri Mar 28 11:27:29 2003 (favre) .Basics.CharacterName = 
+Mon Oct 13 16:20:28 2003 (monnerot) .Harvest.MP1.AssociatedItem = 
+Mon Oct 13 16:20:28 2003 (monnerot) .Harvest.MP2.AssociatedItem = 
+Mon Oct 13 16:20:28 2003 (monnerot) .Harvest.MP3.AssociatedItem = 
+Mon Oct 20 16:53:59 2003 (monnerot) .3d data.Scale = int(("Basics.Level"+4)/5)*0.4
+Fri Feb 20 12:00:48 2004 (ledorze) .Collision.CollisionRadius = 1.5
+Fri Feb 20 14:02:12 2004 (ledorze) .Collision.CollisionRadius = 1.4
+Wed Feb 02 16:05:25 2005 (peloille) .3d data.NamePosZLow = 1.9
+Wed Feb 02 16:05:25 2005 (peloille) .3d data.NamePosZNormal = 2.2</LOG>
+</FORM>
