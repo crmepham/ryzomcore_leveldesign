@@ -6420,6 +6420,2633 @@ CSR_UNROOT_OK ( player p )
 
 }
 
+// HASH_VALUE 468CA3BEDB3F6FEF
+CWFC01_DESC (bot giver)
+{
+		cwfc01_desc	[The new Pyr recruits need equipment.]
+
+}
+
+// HASH_VALUE 0E0E7CFBA16E6448
+CWFC01_DIALOG_CHEF (bot givervar)
+{
+		cwfc01_dialog_chef	[Ha! For a moment there I though you were a new recruit. I'm a bit tired of welcoming beginners. Yes, it's good for Pyr to have motivated young homins, but often they are as undisciplined as those Trykers!{break}Now, $givervar$ sends you about the boots? Very good, as I said, we're getting more and more new recruits and we have to try and equip them, but we're running out of boots. You will be doing our beautiful city of Pyr a favor by crafting some. Their race isn't important, because they are just for training, but they should be lightweight, as the poor recruits tire too quickly with heavy boots.]
+
+}
+
+// HASH_VALUE 4EB702743FC2422E
+CWFC01_DIALOG_REWARD ()
+{
+		cwfc01_dialog_reward	[Perfect! I see that you know how to use a needle. It's clear that not only those that wield the axe can serve their people. Remember that well. Thank you for doing this.]
+
+}
+
+// HASH_VALUE 52E0C8AFA302DF33
+CWFC01_INSTRUCTIONS (bot chef, bot player)
+{
+		cwfc01_instructions	[Good day $player$. I'm happy to see you. You must have learned how to make boots by now and it just so happens that the Pyr guard needs to refill its stock. You should go see $chef$, he will tell you what is needed.]
+
+}
+
+// HASH_VALUE F13AA44765DDED2B
+CWFC01_STEP1_PHRASE (bot chef, bot givervar)
+{
+		cwfc01_step1_phrase	[Hello, $givervar$ sends me about the boots]
+
+}
+
+// HASH_VALUE F4341E107AA9F5CF
+CWFC01_STEP2_OVERLOAD ()
+{
+		cwfc01_step2_overload	[Craft 5 pairs of light boots of any race (basic plan) of at least quality 10]
+
+}
+
+// HASH_VALUE 434EC29BA9232E8C
+CWFC01_STEP3_OVERLOAD (bot chef)
+{
+		cwfc01_step3_overload	[Give the boots to $chef$]
+
+}
+
+// HASH_VALUE 1248EEF8CCB3492C
+CWFC01_TITLE (bot giver)
+{
+		cwfc01_title	[Boots for the recruits]
+
+}
+
+// HASH_VALUE A6A3302F0BEBB4EE
+CWFC02_DESC (bot giver)
+{
+		cwfc02_desc	[The apprentice warriors need axes to train with.]
+
+}
+
+// HASH_VALUE 68424F68385CCFC4
+CWFC02_DIALOG_BARMAN (bot crafteur, faction taxeurs)
+{
+		cwfc02_dialog_barman	[Hmmm... you are talking about $crafteur$... I actually knew him, a long time ago. We lost touch after a childhood dispute. The last time I heard from him, he'd joined the $taxeurs$ tribe. I've never seen him since. You should go see them, they will probably know more than I do.]
+
+}
+
+// HASH_VALUE 3CE0AA9537EDE8E0
+CWFC02_DIALOG_BARMAN_FIN (bot crafteur)
+{
+		cwfc02_dialog_barman_fin	[What's this? A letter? For me?{break}Hahaha, that good $crafteur$. He still thinks that I'm upset about that silly lost weapons incident? Tell him that everything is forgotten and that he should come drink with me in memory of our friendship, whenever he pleases!]
+
+}
+
+// HASH_VALUE 1F355F4873EEDCDB
+CWFC02_DIALOG_CHEF (bot barman, place city, bot player)
+{
+		cwfc02_dialog_chef	[Good day, $player$. You did very well indeed, last time, and I wonder if I can ask you now to help craft weapons for training. You can't craft them? Ha, never mind then... Unless... If you still have to learn, I know someone in $city$ who knows the recipe. I can't remember his name but I think it was a friend of $barman$ the barman. You should go speak to him about it.]
+
+}
+
+// HASH_VALUE BD42F43314B4EF4A
+CWFC02_DIALOG_CHEF_TAXEURS (place city, place place_crafteur)
+{
+		cwfc02_dialog_chef_taxeurs	[Ha, to know what we know. But you will not find that deserter here. He returned to his miserable little life in $city$. You can probably find him in $place_crafteur$. Now please, I don't want to speak of this any more.]
+
+}
+
+// HASH_VALUE A1338D9F0CBE02BE
+CWFC02_DIALOG_CRAFTEUR (bot barman)
+{
+		cwfc02_dialog_crafteur	[Yes, it's me alright, what do you want?{break}I see... Indeed, I do know how to craft training weapons. I can teach you how to craft them yourself, but first there's a favor I will ask of you.{break}As you are aware of my dispute with $barman$, I would like you to bring this letter to him. I would like to set things straight between us, but I am afraid to go myself. After you give him this letter I will teach you how to craft the weapons you need.]
+
+}
+
+// HASH_VALUE C585DDDC38F1B605
+CWFC02_DIALOG_REWARD ()
+{
+		cwfc02_dialog_reward	[Really? He's not upset with me? That's great! I'll have to go see him soon, we have so much catching up to do! But first I must thank you, and a promise is a promise; I will teach you how to craft the training axes.]
+
+}
+
+// HASH_VALUE B6434528DE126EFC
+CWFC02_INSTRUCTIONS (bot chef)
+{
+		cwfc02_instructions	[$chef$ tells me that you are living up to his expectations. I think he would like to use your services again, you should go see him when you are able.]
+
+}
+
+// HASH_VALUE 0BE9CE89775D4A3D
+CWFC02_REWARD_SYSMES ()
+{
+		cwfc02_reward_sysmes	[&AMB&You learn how to craft training axes.]
+
+}
+
+// HASH_VALUE CA0163DA4475A730
+CWFC02_STEP1_PHRASE (bot chef, bot givervar)
+{
+		cwfc02_step1_phrase	[Good day, $givervar$ sends me. Are you still in need of a craftsman?]
+
+}
+
+// HASH_VALUE EF3E3A223386136D
+CWFC02_STEP2_PHRASE (bot barman)
+{
+		cwfc02_step2_phrase	[Good day, I've been told that you know someone who can craft training weapons?]
+
+}
+
+// HASH_VALUE A578F4AFB6778A32
+CWFC02_STEP3_PHRASE (bot chef_taxeurs, bot crafteur)
+{
+		cwfc02_step3_phrase	[Good day, do you know somebody by the name of $crafteur$?]
+
+}
+
+// HASH_VALUE 44B3BCB241F4ABA1
+CWFC02_STEP4_OVERLOAD (bot crafteur, place city, place place_crafteur)
+{
+		cwfc02_step4_overload	[Find $crafteur$ in the $place_crafteur$ in $city$]
+
+}
+
+// HASH_VALUE B47FA6028C68FDC2
+CWFC02_STEP4_PHRASE (bot crafteur)
+{
+		cwfc02_step4_phrase	[Hello. Are you $crafteur$?]
+
+}
+
+// HASH_VALUE 65B53E3949AE8F56
+CWFC02_STEP6_OVERLOAD (bot crafteur, bot barman)
+{
+		cwfc02_step6_overload	[Go back and tell $crafteur$ that $barman$ isn't upset with him]
+
+}
+
+// HASH_VALUE 9F49493C2C76B4A4
+CWFC02_STEP6_PHRASE (bot crafteur, bot barman)
+{
+		cwfc02_step6_phrase	[$barman$ isn't upset with you at all!]
+
+}
+
+// HASH_VALUE 567B9F6157760D5A
+CWFC02_TITLE (bot giver)
+{
+		cwfc02_title	[Axes for the apprentices (1/2)]
+
+}
+
+// HASH_VALUE A6A3302F0BFBB4EE
+CWFC03_DESC (bot giver)
+{
+		cwfc03_desc	[The apprentice warriors need axes to train with.]
+
+}
+
+// HASH_VALUE 2BBC1CF846D583D2
+CWFC03_DIALOG_REWARD ()
+{
+		cwfc03_dialog_reward	[Perfect. I see that you have finally learned how to craft them. One of the most important qualities a good craftsman can have is tenacity. You seem on track to become a master in your field. Keep it up.]
+
+}
+
+// HASH_VALUE 29470B6B93D3368C
+CWFC03_STEP1_ROLEPLAY_1 (item i1, int qt1, int qual1, place city)
+{
+		cwfc03_step1_roleplay_1	[Craft 5 training axes for the apprentice warriors of $city$]
+
+}
+
+// HASH_VALUE 567B9F6157860D5B
+CWFC03_TITLE (bot giver)
+{
+		cwfc03_title	[Axes for the apprentices (2/2)]
+
+}
+
+// HASH_VALUE 25DF7C0060B8A683
+CWFF01_DESC (bot giver)
+{
+		cwff01_desc	[The chief of the guard needs you to get rid of the izams.]
+
+}
+
+// HASH_VALUE EB565CED63DED7C9
+CWFF01_DIALOG_CHEF ()
+{
+		cwff01_dialog_chef	[Another new recruit? What is it with all you heroes? You want to make yourself useful? Ah well... Why not? The guard tower to the northeast of the town is invaded by izams. If you want to do me a favor and prove that you are worth something, go and get rid of them.]
+
+}
+
+// HASH_VALUE 676113B852AFE945
+CWFF01_DIALOG_REWARD ()
+{
+		cwff01_dialog_reward	[Well, I see that you didn't do too badly. Perhaps you will amount to something someday. Here, take this, I can be tough sometimes, but I can be grateful too.]
+
+}
+
+// HASH_VALUE 4DFC4E87F5CFAB2B
+CWFF01_INSTRUCTIONS (bot chef, place city)
+{
+		cwff01_instructions	[Well, I see that you are a brave homin, ready to give of his time and sap for the glory of our city. Go see $chef$, chief of the guard in $city$, he should have work for you.]
+
+}
+
+// HASH_VALUE 2862C77F6561E9E6
+CWFF01_OUTOFROOM_BOTCHAT ()
+{
+		cwff01_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 8B2086DED318B8C7
+CWFF01_OUTOFROOM_MSG ()
+{
+		cwff01_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE F751F571DB8DEC0E
+CWFF01_OUTOFROOM_OVERLOAD (bot chef)
+{
+		cwff01_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE E7F1A316109E940B
+CWFF01_OUTOFROOM_PHRASE (bot chef)
+{
+		cwff01_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE BFE1164F967ECB57
+CWFF01_STEP1_PHRASE (bot chef, bot givervar)
+{
+		cwff01_step1_phrase	[Good day, $givervar$ sends me]
+
+}
+
+// HASH_VALUE 14B6D2907BDEDA3B
+CWFF01_STEP2_ROLEPLAY_1 (creature_model izam, int q1, place city)
+{
+		cwff01_step2_roleplay_1	[Kill the izams around the guard tower to the north-east of $city$]
+
+}
+
+// HASH_VALUE 174F3F3F97D6A04A
+CWFF01_STEP3_PHRASE (bot chef)
+{
+		cwff01_step3_phrase	[I have killed the izams!]
+
+}
+
+// HASH_VALUE B182F23CADCDBBB7
+CWFF01_TITLE (bot giver)
+{
+		cwff01_title	[The guards and the izams]
+
+}
+
+// HASH_VALUE 25B056C387C41572
+CWFF02_DESC (bot giver, place city)
+{
+		cwff02_desc	[There are too many Kitins around $city$. Help the authorities eliminate them.]
+
+}
+
+// HASH_VALUE 1CE2B6AC1CCB9FD8
+CWFF02_DIALOG_CHEF (bot player)
+{
+		cwff02_dialog_chef	[Hello $player$. Your help is very welcome. Even though the War of the Kitins took place many years ago, the peoples are still under threat. The Kamis protect us be we must defend ourselves. In recent times, more and more Kitins have been spotted, and even though they aren't very aggressive, this does not bode well. We must show these Kitins that the Fyros people have lost none of their power. Please kill as many as these beasts as you can, to reduce their desire to invade our city.]
+
+}
+
+// HASH_VALUE CDC703D51C217A42
+CWFF02_DIALOG_REWARD (bot givervar, bot player)
+{
+		cwff02_dialog_reward	[Well done $player$. I see $givervar$ had good reason to trust you. The Fyros Empire will have good use of you if you continue along this path.]
+
+}
+
+// HASH_VALUE 810588E69A36B1F6
+CWFF02_INSTRUCTIONS (bot chef, bot player)
+{
+		cwff02_instructions	[$player$! I'm happy to see you. $chef$ told me that you have successfully completed the mission you took. It is hard to tell, but underneath his gruff demeanor he knows the value of people... And I think he likes you! I also think he has another request for you. You should go see him.]
+
+}
+
+// HASH_VALUE CCE8EA776A49BCFE
+CWFF02_STEP1_PHRASE (bot chef)
+{
+		cwff02_step1_phrase	[Hello, you are in need of my services again?]
+
+}
+
+// HASH_VALUE 2D16055EB98B4A60
+CWFF02_STEP3_OVERLOAD (bot chef)
+{
+		cwff02_step3_overload	[Report to $chef$]
+
+}
+
+// HASH_VALUE 32688086811CE878
+CWFF02_STEP3_PHRASE (bot chef, creature_model kitin)
+{
+		cwff02_step3_phrase	[I killed a lot of $kitin$]
+
+}
+
+// HASH_VALUE 6FA11428BFFC9F18
+CWFF02_TITLE (bot giver)
+{
+		cwff02_title	[Eliminate the Kitins]
+
+}
+
+// HASH_VALUE 4697D46A02BF6A4F
+CWFF03_DESC (bot giver)
+{
+		cwff03_desc	[Find an egg for the Emperor's cook.]
+
+}
+
+// HASH_VALUE 5A2E2A6783C2BE5D
+CWFF03_DIALOG_CHASSEUR ()
+{
+		cwff03_dialog_chasseur	[Hello, you are looking for a goari egg? You are either very brave or completely daft... Ah, it's for the Emperor... All right, I will tell you how to find one, but you have to be careful.{break}You should remember that egg-carrying goari love termites. So the easiest way to find one is to go to a termite mount. If you stir up these small animals you will probably attract one of them. Then you just have to kill it to get its egg. But be careful, these are even more aggressive and violent than other goari. Good luck to you.]
+
+}
+
+// HASH_VALUE C963CEA694C3DA84
+CWFF03_DIALOG_CHEF (bot chasseur, place dunes)
+{
+		cwff03_dialog_chef	[Ah, you're saving me from a big mess. See, Emperor Dexton loves goari eggs for breakfast. Unfortunately, an apprentice broke the last one we had (and he will be having a bit of trouble for that).{break}I am just too busy to go look for one myself. You'll be doing me a great favor if you get one for me, as you'll be saving me from the Emperor's wrath. Go see $chasseur$ in the $dunes$, she will explain to you how to find one.]
+
+}
+
+// HASH_VALUE 6E7DE9965908133F
+CWFF03_DIALOG_REWARD ()
+{
+		cwff03_dialog_reward	[Ah, the egg! Thank you so much, now I will finally be able to serve the Emperor a decent breakfast. Here, take this, this is for you (my apprentice focuses on the bottle a bit too much, you can probably find a better use for it).]
+
+}
+
+// HASH_VALUE 4C970D6EA350F0D6
+CWFF03_INSTRUCTIONS (bot chef, bot cuisinier)
+{
+		cwff03_instructions	[You have lived up to my expectations in helping $chef$ get rid of the Kitins. You come at a good time, I know somebody who is in need of your services. I'm referring to $cuisinier$, head chef of the Imperial kitchen. I understand he needs help from a warrior, I think you would do a good job.]
+
+}
+
+// HASH_VALUE 2862C77F6561F1E6
+CWFF03_OUTOFROOM_BOTCHAT ()
+{
+		cwff03_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 8B2086DED318C0C7
+CWFF03_OUTOFROOM_MSG ()
+{
+		cwff03_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE F751F571DB8DF40E
+CWFF03_OUTOFROOM_OVERLOAD (bot chef)
+{
+		cwff03_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE E7F1A316109E9C0B
+CWFF03_OUTOFROOM_PHRASE (bot chef)
+{
+		cwff03_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 06974DB54E0A8FD6
+CWFF03_STEP1_PHRASE (bot cuisinier, bot givervar)
+{
+		cwff03_step1_phrase	[Good day, $givervar$ sends me]
+
+}
+
+// HASH_VALUE EB40B7DD167FA4FB
+CWFF03_STEP2_OVERLOAD (bot chasseur)
+{
+		cwff03_step2_overload	[Find $chasseur$ and ask him how to find a goari egg]
+
+}
+
+// HASH_VALUE B116944C9034F075
+CWFF03_STEP2_PHRASE (bot chasseur)
+{
+		cwff03_step2_phrase	[Hello, I understand that you know how to find a goari egg?]
+
+}
+
+// HASH_VALUE 72B10CAD25674355
+CWFF03_STEP3_OVERLOAD (bot termitiere)
+{
+		cwff03_step3_overload	[Find a termite mount and disturb the termites to attract an egg-carrying goari]
+
+}
+
+// HASH_VALUE 1B27410E78EE969F
+CWFF03_STEP3_PHRASE (bot termitiere)
+{
+		cwff03_step3_phrase	[Search the $termitiere$]
+
+}
+
+// HASH_VALUE CE562F868DC9622B
+CWFF03_STEP3_SYSMES ()
+{
+		cwff03_step3_sysmes	[&AMB&You disturb the termites... Something seems to be approaching...]
+
+}
+
+// HASH_VALUE 9369758608BD3289
+CWFF03_STEP4_FAIL_SYSMES ()
+{
+		cwff03_step4_fail_sysmes	[&AMB&You have not succeeded. Try to disturb the termites again.]
+
+}
+
+// HASH_VALUE C109D961DABC05CB
+CWFF03_STEP4_OVERLOAD (bot goari)
+{
+		cwff03_step4_overload	[Kill the $goari$ and get its egg]
+
+}
+
+// HASH_VALUE C1282423F5284252
+CWFF03_STEP4_SYSMES ()
+{
+		cwff03_step4_sysmes	[&AMB&You find an egg on the egg-bearing goari.]
+
+}
+
+// HASH_VALUE BA79999BEE7D30B7
+CWFF03_TITLE (bot giver)
+{
+		cwff03_title	[An egg for the Emperor]
+
+}
+
+// HASH_VALUE BDEB4C30F8B1702C
+CWFH01_DESC (bot giver, place city)
+{
+		cwfh01_desc	[Help $city$ with cleaning up trash around town.]
+
+}
+
+// HASH_VALUE 375B3F509E561967
+CWFH01_DIALOG_INTENDANT (place city)
+{
+		cwfh01_dialog_intendant	[Good day. You're new here? Whatever. I'm in need of a little help. Our warriors may be strong, but they act like yubos! They drop their trash everywhere! If you really want to help us, I task you with clearing up the area around $city$.]
+
+}
+
+// HASH_VALUE 3FCB107936605FFA
+CWFH01_DIALOG_INTENDANT_2 ()
+{
+		cwfh01_dialog_intendant_2	[But... What do you want me to do with this? I'm not here to recycle garbage! Take this garbage to the forge, they will know what to do with it.]
+
+}
+
+// HASH_VALUE 7ECB0172AED44803
+CWFH01_DIALOG_REWARD ()
+{
+		cwfh01_dialog_reward	[Hello. More garbage? You're the third one today. The intendants sure know how to give all the unpleasant work to poor adventurers who wish to make themselves useful. Anyway, thank you for this; we can use this for fuel.]
+
+}
+
+// HASH_VALUE 3BC4804C8B70122D
+CWFH01_INSTRUCTIONS (place city, bot intendant, bot player)
+{
+		cwfh01_instructions	[Hello $player$. If you want to be of service to our city, I suggest you go see $intendant$, intendant of $city$. I think she could use a few extra helping hands.]
+
+}
+
+// HASH_VALUE 4C4CF8B458CA410D
+CWFH01_STEP1_PHRASE (bot intendant, bot givervar)
+{
+		cwfh01_step1_phrase	[Hello, $givervar$ sends me. You need some help?]
+
+}
+
+// HASH_VALUE 7219DF05D7DD0E28
+CWFH01_STEP3_PHRASE (bot intendant)
+{
+		cwfh01_step3_phrase	[Here you go, I have collected all the garbage]
+
+}
+
+// HASH_VALUE EF3E567340E9D40D
+CWFH01_TITLE (bot giver)
+{
+		cwfh01_title	[Garbage collection]
+
+}
+
+// HASH_VALUE 47E11CE5B380DEB9
+CWFH02_DESC (bot giver, bot archeologue)
+{
+		cwfh02_desc	[$archeologue$ needs you to find fossilized bones.]
+
+}
+
+// HASH_VALUE E474B6098103E05E
+CWFH02_DIALOG_ARCHEOLOGUE (place city, bot givervar)
+{
+		cwfh02_dialog_archeologue	[Ah, hello, if $givervar$ sends you than you must have some experience with foraging.{break}South of $city$ there is an area where you can find skeletons of extinct animals of antiquity. I would like you to go there and find some bones for me to examine. Be careful, those fossils are very fragile.]
+
+}
+
+// HASH_VALUE A959228D71EF05CC
+CWFH02_DIALOG_REWARD ()
+{
+		cwfh02_dialog_reward	[Perfect, thank you. I can examine these. You did a good job, these are in perfect condition. Here, this is for you.]
+
+}
+
+// HASH_VALUE 8911FC2C849B8168
+CWFH02_INSTRUCTIONS (bot archeologue, bot intendant)
+{
+		cwfh02_instructions	[You did what $intendant$ asked you to do? She always manages to have somebody else do the dirty work. Well anyway, somebody else is also in the need of a forager. I'm referring to $archeologue$, a prominent archeologist. You can find him in the Imperial Palace.]
+
+}
+
+// HASH_VALUE EA97C31C0FCB7203
+CWFH02_STEP1_PHRASE (bot archeologue, bot givervar)
+{
+		cwfh02_step1_phrase	[Hello, $givervar$ sends me. You are in need of help?]
+
+}
+
+// HASH_VALUE F1789D49C2ECBB1A
+CWFH02_TITLE (bot giver)
+{
+		cwfh02_title	[The dune fossils]
+
+}
+
+// HASH_VALUE 644E8266F0929DE8
+CWFH03_DESC (bot giver, place city)
+{
+		cwfh03_desc	[The manager of the baths of $city$ needs medicinal mud for his customers.]
+
+}
+
+// HASH_VALUE 5683AE378ABF9771
+CWFH03_DIALOG_RESP_BAINS ()
+{
+		cwfh03_dialog_resp_bains	[Ah hello, I'm happy to see you. I am in need of help. We are running out of medicinal mud. I have always offered quality service, and I cannot afford to disappoint my customers. If you would bring me some mud, I would be very grateful. Careful though, the mud that I need has to be choice, I can't afford to give anything less to my clients. And beware of the goaris on the way.]
+
+}
+
+// HASH_VALUE 674104C4B3E5EEC0
+CWFH03_DIALOG_REWARD ()
+{
+		cwfh03_dialog_reward	[Thank you very much! My customers will be happy; the mud you brought back is perfect. Take this as your reward.]
+
+}
+
+// HASH_VALUE 3C6BDBEE7DBA714F
+CWFH03_INSTRUCTIONS (bot archeologue, place city)
+{
+		cwfh03_instructions	[Excellent, $archeologue$ seemed to be pleased with your discoveries. This time the location of your mission should be very enjoyable. Go to the baths in $city$, the manager there needs help.]
+
+}
+
+// HASH_VALUE 2C1BE6D12E702B93
+CWFH03_STEP1_PHRASE (bot resp_bains, bot givervar)
+{
+		cwfh03_step1_phrase	[Hello, $givervar$ sends me. You are in need of help?]
+
+}
+
+// HASH_VALUE 4A74BA441C9CC931
+CWFH03_TITLE (bot giver)
+{
+		cwfh03_title	[Mud for the baths]
+
+}
+
+// HASH_VALUE F705BBCA76D53BA8
+CWINTROFYROS_OUTOFROOM_BOTCHAT ()
+{
+		cwintrofyros_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 51421BC3BEF85D80
+CWINTROFYROS_OUTOFROOM_MSG ()
+{
+		cwintrofyros_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE 3E4AADF796D9DBBA
+CWINTROFYROS_OUTOFROOM_OVERLOAD (bot givervar)
+{
+		cwintrofyros_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE 1C9502FA0F99DAB4
+CWINTROFYROS_OUTOFROOM_PHRASE (bot givervar)
+{
+		cwintrofyros_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 8EBC32FA1F65946D
+CWINTROFYROS_SHOPS_LOW_SYSMES (place shops_low)
+{
+		cwintrofyros_shops_low_sysmes	[&AMB&You are in $shops_low$. Here you will find all the merchants and trainers that you'll need.]
+
+}
+
+// HASH_VALUE AC97F5A0AAF1EFC6
+CWINTROFYROS_SHOPS_TRAINERS_OVERLOAD (place trainers)
+{
+		cwintrofyros_shops_trainers_overload	[Go to $trainers$]
+
+}
+
+// HASH_VALUE DD77B841A9D8E501
+CWINTROFYROS_TRAINERS_SYSMES (place trainers)
+{
+		cwintrofyros_trainers_sysmes	[&AMB&You are at $trainers$. Inside you will find trainers who will help you progress along the path you have chosen.]
+
+}
+
+// HASH_VALUE F7A5C3B238D53BA8
+CWINTROMATIS_OUTOFROOM_BOTCHAT ()
+{
+		cwintromatis_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 51E223AB80F85D80
+CWINTROMATIS_OUTOFROOM_MSG ()
+{
+		cwintromatis_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE 004AADF79679E3A2
+CWINTROMATIS_OUTOFROOM_OVERLOAD (bot givervar)
+{
+		cwintromatis_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE DE9502FA0F39E29C
+CWINTROMATIS_OUTOFROOM_PHRASE (bot givervar)
+{
+		cwintromatis_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 0A2CF5486CAB28CD
+CWINTROMATIS_REPONSE_OFFICE (place city, bot givervar, bot player)
+{
+		cwintromatis_reponse_office	[Hello $player$. If $givervar$ sends you, you must have just arrived in $city$. You probably don't know much about the city. To familiarize yourself with our beautiful city, I will give you a list of places to visit. If you need directions to find somebody, feel free to come see me again. After all, that is what I am here for. When you have completed your tour, return to $givervar$, he should have something for you.]
+
+}
+
+// HASH_VALUE 8EBC1AFC19D5946D
+CWINTROMATIS_SHOPS_LOW_SYSMES (place shops_low)
+{
+		cwintromatis_shops_low_sysmes	[&AMB&You are in $shops_low$. Here you will find all the merchants and trainers that you'll need.]
+
+}
+
+// HASH_VALUE AC97F59A2B700BC6
+CWINTROMATIS_SHOPS_TRAINERS_OVERLOAD (place trainers)
+{
+		cwintromatis_shops_trainers_overload	[Go to $trainers$]
+
+}
+
+// HASH_VALUE C5AC45BB06C4C4B4
+CWINTROMATIS_TRAINERS_SYSMES (place trainers)
+{
+		cwintromatis_trainers_sysmes	[&AMB&You are at $trainers$. Inside you will find trainers who will help you progress along the path you have chosen.]
+
+}
+
+// HASH_VALUE 3E83271F9D7D5074
+CWINTROTRYKERCHAIN_STEP1_OVERLOAD_1 (bot givervar, place city)
+{
+		cwintrotrykerchain_step1_overload_1	[You have just arrived in $city$, go and see $givervar$]
+
+}
+
+// HASH_VALUE DB911F4EAAB0D328
+CWINTROTRYKER_CITYTOUR_AUTO_MENU (place city, bot player)
+{
+		cwintrotryker_citytour_auto_menu	[Hello, my name is $player$, I have just arrived in $city$]
+
+}
+
+// HASH_VALUE 3F8BEE7B2FBEA06F
+CWINTROTRYKER_CITYTOUR_TITLE (bot giver, place city)
+{
+		cwintrotryker_citytour_title	[Arrival in $city$]
+
+}
+
+// HASH_VALUE 9D811DBF89CBD3DC
+CWINTROTRYKER_DESC (bot giver)
+{
+		cwintrotryker_desc	[Introduce yourself to important people of the city.]
+
+}
+
+// HASH_VALUE CB18F4639AE18815
+CWINTROTRYKER_FIN (place city)
+{
+		cwintrotryker_fin	[Well, now that you know a little more about $city$, would you make your services available to the city? The people will be very grateful. I just happen to have a few assignments for you.]
+
+}
+
+// HASH_VALUE 2AFD5FC68D1420E2
+CWINTROTRYKER_FIRST_STEP (bot office)
+{
+		cwintrotryker_first_step	[As a first step, you should present yourself to $office$, she will tell you all the places you should go.]
+
+}
+
+// HASH_VALUE 1CA104880E22A60C
+CWINTROTRYKER_INSTRUCTIONS (place city, bot givervar, bot player)
+{
+		cwintrotryker_instructions	[Welcome to $city$, $player$. My name is $givervar$ and I am in charge of welcoming new arrivals. I suggest you take a tour of our beautiful city and visit some places that you may find useful.]
+
+}
+
+// HASH_VALUE DFAE7E4EA1CD9EEE
+CWINTROTRYKER_OUTOFROOM_BOTCHAT ()
+{
+		cwintrotryker_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE D645697C35660760
+CWINTROTRYKER_OUTOFROOM_MSG ()
+{
+		cwintrotryker_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE AA9F27DAE9064B51
+CWINTROTRYKER_OUTOFROOM_OVERLOAD (bot givervar)
+{
+		cwintrotryker_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE D2ED2DC4E90233BD
+CWINTROTRYKER_OUTOFROOM_PHRASE (bot givervar)
+{
+		cwintrotryker_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 429D051FA0AE3719
+CWINTROTRYKER_REPONSE_OFFICE (place city, bot givervar, bot player)
+{
+		cwintrotryker_reponse_office	[Hello $player$. If $givervar$ sends you, you must have just arrived in $city$. You probably don't know much about the city. To familiarize yourself with our beautiful city, I will give you a list of places to visit. If you need directions to find somebody, feel free to come see me again. After all, that is what I am here for. When you have completed your tour, return to $givervar$, he should have something for you.]
+
+}
+
+// HASH_VALUE 06246DFED6CB2A86
+CWINTROTRYKER_SHOPS_LOW_OVERLOAD (place shops_low)
+{
+		cwintrotryker_shops_low_overload	[Go to $shops_low$]
+
+}
+
+// HASH_VALUE 0DA9E014921DAC6F
+CWINTROTRYKER_SHOPS_LOW_SYSMES (place shops_low)
+{
+		cwintrotryker_shops_low_sysmes	[&AMB&You are in $shops_low$. Here you will find all the merchants and trainers that you'll need.]
+
+}
+
+// HASH_VALUE 26DC840551D524CB
+CWINTROTRYKER_SHOPS_TRAINERS_OVERLOAD (place trainers)
+{
+		cwintrotryker_shops_trainers_overload	[Go to $trainers$]
+
+}
+
+// HASH_VALUE A31C14512067A39A
+CWINTROTRYKER_STEP1_OVERLOAD (bot office, place city)
+{
+		cwintrotryker_step1_overload	[Present yourself at $office$ at the entrance of $city$]
+
+}
+
+// HASH_VALUE 9E5140B5467BD76B
+CWINTROTRYKER_STEP1_PHRASE (bot office, bot givervar, bot player)
+{
+		cwintrotryker_step1_phrase	[Hello, my name is $player$, $givervar$ sends me]
+
+}
+
+// HASH_VALUE E2E169224FBAB8C2
+CWINTROTRYKER_STEP2_PHRASE (bot stable_boy, bot player)
+{
+		cwintrotryker_step2_phrase	[Hello, my name is $player$. I'd like to know who you are.]
+
+}
+
+// HASH_VALUE CA55415F1EB2C478
+CWINTROTRYKER_STEP2_STABLEBOY_OVERLOAD (bot stable_boy, place city)
+{
+		cwintrotryker_step2_stableboy_overload	[Go and see $stable_boy$, the groom of $city$]
+
+}
+
+// HASH_VALUE 2D556184C51CB461
+CWINTROTRYKER_STEP3_OVERLOAD (bot givervar)
+{
+		cwintrotryker_step3_overload	[Go back to see $givervar$ and report that you have completed your tour of the city]
+
+}
+
+// HASH_VALUE B69BA31043FEA94C
+CWINTROTRYKER_STEP3_PHRASE (bot givervar)
+{
+		cwintrotryker_step3_phrase	[I have completed my tour of the city]
+
+}
+
+// HASH_VALUE A40403234A6AD7C2
+CWINTROTRYKER_TICKET_POPUP ()
+{
+		cwintrotryker_ticket_popup	[Teleporter Pacts allow homins to return to the altar to which the Pacts are linked.\n
+			\n
+			This service isn't free; you have to purchase Pacts from the Kami or Karavan altars. Once the Pact is in your inventory, right click to use it and your character will be teleported back to the altar.\n
+			\n
+			The two great Powers are the ones that make teleportation possible, which means that certain Pacts are only available if you have sworn allegiance to one or the other.]
+
+}
+
+// HASH_VALUE FCA1079BE3569183
+CWINTROTRYKER_TICKET_TITLE ()
+{
+		cwintrotryker_ticket_title	[Teleporter Pacts]
+
+}
+
+// HASH_VALUE 30BD1B2A9811AE3B
+CWINTROTRYKER_TP_REWARD (bot autel, place city, item tp)
+{
+		cwintrotryker_tp_reward	[Excellent! The locations you have visited will be very useful for you later on. To thank you for taking the time to take a small tour of $city$, I will give you this $tp$. This will allow you to return to $city$ whenever you want. But beware; it can be used only once. If you want more, you have to go buy them at $autel$.]
+
+}
+
+// HASH_VALUE 893D147DA7D6EA3F
+CWINTROTRYKER_TRAINERS_SYSMES (place trainers)
+{
+		cwintrotryker_trainers_sysmes	[&AMB&You are at $trainers$. Inside you will find trainers who will help you progress along the path you have chosen.]
+
+}
+
+// HASH_VALUE 9E68231457FDA3D0
+CWINTROZORAIFIN_DESC (bot giver, place city, bot givervar)
+{
+		cwintrozoraifin_desc	[You have been of great help to $city$ and its inhabitants. $givervar$ would like to show you the rest of the city.]
+
+}
+
+// HASH_VALUE C40F6C19590B6C3F
+CWINTROZORAIFIN_DIALOG_CITIZEN (bot player, race race)
+{
+		cwintrozoraifin_dialog_citizen	[Good day $player$. You wish to speak to me about citizenship? It's actually quite simple; once you have done enough for the $race$ and you have established a good reputation, you can take a rite to formally obtain $race$ citizenship. When you are ready to take the rite, come and see me.]
+
+}
+
+// HASH_VALUE 3D1E82BFF3DD5B62
+CWINTROZORAIFIN_DIALOG_GUILD (bot player)
+{
+		cwintrozoraifin_dialog_guild	[Hello $player$. This is the place to come to if you want to create a guild. All you have to do is to choose a name and a blazon. When you have created your guild you can invite anybody you'd like to join it. You can only belong to one guild at the same time. You will quickly realize the benefit of being in a guild.]
+
+}
+
+// HASH_VALUE D253A22CF5F4CFD4
+CWINTROZORAIFIN_DIALOG_SAGE (place city, bot givervar)
+{
+		cwintrozoraifin_dialog_sage	[So you want to learn more about the world, eh? I will tell you about the chest of wisdom.{break}This chest represents the sum of our knowledge, as it holds and stores the amber cubes.{break}It was a long time ago that homins first discovered these magic cubes. They found them while looking for a way to preserve their knowledge from weather and fire. They found how to shape the amber and how to store their knowledge inside like an insect trapped in resin.{break}Any homin that wishes to increase his knowledge must seek out the amber cubes. If $givervar$ sends you to me, it must mean that you are one of those who thirst for knowledge.{break}My work allows me to hold and examine many cubes. I share my knowledge with those who pass the tests as laid down by the initiates. This knowledge is precious and we must be careful not to let it fall into the wrong hands.{break}You have shown your desire to explore the paths of knowledge. I congratulate you.{break}As custodian of knowledge of $city$, it is my pleasure and honor to give you this cube, as a reminder of what you have learned today.]
+
+}
+
+// HASH_VALUE 879B2EA5E84B8B02
+CWINTROZORAIFIN_DIALOG_WELCOMER (bot player, bot sage)
+{
+		cwintrozoraifin_dialog_welcomer	[Very well, $player$. You have done many services for our city. Now it's time for you to meet some important people.{break}First you'll go see the magistrate in charge of citizenship applications, then the guild clerk. Then you'll go see the apartment caretaker where you can buy an apartment. Finally, I suggest you go see $sage$, our Sage. He has the keys that lead to wisdom and can guide you on the path of knowledge... if you so wish.]
+
+}
+
+// HASH_VALUE 7D7DF02731AC77C8
+CWINTROZORAIFIN_POPUP_CITIZEN ()
+{
+		cwintrozoraifin_popup_citizen	[You can take a citizenship rite when you have reached 30 fame for a race. \n
+			\n
+			You can gain citizenship regardless of race (e.g. a Fyros can become a Tryker citizen if his reputation for Tryker is at least 30 and he completes the rite successfully.) \n
+			\n
+			A character can only be a citizen of a single land at a time. If he wants to change, he must first renounce citizenship by talking to the Dynastic Magistrate of his current civilization. \n
+			\n
+			Citizenship offers advantages such as the ability to further increase your fame for the race, and access to more missions.]
+
+}
+
+// HASH_VALUE 17477687A0E5A187
+CWINTROZORAIFIN_POPUP_CITIZEN_TITLE ()
+{
+		cwintrozoraifin_popup_citizen_title	[Citizenship]
+
+}
+
+// HASH_VALUE 4BC7396C43470F6B
+CWINTROZORAIFIN_POPUP_GUILD ()
+{
+		cwintrozoraifin_popup_guild	[Guild member can communicate with each other easily using a dedicated chat channel. \n
+			\n
+			A guild can also purchase a guildhall that will give its members a place to meet privately and store items in a safe way. \n
+			\n
+			A guild can also own one or more outposts of Atys. Outposts can be used to drill for special materials not available elsewhere. There is only a limited number of outposts, however, so you will probably have to fight other guilds for possession and control.]
+
+}
+
+// HASH_VALUE E1A5D67C47F02DDE
+CWINTROZORAIFIN_POPUP_GUILD_TITLE ()
+{
+		cwintrozoraifin_popup_guild_title	[Guilds]
+
+}
+
+// HASH_VALUE 97D107CE4096FF14
+CWINTROZORAIFIN_STEP1_PHRASE (bot givervar)
+{
+		cwintrozoraifin_step1_phrase	[Do you have anything else I can do?]
+
+}
+
+// HASH_VALUE 35D28DFAC51E4298
+CWINTROZORAIFIN_STEP2_PHRASE (bot citizen, bot givervar)
+{
+		cwintrozoraifin_step2_phrase	[Hello, $givervar$ sends me to inquire about citizenship]
+
+}
+
+// HASH_VALUE 59C2E21601406AC2
+CWINTROZORAIFIN_STEP3_PHRASE (bot guildmaster, bot givervar)
+{
+		cwintrozoraifin_step3_phrase	[Hello, $givervar$ sends me so you can tell me about guilds]
+
+}
+
+// HASH_VALUE AB35C5DF5DE17216
+CWINTROZORAIFIN_STEP4_BOTCHAT (bot player)
+{
+		cwintrozoraifin_step4_botchat	[Good day $player$. I'm sure you can afford to buy an apartment in our city. In your apartment you can store equipment and items that you do not want to take with you on your adventures.{break}Please note that you can only have one apartment at a time. If you buy another one, you will lose all contents of the previous one.]
+
+}
+
+// HASH_VALUE 655A0D8DE1A42499
+CWINTROZORAIFIN_STEP4_OVERLOAD ()
+{
+		cwintrozoraifin_step4_overload	[Talk to one of the apartment caretakers of the city]
+
+}
+
+// HASH_VALUE B18CC922EDFE838D
+CWINTROZORAIFIN_STEP4_PHRASE (bot caretaker1, bot givervar)
+{
+		cwintrozoraifin_step4_phrase	[Hello. $givervar$ sends me to talk to you about apartments]
+
+}
+
+// HASH_VALUE 16753A5324856C5C
+CWINTROZORAIFIN_STEP5_PHRASE (bot sage, bot givervar, bot player)
+{
+		cwintrozoraifin_step5_phrase	[Hello, $givervar$ sends me to talk to you. My name is $player$]
+
+}
+
+// HASH_VALUE 8216B4A9B2C6346F
+CWINTROZORAIFIN_TITLE (bot giver, place city)
+{
+		cwintrozoraifin_title	[Arrival in $city$ (continued)]
+
+}
+
+// HASH_VALUE 7525BBC07BD53BA8
+CWINTROZORAI_OUTOFROOM_BOTCHAT ()
+{
+		cwintrozorai_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE CF621BB9C3F85D80
+CWINTROZORAI_OUTOFROOM_MSG ()
+{
+		cwintrozorai_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE 434AADF714F9DBB0
+CWINTROZORAI_OUTOFROOM_OVERLOAD (bot givervar)
+{
+		cwintrozorai_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE 219502FA8DB9DAAA
+CWINTROZORAI_OUTOFROOM_PHRASE (bot givervar)
+{
+		cwintrozorai_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 516EDC4C5A923D2D
+CWINTROZORAI_SHOPS_LOW_SYSMES (place shops_low)
+{
+		cwintrozorai_shops_low_sysmes	[&AMB&You are in $shops_low$. Here you will find all the merchants and trainers that you'll need.]
+
+}
+
+// HASH_VALUE AC97CD92AA503FC6
+CWINTROZORAI_SHOPS_TRAINERS_OVERLOAD (place trainers)
+{
+		cwintrozorai_shops_trainers_overload	[Go to $trainers$]
+
+}
+
+// HASH_VALUE C5AC1DB385A4F8B4
+CWINTROZORAI_TRAINERS_SYSMES (place trainers)
+{
+		cwintrozorai_trainers_sysmes	[&AMB&You are at $trainers$. Inside you will find trainers who will help you progress along the path you have chosen.]
+
+}
+
+// HASH_VALUE 1D27616236843B01
+CWMC01_DESC (bot giver, bot artisan)
+{
+		cwmc01_desc	[$artisan$ is in need of boots.]
+
+}
+
+// HASH_VALUE A61346386DB12C7E
+CWMC01_DIALOG_ARTISAN ()
+{
+		cwmc01_dialog_artisan	[Hello. So you want to be part of city life? The thing to remember then is that our people take great pride in their talent for crafts and their great feeling for aesthetics. I, myself, am a craftsman in the service of Her Majesty. But, as I don't have time to attend to everything myself, I sometimes have to delegate the less important work. Here is an order that has just arrived, just for making several light boots, but unfortunately I cannot attend to it right now. If you are able to craft some I will be very grateful. You will be rewarded, of course.]
+
+}
+
+// HASH_VALUE C5F4DA5A9C0CFC17
+CWMC01_DIALOG_REWARD ()
+{
+		cwmc01_dialog_reward	[Very good job there. You seem to be on your way to becoming an excellent craftsman. You've been very helpful. Take this please, a reward for your service.]
+
+}
+
+// HASH_VALUE BFFB50756FAC38DE
+CWMC01_INSTRUCTIONS (bot artisan, bot player)
+{
+		cwmc01_instructions	[Hello $player$. If you want to serve our great kingdom, best start by seeing the Royal Craftsman $artisan$. I think he could use some help. You can find him in the Royal Conservatory.]
+
+}
+
+// HASH_VALUE 786356618CAF3C8E
+CWMC01_STEP1_PHRASE (bot artisan, bot givervar)
+{
+		cwmc01_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE F4A41E107AA9F5CF
+CWMC01_STEP2_OVERLOAD ()
+{
+		cwmc01_step2_overload	[Craft 5 pairs of light boots of any race (basic plan) of at least quality 10]
+
+}
+
+// HASH_VALUE 43BEC29BA9232E8C
+CWMC01_STEP3_OVERLOAD (bot chef)
+{
+		cwmc01_step3_overload	[Give the boots to $chef$]
+
+}
+
+// HASH_VALUE 8F18BA481C5D892C
+CWMC01_TITLE (bot giver)
+{
+		cwmc01_title	[Boots for the Palace]
+
+}
+
+// HASH_VALUE ABA389BB4E722422
+CWMC02_DESC (bot giver)
+{
+		cwmc02_desc	[The apprentice warriors of Yrkanis need spears for training.]
+
+}
+
+// HASH_VALUE 7F5267F95005BDE5
+CWMC02_DIALOG_ARTISAN (place avalae, bot plante)
+{
+		cwmc02_dialog_artisan	[Hello. Now, I could teach you how to craft these training weapons, but I think it would be more interesting if you were to learn by yourself. Nature itself can show you the secret of their creation. You will learn much from just observing carefully.{break}There is a plant called $plante$, south of $avalae$. Go and study it, look at its composition, and you should get an idea of how a spear is made.]
+
+}
+
+// HASH_VALUE 1C274D69C1A06C78
+CWMC02_DIALOG_CHEF (bot artisan, bot givervar)
+{
+		cwmc02_dialog_chef	[$givervar$ sends you here, I am guessing. He's got quite the loose tongue. Well, since you are aware of it now, yes, we need the service of crafters. Our new recruits break their training spears at an alarming rate, our stock is dwindling before our eyes.{break}What? You can't craft training spears? What kind of crafter are you? Wasting my time like this. Go take lessons from $artisan$ before your incompetence really makes me angry.]
+
+}
+
+// HASH_VALUE 705815325F6FF17D
+CWMC02_INSTRUCTIONS (bot artisan, bot chef)
+{
+		cwmc02_instructions	[$artisan$ told me that you have served him well. I see that you can be trusted. Why don't you go see $chef$, head of the guard. She's not a very nice person, but as she is in need of your talents, she will probably make an extra effort.]
+
+}
+
+// HASH_VALUE D779DF58C03C7101
+CWMC02_REWARD_SYSMES (bot plante)
+{
+		cwmc02_reward_sysmes	[&AMB&You discover how to craft a training spear by observing the $plante$.]
+
+}
+
+// HASH_VALUE 7CC822F57E752C8F
+CWMC02_STEP1_PHRASE (bot chef)
+{
+		cwmc02_step1_phrase	[Hello, I understand that you are in need of a crafter?]
+
+}
+
+// HASH_VALUE 32787FCD09379788
+CWMC02_STEP1_PHRASE2 (bot artisan)
+{
+		cwmc02_step1_phrase2	[Hello. Can you teach me how to craft training spears?]
+
+}
+
+// HASH_VALUE FFA740064D7DC58B
+CWMC02_STEP3_OVERLOAD (bot plante, place avalae)
+{
+		cwmc02_step3_overload	[Find the $plante$ to the south of $avalae$]
+
+}
+
+// HASH_VALUE 0EF64E25B101A140
+CWMC02_STEP3_PHRASE (bot plante)
+{
+		cwmc02_step3_phrase	[Study the $plante$]
+
+}
+
+// HASH_VALUE DB7BAF6157760D55
+CWMC02_TITLE (bot giver)
+{
+		cwmc02_title	[Spears for the apprentices (1/2)]
+
+}
+
+// HASH_VALUE ABA389BB4E822422
+CWMC03_DESC (bot giver)
+{
+		cwmc03_desc	[The apprentice warriors of Yrkanis are in need of training spears.]
+
+}
+
+// HASH_VALUE D212F02C8E7038CC
+CWMC03_DIALOG_REWARD ()
+{
+		cwmc03_dialog_reward	[Hrumpf... I suppose thanks are in order. Take hold of this, I guess you deserve it. Even though they are weak, crafters are a warrior's best friend. Each depends on the other, I'm sure you will get along soon.]
+
+}
+
+// HASH_VALUE 2BC8276B93D36A9A
+CWMC03_STEP1_ROLEPLAY_1 (item i1, int qt1, int qual1, place city)
+{
+		cwmc03_step1_roleplay_1	[Craft 5 training spears for the apprentice warriors of $city$]
+
+}
+
+// HASH_VALUE DB7BAF6157860D56
+CWMC03_TITLE (bot giver)
+{
+		cwmc03_title	[Spears for the apprentices (2/2)]
+
+}
+
+// HASH_VALUE 35FFDE933A93AEDF
+CWMF01_DESC (bot giver)
+{
+		cwmf01_desc	[The Royal Craftsman needs you to bring back some Bodoc skin.]
+
+}
+
+// HASH_VALUE 818E57F47E34AA48
+CWMF01_DIALOG_ARTISAN (creature_model bodoc)
+{
+		cwmf01_dialog_artisan	[Hello. So you want to be part of city life? Then the thing to remember is that our people take great pride in their talent for crafts and their great feeling for aesthetics.\n
+			\n
+			I, myself, am a craftsman in the service of Her Majesty. My next creation requires a Bodoc skin, but I cannot afford to put my life in danger. I would like for you to bring me one. You can find skins on the $bodoc$ south of the city.]
+
+}
+
+// HASH_VALUE 3BD38C2F6D3C4085
+CWMF01_DIALOG_REWARD ()
+{
+		cwmf01_dialog_reward	[Alright, that's great. Craftsmen require the best materials to be able to craft quality items. Your support of our warriors is very much appreciated. As all work deserves pay, here's a little something to thank you.]
+
+}
+
+// HASH_VALUE BF2B50756FAC38DE
+CWMF01_INSTRUCTIONS (bot artisan, bot player)
+{
+		cwmf01_instructions	[Hello $player$. If you want to serve our great kingdom, best start by seeing the Royal Craftsman $artisan$. I think he could use some help. You can find him in the Royal Conservatory.]
+
+}
+
+// HASH_VALUE 28D2C77F6561E9E6
+CWMF01_OUTOFROOM_BOTCHAT ()
+{
+		cwmf01_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 8B9086DED318B8C7
+CWMF01_OUTOFROOM_MSG ()
+{
+		cwmf01_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE C9790A26020062ED
+CWMF01_OUTOFROOM_OVERLOAD (bot artisan)
+{
+		cwmf01_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE F1C7101002FC4A59
+CWMF01_OUTOFROOM_PHRASE (bot artisan)
+{
+		cwmf01_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 786356618CAF3C91
+CWMF01_STEP1_PHRASE (bot artisan, bot givervar)
+{
+		cwmf01_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 2D0AE705349B6518
+CWMF01_TITLE (bot giver)
+{
+		cwmf01_title	[Water for the Royal Craftsman]
+
+}
+
+// HASH_VALUE 89396F12695970AA
+CWMF02_DESC (bot giver, place city)
+{
+		cwmf02_desc	[Help the authorities secure the access routes to $city$.]
+
+}
+
+// HASH_VALUE E064C24CDB20A329
+CWMF02_DIALOG_ARTISAN (bot givervar)
+{
+		cwmf02_dialog_artisan	[Hmmm, who told you that? $givervar$? Always looking to help others that one, a real Tryker! But compassion has no place on a field of battle! Anyway, now that you are here, you can be of help.{break}Travelers have complained that they were attacked by carnivores on the roads into the city. Those weaklings are unable to defend themselves, so I was asked to do something. However, I refuse to ask my homins to risk themselves for such a lowly job. Say what you want of me, but I am not ungrateful; if you take this mission on behalf of the guard, you will be rewarded.]
+
+}
+
+// HASH_VALUE 87C6B5B7BBB918F5
+CWMF02_DIALOG_REWARD ()
+{
+		cwmf02_dialog_reward	[Well, I see that you are not as weak as you appear. Here, I told you that I would be grateful and this proves it. Now go.]
+
+}
+
+// HASH_VALUE 1DCB738E573C84C2
+CWMF02_INSTRUCTIONS (bot chef, bot player)
+{
+		cwmf02_instructions	[It's good that you are here, $player$. Chief of the Royal Guard $chef$ is looking for homins with a talent for combat. You should go see him and offer your services. You can easily recognize him by his black armor.]
+
+}
+
+// HASH_VALUE 94B45739562544C0
+CWMF02_STEP1_PHRASE (bot chef)
+{
+		cwmf02_step1_phrase	[My respects. I was told that you are looking for warriors]
+
+}
+
+// HASH_VALUE 7526C9DB4FFF21F8
+CWMF02_STEP3_PHRASE (bot chef)
+{
+		cwmf02_step3_phrase	[I have completed my mission]
+
+}
+
+// HASH_VALUE 35C2381E23804C0C
+CWMF02_TITLE (bot giver)
+{
+		cwmf02_title	[Securing the roads]
+
+}
+
+// HASH_VALUE 80AA70C316776A1A
+CWMF03_DESC (bot giver, place avalae, faction greenseed)
+{
+		cwmf03_desc	[The $greenseed$ have a package to send to $avalae$.]
+
+}
+
+// HASH_VALUE 8D8F5B8663A1D72F
+CWMF03_DIALOG_REWARD ()
+{
+		cwmf03_dialog_reward	[You have retrieved my purse?! You sure are someone that can be trusted! Take this for a reward.]
+
+}
+
+// HASH_VALUE 34A9890B894BA179
+CWMF03_DIALOG_SUPPLIER (place avalae, bot givervar, faction greenseed)
+{
+		cwmf03_dialog_supplier	[Ah, hello. Welcome to the $greenseed$! I see that $givervar$ always manages to find the right homins. I'm wondering if you could do me a favor. This package needs to be delivered to $avalae$ but other matters require my attention. Could you deliver it for me?]
+
+}
+
+// HASH_VALUE A4F0303D4244061A
+CWMF03_DIALOG_VENDEUR ()
+{
+		cwmf03_dialog_vendeur	[Thank you, I was getting impatient waiting for this package. But tell me... would you like to do me a small favor? Bandits have stolen my days' earnings. They left in the direction of the cemetery to the southeast of the city. I would be very grateful if you can recover my property.]
+
+}
+
+// HASH_VALUE B33528B292AAF85B
+CWMF03_INSTRUCTIONS (bot chef, faction greenseed, bot supplier)
+{
+		cwmf03_instructions	[So, do you know $chef$? This homin is difficult to deal with, but she doesn't have a bad heart. The next person whom you need to go and help is a more agreeable sort. I am referring to $supplier$, a member of the $greenseed$ tribe. I have indicated the tribe's location on your map.]
+
+}
+
+// HASH_VALUE A1C544C253A12E67
+CWMF03_STEP1_PHRASE (bot supplier, bot givervar)
+{
+		cwmf03_step1_phrase	[Hello, $givervar$ sends me]
+
+}
+
+// HASH_VALUE 6C9F2D3137FB5990
+CWMF03_STEP3_OVERLOAD (place cimetiere, place avalae)
+{
+		cwmf03_step3_overload	[Go to the cemetery of $avalae$ and find the bandits]
+
+}
+
+// HASH_VALUE C2738C998C8DF22F
+CWMF03_STEP4_FAIL_SYSMES (bot vendeur)
+{
+		cwmf03_step4_fail_sysmes	[&AMB&You were not able to retrieve $vendeur$'s purse. Come back later.]
+
+}
+
+// HASH_VALUE C113737C1F58C452
+CWMF03_STEP4_SUCCESS_SYSMES ()
+{
+		cwmf03_step4_success_sysmes	[&AMB&You find a purse on the body of a bandit.]
+
+}
+
+// HASH_VALUE 355C237F3D873561
+CWMF03_TITLE (bot giver, faction greenseed)
+{
+		cwmf03_title	[An errand for the $greenseed$]
+
+}
+
+// HASH_VALUE 50E224496775B17F
+CWMH01_DESC (bot giver)
+{
+		cwmh01_desc	[The Royal Craftsman needs bones for his next work.]
+
+}
+
+// HASH_VALUE A7DA4FBEE5C11D08
+CWMH01_DIALOG_ARTISAN (place arene, bot givervar)
+{
+		cwmh01_dialog_artisan	[Good day. $givervar$ knows that I always need more help. Master craftsmen are among the most respected people in our city. We should not forget, however, that a craftsman is nothing without good suppliers of raw materials. Currently, I am in need of some materials but I can't spare the time to go get them myself. You should be able to get them for me, if you have some skill in foraging.{break}Go to the $arene$ entrance. You will find a giant skull of an ancient creature there. By prospecting around the skull, you should find bones. Bring me a dozen bones and I will reward you properly.]
+
+}
+
+// HASH_VALUE 4BC82CA0BB3EC71F
+CWMH01_DIALOG_REWARD ()
+{
+		cwmh01_dialog_reward	[Thank you very much. This is perfect! A good crafter can always rely on a good forager. Here, take this with my gratitude.]
+
+}
+
+// HASH_VALUE CFEE0431695416CF
+CWMH01_INSTRUCTIONS (bot artisan, bot player)
+{
+		cwmh01_instructions	[Hello $player$. You are probably aware that the Matis place great importance on good craftsmanship. Royal craftsman $artisan$ can usually be found in the Royal Conservatory. You should go see him and offer your help.]
+
+}
+
+// HASH_VALUE 786356618CAF3C93
+CWMH01_STEP1_PHRASE (bot artisan, bot givervar)
+{
+		cwmh01_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 7AB016E99FD3E985
+CWMH01_TITLE (bot giver)
+{
+		cwmh01_title	[Bones for the Royal Craftsman]
+
+}
+
+// HASH_VALUE 27E941C1DBB9648A
+CWMH02_DESC (bot giver, place city)
+{
+		cwmh02_desc	[The barman of $city$ needs roots to flavor his drinks.]
+
+}
+
+// HASH_VALUE 7D9C48D073DE06A8
+CWMH02_DIALOG_BARMAN ()
+{
+		cwmh02_dialog_barman	[Hello, good to have you here. Are you a competent forager? I am in need of some special roots to favor my drinks. You should find some if you prospect west of the city, where there are two giant roots coming out of the ground. Remember, the roots have to be of fine quality.]
+
+}
+
+// HASH_VALUE AAC2DEB471AF666C
+CWMH02_DIALOG_REWARD ()
+{
+		cwmh02_dialog_reward	[Perfect! My customers will be happy because of you! Here, take this; this is for you.]
+
+}
+
+// HASH_VALUE 8D24ACEEB7AA7CC9
+CWMH02_INSTRUCTIONS (bot artisan, bot barman, place city)
+{
+		cwmh02_instructions	[You have done an excellent job in helping $artisan$. I think $barman$, barman of $city$ is in need of a forager. If you can help, you should go and see him.]
+
+}
+
+// HASH_VALUE 521FBE463AB09DBD
+CWMH02_STEP1_PHRASE (bot barman, bot givervar)
+{
+		cwmh02_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 4F2702A841E2347C
+CWMH02_TITLE (bot giver)
+{
+		cwmh02_title	[Roots for the barman]
+
+}
+
+// HASH_VALUE D04773C826E8DDE7
+CWMH03_DESC (bot giver, place city)
+{
+		cwmh03_desc	[The apothecary of $city$ needs spores to create a potion.]
+
+}
+
+// HASH_VALUE 34EBD292A2A27630
+CWMH03_DIALOG_MEDECIN (place monticule)
+{
+		cwmh03_dialog_medecin	[Jena be praised. Finally, somebody who can help me. I really need some Psykopla Spores to make a potion. These are usually found on the $monticule$. Please, go quickly to the big tree at the top of $monticule$, you should find them there. Please make sure they are of choice quality.]
+
+}
+
+// HASH_VALUE 5C48C94B9A1B6D47
+CWMH03_DIALOG_REWARD ()
+{
+		cwmh03_dialog_reward	[Thank you very much, with this I will be able to make my potion. Take this please, a small recompense for a job well done.]
+
+}
+
+// HASH_VALUE 6B3D28503557DC9A
+CWMH03_INSTRUCTIONS (place city, bot medecin, bot player)
+{
+		cwmh03_instructions	[Good that you're here, $player$. Apothecary $medecin$ of $city$ needs somebody to help him with finding an important ingredient for the making of a potion. You should go and see him without delay.]
+
+}
+
+// HASH_VALUE 354AEB76B96E188A
+CWMH03_STEP1_PHRASE (bot medecin, bot givervar)
+{
+		cwmh03_step1_phrase	[Hello. $givervar$ said to come and help you]
+
+}
+
+// HASH_VALUE 4EA920451C636129
+CWMH03_TITLE (bot giver)
+{
+		cwmh03_title	[Spores for the apothecary]
+
+}
+
+// HASH_VALUE 1626A1CC0E55A6B8
+CWTAMPONZORAI_DESC (bot giver, bot givervar)
+{
+		cwtamponzorai_desc	[$givervar$ probably has more missions for you.]
+
+}
+
+// HASH_VALUE 7EA9FA5110CC740B
+CWTAMPONZORAI_STEP1_OVERLOAD_1 (bot givervar)
+{
+		cwtamponzorai_step1_overload_1	[Go back and see if $givervar$ has other missions you can do]
+
+}
+
+// HASH_VALUE 5025EF3B7EDF2B7F
+CWTAMPONZORAI_TITLE (bot giver, place city)
+{
+		cwtamponzorai_title	[Help the people of $city$]
+
+}
+
+// HASH_VALUE DF0B830FB98CEFD5
+CWTC01_DESC (bot giver, bot messager)
+{
+		cwtc01_desc	[$messager$ is in need of boots.]
+
+}
+
+// HASH_VALUE 2D29024181319340
+CWTC01_DIALOG_MESSAGER (place city, bot messager)
+{
+		cwtc01_dialog_messager	[Ah, good day. Let me introduce myself, I am $messager$, envoy of $city$. I travel throughout the region delivering messages and packages. Sometimes I have so much work that I have to ask other homins for help. My job requires me to walk constantly, but you won't hear me complaining, I love it!{break}The problem is just that my boots wear out very quickly. They are falling apart but I have so many packages to deliver I will not have the time to buy new ones anytime soon. If you could go and craft me some new boots that would be lovely. But please make light boots; I get tired too soon wearing heavy boots.]
+
+}
+
+// HASH_VALUE BE13EAFE0C331ED2
+CWTC01_DIALOG_REWARD ()
+{
+		cwtc01_dialog_reward	[Thank you so much, these boots are perfect. Take this with my gratitude; you'll have use for this I'm sure.]
+
+}
+
+// HASH_VALUE BD50D90447141A9F
+CWTC01_INSTRUCTIONS (place city, bot messager, bot player)
+{
+		cwtc01_instructions	[Good to see you, $player$. Do you have any crafting talents? It just so happens that $messager$ needs a bit of help. Why don't you go see him and lend him a hand? This is the envoy of $city$, I will show you the location on your map.]
+
+}
+
+// HASH_VALUE 840391988919503E
+CWTC01_STEP1_PHRASE (bot messager, bot givervar)
+{
+		cwtc01_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE F4151E107AA9F5CF
+CWTC01_STEP2_OVERLOAD ()
+{
+		cwtc01_step2_overload	[Craft 5 pairs of light boots of any race (basic plan) of at least quality 10]
+
+}
+
+// HASH_VALUE 8D3E1BFA5601630B
+CWTC01_STEP3_OVERLOAD (bot messager)
+{
+		cwtc01_step3_overload	[Give the boots to $messager$]
+
+}
+
+// HASH_VALUE 5113DA3F6D3374EC
+CWTC01_TITLE (bot giver)
+{
+		cwtc01_title	[Boots for the envoy]
+
+}
+
+// HASH_VALUE D3F2F4285E370497
+CWTC02_DESC (bot giver, place city)
+{
+		cwtc02_desc	[The city of $city$ is in need of training swords for its apprentice warriors.]
+
+}
+
+// HASH_VALUE 0A547EC924DCB121
+CWTC02_DIALOG_ARTISAN (place ferme)
+{
+		cwtc02_dialog_artisan	[Hmmm, you would learn? Training swords are very basic, and you do not know how to make them? How do you expect to learn a craft without mastering the basics? Ah well, you have already taken the trouble to come see me, so it's clear you want to be taught.{break}The craftsman that made these training weapons was near the end of his life, a homin of many cycles. Sensing he was nearing his end, he wanted to leave an imprint of his existence on Atys and preserve his knowledge for his disciples. He erected a monument on which he engraved the method for the creation of training swords.{break}The monument is somewhere south of $ferme$. It's up to you to find it; I cannot handle any more work!]
+
+}
+
+// HASH_VALUE 11CFE3DBF99C5DC6
+CWTC02_DIALOG_CHEF (bot artisan, place avendale)
+{
+		cwtc02_dialog_chef	[Hello. Oh yes, more and more new recruits are arriving every day. It's a good thing, really, but it does create some problems... Our stock of training swords is very low and we will be out soon. If you are a craftsman you should go see $artisan$, trainer of $avendale$. She knows how to make then, so perhaps she is able to teach you.]
+
+}
+
+// HASH_VALUE 72B9FA9F3D18C3E0
+CWTC02_INSTRUCTIONS (bot gardchief, bot messager, bot player)
+{
+		cwtc02_instructions	[Hello $player$. $messager$ told me that your assistance was valuable. I think you did our city a big favor. Now, $gardchief$, chief of the guard is looking for a craftsman to help him. You should go and visit him.]
+
+}
+
+// HASH_VALUE 2DDB249969F96FF2
+CWTC02_REWARD_SYSMES ()
+{
+		cwtc02_reward_sysmes	[&AMB&You learn how to make training swords.]
+
+}
+
+// HASH_VALUE 9E7F771D7591EA32
+CWTC02_STEP1_PHRASE (bot gardchief, bot givervar)
+{
+		cwtc02_step1_phrase	[Hello, $givervar$ sends me. You are in need of a crafter?]
+
+}
+
+// HASH_VALUE 282653EDCAAF3B44
+CWTC02_STEP2_PHRASE (bot artisan)
+{
+		cwtc02_step2_phrase	[Hello, I would like to learn how to make training swords]
+
+}
+
+// HASH_VALUE 9981D51BD873A6D3
+CWTC02_STEP3_OVERLOAD (bot stele, place ferme)
+{
+		cwtc02_step3_overload	[Find the old crafter's monument south of $ferme$]
+
+}
+
+// HASH_VALUE 8A644F36D09F32D0
+CWTC02_STEP3_PHRASE (bot stele)
+{
+		cwtc02_step3_phrase	[Read the inscription on the monument]
+
+}
+
+// HASH_VALUE E520296879558B02
+CWTC02_STEP3_SYSMES ()
+{
+		cwtc02_step3_sysmes	[&AMB&You find the information you need to craft training swords on the monument.]
+
+}
+
+// HASH_VALUE AABCACAB8AF25994
+CWTC02_TITLE (bot giver)
+{
+		cwtc02_title	[Swords for the apprentices (1/2)]
+
+}
+
+// HASH_VALUE D302F4285E370497
+CWTC03_DESC (bot giver, place city)
+{
+		cwtc03_desc	[The city of $city$ is in need of swords to equip its apprentice warriors.]
+
+}
+
+// HASH_VALUE 2319BE271252EF98
+CWTC03_DIALOG_REWARD (place city, bot player)
+{
+		cwtc03_dialog_reward	[Ah thank you, $player$, you are just in time, a little later and I would not have known how we would have provided our new apprentices with their training weapons. The city of $city$ is indebted to you. Please accept this, you have earned it.]
+
+}
+
+// HASH_VALUE 0AC87D39FD4CEA3F
+CWTC03_STEP1_ROLEPLAY_1 (item i1, int qt1, int qual1, place city)
+{
+		cwtc03_step1_roleplay_1	[Craft 5 training swords for the apprentice warriors of $city$]
+
+}
+
+// HASH_VALUE EABCACAB8A025994
+CWTC03_TITLE (bot giver)
+{
+		cwtc03_title	[Swords for the apprentices (2/2)]
+
+}
+
+// HASH_VALUE C58D68D34C188CEB
+CWTF01_DESC (bot giver)
+{
+		cwtf01_desc	[The Kitins are back! Help the Fairhaven authorities in assessing the threat.]
+
+}
+
+// HASH_VALUE 63F0941BDF09802F
+CWTF01_DIALOG_REWARD (bot givervar)
+{
+		cwtf01_dialog_reward	[Let me give you these crystals as a reward. By using these you will progress more quickly in your various skills. This means you will become stronger and more able to help us live in peace by defending our people. You should go see $givervar$, no doubt she has other work for you.]
+
+}
+
+// HASH_VALUE 55BAB1F3A024EABB
+CWTF01_FIN_CHEF (bot player)
+{
+		cwtf01_fin_chef	[Very good, $player$. You did a nice job, and even though the Kitin threat is not eliminated completely, your actions have protected the Lakelands. You can be proud of yourself, because is through such actions what we will be able to finally rebuild the nation of peace all Trykers dream of.]
+
+}
+
+// HASH_VALUE 1926F77455858139
+CWTF01_INSTRUCTIONS (place city, bot gardchief, bot player)
+{
+		cwtf01_instructions	[Hi $player$! I knew you were a homin ready to help. If you want to make yourself more useful, I think $gardchief$, chief of the guard of $city$ is looking for new recruits. If you are interested in helping the Tryker people, you should go see him.]
+
+}
+
+// HASH_VALUE 2843C77F6561E9E6
+CWTF01_OUTOFROOM_BOTCHAT ()
+{
+		cwtf01_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 8B0186DED318B8C7
+CWTF01_OUTOFROOM_MSG ()
+{
+		cwtf01_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE 491F128DD11BCBDF
+CWTF01_OUTOFROOM_OVERLOAD (bot gardchief)
+{
+		cwtf01_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE 8ABE034D50D45EB4
+CWTF01_OUTOFROOM_PHRASE (bot gardchief)
+{
+		cwtf01_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 9CD19A3F85C65D43
+CWTF01_REPONSE_CHEF (place city, bot givervar, bot player)
+{
+		cwtf01_reponse_chef	[Ah, well hello $player$. I see $givervar$ is always sensitive to the needs of the people of $city$. A good example of a Tryker worthy of the name. Cooperation is a regular part of life here, don't forget.{break}Anyway, you may not be aware that the Great Swarming caused great damage and that our people are just starting to recover. This is not the time to rest, the Kitin threat is still there. This is why I need your services. Give me a report of Kitin activity around the city. Come back to see me at the slightest sign of danger.]
+
+}
+
+// HASH_VALUE 7250D92976E088D3
+CWTF01_REPONSE_CHEF_SUITE (creature_model kitin)
+{
+		cwtf01_reponse_chef_suite	[Hmmm, you have done well. The $kitin.p$ aren't aggressive, but their presence shows that the Kitins have returned to the surface. If you could kill a pack, it would repel the threat for a time at least.]
+
+}
+
+// HASH_VALUE DA9BAB023ADA72D6
+CWTF01_STEP1_PHRASE (bot gardchief, bot givervar)
+{
+		cwtf01_step1_phrase	[Hello, $givervar$ sends me. I understand you are looking for new recruits?]
+
+}
+
+// HASH_VALUE 8623EBC9F74A7464
+CWTF01_STEP3_OVERLOAD (bot gardchief)
+{
+		cwtf01_step3_overload	[Report to $gardchief$]
+
+}
+
+// HASH_VALUE 385C7B715819B0CC
+CWTF01_STEP3_PHRASE (bot gardchief, place city, creature_model kitin)
+{
+		cwtf01_step3_phrase	[Chief, I found $kitin$ close to $city$!]
+
+}
+
+// HASH_VALUE 6AEE4E498E20AB64
+CWTF01_STEP4_ROLEPLAY_1 (creature_model kitin, int q1, place city)
+{
+		cwtf01_step4_roleplay_1	[Kill the $kitin$ to lower the danger to $city$]
+
+}
+
+// HASH_VALUE CFD72A8A62F9C0B5
+CWTF01_TITLE (bot giver)
+{
+		cwtf01_title	[Assess the Kitin threat]
+
+}
+
+// HASH_VALUE AB5A081F2A31D3D9
+CWTF02_DEMANDE_BARMAN (bot player)
+{
+		cwtf02_demande_barman	[I'm happy to see you, $player$! It is a disaster! There were more guests than I expected last night and I am nearly out of drinks! There is an important party coming up and I still have to arrange everything. I can't leave tens of Tryker glasses empty! If you want to help the Tryker people, you must help me gather the ingredients for the preparation of our favorite drink.]
+
+}
+
+// HASH_VALUE 56A9BEA259D9FFEE
+CWTF02_DESC (bot giver, bot barman, place city)
+{
+		cwtf02_desc	[Help $barman$ to gather the necessary ingredients to make drinks for the bar of $city$.]
+
+}
+
+// HASH_VALUE EC6E18300ADCF713
+CWTF02_INSTRUCTIONS (bot barman, bot gardchief, bot player)
+{
+		cwtf02_instructions	[Ah, hello $player$. $gardchief$ told me you did a great job for him, I knew I could trust you to do that. If you still want to help our beautiful city, I believe that $barman$ our barman is having some problems. Perhaps you can help him...]
+
+}
+
+// HASH_VALUE D69AD2502095F71B
+CWTF02_LISTE_MPS (creature_model clopper, place eaux, creature_model stinga, place vertval)
+{
+		cwtf02_liste_mps	[You'll do it? Really? You're saving my life! Hmm let's see... First I'll need some Stinga Moss, this makes a delicious juice. You can find the $stinga$ on the peninsula just near $eaux$.{break}I also need Clopper Secretion. Don't look at me like that! You've never had Cloppasoa?! Anyway, you can find the $clopper$ around $vertval$. Be careful though, these creatures like to travel in groups.]
+
+}
+
+// HASH_VALUE E8E70F2E2C8AED40
+CWTF02_MERCI (bot player)
+{
+		cwtf02_merci	[Hi $player$! I can't believe it! Thank you so much, you have averted a disaster. Canceling a party is a bad insult to a Tryker. Here, you more than deserve it for what you did for me.]
+
+}
+
+// HASH_VALUE F0E32D155F0E417B
+CWTF02_STEP1_PHRASE (bot barman, bot givervar)
+{
+		cwtf02_step1_phrase	[Hello. $givervar$ told me that you need help?]
+
+}
+
+// HASH_VALUE 464EA1CA4DBA7EEC
+CWTF02_STEP2_OVERLOAD (bot barman)
+{
+		cwtf02_step2_overload	[Bring the Moss and Secretion to $barman$]
+
+}
+
+// HASH_VALUE B7DCDEF055C973D1
+CWTF02_TITLE (bot giver, place city)
+{
+		cwtf02_title	[Restock the $city$ bar]
+
+}
+
+// HASH_VALUE E556BB572AA928B7
+CWTF03_ACCUEIL_CHEF (place landes)
+{
+		cwtf03_accueil_chef	[Ah, another message from Fairhaven. Thank you.{break}What, is this some sort of joke?! Do they really think this is enough?! Such a small compensation, my great-great-great grandchildren will be in their graves before the debt has been paid!{break}Hmm... I guess you'll just have to do the Fairhaven authorities a small favor. There's this small problem that needs to be solved. A former member of our tribe betrayed us, and took a pearl of great value with him when he fled. If you recover it for us I will consider the payment sufficient for now. The last time he was seen, the traitor was in the $landes$. The entrance is north of here. Hurry before I change my mind.]
+
+}
+
+// HASH_VALUE 7D404B7B7DE40BD6
+CWTF03_DESC (bot giver)
+{
+		cwtf03_desc	[Help the Tryker people with repaying their debt to the Corsairs tribe.]
+
+}
+
+// HASH_VALUE 937E97E0B2964A87
+CWTF03_DIALOG_INTENDANT (bot chef, place city, faction corsaires, bot givervar)
+{
+		cwtf03_dialog_intendant	[Hmm... hello. $givervar$ sending you here shows that she must have confidence in you. I have a mission for you which is a bit... delicate.{break}I'm sure you know that the $corsaires$ tribe was a big help to us during the Battle of the Lagoons of Loria by opposing the Matis, who were under the yoke of the tyrant Jinovitch at the time. The only problem was... This help came at a cost! Not many of my brothers know this, but we are still indebted to this tribe of mercenaries. As intendant I am in charge of paying off this debt. However, I don't want this to become general knowledge, which is why I regularly ask homins I can trust to help cleanse our slate.{break}I think you understand how important this mission is, so I ask you to take this purse and give it to $chef$, chief of the $corsaires$ with the utmost discretion. The authorities of $city$ will be very grateful.]
+
+}
+
+// HASH_VALUE 9A95AABE2EB8BBF3
+CWTF03_DIALOG_REWARD (place landes)
+{
+		cwtf03_dialog_reward	[I sure hope they have accepted! If they think it's easy for a civilized city to collect all these dappers they are mistaken. It's not like we can go out and pillage... We don't condone such practices.{break}Now, about the Goo in $landes$, we now know about it and we will make every effort to stop the vein from spreading. For now, your mission is complete, the Fairhaven authorities are grateful for what you have done. Accept this with our thanks.]
+
+}
+
+// HASH_VALUE 7415E59617961E27
+CWTF03_INSTRUCTIONS (bot intendant, bot player)
+{
+		cwtf03_instructions	[Hello $player$. Your recent successes have caught the attention of intendant $intendant$. It just so happens that he needs a trustworthy person for a delicate mission. You should go and see him immediately.]
+
+}
+
+// HASH_VALUE 1AB3D53F1FDCFFE4
+CWTF03_MERCI (faction corsaires, place landes)
+{
+		cwtf03_merci	[Ah, hello again! This pearl has no real monetary value, but it is a precious item for us $corsaires$. This pearl was found by Still Wyler, former governor of Tryker, who was assassinated on his way to sign the Treaty of the Four Peoples. He found it during one of the battles in the Lagoons when he was leading our tribe. Ever since we have kept it as a relic to honor his memory.{break}As you have seen the $landes$ are beginning to be invaded by the Goo and a new type of aggressive stinga has appeared. This is cause for alarm and we must stop the scourge from spreading. Now I know I can count on you, so I will not hesitate to call on you when I encounter more problems.{break}Now, you should go back to the intendant and tell him that your mission was a success and that we accept his... meager payment.]
+
+}
+
+// HASH_VALUE ADC754005E55FFC6
+CWTF03_OUTOFROOM2_OVERLOAD (bot coffre)
+{
+		cwtf03_outofroom2_overload	[Make room in your inventory before reopening the chest]
+
+}
+
+// HASH_VALUE 3E419FA7CDB3168F
+CWTF03_OUTOFROOM2_PHRASE (bot coffre)
+{
+		cwtf03_outofroom2_phrase	[Open the chest]
+
+}
+
+// HASH_VALUE B0D13E728750B310
+CWTF03_REWARDPRE_SYSMES ()
+{
+		cwtf03_rewardpre_sysmes	[&AMB&You find a pearl in the chest.]
+
+}
+
+// HASH_VALUE 339C02BE9A3FD988
+CWTF03_STEP1_PHRASE (bot intendant, bot givervar)
+{
+		cwtf03_step1_phrase	[Good day. $givervar$ tells me that you are in need of help?]
+
+}
+
+// HASH_VALUE 036181ED26E63D70
+CWTF03_STEP3_OVERLOAD (bot coffre, faction corsaires, place landes)
+{
+		cwtf03_step3_overload	[Explore the $landes$ and find out where the traitor has hidden the pearl of the $corsaires$]
+
+}
+
+// HASH_VALUE BE67267CF6B7F47D
+CWTF03_STEP3_PHRASE (bot coffre)
+{
+		cwtf03_step3_phrase	[Open the chest]
+
+}
+
+// HASH_VALUE 465C1CE0910BCDA7
+CWTF03_STEP4_OVERLOAD_1 (item i1, int qt1, int qual1, bot chef)
+{
+		cwtf03_step4_overload_1	[Bring the pearl to $chef$]
+
+}
+
+// HASH_VALUE 0BC4FFCE361AAC76
+CWTF03_STEP5_OVERLOAD (bot intendant)
+{
+		cwtf03_step5_overload	[Report to $intendant$]
+
+}
+
+// HASH_VALUE A61253544499F9A6
+CWTF03_STEP5_PHRASE (bot intendant, faction corsaires)
+{
+		cwtf03_step5_phrase	[Mission accomplished, the $corsaires$ have accepted your payment]
+
+}
+
+// HASH_VALUE F99104922D4CC310
+CWTF03_TITLE (bot giver)
+{
+		cwtf03_title	[The Trykers debt]
+
+}
+
+// HASH_VALUE 73AAFFF03260734C
+CWTH01_DESC (bot giver, bot barman)
+{
+		cwth01_desc	[$barman$ needs you to collect some shells.]
+
+}
+
+// HASH_VALUE 878794A8E97AC3E2
+CWTH01_DIALOG_BARMAN (place city, bot femme1, bot femme2)
+{
+		cwth01_dialog_barman	[Ah hello. Sorry, I didn't see you there; I was lost in my thoughts. But am I happy to see you! Let me explain: $femme1$ surprised me when I was talking to $femme2$. This led to some trouble... To redeem myself I would like to give her a shell necklace. The problem is that I cannot leave my bar to collect them. If you would be so kind to do this for me, you will be doing me a big favor. You can find shells around the lake north of $city$.]
+
+}
+
+// HASH_VALUE 7AA753BA07DA36AE
+CWTH01_DIALOG_REWARD ()
+{
+		cwth01_dialog_reward	[Perfect. They are beautiful! These will make a stunning necklace; she'll fall right into my arms! Oh wait, I almost forgot to reward you. Here... and please don't talk about this too much...]
+
+}
+
+// HASH_VALUE 57D0DFF295BEA47E
+CWTH01_INSTRUCTIONS (bot barman, place city, bot player)
+{
+		cwth01_instructions	[Hello $player$. I hear $barman$, barman of $city$ has some... personal problems. Perhaps you can go see him and offer your help.]
+
+}
+
+// HASH_VALUE 507E7A9A71FD2729
+CWTH01_STEP1_PHRASE (bot barman)
+{
+		cwth01_step1_phrase	[Hello. You seem anxious, do you need help?]
+
+}
+
+// HASH_VALUE 0CE3F27B9A4EBD71
+CWTH01_TITLE (bot giver)
+{
+		cwth01_title	[The shell necklace]
+
+}
+
+// HASH_VALUE 7DB89C39E27E8642
+CWTH02_DESC (bot giver, bot coiffeur)
+{
+		cwth02_desc	[$coiffeur$ is in need of some peat for dyeing hair.]
+
+}
+
+// HASH_VALUE 8202ED529A21B4F8
+CWTH02_DIALOG_COIFFEUSE (place eaux)
+{
+		cwth02_dialog_coiffeuse	[I'm happy to see you! A homins haircut is a reflection of her personality. We must always pay attention to how we wear our hair. One of the things that can make you more attractive is the right hair color. One of the services we offer is hair dyeing. Our dye is made from a secret recipe; however, it requires an ingredient that I am short of. I'd love it if you'd go and bring me back some peat of $eaux$. Make sure the peat is of fine quality.]
+
+}
+
+// HASH_VALUE BAE2E95754FBD107
+CWTH02_DIALOG_REWARD ()
+{
+		cwth02_dialog_reward	[Very good, I should have enough to supply me for a while. Many Trykettes will think you're a hero. Take this, thank you.]
+
+}
+
+// HASH_VALUE B225526FA2DAB15A
+CWTH02_INSTRUCTIONS (place city, bot coiffeur, bot player)
+{
+		cwth02_instructions	[Ah, you are back, $player$. I understand the hairdresser of $city$, $coiffeur$, needs help. You should go and see her.]
+
+}
+
+// HASH_VALUE 8404D19D86788C34
+CWTH02_STEP1_PHRASE (bot coiffeur, bot givervar)
+{
+		cwth02_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 92F7EDB60BE3547D
+CWTH02_TITLE (bot giver)
+{
+		cwth02_title	[Hair dye]
+
+}
+
+// HASH_VALUE 792533A2FE542649
+CWTH03_DESC (bot giver, bot supplier)
+{
+		cwth03_desc	[$supplier$ needs some roots to deliver to the Matis.]
+
+}
+
+// HASH_VALUE E914ADC031137EDF
+CWTH03_DIALOG_REWARD ()
+{
+		cwth03_dialog_reward	[Thank you, these roots will do nicely! I always try to avoid the anger of disgruntled Matis craftsmen... They scare me...]
+
+}
+
+// HASH_VALUE C5EA9F3E380F286D
+CWTH03_DIALOG_SUPPLIER (faction corsaires)
+{
+		cwth03_dialog_supplier	[Hello, good to see you. I really need to gather some roots for a delivery that I have to make for the Matis. And they aren't very flexible when it comes to delays in delivery... If you could bring some to me you would be doing me a great service, as I cannot leave here at this time. You can find the roots north of the $corsaires$ camp. Make sure they are of choice quality, I can't afford to deliver low-quality materials to my customers, especially the Matis....]
+
+}
+
+// HASH_VALUE 40472F283E48C8D1
+CWTH03_INSTRUCTIONS (bot supplier)
+{
+		cwth03_instructions	[Ah, it's you again, good to see you. $supplier$ needs some help. You should go see her.]
+
+}
+
+// HASH_VALUE 8403E1A349E9A444
+CWTH03_STEP1_PHRASE (bot supplier, bot givervar)
+{
+		cwth03_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE CFBDB660DDB37885
+CWTH03_TITLE (bot giver)
+{
+		cwth03_title	[Roots for a delivery]
+
+}
+
+// HASH_VALUE 2BEA4F6FFBBA7E25
+CWZC01_DESC (bot giver, bot intendant)
+{
+		cwzc01_desc	[$intendant$ is in need of boots.]
+
+}
+
+// HASH_VALUE A5FDE1229BB06E02
+CWZC01_DIALOG_INTENDANT ()
+{
+		cwzc01_dialog_intendant	[You are a crafter? Then I'm happy to see you. I'm sure you know that we, Zoraïs, are committed to the protection of Atys. There is a scourge that eats away and corrupts everything it touches. This is the Goo. We are trying to study it but to protect ourselves when we're in infected lands we need strong boots. As a crafter, you will be doing us a great service if you will provide us with some boots.]
+
+}
+
+// HASH_VALUE E17D2B9B57D1AD8E
+CWZC01_DIALOG_REWARD ()
+{
+		cwzc01_dialog_reward	[Ah, that's great. With these we can continue our studies. Thank you very much.]
+
+}
+
+// HASH_VALUE D7459F422D2A1558
+CWZC01_INSTRUCTIONS (bot intendant, bot player)
+{
+		cwzc01_instructions	[Hello $player$. If you have any crafting skills you should go see $intendant$. I think she might well need your services.]
+
+}
+
+// HASH_VALUE 4052AB93EC481D6D
+CWZC01_STEP1_PHRASE (bot intendant, bot givervar)
+{
+		cwzc01_step1_phrase	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE F4751E107AA9F5CF
+CWZC01_STEP2_OVERLOAD ()
+{
+		cwzc01_step2_overload	[Craft 5 pairs of light boots of any race (basic plan) of at least quality 10]
+
+}
+
+// HASH_VALUE 718D33ED1E4E2787
+CWZC01_STEP3_OVERLOAD (bot intendant)
+{
+		cwzc01_step3_overload	[Give the boots to $intendant$]
+
+}
+
+// HASH_VALUE 169E9783796463E3
+CWZC01_TITLE (bot giver)
+{
+		cwzc01_title	[Boots for studying the Goo]
+
+}
+
+// HASH_VALUE 4AD183E4587B20DA
+CWZC02_DESC (bot giver, place city)
+{
+		cwzc02_desc	[The city of $city$ needs maces to equip its apprentice warriors.]
+
+}
+
+// HASH_VALUE A4A0EE462E396F0B
+CWZC02_DIALOG_CHEF (faction tribu)
+{
+		cwzc02_dialog_chef	[Hello. Hmmm, I don't know who told you about this, but if you really are a crafter I may need your skills. The Kitins are still here and we constantly need new recruits. Now these new recruits need weapons training, and we are starting to run out of weapons, because these new recruits just don't stop breaking them. Do you think you can make us some?{break}You can't make them? Ah, that's inconvenient. Maybe the people of $tribu$ will be willing to teach you how, as they are specialized in the craft. You should go see them.]
+
+}
+
+// HASH_VALUE B544823C2B2B1EF7
+CWZC02_DIALOG_CHEF_TRIBU (place chutes)
+{
+		cwzc02_dialog_chef_tribu	[Well... I can teach you how to make training weapons, yes. However, knowledge comes at a price. Go meditate in the $chutes$ area. Bring me proof that you have been there and I will teach you what you asked for.]
+
+}
+
+// HASH_VALUE 6816B895020239EB
+CWZC02_DIALOG_REWARD ()
+{
+		cwzc02_dialog_reward	[Hmmm, if you've found a pearl it's probably because you have spent enough time meditating under the waterfall. I think you deserve to be taught what you asked for.]
+
+}
+
+// HASH_VALUE C1874C37424CFDF6
+CWZC02_INSTRUCTIONS (bot chef)
+{
+		cwzc02_instructions	[Ah, you're back. I see that you are gifted. Go see $chef$, chief of the guard, I think you can be of use to him.]
+
+}
+
+// HASH_VALUE 0BDB0E89B85D4A3D
+CWZC02_REWARD_SYSMES ()
+{
+		cwzc02_reward_sysmes	[&AMB&You learn how to make training maces.]
+
+}
+
+// HASH_VALUE 22ECFDA89C930F75
+CWZC02_STEP1_PHRASE (bot chef)
+{
+		cwzc02_step1_phrase	[Hello, you need the help of a craftsman?]
+
+}
+
+// HASH_VALUE C79A392CB6845CD2
+CWZC02_STEP2_PHRASE (bot chef_tribu)
+{
+		cwzc02_step2_phrase	[Hello, can you teach me how to craft training weapons?]
+
+}
+
+// HASH_VALUE 97AB8CBA0EA9A943
+CWZC02_STEP3_OVERLOAD (place place_chute, place chutes)
+{
+		cwzc02_step3_overload	[Explore the $chutes$ and meditate]
+
+}
+
+// HASH_VALUE 8C06F98887061433
+CWZC02_STEP4_OVERLOAD ()
+{
+		cwzc02_step4_overload	[Meditate under the waterfall]
+
+}
+
+// HASH_VALUE F7E60BD5E13BE1FE
+CWZC02_STEP4_SUCCESS_SYSMES ()
+{
+		cwzc02_step4_success_sysmes	[&AMB&During your meditation, a purple pearl appears before you.]
+
+}
+
+// HASH_VALUE 5F7BB36157760D65
+CWZC02_TITLE (bot giver)
+{
+		cwzc02_title	[Maces for the apprentices (1/2)]
+
+}
+
+// HASH_VALUE 4AE183E4587B20DA
+CWZC03_DESC (bot giver, place city)
+{
+		cwzc03_desc	[The city of $city$ is in need of maces to equip its apprentice warriors.]
+
+}
+
+// HASH_VALUE CEB5C73099F73A71
+CWZC03_DIALOG_REWARD ()
+{
+		cwzc03_dialog_reward	[Eh, it's you again. Perfect, these weapons are quite suitable for the training of our new recruits.]
+
+}
+
+// HASH_VALUE E71411E280C9B049
+CWZC03_STEP1_ROLEPLAY_1 (item i1, int qt1, int qual1, place city)
+{
+		cwzc03_step1_roleplay_1	[Craft 5 two-handed maces for the apprentice warriors of $city$]
+
+}
+
+// HASH_VALUE 5F7BB36157860D66
+CWZC03_TITLE (bot giver)
+{
+		cwzc03_title	[Maces for the apprentices (2/2)]
+
+}
+
+// HASH_VALUE 27E9FC01CFFFB731
+CWZF01_DESC (bot giver, place city, bot givervar)
+{
+		cwzf01_desc	[$givervar$ needs moss for the mektoubs of the $city$ stables.]
+
+}
+
+// HASH_VALUE C118CE5C5F802097
+CWZF01_DIALOG_REWARD ()
+{
+		cwzf01_dialog_reward	[Thank you very much. With this my mektoubs have the best lot on all of Atys. Here take this, you have earned it.]
+
+}
+
+// HASH_VALUE 1F3C81F9AE464E62
+CWZF01_DIALOG_STABLEBOY (place eaux, creature_model slaveni)
+{
+		cwzf01_dialog_stableboy	[Hello. I could actually use a bit of help. For the comfort of my mektoubs, I usually put some moss in their barn. The problem is now that I am running out. If you could go and kill a few $slaveni$ for me, and bring me their moss, you would be doing me a big favor. You can find them around $eaux$]
+
+}
+
+// HASH_VALUE 585F772A3D9C3EEB
+CWZF01_INSTRUCTIONS (bot player, bot stableboy)
+{
+		cwzf01_instructions	[You have returned, $player$. You want to help this community? That's very good of you. Well, to make yourself useful, you should go see $stableboy$, I think he needs some help.]
+
+}
+
+// HASH_VALUE 28A3C77F6561E9E6
+CWZF01_OUTOFROOM_BOTCHAT ()
+{
+		cwzf01_outofroom_botchat	[Don't worry about it, here you go.]
+
+}
+
+// HASH_VALUE 8B6186DED318B8C7
+CWZF01_OUTOFROOM_MSG ()
+{
+		cwzf01_outofroom_msg	[&SYS&You don't have enough space in your inventory. Come back for the item when you have made more space.]
+
+}
+
+// HASH_VALUE CBAF0696D10A17FE
+CWZF01_OUTOFROOM_OVERLOAD (bot stableboy)
+{
+		cwzf01_outofroom_overload	[Make room in your inventory before coming back for the item.]
+
+}
+
+// HASH_VALUE 0C4EF75650C3AAD3
+CWZF01_OUTOFROOM_PHRASE (bot stableboy)
+{
+		cwzf01_outofroom_phrase	[I didn't have enough room to take the item before]
+
+}
+
+// HASH_VALUE 1914E267C0995584
+CWZF01_STEP1_OVERLOAD (bot stableboy, bot givervar)
+{
+		cwzf01_step1_overload	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 4F559B402F5FC578
+CWZF01_TITLE (bot giver)
+{
+		cwzf01_title	[Moss for the stables]
+
+}
+
+// HASH_VALUE 3EE46FD71E85FED3
+CWZF02_DESC (bot giver)
+{
+		cwzf02_desc	[The Kitins are back in the region. Show them they are not welcome.]
+
+}
+
+// HASH_VALUE AE7B30BA205C512F
+CWZF02_DIALOG_CHEF (place cite)
+{
+		cwzf02_dialog_chef	[Hello. You have come at a grave time, my friend. The Kitins are back, there are actually some right here in $cite$. They aren't the aggressive type, but their presence is a bad sign. We must show them that we can defend ourselves and that they are not welcome in this region. So I ask all homins who wish to serve Atys to participate in the war effort. Go and kill some of them to show them that hominkind still has something to say.]
+
+}
+
+// HASH_VALUE A8DE1745D9BCC959
+CWZF02_DIALOG_REWARD ()
+{
+		cwzf02_dialog_reward	[Well, you did a fine job. Don't hesitate to annihilate any Kitins you meet. If there are fewer of them, their threat will be less severe. Hold on to this, you deserve it.]
+
+}
+
+// HASH_VALUE 0CAAC8570EF5CC4C
+CWZF02_INSTRUCTIONS (bot chef, bot player)
+{
+		cwzf02_instructions	[$player$, good to see you. $chef$, chief of the guard needs a hand. Go see him, he'll tell you more.]
+
+}
+
+// HASH_VALUE 6A4E18417C214505
+CWZF02_STEP1_OVERLOAD (bot chef, bot givervar)
+{
+		cwzf02_step1_overload	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 580C30A01E690D29
+CWZF02_STEP3_PHRASE (bot chef)
+{
+		cwzf02_step3_phrase	[I gave those Kitins a good lesson]
+
+}
+
+// HASH_VALUE 13A87138C018B56E
+CWZF02_TITLE (bot giver)
+{
+		cwzf02_title	[Repel the Kitin threat]
+
+}
+
+// HASH_VALUE 43A61477AB38D010
+CWZF03_DESC (bot giver, place city, faction tribu)
+{
+		cwzf03_desc	[The city of $city$ needs you to deliver a package to the $tribu$ tribe.]
+
+}
+
+// HASH_VALUE 9355F75C48E123A9
+CWZF03_DIALOG_ICON_WELCOMER (place chutes)
+{
+		cwzf03_dialog_icon_welcomer	[Ah thank you very much. I was hoping this delivery would come. We craftsmen are very dependent on suppliers. You seem to be skilled in combat, however. Some of our scouts have reported the presence of abnormal creatures near $chutes$. If you have time to conduct a small survey you'll be doing us a favor. Now that we have received this delivery, we are too busy to take care of it ourselves.]
+
+}
+
+// HASH_VALUE FAE82ACA522B6437
+CWZF03_DIALOG_ICON_WELCOMER_GOO (place chutes, place city, bot intendant)
+{
+		cwzf03_dialog_icon_welcomer_goo	[What?! You are saying there was a Goo-infected animal in the $chutes$ region?! This sounds very worrying. You must notify the $city$ authorities immediately. Go see $intendant$, a city official, he must be notified.]
+
+}
+
+// HASH_VALUE 4A71AF2661971126
+CWZF03_DIALOG_REWARD (place cite)
+{
+		cwzf03_dialog_reward	[What are you telling me?! A Goo-infested creature in $cite$?! This is of the utmost importance. Thank you for your information, the authorities will probably conduct an inquiry. Now, if only all homins could be as vigilant as you....]
+
+}
+
+// HASH_VALUE 4EAC44A842AE7256
+CWZF03_DIALOG_SUPPLIER (faction tribu)
+{
+		cwzf03_dialog_supplier	[Ah, you are right on time. I need to deliver these raw materials to the $tribu$ tribe, but I can't leave here now. If you could do this for me I will consider it a great favor.]
+
+}
+
+// HASH_VALUE 0C779E21D07D0005
+CWZF03_INSTRUCTIONS (bot chef, bot supplier)
+{
+		cwzf03_instructions	[$chef$ tells me that you have carried out your mission. I knew we could trust you. Now, it happens that $supplier$ needs help. If you have time you should go and see him.]
+
+}
+
+// HASH_VALUE 87680670BE0E3052
+CWZF03_STEP1_OVERLOAD (bot supplier, bot givervar)
+{
+		cwzf03_step1_overload	[Hello, $givervar$ sends me to help you]
+
+}
+
+// HASH_VALUE 62A19BB48F8ECF70
+CWZF03_STEP3_OVERLOAD (place place, place chutes)
+{
+		cwzf03_step3_overload	[Survey the $chutes$ and look for signs of abnormal creatures]
+
+}
+
+// HASH_VALUE D5E05DCEFA78E0AA
+CWZF03_STEP4_FAIL_SYSMES ()
+{
+		cwzf03_step4_fail_sysmes	[&AMB&You have found no signs. Come back later.]
+
+}
+
+// HASH_VALUE F6642178E7D64138
+CWZF03_STEP4_OVERLOAD (bot icon_welcomer)
+{
+		cwzf03_step4_overload	[Kill the sick animal and bring proof to $icon_welcomer$]
+
+}
+
+// HASH_VALUE EF3399885BBC1997
+CWZF03_STEP4_SUCCESS_SYSMES ()
+{
+		cwzf03_step4_success_sysmes	[&AMB&You find traces of Goo on the corpse.]
+
+}
+
+// HASH_VALUE 302856C3C3EE9309
+CWZF03_TITLE (bot giver, faction tribu)
+{
+		cwzf03_title	[A delivery for $tribu$]
+
+}
+
+// HASH_VALUE 2A78161BCDB0CCE2
+CWZH01_DESC (bot giver, place escarpement, bot vieux)
+{
+		cwzh01_desc	[$vieux$ needs some moss. Go look for him in the area of $escarpement$.]
+
+}
+
+// HASH_VALUE DEBA7AA73CABA000
+CWZH01_DIALOG_REWARD ()
+{
+		cwzh01_dialog_reward	[Perfect, perfect. I'll be able to achieve the highest plane of thinking thanks to you. How I do it? Hmmm, you are a little young for me to explain. Why don't you come back in a few centuries? Hahahaha! Here, for you, you have earned it.]
+
+}
+
+// HASH_VALUE 39449F43296BF076
+CWZH01_DIALOG_VIEUX (place escarpement, bot givervar)
+{
+		cwzh01_dialog_vieux	[Hmmm... What do you want young homin? Ah, $givervar$ sends you? Well, since you are here now, you may actually be able to help.{break}You see, in order to raise my mind to the highest planes of Kami thought, I sometimes get help from some... plants. I need some more but unfortunately I am too old to go and find them myself. You are young and strong, you should be able to do it without problem. You can find the moss I need near the $escarpement$]
+
+}
+
+// HASH_VALUE A0F18AA19363181F
+CWZH01_INSTRUCTIONS (place place_vieux, bot player)
+{
+		cwzh01_instructions	[Good day $player$. There is an old, slightly mad Zoraï who often meditates near a tree in the $place_vieux$. You should go talk to him.]
+
+}
+
+// HASH_VALUE F6C46767A6945D64
+CWZH01_STEP1_PHRASE (bot vieux)
+{
+		cwzh01_step1_phrase	[Hello. You are in need of help?]
+
+}
+
+// HASH_VALUE A99C31D83790E96C
+CWZH01_TITLE (bot giver)
+{
+		cwzh01_title	[Moss for the old Zoraï]
+
+}
+
+// HASH_VALUE D33472CA67E7144C
+CWZH02_DESC (bot giver, bot jardinier)
+{
+		cwzh02_desc	[$jardinier$, gardener of Zora, needs some fertilizer.]
+
+}
+
+// HASH_VALUE 6A8BFCF501294104
+CWZH02_DIALOG_JARDINIER (place mare)
+{
+		cwzh02_dialog_jardinier	[Ah hello, I am happy to see you. I am struggling to get my plants to grow. But I really need to fertilize them. It's a bit embarrassing to ask you this... but could you bring me... some mektoub dung...? I could ask the groom, but ever since I told him to clean the stables he doesn't want to sell it to me. You should look around $mare$, that's where you will most probably find some.]
+
+}
+
+// HASH_VALUE 725AF0590BDB9B21
+CWZH02_DIALOG_REWARD ()
+{
+		cwzh02_dialog_reward	[Very good. This dung is perfect; my plants will grow well with this. Thank you very much.]
+
+}
+
+// HASH_VALUE FF55DCF80FD588D3
+CWZH02_INSTRUCTIONS (place city, bot jardinier)
+{
+		cwzh02_instructions	[Good to see you. I think $jardinier$, gardener of $city$ could use some help.]
+
+}
+
+// HASH_VALUE 06794DB48BBB97DD
+CWZH02_STEP1_PHRASE (bot jardinier, bot givervar)
+{
+		cwzh02_step1_phrase	[Hello. $givervar$ sends me]
+
+}
+
+// HASH_VALUE F6D650ED543A1E4D
+CWZH02_TITLE (bot giver)
+{
+		cwzh02_title	[Fertilizer for the Zora gardens]
+
+}
+
+// HASH_VALUE C5282E5D4CF921E8
+CWZH03_DESC (bot giver, bot bijoutier)
+{
+		cwzh03_desc	[$bijoutier$ needs pearls for making jewelry.]
+
+}
+
+// HASH_VALUE 0883E56C72D55C2D
+CWZH03_DIALOG_BIJOUTIER (place chutes)
+{
+		cwzh03_dialog_bijoutier	[Ah, I knew that telling her would bring quick help. You see, a rich client wants to order some enchanted jewelry from me. These jewels are very special the can only be made with the pearls unique to the $chutes$. I can't complete the order unless you bring me enough of them. Make sure they are of choice quality, otherwise I cannot use them.]
+
+}
+
+// HASH_VALUE 3E81A45463CD21D3
+CWZH03_DIALOG_REWARD ()
+{
+		cwzh03_dialog_reward	[Thank you very much. These pearls are magnificent! My client will be delighted.]
+
+}
+
+// HASH_VALUE 251459038E5049AB
+CWZH03_INSTRUCTIONS (bot bijoutier, bot player)
+{
+		cwzh03_instructions	[Ah, $player$, good that you're here. My friend $bijoutier$ is a jeweler. He came to me saying that he was in desperate need of raw materials. Please, could you go see him?]
+
+}
+
+// HASH_VALUE 067965C14D3AB7D5
+CWZH03_STEP1_PHRASE (bot bijoutier, bot givervar)
+{
+		cwzh03_step1_phrase	[Hello. $givervar$ sends me]
+
+}
+
+// HASH_VALUE D45812AC75138D35
+CWZH03_TITLE (bot giver)
+{
+		cwzh03_title	[Pearls for the jeweler]
+
+}
+
 // HASH_VALUE C4BC03AD1FCC5173
 DAVAE_CITY_WELCOMER_1_P_T2_WELCOMER (bot givervar)
 {
