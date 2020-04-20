@@ -52198,670 +52198,123 @@ R_06_06_P_T2_DEBRIEF (bot givervar)
 
 }
 
-// HASH_VALUE 7292541DE0620584
-R_06_08_ASK_REPORT ()
-{
-		r_06_08_ask_report	[Ah ? Montre-moi ça.]
-
-}
-
-// HASH_VALUE AA6028FB796940F9
-R_06_08_DONT_LIE ()
-{
-	( self.gender = male )
-		r_06_08_dont_lie_m	[Ne me mens pas ! Retournes-y et vite ! Je n'ai pas besoin d'avoir un homin inutile dans les jambes !]
-
-	( self.gender = female )
-		r_06_08_dont_lie_f	[Ne me mens pas ! Retournes-y et vite ! Je n'ai pas besoin d'avoir une homin inutile dans les jambes !]
-
-}
-
-// HASH_VALUE CC1D1580E6A74D11
-R_06_08_FINISH ()
-{
-		r_06_08_finish	[Félicitations ! Grâce à toi, nous avons fait un pas dans la connaissance des kinchers.  Voici un cube qui contient de précieuses informations !]
-
-}
-
-// HASH_VALUE 08E0B01E2B87704E
-R_06_08_HAVE_REPORT_ACTION (bot givervar, bot givertask)
-{
-		r_06_08_have_report_action	[J'ai le rapport de $givertask$.]
-
-}
-
-// HASH_VALUE B360A75F7C3C22F1
-R_06_08_INTRO (bot givertask)
-{
-	( self.gender = male )
-		r_06_08_intro_m	[Oren Pyr homin ! Tu es au courant du désastre ? Je suis hors de moi ! Ces satanés kinchers ont encore fait une razzia complète dans un couloir et ils ont blessé quatre de mes homins ! Notre méconnaissance des kitins joue contre nous. Nous devons en apprendre plus sur eux afin de mieux les combattre, pour que ceci ne se reproduise plus.\n
-			Veux-tu bien aller trouver $givertask$, la spécialiste des Kinchers qui se trouve dans les Lagons de Loria, pour en apprendre plus sur eux, puis revenir me faire ton rapport ? Elle a toujours besoin d'aide, elle ne refusera pas.]
-
-	( self.gender = female )
-		r_06_08_intro_f	[Oren Pyr homine ! Tu es au courant du désastre ? Je suis hors de moi ! Ces satanés kinchers ont encore fait une razzia complète dans un couloir et ils ont blessé quatre de mes homins ! Notre méconnaissance des kitins joue contre nous. Nous devons en apprendre plus sur eux afin de mieux les combattre, pour que ceci ne se reproduise plus.\n
-			Veux-tu bien aller trouver $givertask$, la spécialiste des Kinchers qui se trouve dans les Lagons de Loria, pour en apprendre plus sur eux, puis revenir me faire ton rapport ? Elle a toujours besoin d'aide, elle ne refusera pas.]
-
-}
-
-// HASH_VALUE B4C85E6CF981356D
-R_06_08_I_DONT_HAVE_FINISHED ()
-{
-		r_06_08_i_dont_have_finished	[Euh, et bien, c'est que...]
-
-}
-
-// HASH_VALUE D651DD382A08EBF4
-R_06_08_I_HAVE_FINISHED ()
-{
-		r_06_08_i_have_finished	[Ma foi... Intéressante !]
-
-}
-
-// HASH_VALUE 4FC95E348116BDC4
-R_06_08_KITINIERE_DESC (bot giver)
-{
-		r_06_08_kitiniere_desc	[Tester les nouvelles connaissances sur les kinchers de la kitinière.]
-
-}
-
-// HASH_VALUE 6B0023C136DB7CD8
-R_06_08_KITINIERE_MARK_MP (bot r_06_08_kitinslair_mp)
-{
-		r_06_08_kitiniere_mark_mp	[Marquer la source]
-
-}
-
-// HASH_VALUE C4812B35A93A248C
-R_06_08_KITINIERE_TITLE (bot giver)
-{
-		r_06_08_kitiniere_title	[Les kinchers dans la kitinière.]
-
-}
-
-// HASH_VALUE BE4A7B27764CA768
-R_06_08_LORIA_ARE_YOU_FINE (bot givervar)
-{
-		r_06_08_loria_are_you_fine	[Vous allez bien $givervar$ ?]
-
-}
-
-// HASH_VALUE B8A01F74D2A81C04
-R_06_08_LORIA_CAN_YOU_REPEAT ()
-{
-		r_06_08_loria_can_you_repeat	[Tu peux réexpliquer s'il te plait ?]
-
-}
-
-// HASH_VALUE 8333692C14619CDF
-R_06_08_LORIA_DESC (bot giver)
-{
-		r_06_08_loria_desc	[En savoir plus sur le marquage des ressources par les kinchers.]
-
-}
-
-// HASH_VALUE D8E0592C148AA478
-R_06_08_LORIA_DONT_KNOW_ANYTHING ()
-{
-		r_06_08_loria_dont_know_anything	[Si si, je sais que ça fait mal quand ça tape...]
-
-}
-
-// HASH_VALUE 6A0A20292B2DBB90
-R_06_08_LORIA_GIVE_ME_PHIALS ()
-{
-		r_06_08_loria_give_me_phials	[Bien bien bien... Passe-moi tout ça.]
-
-}
-
-// HASH_VALUE F2A4BD62330B8D3A
-R_06_08_LORIA_I_AM (bot givertask, bot player)
-{
-		r_06_08_loria_i_am	[Je suis $player$ et $givertask$ m'a dit que vous pourriez avoir besoin de moi.]
-
-}
-
-// HASH_VALUE 044FE17A7234A43B
-R_06_08_LORIA_OBJ_TALK_TO_MP (bot marqued_mp_1)
-{
-		r_06_08_loria_obj_talk_to_mp	[Prélevez les matières marquées sur la source.]
-
-}
-
-// HASH_VALUE FA3BCAE375A011D3
-R_06_08_LORIA_OBJ_VISIT_MP (place gerder_passage_1, item phial, creature_model gerder)
-{
-		r_06_08_loria_obj_visit_mp	[Equipez-vous d'une $phial$ et prélevez le long du chemin de $gerder$ des échantillons des sources marquées.\n
-			\n
-			(Attention ! Toutes les sources ne sont pas marquées, si équiper d'une fiole et prêt de la source rien ne se passe, poursuivez pour en trouvez une autre)]
-
-}
-
-// HASH_VALUE 1877D4B2CFAF4F8C
-R_06_08_LORIA_PASSAGE_2 ()
-{
-		r_06_08_loria_passage_2	[Passage 2]
-
-}
-
-// HASH_VALUE 191E9D4F633C3FE6
-R_06_08_LORIA_REPEAT_OBJ (creature_model gerder, place gerder_food)
-{
-		r_06_08_loria_repeat_obj	[Bien sûr !\n
-			\n
-			Il faut que tu ailles trouver $gerder$ le Kincher qui sème la terreur dans la région. Attends à $gerder_food$ et il viendra à toi, observe-le et suis-le, tu verras qu'il marque certaines matières premières sur son passage.{break}Récolte les matières qu'il marque, mais fais bien attention, il ne marque pas toutes celles qui sont sur son passage. Quand tu auras ces matières, tue-le.]
-
-}
-
-// HASH_VALUE ECD29EE87CDDC9B5
-R_06_08_LORIA_RETURN_KITINLAIR (bot givertask)
-{
-		r_06_08_loria_return_kitinlair	[*Sourit* Pas mal ! Apporte ce flacon et ce rapport à $givertask$. Elle va adorer ! *Grimace de douleur* Ah... Que ça fait mal...]
-
-}
-
-// HASH_VALUE A8F1C3086E273722
-R_06_08_LORIA_TALK_TO_GIVER_1 (bot givervar)
-{
-		r_06_08_loria_talk_to_giver_1	[Allez voir $givervar$.]
-
-}
-
-// HASH_VALUE AD1E1B6C06E0DB66
-R_06_08_LORIA_TALK_TO_MP (bot marqued_mp_1)
-{
-		r_06_08_loria_talk_to_mp	[Prélevez les matières marquées.]
-
-}
-
-// HASH_VALUE 882A10B1C2AC6FDA
-R_06_08_LORIA_TASK_FINISHED_ACTION (bot givervar)
-{
-		r_06_08_loria_task_finished_action	[Voilà ce que tu voulais !]
-
-}
-
-// HASH_VALUE 466D3BD0C3D03B8A
-R_06_08_LORIA_TITLE (bot giver)
-{
-		r_06_08_loria_title	[Le marquage des ressources.]
-
-}
-
-// HASH_VALUE AEE2B83F30212DB7
-R_06_08_LORIA_WAITING_FOR_YOU ()
-{
-		r_06_08_loria_waiting_for_you	[Une fois tout ça accompli, reviens me voir le plus vite possible. Allez, ne perds pas de temps !]
-
-}
-
-// HASH_VALUE 94749E2078F3DF43
-R_06_08_LORIA_WAIT_AND_TARGET_1 (creature_model gerder)
-{
-		r_06_08_loria_wait_and_target_1	[Attendez la venue de $gerder$ et ciblez-le.]
-
-}
-
-// HASH_VALUE 451B7C8B8A7C58D3
-R_06_08_LORIA_WHAT_KNOW_ABOUT_KITINS ()
-{
-		r_06_08_loria_what_know_about_kitins	[*Rit* ! Je pense plutôt que c'est elle qui a besoin de moi ! Mais ce n'est pas demain qu'elle l'avouera ! Mais puisque tu es là, autant que tu profites de mon enseignement, n'est-ce pas ? Je parie que tu ne t'y connais pas en kinchers, pas vrai ?]
-
-}
-
-// HASH_VALUE 5028FA7E396BFCF8
-R_06_08_LORIA_WHAT_NEED_TODO ()
-{
-	( self.gender = male )
-		r_06_08_loria_what_need_todo_m	[T'es drôle, tu sais ? *Rit puis tousse* \n
-			Arrête de me faire rire, j'ai été transpercée par un dard de kincher et ma plaie s'ouvre quand je ris... *Pousse un petit cri de douleur* \n
-			Il y en a beaucoup qui pensent qu'observer les kinchers c'est rester assis à les regarder en buvant de la bière de chez Ba'Naer. Mais oui ! Et c'est comme ça que je me suis presque fait arracher le bras à l'âge de 12 ans ! {break}Mon p'tit, prépares-toi à voir ce qu'est la vraie observation de kinchers. Ici tu es aux Lagons de Loria, une des régions les plus dangereuses d'Atys. Et c'est le lieu idéal pour cela. {break}Un kincher du nom de Gerder se ballade dans la zone, il vient du sud puis fait des allers-retours entre l'est et l'ouest. Je te montre sur la carte l'endroit à l'Est où il a l'habitude de s'arrêter.\n
-			Va te poser là-bas et attends qu'il pointe son dard. Ensuite, suis-le ! {break}Tout le long de son parcours il y a des sources qu'il marque avec une substance spéciale. J'en ai compté douze en tout. Ce qui serait vraiment génial, c'est que tu me récupères 4 échantillons de ces matières marquées dans des fioles que je vais te donner. Fais gaffe, il ne les marque pas toutes, donc ne t'étonnes pas si tu trouves une source mais que tu ne puisses pas récupérer d'échantillon. Et n'oublie surtout pas d'avoir la fiole à la main, sinon ça sert à rien !]
-
-	( self.gender = female )
-		r_06_08_loria_what_need_todo_f	[T'es drôle, tu sais ? *Rit puis tousse* \n
-			Arrête de me faire rire, j'ai été transpercée par un dard de kincher et ma plaie s'ouvre quand je ris... *Pousse un petit cri de douleur* \n
-			Il y en a beaucoup qui pensent qu'observer les kinchers c'est rester assis à les regarder en buvant de la bière de chez Ba'Naer. Mais oui ! Et c'est comme ça que je me suis presque fait arracher le bras à l'âge de 12 ans ! {break}Ma p'tite, prépares-toi à voir ce qu'est la vraie observation de kinchers. Ici tu es aux Lagons de Loria, une des régions les plus dangereuses d'Atys. Et c'est le lieu idéal pour cela. {break}Un kincher du nom de Gerder se ballade dans la zone, il vient du sud puis fait des allers-retours entre l'est et l'ouest. Je te montre sur la carte l'endroit à l'Est où il a l'habitude de s'arrêter.\n
-			Va te poser là-bas et attends qu'il pointe son dard. Ensuite, suis-le ! {break}Tout le long de son parcours il y a des sources qu'il marque avec une substance spéciale. J'en ai compté douze en tout. Ce qui serait vraiment génial, c'est que tu me récupères 4 échantillons de ces matières marquées dans des fioles que je vais te donner. Fais gaffe, il ne les marque pas toutes, donc ne t'étonnes pas si tu trouves une source mais que tu ne puisses pas récupérer d'échantillon. Et n'oublie surtout pas d'avoir la fiole à la main, sinon ça sert à rien !]
-
-}
-
-// HASH_VALUE 8036B99D11070405
-R_06_08_LORIA_WHO_ARE_YOU ()
-{
-	( self.gender = male )
-		r_06_08_loria_who_are_you_m	[Lordoy l'ami ! Pas tellement, non. Les kinchers ne sont pas passés loin cette fois ! Hum... Au fait, t'es qui, toi ? Et comment tu connais mon nom ?]
-
-	( self.gender = female )
-		r_06_08_loria_who_are_you_f	[Lordoy l'amie ! Pas tellement, non. Les kinchers ne sont pas passés loin cette fois ! Hum... Au fait, t'es qui, toi ? Et comment tu connais mon nom ?]
-
-}
-
-// HASH_VALUE 32A77814DCD19D54
-R_06_08_LORIA_YES_FINE ()
-{
-		r_06_08_loria_yes_fine	[Ouais, ouais, ça va... Il ne m'a pas loupée, celui d'hier ! J'ai failli y laisser un orteil ! Je disais donc, quand tu auras récolté les 4 échantillons, tue Gerder. \n
-			 Non, pas pour le disséquer... Perds pas ton temps, y a rien à voir dedans... C'est juste pour le plaisir de l'entendre pousser un cri de détresse en s'écroulant par terre *Rire sadique*. Bon, tu as tout compris ?]
-
-}
-
 /* OLD VALUE : [
-	R_06_08_MIS_DESC (bot giver, place crystabell)
+	
+	R_06_08_MIS_DESC (bot giver)
 	{
-			r_06_08_mis_desc	[Le chef des gardes de $crystabell$ est toujours en quête d'informations conçernant les kitins : vous allez partir en reconnaissance afin de localiser des chasseurs de l'Essaim.]
+			r_06_08_mis_desc	[L'étude des kinchers.]
 	
 	}
 	
 ] */
 // Parameter list changed.
 // Clause 0 : text changed.
-// HASH_VALUE E2F09E19379CED03
-R_06_08_MIS_DESC (bot giver)
+// HASH_VALUE 463351CD12DCD765
+R_06_08_MIS_DESC (bot giver, place crystabell)
 {
-		r_06_08_mis_desc	[L'étude des kinchers.]
+		r_06_08_mis_desc	[Le chef des gardes de $crystabell$ est toujours en quête d'informations conçernant les kitins : vous allez partir en reconnaissance afin de localiser des chasseurs de l'Essaim.]
 
 }
 
 /* OLD VALUE : [
+	
 	R_06_08_MIS_TITLE (bot giver)
 	{
-			r_06_08_mis_title	[Les Chasseurs de l'Essaim]
+			r_06_08_mis_title	[Les kinchers.]
 	
 	}
 	
 ] */
 // Clause 0 : text changed.
-// HASH_VALUE A21C5D0DDE9840E1
+// HASH_VALUE BDA5D7C582A2510B
 R_06_08_MIS_TITLE (bot giver)
 {
-		r_06_08_mis_title	[Les kinchers.]
+		r_06_08_mis_title	[Les Chasseurs de l'Essaim]
 
 }
 
-// HASH_VALUE D1DD121A53B1F6E1
-R_06_08_MOVE_TO_KL ()
+// HASH_VALUE D91A994BEA935DB0
+R_06_08_P_BC_DEBRIEF (race kincher)
 {
-		r_06_08_move_to_kl	[Et bien quoi ?! Qu'attends-tu pour y aller ?]
+		r_06_08_p_bc_debrief	[Vraiment ? Parfait, ces informations sont précieuses et nous permettent de mieux connaître notre ennemi. Je constate que vous vous êtes impliqué dans votre mission, je ne peux que vous féliciter ! Les honneurs sont une chose, mais vous méritez plus qu'une simple poignée de main. {break} Voici un cube d'ambre qui va vous révéler les connaissances que nous avons sur $kincher.pda$ $kincher.p$. Mais ce n'est pas tout, je vais vous apprendre une technique de combat particulièrement efficace, qui vous permettra de porter des coups dévastateurs. Attention toutefois à ne pas en abuser, car mêmes les meilleures armes ne peuvent résister longtemps sous le choc.]
 
 }
 
-// HASH_VALUE 50432493887E8222
-R_06_08_NO_I_CANT ()
+// HASH_VALUE C3F5590F46E95277
+R_06_08_P_LDF_INTRO (race kincher, place region_fount, place region_resting)
 {
-		r_06_08_no_i_cant	[Heu... ?]
+		r_06_08_p_ldf_intro	[Salut à vous ! Ainsi, vous venez me voir afin de faire vos preuves ! C'est rassurant de constater que des personnes se soucient de la sécurité de nos îlots. Je vais vous fournir l'occasion de montrer votre dévouement. Nous observons constamment les mouvements des kitins dans les régions avoisinantes afin de préparer les défenses en cas d'invasion. {break}Je suis particulièrement attentif au mouvement des $kincher.p$, les chasseurs de l'Essaim. Ces créatures traquent des proies pour nourrir la horde kitine, et elles sont particulièrement aggressives. Je veux que vous me fassiez un relevé de la présence des $kincher.p$ $region_resting.pr$ $region_resting$ et $region_fount.pr$ $region_fount$. {break}  Évidemment, si vous abattez quelques-unes de ces horreurs, ça n'en sera que mieux. Soyez prudent !]
 
 }
 
-// HASH_VALUE 7152CCD845AB9695
-R_06_08_READ_REPORT ()
+// HASH_VALUE 87FB69BEF531BC3D
+R_06_08_P_OVL_TARGET_1 (creature_model creature_target, place region_resting)
 {
-	( self.gender = male )
-		r_06_08_read_report_m	[Voyons voir ce que nous avons là... *Prend le flacon, parcourt le rapport rapidement et hoche la tête.*{break}C'est exactement ce qu'il nous fallait ! Bien, passons à la suite, homin.]
-
-	( self.gender = female )
-		r_06_08_read_report_f	[Voyons voir ce que nous avons là... *Prend le flacon, parcourt le rapport rapidement et hoche la tête.*{break}C'est exactement ce qu'il nous fallait ! Bien, passons à la suite, homine.]
+		r_06_08_p_ovl_target_1	[Allez dans $region_resting$ pour repérer $creature_target.ia$ $creature_target$]
 
 }
 
-// HASH_VALUE D29084AF8D23128D
-R_06_08_RITE_FINISHED_ACTION (bot givervar)
+// HASH_VALUE A7A11147DE6817A6
+R_06_08_P_T2_DEBRIEF (bot givervar, race kincher)
 {
-		r_06_08_rite_finished_action	[Me revoilà !]
-
-}
-
-// HASH_VALUE 6B8BA176E11D0BCB
-R_06_08_SO_WHAT ()
-{
-		r_06_08_so_what	[Alors, cette observation ?]
-
-}
-
-// HASH_VALUE 3EB2288E94D2274A
-R_06_08_THANKS ()
-{
-		r_06_08_thanks	[Merci !]
-
-}
-
-// HASH_VALUE 7FB0C54312077C3B
-R_06_08_WHAT_DO_ON_KL (bot player)
-{
-		r_06_08_what_do_on_kl	[*Montre le flacon à $player$*. Nous allons utiliser les matières marquées par Gerder pour attirer les kinchers dans un piège. Avec ce flacon, tu vas aller tout à l'Est où tu trouveras des matières premières.\n
-			Verse le contenu du flacon sur la source.\n
-			\n
-			Quand tu l'auras marquée, éloigne-toi et attends, tout en observant.\n
-			Si tout fonctionne comme prévu, tu verras un Grand Kincher accompagné de plus petits s'approcher de la source. Attaque le Grand Kincher et tue-le. Après reviens me voir pour me faire ton rapport. \n
-			Es-tu prêt ?]
-
-}
-
-// HASH_VALUE 83C228C3C0143141
-R_06_08_WHAT_DO_YOU_WAIT ()
-{
-		r_06_08_what_do_you_wait	[Tu n'as pas accompli ta mission ? Que fais-tu là alors ? Retournes-y et vite !]
-
-}
-
-// HASH_VALUE 60EAED6324663D67
-R_06_08_YES_I_CAN ()
-{
-		r_06_08_yes_i_can	[Oui, je suis prêt !]
-
-}
-
-// HASH_VALUE 811292B71195EA78
-R_06_09_ACTION_TALK_GIVERTASK (bot givertask)
-{
-		r_06_09_action_talk_givertask	[Bonjour !]
-
-}
-
-// HASH_VALUE 019D90EC92763316
-R_06_09_ANSW_1 (bot givervar, bot player)
-{
-		r_06_09_answ_1	[Je suis $player$ et c'est $givervar$ qui m'envoie pour en apprendre plus sur les kizoars.]
-
-}
-
-// HASH_VALUE 4AC679D3D4EFCF88
-R_06_09_ANSW_2 (bot givervar, bot player)
-{
-		r_06_09_answ_2	[Hé ! Calmez-vous ! *Parle plus fort* Je suis unehomine, je m'appelle $player$ et je viens vous voir de la part de $givervar$ !]
-
-}
-
-// HASH_VALUE C79ED884DB8256A4
-R_06_09_ANSW_3 ()
-{
-		r_06_09_answ_3	[Pas grand chose à vrai dire...]
-
-}
-
-// HASH_VALUE 3612A0594AF72A0A
-R_06_09_ANSW_5A ()
-{
-		r_06_09_answ_5a	[Oui, je dois tuer un kizoar différent des autres par continent. Que dois-je savoir d'autre ?]
-
-}
-
-// HASH_VALUE FD67A0AB5FE22150
-R_06_09_ANSW_5B ()
-{
-		r_06_09_answ_5b	[Rien du tout...]
-
-}
-
-// HASH_VALUE 584AB8824A033AC4
-R_06_09_ASK_REPORT (bot givertask)
-{
-		r_06_09_ask_report	[Ah, te voilà enfin ! J'espère que $givertask$ n'a pas été trop... enfin tu vois... Montre-moi donc ce rapport, je suis impatiente d'en prendre connaissance !]
-
-}
-
-// HASH_VALUE 5B0E2732F19FAA17
-R_06_09_DONT_LIE ()
-{
-		r_06_09_dont_lie	[Quelque chose dans ton regard me dit que tu mens ! Retourne donc chercher des kizoars dans la kitinière et reviens me dire s'ils sont eux aussi devenus agressifs !]
-
-}
-
-// HASH_VALUE DC55E9FCDDAF20FA
-R_06_09_DYN_CHAT_2 (bot givervar)
-{
-		r_06_09_dyn_chat_2	[*Fait un mouvement de recul et se met à crier* Ahhh ! Jena ! A l'aide !!! $givervar$ m'envoie un kitin pour qu'il me dévore ! *Hurlant de plus belle* A l'aide ! Au secours !]
-
-}
-
-// HASH_VALUE 85B1503CFB1D002F
-R_06_09_DYN_CHAT_3 (bot givertask, bot player)
-{
-		r_06_09_dyn_chat_3	[Ah, ah bon... Hem... *Se calme avant de toiser $player$*Bien, dans ce cas, je me présente : je m'appelle $givertask$ et je suis le plus grand, le plus illustre des spécialistes des Kizoars ! Et je suppose que vous venez apprendre une parcelle de mon immense savoir en ce domaine ? Dites-moi, que savez-vous sur les kizoars ?]
-
-}
-
-// HASH_VALUE 3F36DCA56F66C5BB
-R_06_09_DYN_CHAT_5 (bot player)
-{
-		r_06_09_dyn_chat_5	[J'aurais dû m'en douter... Bon, nous allons essayer de réparer ça ! Aimez-vous voyager, $player$ ? Parce que je vais devoir vous envoyer un peu partout dans le monde pour acquérir ces nouvelles connaissances ! Le kizoar est un migrateur, alors migrateur vous devrez devenir...{break}Vous verrez, c'est simple. Je vais vous confier 5 missions, une par continent. Pour chaque mission vous devrez vous rendre aux 6 positions indiquées sur la carte que je vous donnerai.\n
-			A chaque fois, vous trouverez un ou plusieurs kizoars. Observez-les bien. De temps à autres, nous en trouverez un qui attirera votre attention. Ce sont ces kizoars particuliers que vous devrez tuer. Basez-vous sur un kizoar à tuer par continent, ça me semble une estimation correcte. {break} Vous avez bien compris jusqu'ici ?]
-
-}
-
-// HASH_VALUE 17D45BB720E66C86
-R_06_09_DYN_CHAT_6 ()
-{
-		r_06_09_dyn_chat_6	[Il vous faut tuer un kizoar particulier : un kizoar contaminé par la goo. Mais attention, il n'est jamais au même endroit ! Cependant, il préfère certaines zones, celles qui sont mentionnées sur les cartes. A chaque fois, pour prouver vos exploits, vous devrez récupérer une aile de ce kizoar-là et me les apporter toutes les 5 quand vous aurez tout fini. Visitez les régions dans l'ordre que vous voulez.]
-
-}
-
-// HASH_VALUE 33CC5E659E9DDC8F
-R_06_09_FINISH ()
-{
-		r_06_09_finish	[C'est très inquiétant... Il va falloir observer tout cela et comprendre comment des kizoars à goo ont pu apparaître ainsi ! Il ne faudrait pas qu'une épidémie s'installe !]
-
-}
-
-// HASH_VALUE CD471E092AD0F3CA
-R_06_09_FYROS_DESC (bot giver)
-{
-		r_06_09_fyros_desc	[Etudier les kizoars du desert.]
-
-}
-
-// HASH_VALUE 1E2DCF8AB005CB48
-R_06_09_FYROS_TITLE (bot giver)
-{
-		r_06_09_fyros_title	[Les kizoars chez les fyros.]
-
-}
-
-// HASH_VALUE 5070786416C6856C
-R_06_09_GIVE_ME_PHIALS (bot player)
-{
-		r_06_09_give_me_phials	[*Mouvement de recul* Ahhh ! Jena, à l'aide ! Pitié, Ser Kizoar... Pitié !\n
-			*Reprend ses esprits* Oh, c'est vous, $player$ ? Je vois que vous avez les ailes ! Parfait... C'est parfait ! Donnez-les moi !]
-
-}
-
-// HASH_VALUE C36D482408EDC5F6
-R_06_09_HAVE_REPORT_ACTION (bot givervar)
-{
-		r_06_09_have_report_action	[Me revoilà ! J'ai appris quelque chose d'intéressant sur les kizoars.]
-
-}
-
-// HASH_VALUE ECF927A8A8E73940
-R_06_09_INTRO (bot givertask)
-{
-		r_06_09_intro	[Oren Pyr ! Entends-tu le bourdonnement des kizoars au loin ? Les kizoars m'intriguent, j'aimerais en apprendre plus sur eux... Je connais un homin qui est devenu spécialiste de cette race, il devait m'enseigner ses connaissances d'ailleurs. Mais pour cela, il faudrait que je parte d'ici et pour l'instant, je ne peux pas. Veux-tu m'aider, homine ? Va voir $givertask$, le spécialiste des kizoars, et offre-lui tes services ! Apprends pour moi puis reviens me faire ton rapport ! Par contre, attention, $givertask$ est assez... hum, tu verras bien...]
-
-}
-
-// HASH_VALUE 00AA9B017D92BDAC
-R_06_09_INTRO_GIVERTASK ()
-{
-		r_06_09_intro_givertask	[*Sursaute* Hum ? Oui, c'est pour quoi ?]
-
-}
-
-// HASH_VALUE 7B71D61A66366552
-R_06_09_I_DONT_HAVE_FINISHED ()
-{
-		r_06_09_i_dont_have_finished	[Qu'est-ce que je dois faire, déjà ?]
-
-}
-
-// HASH_VALUE F2E355BF6B966A57
-R_06_09_I_HAVE_FINISHED ()
-{
-		r_06_09_i_have_finished	[Oui, c'était vraiment trop facile ! Par contre, j'ai une mauvaise nouvelle : certains kizoars sont devenus agressifs !]
-
-}
-
-// HASH_VALUE 4D280BB5A99FF771
-R_06_09_MATIS_DESC (bot giver)
-{
-		r_06_09_matis_desc	[Etudier les kizoars de la forêt.]
-
-}
-
-// HASH_VALUE 202B078AB005CB3C
-R_06_09_MATIS_TITLE (bot giver)
-{
-		r_06_09_matis_title	[Les kizoars chez les matis.]
+		r_06_08_p_t2_debrief	[J'ai pu noter la présence des $kincher.p$.]
 
 }
 
 /* OLD VALUE : [
-	R_06_09_MIS_DESC (bot giver, place lieu_davae)
+	
+	R_06_09_MIS_DESC (bot giver)
 	{
-			r_06_09_mis_desc	[Les gardes de $lieu_davae$ envisagent d'étudier les Kitins de la région sud et cherchent de l'aide.]
+			r_06_09_mis_desc	[L'étude des kizoars.]
 	
 	}
 	
 ] */
 // Parameter list changed.
 // Clause 0 : text changed.
-// HASH_VALUE 22C182257A9C35BE
-R_06_09_MIS_DESC (bot giver)
+// HASH_VALUE 3AEE7ED46AF2DB39
+R_06_09_MIS_DESC (bot giver, place lieu_davae)
 {
-		r_06_09_mis_desc	[L'étude des kizoars.]
+		r_06_09_mis_desc	[Les gardes de $lieu_davae$ envisagent d'étudier les Kitins de la région sud et cherchent de l'aide.]
 
 }
 
 /* OLD VALUE : [
-	R_06_09_MIS_TITLE (bot giver, race race_kizoar)
+	
+	R_06_09_MIS_TITLE (bot giver)
 	{
-			r_06_09_mis_title	[L'étude des $race_kizoar.p$]
+			r_06_09_mis_title	[Les kizoars.]
 	
 	}
 	
 ] */
 // Parameter list changed.
 // Clause 0 : text changed.
-// HASH_VALUE E5AC8D191EB62BE2
-R_06_09_MIS_TITLE (bot giver)
+// HASH_VALUE C9E343617278DB32
+R_06_09_MIS_TITLE (bot giver, race race_kizoar)
 {
-		r_06_09_mis_title	[Les kizoars.]
+		r_06_09_mis_title	[L'étude des $race_kizoar.p$]
 
 }
 
-// HASH_VALUE BC96340224350B79
-R_06_09_MOVE_TO_KL ()
+// HASH_VALUE 63DCB2755F5EF978
+R_06_09_P_BC_DEBRIEF (race race_kizoar)
 {
-		r_06_09_move_to_kl	[Encore là ?! Mais dépêche-toi donc un peu !]
+		r_06_09_p_bc_debrief	[Très bien ! Nous allons maintenant pouvoir procéder aux tests, cela prendra du temps. Cela dit, vous avez parfaitement remplie votre part du contrat, et la suite des opération ne vous concerne pas.{break}Donc comme promis, je vais vous apprendre une technique de défense appréciée des magiciens combattants. Prenez également ce cube d'ambre, il contient des informations sur les $race_kizoar.p$.]
 
 }
 
-// HASH_VALUE 50732917F48798F8
-R_06_09_NO_I_CANT ()
+// HASH_VALUE 838E0C51B3832C7F
+R_06_09_P_BC_RAMENER_MP (race race_kizoar)
 {
-		r_06_09_no_i_cant	[Et bien c'est que, euh...]
+		r_06_09_p_bc_ramener_mp	[Je vois que vous avez fait une bonne prise. Regardez bien ces mandibules : on peut y observer de fines rainures dues à l'usure. Il parait évident que les mandibules de $race_kizoar.p$ n'ont pas pour première vocation de servir d'armes, mais d'outils d'extraction.{break}Maintenant, il serait bon de savoir quels types de matériaux ces créatures extraient. Nous devons faire des tests : ramenez moi un échantillon de chacune des grandes familles de matières premières.{break}Peu importe leur provenance, forez-les, volez-les ou achetez-les... faites comme bon vous semble, mais ramenez-les moi.]
 
 }
 
-// HASH_VALUE CD8345999D923CED
-R_06_09_PRIMES_DESC (bot giver)
+// HASH_VALUE 8B0E18D37A18A6D4
+R_06_09_P_LDF_INTRO (item item_to_loot, place lieu_fleetinggarden, place lieu_majesticgarden, race race_kizoar)
 {
-		r_06_09_primes_desc	[Etudier les kizoars des primes racines.]
-
-}
-
-// HASH_VALUE 1C7CE77BED6C0363
-R_06_09_PRIMES_TITLE (bot giver)
-{
-		r_06_09_primes_title	[Les kizoars des profondeurs.]
-
-}
-
-// HASH_VALUE ED8809EBB27903CB
-R_06_09_READ_REPORT ()
-{
-		r_06_09_read_report	[Merci ! *Le parcourt des yeux* Hum, hum, inquiétant... Je crois que je vais encore avoir besoin de toi.]
-
-}
-
-// HASH_VALUE D0D3027B7D943439
-R_06_09_RETURN_KITINLAIR (bot givervar)
-{
-		r_06_09_return_kitinlair	[A présent, prenez ce rapport et donnez-le à $givervar$. Je suis certain que ça l'intéressera.]
-
-}
-
-// HASH_VALUE 66B21616985AAF02
-R_06_09_RITE_FINISHED_ACTION (bot givervar)
-{
-		r_06_09_rite_finished_action	[Je suis de retour !]
-
-}
-
-// HASH_VALUE 84732E97EE22E0DD
-R_06_09_SO_WHAT ()
-{
-		r_06_09_so_what	[Alors, as-tu accompli ta mission ?]
-
-}
-
-// HASH_VALUE C3708A9550D73F3C
-R_06_09_TASK_FINISHED_ACTION (bot givertask)
-{
-		r_06_09_task_finished_action	[Me revoilà, j'ai les 5 ailes de kizoars contaminés par la goo !]
-
-}
-
-// HASH_VALUE E120827FE5D0D291
-R_06_09_THANKS ()
-{
-		r_06_09_thanks	[Oui !]
-
-}
-
-// HASH_VALUE 359FBBFD838C6B86
-R_06_09_TRYKER_DESC (bot giver)
-{
-		r_06_09_tryker_desc	[Etudier les kizoars des lacs.]
-
-}
-
-// HASH_VALUE 200D6ECD2B2A9ACF
-R_06_09_TRYKER_TITLE (bot giver)
-{
-		r_06_09_tryker_title	[Les kizoars chez les trykers.]
-
-}
-
-// HASH_VALUE BE040EF95573BB93
-R_06_09_WHAT_DO_ON_KL ()
-{
-		r_06_09_what_do_on_kl	[Vas donc observer les kizoars de la kitinière, ce qui arrive à certains continentaux ne me plaît guère. Reviens me voir après t'être assuré qu'ils n'agressent pas les homins, ceux-là.]
-
-}
-
-// HASH_VALUE 9EFBE0CC05EE6E20
-R_06_09_WHAT_DO_YOU_WAIT ()
-{
-		r_06_09_what_do_you_wait	[Exercer ta mémoire déjà... *Soupire* Cherche des kizoars dans la kitinière et reviens me dire s'ils sont agressifs ou non. Et dépêche-toi donc ! Tu ne sauveras jamais le monde à ce rythme !]
-
-}
-
-// HASH_VALUE 2329403C9135A329
-R_06_09_YES_I_CAN ()
-{
-		r_06_09_yes_i_can	[J'y vais de ce pas !]
-
-}
-
-// HASH_VALUE 577C1F32A800DF69
-R_06_09_ZORAI_DESC (bot giver)
-{
-		r_06_09_zorai_desc	[Etudier les kizoars de la jungle.]
-
-}
-
-// HASH_VALUE 1EEB6F8AB0057B2C
-R_06_09_ZORAI_TITLE (bot giver)
-{
-		r_06_09_zorai_title	[Les kizoars chez les zorai.]
+		r_06_09_p_ldf_intro	[Les Kitins sont un véritable fléau pour l'hominité. Connaître leur constitution, leurs forces et leurs faiblesses s'avère la meilleure façon de les combattre.{break}Si vous me ramenez des informations précieuses sur certaines de ces créatures, je vous enseignerai une de mes techniques défensives préférée, très utile pour les magiciens.{break}Nous nous intéressons tout particulièrement aux $race_kizoar.p$. Vous devrez donc tuer et dépecer suffisamment de $race_kizoar.p$ pour obtenir une dizaine de $item_to_loot.p$. $race_kizoar.pda$ $race_kizoar.p$ se font rares dans la région de $lieu_majesticgarden$, aussi vous faudra-t-il voyager jusqu'au $lieu_fleetinggarden$.{break}Bonne route et bonne chance.]
 
 }
 
