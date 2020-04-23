@@ -672,11 +672,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_INTENDANT_REPULSOR (bot chief_forager, item r
 // HASH_VALUE 4494E4EAC7E8D388
 CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_INTRO (item repulsor, bot warchief)
 {
-	( self.gender = male )
-		corrupted_moor_company_group_craft_intro_m	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air d'un bon artisan, tes compétences vont nous être utiles : avec l'aide des kamis nous avons développé de petits appareils qui une fois enfouis dans le sol purifient la sève de l'infection.{break}Le problème est qu'ils ont une portée très limitée et une durée d'action faible, ce qui nous contraint à en implanter beaucoup et à les changer souvent.{break}Nous avons donc besoin de toujours plus d'artisans pour en fabriquer si nous voulons reprendre le contrôle de cette région car le geyser de Goo que tu as dû voir plus loin au nord est très puissant.{break}Ton aide nous sera donc précieuse, et tu seras récompensé à la hauteur de la tâche. Si tu ne sais pas comment fabriquer $repulsor.pda$ $repulsor.p$, va voir mon assistant là-bas, il te donnera le plan pour les construire et t'expliquera comment faire.]
-
-	( self.gender = female )
-		corrupted_moor_company_group_craft_intro_f	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air d'un bon artisan, tes compétences vont nous être utiles : avec l'aide des kamis nous avons développé de petits appareils qui une fois enfouis dans le sol purifient la sève de l'infection.{break}Le problème est qu'ils ont une portée très limitée et une durée d'action faible, ce qui nous contraint à en implanter beaucoup et à les changer souvent.{break}Nous avons donc besoin de toujours plus d'artisans pour en fabriquer si nous voulons reprendre le contrôle de cette région car le geyser de Goo que tu as dû voir plus loin au nord est très puissant.{break}Ton aide nous sera donc précieuse, et tu seras récompensée à la hauteur de la tâche. Si tu ne sais pas comment fabriquer $repulsor.pda$ $repulsor.p$, va voir mon assistant là-bas, il te donnera le plan pour les construire et t'expliquera comment faire.]
+		corrupted_moor_company_group_craft_intro	[$warchief$ told me that we could count on you, so since our forces have been reduced by the kidnappings I'm going to have to put you to work helping us push back the Goo.{break}You look like a good craftsman, your skills will be useful to us: with the help of the Kamis we have developed small devices that, once buried in the ground, purify the Sap from the infection.{break}The problem is that these have a very limited range and a short duration of action, so we have to place a lot of them and change them often.{break}So we need more and more craftsmen to produce them if we want to regain control of this area, because the Goo geyser you must have seen further north is very powerful.{break}So we will need your help, and you will be rewarded for your efforts. If you don't know how to make $repulsor.pda$ $repulsor.p$, go to my assistant over there and he will give you the plan to build these and explain how to do it.]
 
 }
 
@@ -684,7 +680,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_INTRO (item repulsor, bot warchief)
 // HASH_VALUE 1C6D84AA459E1C1D
 CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_P_MIS_DESC (bot giver)
 {
-		corrupted_moor_company_group_craft_p_mis_desc	[Fabriquer des répulseurs à Goo pour aider la compagnie à faire reculer ce fléau.]
+		corrupted_moor_company_group_craft_p_mis_desc	[Make Goo repellents to help the Company fight this scourge.]
 
 }
 
@@ -692,7 +688,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_P_MIS_DESC (bot giver)
 // HASH_VALUE 13B4C2AD6BB9BA72
 CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_P_MIS_TITLE (bot giver)
 {
-		corrupted_moor_company_group_craft_p_mis_title	[Fabriquer des répulseurs à Goo.]
+		corrupted_moor_company_group_craft_p_mis_title	[Creating Goo repellents.]
 
 }
 
@@ -700,7 +696,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_P_MIS_TITLE (bot giver)
 // HASH_VALUE 54DE7B3EFDAB99AB
 CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_REWARD_MENU (bot giver, item repulsor)
 {
-		corrupted_moor_company_group_craft_reward_menu	[J'ai livré $repulsor.pda$ $repulsor.p$.]
+		corrupted_moor_company_group_craft_reward_menu	[I delivered $repulsor.pda$ $repulsor.p$.]
 
 }
 
@@ -708,11 +704,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_CRAFT_REWARD_MENU (bot giver, item repulsor)
 // HASH_VALUE D4C9F54349A1A2B2
 CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_INTRO (bot warchief)
 {
-	( self.gender = male )
-		corrupted_moor_company_group_fight_intro_m	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air de bien savoir te battre, tes compétences vont nous être utiles : comme tu as dû déjà le remarquer, toute la faune de la région a été infectée par la Goo.{break}Comme nous ne connaissons aucun moyen de les soigner, nous allons devoir éradiquer tous ces animaux. Ils sont en effet un important vecteur de propagation de l'infection en plus d'un danger, l'infection semble les rendre plus forts et plus agressifs.{break}Je te demande donc de tuer tous les animaux infectés que tu croiseras et de me ramener leur chair infectée par la goo, je l'enverrai ensuite aux Kamis pour qu'ils la détruisent définitivement. Avec ça on aura peut-être une chance de stopper l'infection.{break}Tu seras récompensé à la hauteur de la tâche.]
-
-	( self.gender = female )
-		corrupted_moor_company_group_fight_intro_f	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air de bien savoir te battre, tes compétences vont nous être utiles : comme tu as dû déjà le remarquer, toute la faune de la région a été infectée par la Goo.{break}Comme nous ne connaissons aucun moyen de les soigner, nous allons devoir éradiquer tous ces animaux. Ils sont en effet un important vecteur de propagation de l'infection en plus d'un danger, l'infection semble les rendre plus forts et plus agressifs.{break}Je te demande donc de tuer tous les animaux infectés que tu croiseras et de me ramener leur chair infectée par la goo, je l'enverrai ensuite aux Kamis pour qu'ils la détruisent définitivement. Avec ça on aura peut-être une chance de stopper l'infection.{break}Tu seras récompensée à la hauteur de la tâche.]
+		corrupted_moor_company_group_fight_intro	[$warchief$ told me that we can count on you, so since our forces have been reduced by the kidnappings I'm going to have to put you to work helping us push back the Goo.{break}You seem to be a good fighter, and your skills will come in handy. As you may have noticed, all the wildlife in the area has been infected by the Goo.{break}Since we know of no way to cure them, we will have to eradicate all these animals. They are indeed an important vector for the spread of the infection. In addition to being dangerous, the infection seems to make them stronger and more aggressive.{break}I therefore ask you to kill all the infected animals you come across and to bring me their Goo-infected flesh, I will then send it to the Kamis so that they can destroy it permanently. With this we might have a chance to stop the infection.{break}You'll be rewarded fairly according to your efforts.]
 
 }
 
@@ -720,7 +712,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_INTRO (bot warchief)
 // HASH_VALUE 7A53232B2BF1A981
 CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_P_MIS_DESC (bot giver)
 {
-		corrupted_moor_company_group_fight_p_mis_desc	[Éradiquer les créatures infectées par la Goo et ramener leurs chairs infectées.]
+		corrupted_moor_company_group_fight_p_mis_desc	[Eradicate the Goo-infected creatures and bring back their infected flesh.]
 
 }
 
@@ -728,7 +720,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_P_MIS_DESC (bot giver)
 // HASH_VALUE 7AE19DA59EA92287
 CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_P_MIS_TITLE (bot giver)
 {
-		corrupted_moor_company_group_fight_p_mis_title	[Éradiquer les créatures infectées par la Goo.]
+		corrupted_moor_company_group_fight_p_mis_title	[Eradicate the Goo-infected creatures.]
 
 }
 
@@ -736,13 +728,8 @@ CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_P_MIS_TITLE (bot giver)
 // HASH_VALUE 4AB5102099D322F1
 CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_STEP_1_CHAT ()
 {
-	( self.gender = male )
-		corrupted_moor_company_group_fight_step_1_chat_m	[Eh bien, tu as fait du bon travail ! Et tu ne m'as pas l'air trop amoché... On dirait que ça te gêne pas de marcher dans la Goo !{break}Bon, je vais envoyer ça aux kamis pour qu'ils les détruisent définitivement.\n
-			D'ailleurs, ils nous fournissent de petits remontants pour éviter qu'on se fatigue trop vite, ils doivent vraiment pas aimer la Goo vu la quantité de pilules qu'ils nous ont envoyée. Attrape, ça va pas entamer notre stock ! {break}Et si tu es encore disponible, c'est pas le travail qui manque ! On a intérêt de s'activer si on ne veut pas que la karavan nous vole ces terres.]
-
-	( self.gender = female )
-		corrupted_moor_company_group_fight_step_1_chat_f	[Eh bien, tu as fait du bon travail ! Et tu ne m'as pas l'air trop amochée... On dirait que ça te gêne pas de marcher dans la Goo !{break}Bon, je vais envoyer ça aux kamis pour qu'ils les détruisent définitivement.\n
-			D'ailleurs, ils nous fournissent de petits remontants pour éviter qu'on se fatigue trop vite, ils doivent vraiment pas aimer la Goo vu la quantité de pilules qu'ils nous ont envoyée. Attrape, ça va pas entamer notre stock ! {break}Et si tu es encore disponible, c'est pas le travail qui manque ! On a intérêt de s'activer si on ne veut pas que la karavan nous vole ces terres.]
+		corrupted_moor_company_group_fight_step_1_chat	[Well, you did a good job! And you don't seem too banged up to me... You look like you don't mind walking around in the Goo!{break}Well, I'm gonna send this to the Kamis to be destroyed forever.\n
+			Moreover, they provide us with little stimulants to prevent us from getting tired too quickly, they must really not like the Goo given the quantity of pills they sent us. Catch, it will not affect our stock!{break}And if you're still available, there's no shortage of work! We better get moving if we don't want the Karavan to steal this land from us.]
 
 }
 
@@ -750,11 +737,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FIGHT_STEP_1_CHAT ()
 // HASH_VALUE 93491A90FC045524
 CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_INTRO (bot warchief, item waste)
 {
-	( self.gender = male )
-		corrupted_moor_company_group_forage_intro_m	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air d'un bon récolteur, tes compétences vont nous être utiles : La première des choses à faire pour repousser la goo est de ramasser $waste.pda$ $waste.p$ qu'elle produit partout dans le sol.{break}C'est à partir de $waste.pia$ $waste.p$ que l'infection réapparaît sans arrêt, même dans les zones que nous avons déjà nettoyées. Ils nous faut donc impérativement les ramasser si nous voulons avoir une chance de reprendre un jour le contrôle de la région.{break}Ton travail sera donc de me ramener tous $waste.pda$ $waste.p$ de goo que tu pourras récolter dans le secteur, je les donnerai ensuite aux kamis pour qu'ils les détruisent.{break}Mais fais bien attention, n'oublie pas que la Goo est une substance nocive et que cette région est donc très dangereuse, alors tu as plutôt intérêt à bien te préparer.{break}Tu seras récompensé à la hauteur de la tâche.]
-
-	( self.gender = female )
-		corrupted_moor_company_group_forage_intro_f	[$warchief$ m'a dit qu'on pouvait compter sur toi, alors comme nos forces ont été réduites par les enlèvements je vais devoir te mettre à contribution pour nous aider à repousser la Goo.{break}Tu m'as l'air d'un bon récolteur, tes compétences vont nous être utiles : La première des choses à faire pour repousser la goo est de ramasser $waste.pda$ $waste.p$ qu'elle produit partout dans le sol.{break}C'est à partir de $waste.pia$ $waste.p$ que l'infection réapparaît sans arrêt, même dans les zones que nous avons déjà nettoyées. Ils nous faut donc impérativement les ramasser si nous voulons avoir une chance de reprendre un jour le contrôle de la région.{break}Ton travail sera donc de me ramener tous $waste.pda$ $waste.p$ de goo que tu pourras récolter dans le secteur, je les donnerai ensuite aux kamis pour qu'ils les détruisent.{break}Mais fais bien attention, n'oublie pas que la Goo est une substance nocive et que cette région est donc très dangereuse, alors tu as plutôt intérêt à bien te préparer.{break}Tu seras récompensée à la hauteur de la tâche.]
+		corrupted_moor_company_group_forage_intro	[$warchief$ told me that we could count on you, so since our strength has been reduced by the kidnappings I'm going to have to use you to help us push back the Goo{break}You look like a good harvester, your skills will be useful to us. The first thing we have to do to push back the Goo is to pick up $waste.pda$ $waste.p$ it produces from all over the ground.{break}It's from $waste.pia$ $waste.p$ that the infection keeps reappearing, even in areas we've already cleaned. So it's imperative that we pick those up if we want to have a chance to regain control of the area one day.{break}So your job will be to bring me all $waste.pda$ $waste.p$ from the Goo you can collect in the area, and then I will give those to the Kamis to destroy.{break}But be careful, remember that the Goo is a harmful substance and this area is very dangerous, so you'd better be prepared.{break}You'll be rewarded fairly according to your efforts.]
 
 }
 
@@ -762,7 +745,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_INTRO (bot warchief, item waste)
 // HASH_VALUE 5CEFAEB576318166
 CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_P_MIS_DESC (bot giver)
 {
-		corrupted_moor_company_group_forage_p_mis_desc	[Ramenez des déchets de Goo afin que les Kamis puissent les détruire.]
+		corrupted_moor_company_group_forage_p_mis_desc	[Bring back the waste from the Goo so the Kamis can destroy it.]
 
 }
 
@@ -770,7 +753,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_P_MIS_DESC (bot giver)
 // HASH_VALUE 89D23BFF2F97EE94
 CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_P_MIS_TITLE (bot giver)
 {
-		corrupted_moor_company_group_forage_p_mis_title	[Ramasser les déchets de Goo.]
+		corrupted_moor_company_group_forage_p_mis_title	[Bring back the waste from the Goo.]
 
 }
 
@@ -778,11 +761,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_P_MIS_TITLE (bot giver)
 // HASH_VALUE 90565FE757D3C2EC
 CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_STEP_1_CHAT ()
 {
-	( self.gender = male )
-		corrupted_moor_company_group_forage_step_1_chat_m	[Eh bien, tu as fait du bon travail ! Tu m'as l'air fatigué, on dirait que ça rigole pas sur le front... Je suis pas fâché de rester ici, crois-moi !{break}Bon, je vais envoyer ça aux kamis pour qu'ils les détruisent définitivement. D'ailleurs, ils nous fournissent de petits remontants pour éviter qu'on se fatigue trop vite, ils doivent vraiment pas aimer la Goo vu la quantité de pilules qu'ils nous ont envoyée.{break}Attrape, ça va pas entamer notre stock ! Et si tu es encore disponible, c'est pas le travail qui manque ! On a intérêt de s'activer si on ne veut pas que la karavan nous vole ces terres.]
-
-	( self.gender = female )
-		corrupted_moor_company_group_forage_step_1_chat_f	[Eh bien, tu as fait du bon travail ! Tu m'as l'air fatiguée, on dirait que ça rigole pas sur le front... Je suis pas fâché de rester ici, crois-moi !{break}Bon, je vais envoyer ça aux kamis pour qu'ils les détruisent définitivement. D'ailleurs, ils nous fournissent de petits remontants pour éviter qu'on se fatigue trop vite, ils doivent vraiment pas aimer la Goo vu la quantité de pilules qu'ils nous ont envoyée.{break}Attrape, ça va pas entamer notre stock ! Et si tu es encore disponible, c'est pas le travail qui manque ! On a intérêt de s'activer si on ne veut pas que la karavan nous vole ces terres.]
+		corrupted_moor_company_group_forage_step_1_chat	[Well, you did a good job! You look tired, you look like you're not laughing on the front... I'm not angry about staying here, believe me!{break}Well, I'm gonna send this to the Kamis so they can destroy it for good. Besides, they provide us with little stimulants to prevent us from getting tired too quickly, they must really not like the Goo considering the amount of pills they sent us.{break}Catch, t's not going to affect our stock! And if you're still available, there's no shortage of work! We'd better get moving if we don't want the Karavan to steal this land from us.]
 
 }
 
@@ -790,7 +769,7 @@ CORRUPTED_MOOR_COMPANY_GROUP_FORAGE_STEP_1_CHAT ()
 // HASH_VALUE 988DDC3A74899E4D
 CORRUPTED_MOOR_COMPANY_RAID_ALREADY_RUNNING ()
 {
-		corrupted_moor_company_raid_already_running	[Désolé, tu arrives trop tard. Nos forces sont au complet.]
+		corrupted_moor_company_raid_already_running	[Sorry, you've arrived too late. Our forces have already been assembled.]
 
 }
 
@@ -798,7 +777,7 @@ CORRUPTED_MOOR_COMPANY_RAID_ALREADY_RUNNING ()
 // HASH_VALUE 65E188A16CC16C49
 CORRUPTED_MOOR_COMPANY_RAID_ALTAR ()
 {
-		corrupted_moor_company_raid_altar	[Utilisez le bâton du shaman sur l'autel.]
+		corrupted_moor_company_raid_altar	[Use the shaman's staff on the altar.]
 
 }
 
@@ -806,7 +785,7 @@ CORRUPTED_MOOR_COMPANY_RAID_ALTAR ()
 // HASH_VALUE 30DADBC1BAB87EA4
 CORRUPTED_MOOR_COMPANY_RAID_ARENA_MEET ()
 {
-		corrupted_moor_company_raid_arena_meet	[Rendez vous à l'arène.]
+		corrupted_moor_company_raid_arena_meet	[Meet up at the arena.]
 
 }
 
@@ -814,7 +793,7 @@ CORRUPTED_MOOR_COMPANY_RAID_ARENA_MEET ()
 // HASH_VALUE 19E6FF5A0BBD1B2B
 CORRUPTED_MOOR_COMPANY_RAID_AUTO_MENU ()
 {
-		corrupted_moor_company_raid_auto_menu	[Avez-vous besoin de mon aide ? ]
+		corrupted_moor_company_raid_auto_menu	[Do you need my help?]
 
 }
 
@@ -822,7 +801,7 @@ CORRUPTED_MOOR_COMPANY_RAID_AUTO_MENU ()
 // HASH_VALUE B82CF70D2B40F99C
 CORRUPTED_MOOR_COMPANY_RAID_FAIL_1 ()
 {
-		corrupted_moor_company_raid_fail_1	[Trop tard, un autre groupe a été plus rapide.]
+		corrupted_moor_company_raid_fail_1	[Too late, another group was faster.]
 
 }
 
