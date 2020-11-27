@@ -193,3 +193,4 @@ PackedZoneCWMap = ContinentName + "_0.cwmap2"
 # *** CARTOGRAPHER OPTIONS ***
 CartographerContinent = ContinentName
 IslandsXmlFile = ContinentName + "_islands.xml"
+CartographerSeasonSuffixes = [ "_sp" ]
