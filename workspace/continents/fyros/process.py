@@ -126,7 +126,7 @@ ZoneRegions += [ [ "149_ac" ] + [ "170_ez" ] ]
 # *** RBANK OPTIONS ***
 
 # Options
-RBankVerbose = 1
+RBankVerbose = 0
 RBankConsistencyCheck = 0
 RbankReduceSurfaces = 1
 RbankSmoothBorders = 1

@@ -129,7 +129,7 @@ ZoneRegions += [ [ "207_fa" ] + [ "219_fp" ] ]
 # *** RBANK OPTIONS ***
 
 # Options
-RBankVerbose = 1
+RBankVerbose = 0
 RBankConsistencyCheck = 0
 RbankReduceSurfaces = 1
 RbankSmoothBorders = 1

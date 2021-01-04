@@ -127,7 +127,7 @@ ZoneRegions += [ [ "1_ba" ] + [ "40_da" ] ]
 # *** RBANK OPTIONS ***
 
 # Options
-RBankVerbose = 1
+RBankVerbose = 0
 RBankConsistencyCheck = 0
 RbankReduceSurfaces = 1
 RbankSmoothBorders = 1
