@@ -185,6 +185,22 @@ AiWmapStartPoints += [ ContinentName + " 21100 -12600" ]
 AiWmapStartPoints += [ ContinentName + " 21622 -12713" ]
 AiWmapStartPoints += [ ContinentName + " 22306 -12674" ]
 AiWmapStartPoints += [ ContinentName + " 22800 -12800" ]
+AiWmapStartPoints += [ ContinentName + " 23501 -12801" ]
+AiWmapStartPoints += [ ContinentName + " 24701 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 25301 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 26201 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 27001 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 27801 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 29001 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 29601 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 30201 -12901" ]
+AiWmapStartPoints += [ ContinentName + " 21201 -13301" ] # 40
+AiWmapStartPoints += [ ContinentName + " 22201 -13301" ]
+AiWmapStartPoints += [ ContinentName + " 22801 -13501" ]
+AiWmapStartPoints += [ ContinentName + " 24001 -13501" ]
+AiWmapStartPoints += [ ContinentName + " 24701 -13501" ]
+AiWmapStartPoints += [ ContinentName + " 25801 -13501" ]
+AiWmapStartPoints += [ ContinentName + " 27001 -13501" ]
 
 # *** PZ OPTIONS ***
 PackedZoneCWMap = ContinentName + "_0.cwmap2"

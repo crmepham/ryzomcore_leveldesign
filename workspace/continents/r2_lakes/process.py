@@ -197,7 +197,7 @@ AiWmapStartPoints += [ ContinentName + " 34250 -3800" ] # 35
 AiWmapStartPoints += [ ContinentName + " 35000 -3800" ] # 36
 AiWmapStartPoints += [ ContinentName + " 35800 -3800" ] # 37
 AiWmapStartPoints += [ ContinentName + " 36300 -3800" ] # 38
-AiWmapStartPoints += [ ContinentName + " 37400 -3800" ] # 39
+AiWmapStartPoints += [ ContinentName + " 37530 -3820" ] # 39
 AiWmapStartPoints += [ ContinentName + " 38400 -3800" ] # 40
 AiWmapStartPoints += [ ContinentName + " 31200 -4600" ] # 41
 
