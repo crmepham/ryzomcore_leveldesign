@@ -32,7 +32,7 @@
 # *** PROCESS CONFIG ***
 ProcessToComplete = [ ]
 ProcessToComplete += [ "properties" ]
-#ProcessToComplete += [ "map" ]
+ProcessToComplete += [ "map" ]
 ProcessToComplete += [ "shape" ]
 ProcessToComplete += [ "ligo" ]
 ProcessToComplete += [ "zone" ]
