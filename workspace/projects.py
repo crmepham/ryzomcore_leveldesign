@@ -25,7 +25,7 @@
 # 
 
 
-from buildsite import *
+from buildsite_local import *
 import os
 
 
