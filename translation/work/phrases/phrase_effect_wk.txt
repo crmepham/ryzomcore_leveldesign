@@ -641,10 +641,10 @@ EFFECT_MADNESS_SELF_BEGIN_SPECTATORS_CREATURE(creature c)
  */
 EFFECT_BLIND_BEGIN_CREATOR (entity e)
 {
-	(e.gender = male) 
+	(e.gender = male)
 		effect_blind_begin_creator_m	[&SYS&$e.da$ $e$ is blinded and now runs the risk of failing in his actions.]
 
-	(e.gender = female) 
+	(e.gender = female)
 		effect_blind_begin_creator_f	[&SYS&$e.da$ $e$ is blinded and now runs the risk of failing in her actions.]
 
 }
@@ -657,10 +657,10 @@ EFFECT_BLIND_BEGIN_TARGET (entity e)
 
 EFFECT_BLIND_BEGIN_SPECTATORS (entity actor, entity target)
 {
-	(actor.gender = male) 
+	(actor.gender = male)
 		effect_blind_begin_spectators_m	[&SYS&$actor.da$ $actor$ has blinded $target.da$ $target$ who now runs the risk of failing in his actions.]
 
-	(actor.gender = female) 
+	(actor.gender = female)
 		effect_blind_begin_spectators_f	[&SYS&$actor.da$ $actor$ has blinded $target.da$ $target$ who now runs the risk of failing in his actions.]
 
 }
@@ -691,20 +691,20 @@ EFFECT_BLIND_SELF_BEGIN_CREATOR ()
 
 EFFECT_BLIND_SELF_BEGIN_SPECTATORS_PLAYER (player p)
 {
-	(p.gender = male) 
+	(p.gender = male)
 		effect_blind_self_begin_spectator_player_m	[&SYS&$p$ has blinded himself and stands a greater chance of failing in his actions.]
 
-	(p.gender = female) 
+	(p.gender = female)
 		effect_blind_self_begin_spectator_player_f	[&SYS&$p$ has blinded herself and stands a greater chance of failing in her actions.]
 
 }
 
 EFFECT_BLIND_SELF_BEGIN_SPECTATORS_NPC (bot b)
 {
-	(b.gender = male) 
+	(b.gender = male)
 		effect_blind_self_begin_spectators_npc_m	[&SYS&$b.da$ $b$ has blinded himself and stands a greater chance of failing in his actions.]
 
-	(b.gender = female) 
+	(b.gender = female)
 		effect_blind_self_begin_spectators_npc_f	[&SYS&$b.da$ $b$ has blinded herself and stands a greater chance of failing in her actions.]
 
 }
@@ -720,10 +720,10 @@ EFFECT_BLIND_SELF_BEGIN_SPECTATORS_CREATURE (creature c)
  */
 EFFECT_STENCH_BEGIN_CREATOR (entity e)
 {
-	(e.gender = male) 
+	(e.gender = male)
 		effect_stench_begin_creator_m	[&SYS&$e.da$ $e$ stinks so much that it makes most living beings sicks.]
 
-	(e.gender = female) 
+	(e.gender = female)
 		effect_stench_begin_creator_f	[&SYS&$e.da$ $e$ stinks so much that it makes most living beings sick.]
 
 }
@@ -736,10 +736,10 @@ EFFECT_STENCH_BEGIN_TARGET (entity e)
 
 EFFECT_STENCH_BEGIN_SPECTATORS (entity actor, entity target)
 {
-	(actor.gender = male) 
+	(actor.gender = male)
 		effect_stench_begin_spectators_m	[&SYS&$actor.da$ $actor$ makes $target.da$ $target$ stinks horribly, nearby living beings can suffer from it.]
 
-	(actor.gender = female) 
+	(actor.gender = female)
 		effect_stench_begin_spectators_f	[&SYS&$actor.da$ $actor$ makes $target.da$ $target$ stinks horribly, nearby living beings can suffer from it.]
 
 }
@@ -766,19 +766,19 @@ EFFECT_STENCH_SELF_BEGIN_CREATOR ()
 
 EFFECT_STENCH_SELF_BEGIN_SPECTATORS_PLAYER (player p)
 {
-	(p.gender = male) 
+	(p.gender = male)
 		effect_stench_self_begin_spectator_player_m	[&SYS&$p$ has made himself stinks, nearby living beings can suffer from it.]
 
-	(p.gender = female) 
+	(p.gender = female)
 		effect_stench_self_begin_spectator_player_f	[&SYS&$p$ has made herself stinks, nearby living beings can suffer from it.]
 }
 
 EFFECT_STENCH_SELF_BEGIN_SPECTATORS_NPC (bot b)
 {
-	(b.gender = male) 
+	(b.gender = male)
 		effect_stench_self_begin_spectators_npc_m	[&SYS&$b.da$ $b$ has made himself stinks, nearby living beings can suffer from it.]
 
-	(b.gender = female) 
+	(b.gender = female)
 		effect_stench_self_begin_spectators_npc_f	[&SYS&$b.da$ $b$ has made herself stinks, nearby living beings can suffer from it.]
 }
 
@@ -802,7 +802,7 @@ EFFECT_STENCH_LOSE_HP_ACTOR(entity e, int i)
  */
 EFFECT_DOT_BEGIN_CREATOR (entity e)
 {
-	(e.gender = male) 
+	(e.gender = male)
 		effect_dot_begin_creator_m	[&SYS& TODO.]
 	effect_dot_begin_creator_f	[&SYS& TODO.]
 }
@@ -814,7 +814,7 @@ EFFECT_DOT_BEGIN_TARGET (entity e)
 
 EFFECT_DOT_BEGIN_SPECTATORS (entity actor, entity target)
 {
-	(actor.gender = male) 
+	(actor.gender = male)
 		effect_dot_begin_spectators_m	[&SYS&$actor.da$ $actor$ makes $target.da$ $target$ stinks horribly, nearby living beings can suffer from it.]
 	effect_dot_begin_spectators_f	[&SYS&$actor.da$ $actor$ makes $target.da$ $target$ stinks horribly, nearby living beings can suffer from it.]
 }
@@ -841,14 +841,14 @@ EFFECT_DOT_SELF_BEGIN_CREATOR ()
 
 EFFECT_DOT_SELF_BEGIN_SPECTATORS_PLAYER (player p)
 {
-	(p.gender = male) 
+	(p.gender = male)
 		effect_dot_self_begin_spectator_player_m	[&SYS&$p$ has made himself stinks, nearby living beings can suffer from it.]
 	effect_dot_self_begin_spectator_player_f	[&SYS&$p$ has made herself stinks, nearby living beings can suffer from it.]
 }
 
 EFFECT_DOT_SELF_BEGIN_SPECTATORS_NPC (bot b)
 {
-	(b.gender = male) 
+	(b.gender = male)
 		effect_dot_self_begin_spectators_npc_m	[&SYS&$b.da$ $b$ has made himself stinks, nearby living beings can suffer from it.]
 	effect_dot_self_begin_spectators_npc_f	[&SYS&$b.da$ $b$ has made herself stinks, nearby living beings can suffer from it.]
 }

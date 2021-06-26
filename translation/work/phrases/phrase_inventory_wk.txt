@@ -1,5 +1,4 @@
 ﻿
-
 ////////////////////////////////////////////////////////////////////////////////////
 // sentences related to Inventory/items management
 ////////////////////////////////////////////////////////////////////////////////////
@@ -35,6 +34,11 @@ INVENTORY_UNEQUIP(item item, int qty)
 REQUIRED_EQUIP()
 {
 	[&CHK&You haven't requipred characteristic for wear this item.]
+}
+
+REQUIRED_EQUIP_CIV_CULT_ORGA()
+{
+	[&CHK&You haven't requipred Civilisation/Cult/Organization for wear this item.]
 }
 
 INVENTORY_BUY_ITEM(item item, int qty, int cost, int fp)
@@ -156,3 +160,35 @@ ALTAR_RESTRICTION()
 	[&SYS& Votre allégeance ou votre niveau de renommée ne vous permet pas d'avoir accès aux pactes de cet autel.]
 }
 
+
+////////////////////////////////////////////////////////////////////////////////////
+// item decay messages
+////////////////////////////////////////////////////////////////////////////////////
+ITEM_UNSPOILED(item item)
+{
+	[&ITMF&Your $item$ is unspoiled.]
+}
+ITEM_WORN_STATE_1(item item)
+{
+	[&ITMF&Your $item$ is slightly worned.]
+}
+ITEM_WORN_STATE_2(item item)
+{
+	[&ITMF&Your $item$ is moderately worned.]
+}
+ITEM_WORN_STATE_3(item item)
+{
+	[&ITMF&Your $item$ is heavily worned. You should start to think about replacing it.]
+}
+ITEM_WORN_STATE_4(item item)
+{
+	[&ITMF&Your $item$ is nearly completely worned. You should replace it as soon as possible.]
+}
+ITEM_WORNED(item item)
+{
+	[&ITMF&Your $item$ is now completely worned and you can no longer progress by using it. You should find a new one as soon as possible.]
+}
+ITEM_WORNED_DESTROYED(item item)
+{
+	[&ITMF&Your $item$ was so worned it has been destroyed.]
+}

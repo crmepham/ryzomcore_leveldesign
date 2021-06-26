@@ -38,7 +38,7 @@ MISSION_FYROS_01_P_T2_GIVER (bot givervar)
 
 MISSION_FYROS_01_P_DC_GIVER ()
 {
-	mission_fyros_01_p_dc_giver	[Bien ! Mais la tâche que tu viens d'accomplir n'avait rien de bien compliquée. Cela dit, tu sais que la viande de yubo a du goût, et que les artisans trouvent toujours quelque chose à faire avec, mais ce n'est pas un vrai défi pour un guerrier. Pourtant, tout le monde doit apprendre d'une façon ou d'une autre, n'est-ce pas ? \nAvant de passer à la leçon suivante, je te recommande vivement de passer voir l'Entraîneur de Combattants, il pourra t'enseigner de nouvelles techniques de combat, à moins que tu ne l'ais déjà fait.]
+	mission_fyros_01_p_dc_giver	[Bien ! Mais la tâche que tu viens d'accomplir n'avait rien de bien compliquée.\nCela dit, tu sais que la viande de yubo a du goût, et que les artisans trouvent toujours quelque chose à faire avec, mais ce n'est pas un vrai défi pour un guerrier. Pourtant, tout le monde doit apprendre d'une façon ou d'une autre, n'est-ce pas ?{break}Avant de passer à la leçon suivante, je te recommande vivement de passer voir l'Entraîneur de Combattants, il pourra t'enseigner de nouvelles techniques de combat ou bien t'aider à augmenter tes caractéristiques.]
 }
 
 MISSION_FYROS_01_P_DA_TRAINER ()
@@ -111,7 +111,7 @@ MISSION_FYROS_03_P_LDC_INTRO (race race_yubo)
 
 MISSION_FYROS_03_P_BOXTITLE_ACTIONS_FIGHT ()
 {
-	mission_fyros_03_p_boxtitle_actions_fight	[Manipuler les actions de combat]
+	mission_fyros_03_p_boxtitle_actions_fight	[Manipuler les actions de combat.]
 }
 
 MISSION_FYROS_03_P_MSGBOX_ACTIONS_FIGHT ()
@@ -246,7 +246,7 @@ MISSION_FYROS_06_MIS_DESC (bot giver)
 
 MISSION_FYROS_06_P_LDC_INTRO (faction faction_goohead)
 {
-	mission_fyros_06_p_ldc_intro	[Bien, j'ai une mission plus sérieuse et plus périlleuse à te confier. Si tu l'acceptes, je vais te proclamer membre honorifique de la compagnie de la Lance Ardente, afin que tu puisses rendre la justice en notre nom, et préserver la sécurité de ce lieu.\n\nAu nord des Ruines Dévastées se trouve une tribu de fanatiques qui se font appeler $faction_goohead.mda$ $faction_goohead$. Ils entretiennent des liens étroits avec ce mal qui ronge notre planète : la Goo. La Goo contamine tout sur Atys : créatures et végétaux, et progresse de jour en jour. $faction_goohead.mda$ $faction_goohead$ se servent de la Goo comme d'une drogue, substance qui est devenue leur seule raison d'être. Cette tribu vit isolée de notre civilisation et représente pour nous un danger de taille.{break}Nombreux sont nos frères qui ont péris sous les assauts frénétiques de ces fous. Nous devons absolument savoir ce qu'ils font dans cette région, pourquoi sont ils là, que cherchent-ils ? Ce qui est d'autant plus  étonnant, c'est que cette tribu vit normalement dans la région du Noeud de la Démence, sur le continent Zorai, c'est-à-dire très loin d'ici.{break}Pourquoi une petite faction de leur tribu s'est exilée sur cette île ?\n\nNous devons répondre à ces questions, comprendre la raison de leur présence sur cette île et la nature de leurs desseins. C'est pour cela que vas partir en expédition jusqu'à leur camp. Tues en autant qu'il faudra, mais trouve impérativement un élément qui puisse nous permettre de comprendre leurs plans.]
+	mission_fyros_06_p_ldc_intro	[Bien, j'ai une mission plus sérieuse et plus périlleuse à te confier. Si tu l'acceptes, je vais te proclamer membre honorifique de la compagnie de la Lance Ardente, afin que tu puisses rendre la justice en notre nom, et préserver la sécurité de ce lieu.{break}\nAu nord des Ruines Dévastées se trouve une tribu de fanatiques qui se font appeler $faction_goohead.mda$ $faction_goohead$. Ils entretiennent des liens étroits avec ce mal qui ronge notre planète : la Goo. La Goo contamine tout sur Atys : créatures et végétaux, et progresse de jour en jour. $faction_goohead.mda$ $faction_goohead$ se servent de la Goo comme d'une drogue, substance qui est devenue leur seule raison d'être. Cette tribu vit isolée de notre civilisation et représente pour nous un danger de taille.{break}Nombreux sont nos frères qui ont péris sous les assauts frénétiques de ces fous. Nous devons absolument savoir ce qu'ils font dans cette région, pourquoi sont ils là, que cherchent-ils ? Ce qui est d'autant plus  étonnant, c'est que cette tribu vit normalement dans la région du Noeud de la Démence, sur le continent Zorai, c'est-à-dire très loin d'ici.{break}Pourquoi une petite faction de leur tribu s'est exilée sur cette île ?\n\nNous devons répondre à ces questions, comprendre la raison de leur présence sur cette île et la nature de leurs desseins. C'est pour cela que vas partir en expédition jusqu'à leur camp. Tues en autant qu'il faudra, mais trouve impérativement un élément qui puisse nous permettre de comprendre leurs plans.]
 }
 
 MISSION_FYROS_06_P_OVL_LOOT_1 (item i1, int qt1, int qual1)
@@ -302,6 +302,120 @@ MISSION_FYROS_07_P_LDC_END (race race_bodoc, race race_gingo)
 	mission_fyros_07_p_ldc_end	[On a entendu les hurlements $race_gingo.pia$ $race_gingo.p$ d'ici ! Alors comme ça, le chef de cette vermine était un dresseur de bêtes ? Ceci explique les attaques $race_gingo.pia$ $race_gingo.p$ et le massacre $race_bodoc.pia$ $race_bodoc.p$. En présumant qu'ils entraînaient $race_gingo.pia$ $race_gingo.p$ pour rejoindre les attaques, ils auraient pu massacrer très rapidement tous nos troupeaux, et ainsi supprimer toutes nos provisions de nourriture !{break} Nous n'aurons pas répondu à toutes nos questions mais nous aurons réglé le problème, c'est l'essentiel. Peut-être cherchent-ils quelque chose dans ces ruines. Peut être s'intéressent-ils  aux expériences passées des Matis. Il est fort probable que n'obtenions jamais de réponses.{break}Le conseil m'a chargé de te remettre ceci pour tous les risques que tu as pris. Prends et sache que chaque élève qui passera par ce camp te doit beaucoup.]
 }
 
+MISSION_FYROS_01_GF_NEW_NPE_GF_P_LDC_INTRO (bot givervar, creature_model yubo)
+{
+	( self.gender = male )
+		mission_fyros_01_gf_new_npe_gf_p_ldc_intro_m	[Bienvenue, Homin. Je suis $givervar$, commandeur de la Lance Ardente, et une fière guerrière Fyros, peuple dont la maîtrise du maniement des armes n'est plus à prouver.\n\nTu viens d'arriver ? {break}Ce n'était pas très compliqué à deviner vu l'arme que tu porte sur toi ... Encore faudrait-il que tu saches t'en servir. {break}Je vais t'expliquer rapidement l'art du combat{break}En toute logique, un combattant chassera toujours son arme à la main.\nCertaines armes sont dites 'A une main' et permettent l'utilisation conjointe d'un bouclier ou d'une dague. Il existe aussi des armes à deux mains. {break}Une fois l'arme à la main tu va pouvoir attaquer ta cible. Pour le moment tu ne possèdes que 2 ou 3 actions de combat (dans la fenêtre d'actions en haut).{break}L'Attaque de base :\n\nSimple, elle ne consomme pas de Stamina, la force nécessaire à frapper des coups spéciaux. Par contre, cette attaque est très peu efficace.{break}L'Attaque Précise :\n\nElle permet de toucher son adversaire à presque tous les coups. Plus ton adversaire sera fort, plus ton attaque devera être précise. Sinon, ton adversaire esquivera tes coups.{break} Le Coup Puissant :\n\nIl permet de frapper plus fort. Les dégats que tu infliges sont plus importants. De même que pour l'Attaque Précise, plus ton adversaire est fort, plus ton coup devra être puissant.{break}Tu verras qu'il est possible de combiner une attaque précise et un coup puissant, ainsi que d'autres options en échange d'une consommation de Stamina plus importante. {break}Tu pourras échanger tes points d'expérience en combat (appuie sur 'P' pour voir ta fiche de personnage) contre de nouvelles techniques de combat.\nTu pourras, par exemple, acheter le Coup Puissant si tu ne l'as pas encore.{break}Je ne t'ai pas trop ennuyé avec mes explications ? Alors prouve moi que tu as tout compris ! Explore les alentours du campement et montre-nous que tu représentes un plus grand danger pour tes adversaires que pour toi-même.\n\nTue 3 $yubo.p$, n'oublie pas de les dépecer et reviens me voir quand tu auras fini.]
+	( self.gender = female )
+		mission_fyros_01_gf_new_npe_gf_p_ldc_intro_f	[Bienvenue, Homine. Je suis $givervar$, commandeur de la Lance Ardente, et une fière guerrière Fyros, peuple dont la maîtrise du maniement des armes n'est plus à prouver.\n\nTu viens d'arriver ? {break}Ce n'était pas très compliqué à deviner vu l'arme que tu porte sur toi ... Encore faudrait-il que tu saches t'en servir. {break}Je vais t'expliquer rapidement l'art du combat{break}En toute logique, un combattant chassera toujours son arme à la main.\nCertaines armes sont dites 'A une main' et permettent l'utilisation conjointe d'un bouclier ou d'une dague. Il existe aussi des armes à deux mains. {break}Une fois l'arme à la main tu va pouvoir attaquer ta cible. Pour le moment tu ne possèdes que 2 ou 3 actions de combat (dans la fenêtre d'actions en haut).{break}L'Attaque de base :\n\nSimple, elle ne consomme pas de Stamina, la force nécessaire à frapper des coups spéciaux. Par contre, cette attaque est très peu efficace.{break}L'Attaque Précise :\n\nElle permet de toucher son adversaire à presque tous les coups. Plus ton adversaire sera fort, plus ton attaque devera être précise. Sinon, ton adversaire esquivera tes coups.{break} Le Coup Puissant :\n\nIl permet de frapper plus fort. Les dégats que tu infliges sont plus importants. De même que pour l'Attaque Précise, plus ton adversaire est fort, plus ton coup devra être puissant.{break}Tu verras qu'il est possible de combiner une attaque précise et un coup puissant, ainsi que d'autres options en échange d'une consommation de Stamina plus importante. {break}Tu pourras échanger tes points d'expérience en combat (appuie sur 'P' pour voir ta fiche de personnage) contre de nouvelles techniques de combat.\nTu pourras, par exemple, acheter le Coup Puissant si tu ne l'as pas encore.{break}Je ne t'ai pas trop ennuyé avec mes explications ? Alors prouve moi que tu as tout compris ! Explore les alentours du campement et montre-nous que tu représentes un plus grand danger pour tes adversaires que pour toi-même.\n\nTue 3 $yubo.p$, n'oublie pas de les dépecer et reviens me voir quand tu auras fini.]
+}
+
+MISSION_FYROS_01_GF_NEW_NPE_P_DC_GIVER ()
+{
+	mission_fyros_01_gf_new_npe_p_dc_giver	[Bien ! Mais la tâche que tu viens d'accomplir n'avait rien de bien compliquée.\nCela dit, tu sais que la viande de yubo a du goût, et que les artisans trouvent toujours quelque chose à faire avec, mais ce n'est pas un vrai défi pour un guerrier. Pourtant, tout le monde doit apprendre d'une façon ou d'une autre, n'est-ce pas ?{break}Avant de passer à la leçon suivante, je te recommande vivement de passer voir l'Entraîneur de Combattants, il pourra t'enseigner de nouvelles techniques de combat ou bien t'aider à augmenter tes caractéristiques.]
+}
+
+MISSION_FYROS_01_GF_NEW_NPE_P_T2_TRAINER_TALK ()
+{
+	( self.gender = male )
+		mission_fyros_01_gf_new_npe_p_t2_trainer_talk_m	[Bonjour jeune guerrier ! Je suis ici pour t'aider à progresser. Je vais t'apprendre à développer tes compétences au combat mais également améliorer tes capacités physiques.{break} Plus tu t'entraîneras, plus tu gagneras de points d'expérience. Tu pourras alors les utiliser pour apprendre de nouvelles techniques chez tous les entraîneurs.{break}Je vais te donner quelques conseils qui pourraient t'intéresser. Ecoute attentivement.{break}Constitution:\n\nAugmenter sa constitution fait accroître le nombre de points de Vie. Tu deviendras alors un guerrier plus difficile à tuer.{break}Métabolisme:\n\nIl s'agit de ta capacité à recupérer tes points de Vie. Tu pourras combattre un plus grand nombre d'ennemis en même temps et tenir plus longtemps les combats.{break}Force:\n\nTa quantité de Stamina. Un grand nombre de points de stamina t'assure une bonne série de coup spéciaux. La stamina est indispensable à tout guerrier. La seul attaque qui n'utilise pas de Stamina est l'attaque de base. C'est aussi la plus faible.{break}Equilibre:\n\nIl s'agit de ta capacité à récupérer tes points de stamina. Tout aussi important que le Métabolisme.{break}Je te conseille, dans un premier temps, de prendre ces 4 mises-à-jour dès que tu le peux. Augmenter ta force te permettra aussi de porter des armes de plus haute qualité qui feront plus de dégats.\n\nLis bien toutes les informations que je te propose (en cliquant avec le boutton droit de la souris dessus), elles te seront très utiles.]
+	( self.gender = female )
+		mission_fyros_01_gf_new_npe_p_t2_trainer_talk_f	[Bonjour jeune guerrière ! Je suis ici pour t'aider à progresser. Je vais t'apprendre à développer tes compétences au combat mais également améliorer tes capacités physiques.{break} Plus tu t'entraîneras, plus tu gagneras de points d'expérience. Tu pourras alors les utiliser pour apprendre de nouvelles techniques chez tous les entraîneurs.{break}Je vais te donner quelques conseils qui pourraient t'intéresser. Ecoute attentivement.{break}Constitution:\n\nAugmenter sa constitution fait accroître le nombre de points de Vie. Tu deviendras alors un guerrier plus difficile à tuer.{break}Métabolisme:\n\nIl s'agit de ta capacité à recupérer tes points de Vie. Tu pourras combattre un plus grand nombre d'ennemis en même temps et tenir plus longtemps les combats.{break}Force:\n\nTa quantité de Stamina. Un grand nombre de points de stamina t'assure une bonne série de coup spéciaux. La stamina est indispensable à tout guerrier. La seul attaque qui n'utilise pas de Stamina est l'attaque de base. C'est aussi la plus faible.{break}Equilibre:\n\nIl s'agit de ta capacité à récupérer tes points de stamina. Tout aussi important que le Métabolisme.{break}Je te conseille, dans un premier temps, de prendre ces 4 mises-à-jour dès que tu le peux. Augmenter ta force te permettra aussi de porter des armes de plus haute qualité qui feront plus de dégats.\n\nLis bien toutes les informations que je te propose (en cliquant avec le boutton droit de la souris dessus), elles te seront très utiles.]
+}
+
+MISSION_FYROS_02_GF_NEW_NPE_GF_P_LDC_INTRO ()
+{
+	( self.gender = male )
+		mission_fyros_02_gf_new_npe_gf_p_ldc_intro_m	[Si tu souhaites poursuivre mon enseignement, Homin, tu dois me prouver que tu peux penser comme un Fyros. Nous ne sommes ni des brutes ni des bandits. Nous ne nous réjouissons pas des massacres. Nous observons, et nous en tirons des leçons. Sache mon ami, que les Fyros possèdent et entretiennent les flammes de la vérité, et cherchent à bannir l'ignorance de ce monde. \nQuand l'armée Fyros et les guerriers de la Lance Ardente dégainent leurs armes, ce n'est pas sans raison, c'est dans le but de faire régner la justice sur ces terres. Souviens-t-en, et retournons à tes leçons.{break}Un combattant qui se jette tête la première sur son ennemi sans se poser la moindre question est un mauvais combattant. Avant de se battre, il faut savoir observer et apprendre à connaître son adversaire. Ce n'est que comme ça que tu pourras élaborer une stratégie fiable. Il est de plus important de connaître la faune des régions dans lesquelles tu chasses. {break} Voilà donc ce que j'attends de toi : tu vas aller dans la région que l'on nomme Terrain de Chasse afin d'y observer la faune. Je ne te demande pas de te servir de ton arme, il s'agit juste d'une mission de repérage. Maintenant va et reviens me faire ton rapport une fois ta mission accomplie.]
+	( self.gender = female )
+		mission_fyros_02_gf_new_npe_gf_p_ldc_intro_f	[Si tu souhaites poursuivre mon enseignement, Homine, tu dois me prouver que tu peux penser comme un Fyros. Nous ne sommes ni des brutes ni des bandits. Nous ne nous réjouissons pas des massacres. Nous observons, et nous en tirons des leçons. Sache mon amie, que les Fyros possèdent et entretiennent les flammes de la vérité, et cherchent à bannir l'ignorance de ce monde. \nQuand l'armée Fyros et les guerriers de la Lance Ardente dégainent leurs armes, ce n'est pas sans raison, c'est dans le but de faire régner la justice sur ces terres. Souviens-t-en, et retournons à tes leçons.{break}Un combattant qui se jette tête la première sur son ennemi sans se poser la moindre question est un mauvais combattant. Avant de se battre, il faut savoir observer et apprendre à connaître son adversaire. Ce n'est que comme ça que tu pourras élaborer une stratégie fiable. Il est de plus important de connaître la faune des régions dans lesquelles tu chasses. {break} Voilà donc ce que j'attends de toi : tu vas aller dans la région que l'on nomme Terrain de Chasse afin d'y observer la faune. Je ne te demande pas de te servir de ton arme, il s'agit juste d'une mission de repérage. Maintenant va et reviens me faire ton rapport une fois ta mission accomplie.]
+}
+
+MISSION_FYROS_02_GF_NEW_NPE_GF_FINDMOB1 (place place, creature_model bodoc)
+{
+	mission_fyros_02_gf_new_npe_gf_findmob1	[Suivez l'indication du radar pour repérer des $bodoc.p$]
+}
+
+MISSION_FYROS_02_GF_SYS_MSG_TALEBODOC ()
+{
+	mission_fyros_02_gf_sys_msg_talebodoc	[&AMB&Gros herbivore à peau épaisse, les Bodocs ont l'air paisible mais puissant.]
+}
+
+MISSION_FYROS_02_GF_SYS_MSG_WATCHBODOC ()
+{
+	mission_fyros_02_gf_sys_msg_watchbodoc	[&AMB&Vous commencez à observer les Bodocs]
+}
+
+MISSION_FYROS_02_GF_NEW_NPE_GF_EXAMINECREATURE (place exitplace1)
+{
+	mission_fyros_02_gf_new_npe_gf_examinecreature	[Restez caché dans les buissons]
+}
+
+MISSION_FYROS_02_GF_SYS_MSG_STAYNEAR ()
+{
+	mission_fyros_02_gf_sys_msg_staynear	[&AMB&Restez proche et obvervez les créatures]
+}
+
+MISSION_FYROS_02_GF_NEW_NPE_GF_FINDMOB2 (place place, creature_model yubos)
+{
+	mission_fyros_02_gf_new_npe_gf_findmob2	[Suivez l'indication du radar pour repérer des $yubos.p$]
+}
+
+MISSION_FYROS_02_GF_SYS_MSG_WATCHYUBO ()
+{
+	mission_fyros_02_gf_sys_msg_watchyubo	[&AMB&Vous commencez à observer les yubos]
+}
+
+MISSION_FYROS_02_GF_SYS_MSG_TALEYUBO ()
+{
+	mission_fyros_02_gf_sys_msg_taleyubo	[&AMB&Petit et plutôt lent, les Yubos sont des omnivores, ils ont l'air inoffensifs et succulent.]
+}
+
+MISSION_FYROS_03_GF_SYS_MSG_WARNINGBODOC ()
+{
+	mission_fyros_03_gf_sys_msg_warningbodoc	[&AMB&Ce Bodoc est plus imposant que les autres. Il risquerait de vous tuer.]
+}
+
+MISSION_FYROS_03_GF_SYS_MSG_KILLBODOC ()
+{
+	mission_fyros_03_gf_sys_msg_killbodoc	[&AMB&Ce Bodoc est parfait pour vous. De bons steacks en perspective.]
+}
+
+MISSION_FYROS_04_GF_SYS_MSG_WATCHRAGUS ()
+{
+	mission_fyros_04_gf_sys_msg_watchragus	[&AMB&Il ne reste plus grand chose du Bodoc. Les traces sont encore fraîches ... Le résponsable ne doit pas être loin.]
+}
+
+MISSION_FYROS_04_GF_OBJ_FIND_RAGUS_1 (creature_model ragus)
+{
+	mission_fyros_04_gf_obj_find_ragus_1	[Trouvez quels monstres ont tué le Bodoc.]
+}
+
+MISSION_FYROS_04_GF_SYS_MSG_FOUNDRAGUS ()
+{
+	mission_fyros_04_gf_sys_msg_foundragus	[&AMB&Voilà le responsable !]
+}
+
+MISSION_FYROS_04_GF_OBJ_KILL_RAGUS_1 (creature_model ragus, int q1)
+{
+	mission_fyros_04_gf_obj_kill_ragus_1	[Tuez $q1$ $ragus.p$ qui ne pourrons plus commettre de crimes.]
+}
+
+MISSION_FYROS_04_GF_NEW_NPE_GF_MISSIONRAGUSDONE (bot giver, race race_ragus)
+{
+	mission_fyros_04_gf_new_npe_gf_missionragusdone	[Ce sont $race_ragus.pia$ $race_ragus.p$ les résponsables.]
+}
+
+MISSION_FYROS_05_GF_SYS_MSG_WATCHJAV ()
+{
+	mission_fyros_05_gf_sys_msg_watchjav	[&AMB&Ces bois sont infestés de Javings !]
+}
+
+MISSION_FYROS_06_GF_SYS_MSG_LOOTBANDIT ()
+{
+	mission_fyros_06_gf_sys_msg_lootbandit	[&AMB&Vous avez trouvé un plan sur le bandit.]
+}
+
 MISSION_FYROS_08_MIS_TITLE (bot giver)
 {
 	mission_fyros_08_mis_title	[Essayer une autre profession]
@@ -321,3 +435,4 @@ MISSION_FYROS_08_GOSEEMAYOR_1 (bot guide)
 {
 	mission_fyros_08_goseemayor_1	[Suivez votre radar pour trouver $guide$]
 }
+

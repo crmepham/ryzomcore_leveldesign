@@ -18,7 +18,7 @@ MISSION_ZORAI_01_P_LDC_STARTING ()
 
 MISSION_ZORAI_01_P_DCC_SUITE_ANSWER_YES ()
 {
-	mission_zorai_01_p_dcc_suite_answer_yes	[Très bien, commençons ! Tout d'abord, tu dois savoir que les pouvoirs d'un mage se nourrissent de la sève. La sève est l'énergie vitale d'Atys, c'est l'essence même de cette planète. La sève, c'est la vie, et tout sur Atys n'est que vie : toi, moi, l'ami qui combat à tes côtés, l'ennemi que tu pourfends, l'arbre qui te protège de la pluie, le sol que tu foules… tout !{break}Ces notions peuvent te paraître bien abstraites, saches cependant qu'elles sont essentielles. En tant que mage, tu devras apprendre à contrôler la sève pour y puiser tes pouvoirs. Plus forte sera ton emprise sur la sève et plus puissants seront les sorts que tu pourras utiliser.{break}Tu as en toi, comme tous les Homins, un sort inné : le sort de Dégâts d'Acide, qui te permettra de combattre tes ennemis en brûlant leurs chairs. Avant de passer aux choses sérieuses, tu dois maîtriser ce sort élémentaire. Je t'invite donc à aller t'entraîner contre des Yubos, ces petits herbivores ne sont pas agressifs, ce qui ne veut bien entendu pas dire qu'ils ne se défendent pas, reste donc prudent, soigne toi entre deux combats, et évite d'attaquer plus d'un Yubo à la fois.{break}Tu trouveras des Yubos à proximité du campement. Maintenant va, fais bon usage de ces premiers conseils et reviens me voir une fois ta tâche accomplie.]
+	mission_zorai_01_p_dcc_suite_answer_yes	[Très bien, commençons ! Tout d'abord, tu dois savoir que les pouvoirs d'un mage se nourrissent de la sève. La sève est l'énergie vitale d'Atys, c'est l'essence même de cette planète. La sève, c'est la vie, et tout sur Atys n'est que vie : toi, moi, l'ami qui combat à tes côtés, l'ennemi que tu pourfends, l'arbre qui te protège de la pluie, le sol que tu foules... tout !{break}Ces notions peuvent te paraître bien abstraites, saches cependant qu'elles sont essentielles. En tant que mage, tu devras apprendre à contrôler la sève pour y puiser tes pouvoirs. Plus forte sera ton emprise sur la sève et plus puissants seront les sorts que tu pourras utiliser.{break}Tu as en toi, comme tous les Homins, un sort inné : le sort de Dégâts d'Acide, qui te permettra de combattre tes ennemis en brûlant leurs chairs. Avant de passer aux choses sérieuses, tu dois maîtriser ce sort élémentaire. Je t'invite donc à aller t'entraîner contre des Yubos, ces petits herbivores ne sont pas agressifs, ce qui ne veut bien entendu pas dire qu'ils ne se défendent pas, reste donc prudent, soigne toi entre deux combats, et évite d'attaquer plus d'un Yubo à la fois.{break}Tu trouveras des Yubos à proximité du campement. Maintenant va, fais bon usage de ces premiers conseils et reviens me voir une fois ta tâche accomplie.]
 }
 
 MISSION_ZORAI_01_TITLE_SM_CAST_SPELL ()
@@ -48,7 +48,7 @@ MISSION_ZORAI_01_P_DCC_DEBRIEF ()
 
 MISSION_ZORAI_02_MIS_TITLE (bot giver)
 {
-	mission_zorai_02_mis_title	[Premiers pas en magie #2]
+	mission_zorai_02_mis_title	[Premiers pas en magie #3]
 }
 
 MISSION_ZORAI_02_MIS_DESC (bot giver)
@@ -143,7 +143,7 @@ MISSION_ZORAI_03_P_LDC_EXIT_SPELLS ()
 
 MISSION_ZORAI_03_P_LDC_SPELL_OK ()
 {
-	mission_zorai_03_p_ldc_spell_ok	[Bien. Ce que je vais t’enseigner maintenant est d’une importance capitale. \nSache que tu peux développer tes propres techniques et pouvoirs à partir de ce que tu as pu apprendre auprès des entraîneurs. \nUn bon mage se doit de préparer ses propres sorts. {break}Utilise les sorts que t’ont enseignés les entraîneurs, exerce toi à créer tes propres sorts et si tu en sens le besoin, va tester ces nouvelles techniques en forêt, tu pourras ainsi te rendre compte par toi-même de celles qui sont le plus efficaces. Reviens me voir quand tu te sens prêt.]
+	mission_zorai_03_p_ldc_spell_ok	[Bien. Ce que je vais t'enseigner maintenant est d'une importance capitale. \nSache que tu peux développer tes propres techniques et pouvoirs à partir de ce que tu as pu apprendre auprès des entraîneurs. \nUn bon mage se doit de préparer ses propres sorts. {break}Utilise les sorts que t'ont enseignés les entraîneurs, exerce toi à créer tes propres sorts et si tu en sens le besoin, va tester ces nouvelles techniques en forêt, tu pourras ainsi te rendre compte par toi-même de celles qui sont le plus efficaces. Reviens me voir quand tu te sens prêt.]
 }
 
 MISSION_ZORAI_03_P_TITLEBOX_ACTIONS ()
@@ -198,7 +198,7 @@ MISSION_ZORAI_04_P_MSGBOX_TEAM ()
 
 MISSION_ZORAI_04_P_OVL_KILL_1 (creature_model rendor, int q1)
 {
-	mission_zorai_04_p_ovl_kill_1	[Trouvez-vous des équipiers et partez chasser 10 $rendor$.]
+	mission_zorai_04_p_ovl_kill_1	[Trouvez-vous des équipiers et partez chasser $q1$ $rendor$.]
 }
 
 MISSION_ZORAI_04_P_OVL_TEAM (bot giver, bot givervar)
@@ -308,7 +308,7 @@ MISSION_ZORAI_06_MIS_DESC (bot giver)
 
 MISSION_ZORAI_06_P_LDC_START ()
 {
-	mission_zorai_06_p_ldc_start	[Comme tu peux le constater avec le sort de Pourriture et le sort d'Acide, il existe différentes formes de magies offensives, tu en découvrira d'autres par la suite tels que le Feu ou le Froid. \nTu découvriras de plus, que chacun de tes ennemis a ses propres résistances et faiblesses, les plantes, par exemple, sont sensibles au sort de Pourriture, par contre, la grande majorité des animaux y sont soit peu, soit complètement insensible. Use donc de tes sorts à bon escient.{break}Revenons-en à notre problème principal : la ville de Silan. \nCette ville, anciennement Matis, a été victime de la folie de leurs occupants. Les Matis n'ont que peu de respect pour l'environnement qui les accueille et n'ont aucun scrupule à exploiter et manipuler la nature. \nCe point constitue le principal sujet de discorde entre nos deux peuples. Nous Zorais, au même titre que les Kamis, vénérons la nature et faisons tout ce qui est en notre pouvoir pour la protéger.{break}Il y'a donc bien longtemps, les occupants de la ville de Silan ont tenté de manipuler des plantes afin qu'elles puissent extraire des substances enfouies dans les profondeurs du sol atysien. \nCette expérience s'est retournée contre eux : ils n'ont pas su contrôler ces mutations qui ont donné naissance à des plantes plus agressives et plus envahissantes. Le résultat en a été la destruction de leur ville. \nAujourd'hui, les intérêts des Zorais et des Matis se croisent autour de cette tragédie : les Zorais ne veulent pas que cette espèce mutante se propage et bouleverse l'équilibre floral d'Atys, quant aux Matis, ils veulent pouvoir accéder aux ruines de Silan afin d'y récupérer leurs biens. Nous allons donc les aider à éradiquer ces plantes mutantes. {break}Rends toi sur les ruines de Silan et use de ton sort de pourriture pour venir à bout d'une quinzaine de Slavenis. Accomplis ta mission et reviens ensuite me voir. Bon courage !]
+	mission_zorai_06_p_ldc_start	[Comme tu peux le constater avec le sort de Pourriture et le sort d'Acide, il existe différentes formes de magies offensives, tu en découvrira d'autres par la suite tels que le Feu ou le Froid. \nTu découvriras de plus, que chacun de tes ennemis a ses propres résistances et faiblesses, les plantes, par exemple, sont sensibles au sort de Pourriture, par contre, la grande majorité des animaux y sont soit peu, soit complètement insensible. Use donc de tes sorts à bon escient.{break}Revenons-en à notre problème principal : la ville de Silan. \nCette ville, anciennement Matis, a été victime de la folie de leurs occupants. Les Matis n'ont que peu de respect pour l'environnement qui les accueille et n'ont aucun scrupule à exploiter et manipuler la nature. \nCe point constitue le principal sujet de discorde entre nos deux peuples. Nous Zorais, au même titre que les Kamis, vénérons la nature et faisons tout ce qui est en notre pouvoir pour la protéger.{break}Il y'a donc bien longtemps, les occupants de la ville de Silan ont tenté de manipuler des plantes afin qu'elles puissent extraire des substances enfouies dans les profondeurs du sol atysien. \nCette expérience s'est retournée contre eux : ils n'ont pas su contrôler ces mutations qui ont donné naissance à des plantes plus agressives et plus envahissantes. Le résultat en a été la destruction de leur ville.{break}Aujourd'hui, les intérêts des Zorais et des Matis se croisent autour de cette tragédie : les Zorais ne veulent pas que cette espèce mutante se propage et bouleverse l'équilibre floral d'Atys, quant aux Matis, ils veulent pouvoir accéder aux ruines de Silan afin d'y récupérer leurs biens. Nous allons donc les aider à éradiquer ces plantes mutantes. {break}Rends toi sur les ruines de Silan et use de ton sort de pourriture pour venir à bout d'une quinzaine de Slavenis. Accomplis ta mission et reviens ensuite me voir. Bon courage !]
 }
 
 MISSION_ZORAI_06_P_OVL_T2_KILL (bot giver, bot givervar)
@@ -363,7 +363,7 @@ MISSION_ZORAI_07_MIS_DESC (bot giver)
 
 MISSION_ZORAI_07_P_LDC_INTRO ()
 {
-	mission_zorai_07_p_ldc_intro	[Nous avons déjà abordé les sorts d'affliction avec le sort d'Enracinement. Aujourd'hui, nous allons en étudier un autre : le sort de Peur. \nLes sorts d'affliction permettent au mage d'handicaper son ennemi : de l'aveugler, de le paralyser, de l'effrayer ou encore, comme on l'a déjà vu, de l'enraciner. {break}Le sort de Peur peut t'être d'un grand secours lorsqu'un combat tourne mal. \nLorsqu'il est lancé sur un ennemi, ce dernier est pris d'une peur effroyable et prend la fuite. Mais le sort ne dure que peu de temps et une fois qu'il s'est estompé tu peux être sûr que ton adversaire reviendra à la charge. \nPendant que le sort fait effet, tu peux en profiter soit pour frapper ton ennemi à distance, soit pour toi-même prendre la fuite. \nC'est donc un sort bien utile lorsque tu es seul.{break}Près des ruines de Silan, tu trouveras des créatures que l'on nomme Yelk dont la chair est particulièrement nourrissante. Les Yelks sont omnivores et pacifiques, mais savent très bien se défendre. \nLe véritable danger de ces créatures c'est le gaz toxique qu'elles libèrent lorsqu'elles meurent. Il est donc plus prudent de les maintenir à distance en combat, surtout quand elles sont sur le point de mourir. \nC'est dans ce genre de cas de figure que le sort de peur s'avère utile. Lorsque tu vois que la créature est à l'agonie, utilise ton sort de Peur et achève la à distance. {break}Cette épreuve sera pour nous une occasion de réapprovisionner notre stock de viande. Retourne sur les ruines de Silan et rapporte moi une dizaine de pièces de viande de Yelk.]
+	mission_zorai_07_p_ldc_intro	[Nous avons déjà abordé les sorts d'affliction avec le sort d'Enracinement. Aujourd'hui, nous allons en étudier un autre : le sort de Peur. \nLes sorts d'affliction permettent au mage d'handicaper son ennemi : de l'aveugler, de le paralyser, de l'effrayer ou encore, comme on l'a déjà vu, de l'enraciner. {break}Le sort de Peur peut t'être d'un grand secours lorsqu'un combat tourne mal. \nLorsqu'il est lancé sur un ennemi, ce dernier est pris d'une peur effroyable et prend la fuite. Mais le sort ne dure que peu de temps et une fois qu'il s'est estompé tu peux être sûr que ton adversaire reviendra à la charge. \nPendant que le sort fait effet, tu peux en profiter soit pour frapper ton ennemi à distance, soit pour toi-même prendre la fuite. \nC'est donc un sort bien utile lorsque tu es seul.{break}Près des ruines de Silan, tu trouveras des créatures que l'on nomme Yelk dont la chair et leurs excroissances en forme de champignons sont particulièrement nourrissantes. Les Yelks sont omnivores et pacifiques, mais savent très bien se défendre. \nLe véritable danger de ces créatures c'est le gaz toxique qu'elles libèrent lorsqu'elles meurent. Il est donc plus prudent de les maintenir à distance en combat, surtout quand elles sont sur le point de mourir. \nC'est dans ce genre de cas de figure que le sort de peur s'avère utile. Lorsque tu vois que la créature est à l'agonie, utilise ton sort de Peur et achève la à distance. {break}Cette épreuve sera pour nous une occasion de réapprovisionner notre stock de nourriture. Retourne sur les ruines de Silan et rapporte moi une dizaine de ces champignons de Yelk.]
 }
 
 MISSION_ZORAI_07_P_OVL_VISIT (place place_silan)
@@ -393,7 +393,7 @@ MISSION_ZORAI_08_P_LDC_INTRO (race race_gingos)
 
 MISSION_ZORAI_08_P_OVL_KILL_RAGUS_1 (creature_model gingo, int q1)
 {
-	mission_zorai_08_p_ovl_kill_ragus_1	[Rendez vous au nord des ruines avec votre équipe et éliminez 10 $gingo$.]
+	mission_zorai_08_p_ovl_kill_ragus_1	[Rendez vous au nord des ruines avec votre équipe et éliminez $q1$ $gingo$.]
 }
 
 MISSION_ZORAI_08_P_T2_END (bot giver, race race_gingos)
@@ -404,6 +404,171 @@ MISSION_ZORAI_08_P_T2_END (bot giver, race race_gingos)
 MISSION_ZORAI_08_P_LDC_END ()
 {
 	mission_zorai_08_p_ldc_end	[En te voyant, mon coeur s'emplit de fierté, tu as su mener à bien toutes les missions que je t'ai proposées. Ton esprit vif a su assimiler les moindres subtilités de l'art de la magie et tu as su en tirer pleinement partie. \n Je pense t'avoir enseigné plus qu'il n'en faut pour devenir un mage, certes la route est encore longue avant de pouvoir affronter les puissances de ce monde, mais je sais aujourd'hui que tu es prêt à voler de tes propres ailes. Tu as encore de nombreuses choses à apprendre sur la magie, et je suis certain que tu y arriveras sans mon aide.{break} A mon sens, tu es prêt à rejoindre le continent. Mais peut-être, qu'auparavant, tu souhaites découvrir l'art du combat, de l'artisanat ou encore du forage, je suis alors certain que mes homologues Matis, Tryker et Fyros - t'accueilleront à bras ouverts.{break} De plus, les Kamis et les Rangers mènent un bien rude combat sur cette île et ton aide pourrait leur être précieuse. Je ne t'en dis pas plus à ce sujet, mais si tu es en quête d'aventures, n'hésite pas à aller les voir. Je n'ai plus qu'à te souhaiter bonne route. Que Ma-Duk te protège !]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_MIS_TITLE (bot giver)
+{
+	mission_zorai_shooting_range_a_mis_title	[Premiers pas en magie #2]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_MIS_DESC (bot giver)
+{
+	mission_zorai_shooting_range_a_mis_desc	[Continuez l'entraînement]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_INTRO ()
+{
+	mission_zorai_shooting_range_a_intro	[Tu a su t'en sortir avec les Yubos. Mais je ne suis pas certain que tu te soit servi de ton amplificateur de magie. Quoi qu'il en soit, les amplificateurs qui se portent comme des gants et permettent d'augmenter la puissance et la vitesse des encantations sont le principal équipement des mages.{break}Tout les amplificateurs n'ont pas les mêmes caractéristiques. Certains sont bon pour la magie offensive, d'autres pour la magie curative, et certains, comme celui que l'on t'as offert, amplifient de la même manière tout les sorts. Bien connaitre son amplificateur (clique droit avec la souris sur l'icone correspondant) est l'une des premières chose que l'on demande à un apprenti.{break}C'est pour cette raison que j'aimerai te voir t'entrainer sur des jarres plus loin. Essaye d'abord à mains nues. Puis compare avec l'utilisation de ton amplificateur.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_VISIT (place place)
+{
+	mission_zorai_shooting_range_a_visit	[Allez vous exercer dans $place.da$ $place$.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_01 ()
+{
+	mission_zorai_shooting_range_a_sys_msg_01	[&AMB&Détruisez les 4 cibles en 60 secondes]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_04 ()
+{
+	mission_zorai_shooting_range_a_sys_msg_04	[&AMB&Vous avez été trop lent. Avez-vous essayer avec des amplificateurs de magie ?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_02 ()
+{
+	mission_zorai_shooting_range_a_sys_msg_02	[&AMB&Bravo !]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_03 ()
+{
+	mission_zorai_shooting_range_a_sys_msg_03	[&AMB&Perdu ! Revenez dans la zone de tir.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_FAKE_TALK (place place, bot givervar)
+{
+	mission_zorai_shooting_range_a_fake_talk	[Parlez à $givervar$]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_CRY ()
+{
+	mission_zorai_shooting_range_a_sys_msg_cry	[&AMB&Vous entendez un enfant pleurer...]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_TALK_ABOUT_CRY (bot givervar)
+{
+	mission_zorai_shooting_range_a_talk_about_cry	[J'ai fini.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_HELP_BOY ()
+{
+	mission_zorai_shooting_range_a_help_boy	[Ha, c'est toi? Désolé, je suis un peu préocupé. On viens de me signaler qu'un enfant pleure mais je n'ai personne qui puisse aller voir ce qu'il se passe. Peux-tu t'en charger ?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_TALK (bot nethsael)
+{
+	mission_zorai_shooting_range_a_talk	[Allez voir ce qu'il se passe.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_QUESTION (bot nethsael)
+{
+	mission_zorai_shooting_range_a_question	[Pourquoi pleures-tu?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_MAINTRO ()
+{
+	mission_zorai_shooting_range_a_maintro	[Des bandits... *snif*... ils m'ont tout pris... *snif* Je n'ai plus rien... donne moi tes habits s'il te plaît... j'ai froid... *snif*]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOL1 ()
+{
+	mission_zorai_shooting_range_a_cool1	[Je vais t'en acheter si tu veux ?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVIL1 ()
+{
+	mission_zorai_shooting_range_a_evil1	[Désolé je suis un pressé. Je te ramene au camp ?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOLINTROMAIN ()
+{
+	mission_zorai_shooting_range_a_coolintromain	[Merci... *snif* Tu me donne de l'argent ? Sans de bonnes armes je risque de me faire à nouveau voler tout ce que j'ai... *snif*]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVIL2 ()
+{
+	mission_zorai_shooting_range_a_evil2	[Tu n'abuserai pas un peu ?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOL2 ()
+{
+	mission_zorai_shooting_range_a_cool2	[Il devrait me rester assez quelques dappers apres l'achat de tes vêtements. Je te les donnerai.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVILINTROMAIN ()
+{
+	mission_zorai_shooting_range_a_evilintromain	[Je n'ai plus rien... *snif*... et personne ne veux m'aider...]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOL3 ()
+{
+	mission_zorai_shooting_range_a_cool3	[D'accord, d'accord. Je vais aller te chercher des habits convenables.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVIL3 ()
+{
+	mission_zorai_shooting_range_a_evil3	[Je suis vraiment désolé. On m'attends.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOLCOOL1 ()
+{
+	mission_zorai_shooting_range_a_coolcool1	[Non je veux ça maintenant ! Ils vont revenir... Donne moi ton arme, tes vêtements et ton argent que j'aille acheter ce dont j'ai besoin.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOLCOOL3 ()
+{
+	mission_zorai_shooting_range_a_coolcool3	[Tu rêve. Tu n'auras rien.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_COOLCOOL2 ()
+{
+	mission_zorai_shooting_range_a_coolcool2	[Je veux bien t'aider, mais là... tu m'en demande trop]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVILEND ()
+{
+	mission_zorai_shooting_range_a_evilend	[Tu ne veux pas me donner ce que tu as ? Tres bien... mes hommes vont venir se servir eux mêmes dans ce cas.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_HEIN ()
+{
+	mission_zorai_shooting_range_a_hein	[Pardon?]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_EVILLFINISH1 ()
+{
+	mission_zorai_shooting_range_a_evillfinish1	[Faites lui les poches !]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_NETHSAELEVIL_TITLE ()
+{
+	mission_zorai_shooting_range_a_sys_msg_nethsaelevil_title	[Attention !]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_SYS_MSG_NETHSAELEVIL ()
+{
+	mission_zorai_shooting_range_a_sys_msg_nethsaelevil	[C'est un piège ! Attaquez les bandits en restant à distance.]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_ENDNETHSU (bot givervar)
+{
+	mission_zorai_shooting_range_a_endnethsu	[Je suis de retour]
+}
+
+MISSION_ZORAI_SHOOTING_RANGE_A_ENDIAG ()
+{
+	mission_zorai_shooting_range_a_endiag	[Des bandits ?... Je vois.\n C'était donc un piège... Je previendrais Chiang, soit tranquille. Et bravo pour le test des jarres. J'espère qu'il t'as permis de voir combien les amplificateurs sont utiles quand ont veux maitriser la magie.]
 }
 
 MISSION_ZORAI_09_MIS_TITLE (bot giver)
@@ -425,3 +590,4 @@ MISSION_ZORAI_09_GOSEEMAYOR_1 (bot guide)
 {
 	mission_zorai_09_goseemayor_1	[Suivez votre radar pour trouver $guide$]
 }
+

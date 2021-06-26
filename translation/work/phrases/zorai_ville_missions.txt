@@ -18,12 +18,12 @@ ZV_KNOWLEDGE_MIS_01_DESC (bot giver)
 ZV_KNOWLEDGE_MIS_01_STEP_1 (bot target, place place_hoi_cho)
 {
 //Dialogue sage
-	zv_knowledge_mis_01_step_1			[Love the Karavan for their wisdom stem from the initial but elementary teachings of Jena.{break} 
-							It is for this reason that they are jealous of the Kami protectors who have been sent with greater 
-							spiritual insight and the duty to protect our environment. But if they could come together as 
+	zv_knowledge_mis_01_step_1			[Love the Karavan for their wisdom stem from the initial but elementary teachings of Jena.{break}
+							It is for this reason that they are jealous of the Kami protectors who have been sent with greater
+							spiritual insight and the duty to protect our environment. But if they could come together as
 							sometimes they did during the fight against the kitins, what harmony this would bring to the world!\n
-							$target$ a vécu l'un de ces moments, où Karavan et Kamis se sont rejoints. Va la voir, et demande-lui 
-							de te raconter son histoire. Les anciens aiment être dérangés par ceux qui ont soif de connaissance. 
+							$target$ a vécu l'un de ces moments, où Karavan et Kamis se sont rejoints. Va la voir, et demande-lui
+							de te raconter son histoire. Les anciens aiment être dérangés par ceux qui ont soif de connaissance.
 							Elle vit maintenant au village de $place_hoi_cho$.]
 
 }
@@ -31,13 +31,13 @@ ZV_KNOWLEDGE_MIS_01_STEP_1 (bot target, place place_hoi_cho)
 ZV_KNOWLEDGE_MIS_01_STEP_2 (bot previous)
 {
 //Dialogue vieille femme
-	zv_knowledge_mis_01_step_2			[Oh, comment va $previous$ ? Mieux que moi je l'espère. Ouch ! J'ai attrapé une vilaine fièvre en récoltant 
-							des herbes dans la jungle, et j'ai du mal à m'en remettre.{break} Mes articulations me font terriblement souffrir... 
+	zv_knowledge_mis_01_step_2			[Oh, comment va $previous$ ? Mieux que moi je l'espère. Ouch ! J'ai attrapé une vilaine fièvre en récoltant
+							des herbes dans la jungle, et j'ai du mal à m'en remettre.{break} Mes articulations me font terriblement souffrir...
 							Ainsi, tu es curieux d'en savoir plus sur ce que j'ai vécu au temps de la grande invasion ?\n
-							I was in a group led by my grandmother in that terrible year of 2481. We were fleeing the kitin 
-							armies when we came face to face with a group of three kitin scouts who blocked our path. Our 
-							Karavan Guardians who were conducting us to the rainbow struggled to protect us and we were being 
-							pushed back towards the main pack…\n
+							I was in a group led by my grandmother in that terrible year of 2481. We were fleeing the kitin
+							armies when we came face to face with a group of three kitin scouts who blocked our path. Our
+							Karavan Guardians who were conducting us to the rainbow struggled to protect us and we were being
+							pushed back towards the main pack...\n
 							Ouch ! Excuse-moi, ces douleurs sont vraiment éprouvantes... où en étais-je ?]
 
 }
@@ -53,11 +53,11 @@ ZV_KNOWLEDGE_MIS_01_STEP_3 (player p, bot target)
 {
 //Dialogue vieille femme
 	zv_knowledge_mis_01_step_3			[Ah, oui !\n
-							But then there appeared a Kami who cast a spell of distraction to divert the monsters from the Karavan Guardians 
-							allowing them to get a clear shot.{break} Together they got the better of the monsters, but the main pack 
+							But then there appeared a Kami who cast a spell of distraction to divert the monsters from the Karavan Guardians
+							allowing them to get a clear shot.{break} Together they got the better of the monsters, but the main pack
 							of the legion was already in sight and moving in fast!\n
-							Aow ! Je suis désolée, mais je ne tiens plus, il me faut une nouvelle dose de mon remède ! $p$, serais-tu assez aimable pour m'en 
-							rapporter ? $target$ doit encore en avoir une bouteille, c'est lui qui le fabrique. Tiens, voici de 
+							Aow ! Je suis désolée, mais je ne tiens plus, il me faut une nouvelle dose de mon remède ! $p$, serais-tu assez aimable pour m'en
+							rapporter ? $target$ doit encore en avoir une bouteille, c'est lui qui le fabrique. Tiens, voici de
 							quoi le payer. Grand merci !]
 
 }
@@ -72,10 +72,10 @@ ZV_KNOWLEDGE_MIS_01_TALKMENU_2 (bot giver, bot previous)
 ZV_KNOWLEDGE_MIS_01_STEP_4 (item mdobfblai01)
 {
 //Dialogue marchand
-	zv_knowledge_mis_01_step_4			[Son remède ?.. Hmm, cela tombe mal, je viens de promettre les deux dernières fioles à un autre client malade. 
-							Je devrai changer de métier, mon remède devient trop populaire ! Mais 
+	zv_knowledge_mis_01_step_4			[Son remède ?.. Hmm, cela tombe mal, je viens de promettre les deux dernières fioles à un autre client malade.
+							Je devrai changer de métier, mon remède devient trop populaire ! Mais
 							pas de panique ! J'ai pratiquement terminé la nouvelle... cuvée.{break} Il me manque juste l'ingrédient qui
-							lui donne ce goût si détestable. Car un bon remède se doit d'avoir un goût épouvantable ! Déniche-moi 
+							lui donne ce goût si détestable. Car un bon remède se doit d'avoir un goût épouvantable ! Déniche-moi
 							quelques $mdobfblai01.p$, elles feront mon affaire, et je pourrai donc te vendre une fiole de mon élixir !]
 
 }
@@ -90,9 +90,9 @@ ZV_KNOWLEDGE_MIS_01_GIVEMENU_1 (int item_count)
 ZV_KNOWLEDGE_MIS_01_STEP_5 ()
 {
 //Dialogue marchand
-	zv_knowledge_mis_01_step_5			[Bien ! Parfait ! Sais-tu que, mélangées avec du pollen, ces larves sont un met appréciable ? Une alliance 
+	zv_knowledge_mis_01_step_5			[Bien ! Parfait ! Sais-tu que, mélangées avec du pollen, ces larves sont un met appréciable ? Une alliance
 							inattendue entre deux ingrédients, qui s'avère fort judicieuse !{break}
-							Ma nouvelle cuvée sera prête d'ici quelques heures. Comme tu m'as aidé, je te vends 
+							Ma nouvelle cuvée sera prête d'ici quelques heures. Comme tu m'as aidé, je te vends
 							les deux dernières fioles de remède pour le prix d'une !]
 
 }
@@ -100,8 +100,8 @@ ZV_KNOWLEDGE_MIS_01_STEP_5 ()
 ZV_KNOWLEDGE_MIS_01_STEP_6 (player p, bot previous)
 {
 //Dialogue marchand
-	zv_knowledge_mis_01_step_6			[Merci, $p$ ! Voici les fioles. $previous$ sera soulagée, grâce à toi ! Tu la salueras de ma part. 
-							Et si à l'avenir, tu as quelques soucis de santé, n'hésite pas à venir me voir !{break} Mes remèdes font des 
+	zv_knowledge_mis_01_step_6			[Merci, $p$ ! Voici les fioles. $previous$ sera soulagée, grâce à toi ! Tu la salueras de ma part.
+							Et si à l'avenir, tu as quelques soucis de santé, n'hésite pas à venir me voir !{break} Mes remèdes font des
 							miracles ! Mais il ne faut pas en abuser...]
 
 }
@@ -116,20 +116,20 @@ ZV_KNOWLEDGE_MIS_01_GIVEMENU_2 (int item_count)
 ZV_KNOWLEDGE_MIS_01_END (player p)
 {
 // Dialogue vieille femme
-	zv_knowledge_mis_01_end				[Tu as réussi à avoir deux bouteilles ! Ah, je me sens revivre rien qu'en sentant l'odeur de cet 
+	zv_knowledge_mis_01_end				[Tu as réussi à avoir deux bouteilles ! Ah, je me sens revivre rien qu'en sentant l'odeur de cet
 							élixir !\n
 							Tu as été très charitable avec moi, $p$. Tu as bien mérité que je te raconte la fin de mon histoire.{break}\n
-							We huddled in the deep jungle vegetation as the three Guardians provoked the kitins to avoid 
-							us being attacked. They lured them towards the precipice of the cliff a short distance beyond. 
-							This was a clever ploy, for the kami had projected a mirage that bridged the ravine. As the kitins 
-							were practically on them, at the last instant the Karavan Guardians teleported back to us and we 
+							We huddled in the deep jungle vegetation as the three Guardians provoked the kitins to avoid
+							us being attacked. They lured them towards the precipice of the cliff a short distance beyond.
+							This was a clever ploy, for the kami had projected a mirage that bridged the ravine. As the kitins
+							were practically on them, at the last instant the Karavan Guardians teleported back to us and we
 							watched the whole kitin army topple to oblivion over the cliff as do sometimes capryni in the fog.]
 
 }
 
 //reward 1 action knowledge + fame zorai
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-	
+
 //Mission group : FIGHT MISSION
 /*
 ZV_GROUP_01
@@ -263,7 +263,7 @@ ZV_FIGHT_1_DESC (bot giver, race estrasson, place city)
 ZV_FIGHT_1_STEP_1 (race estrasson)
 {
 	zv_fight_1_step_1	[Hey, you ! I need help ! We report an invasion of goo infected $estrasson.p$ on the city.
-						my guards are snowed under at each gate ! You seem strong enough to hold the west one. 
+						my guards are snowed under at each gate ! You seem strong enough to hold the west one.
 						Quick, go there, kill this vermin and you'll be rewarded !]
 }
 
@@ -281,13 +281,13 @@ ZV_FIGHT_1_TALKMENU1 ()
 ZV_FIGHT_1_END ()
 {
 	zv_fight_1_end		[This time we were close to the disaster. Thank you adventurers, I owe you one.
-						Thank you helping us fight this cursed plague. Here is a tip for your pain, and you can 
+						Thank you helping us fight this cursed plague. Here is a tip for your pain, and you can
 						also choose an object from this list.]
 }
 
 
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-	
+
 /*
 ZV_CRAFT_MIS_01
 */
@@ -358,15 +358,15 @@ ZV_FIGHT_MIS_02_DESC (bot giver)
 ZV_FIGHT_MIS_02_STEP_1 (bot_name target, place region_groveofumbra, place place_zora, bot stableboy)
 {
 //Dialogue counselor
-	zv_fight_mis_02_step_1				[J’ai besoin des services d’un groupe discret et expérimenté. Il y a un problème au niveau des écuries de 
-							la ville, des animaux sont morts d’une maladie inconnue.{break} Certains symptômes semblent liés à la goo. 
-							Nous ne savons pas si la maladie peut se transmettre aux homins, aussi devons-nous faire vite pour 
-							trouver un remède ; mais les efforts de nos guérisseurs ont pour l’instant été voués à l’échec. 
-							Aussi ai-je décidé de faire appel à quelqu’un d’autre… un guérisseur de la tribu du Cercle noir. 
-							Il n’est pas dans nos habitudes de collaborer avec cette tribu, mais nous n'avons pas le choix... 
-							Je vous demanderai donc de rester discrets. Portez cette lettre à $target$, dans la région de 
+	zv_fight_mis_02_step_1				[J'ai besoin des services d'un groupe discret et expérimenté. Il y a un problème au niveau des écuries de
+							la ville, des animaux sont morts d'une maladie inconnue.{break} Certains symptômes semblent liés à la goo.
+							Nous ne savons pas si la maladie peut se transmettre aux homins, aussi devons-nous faire vite pour
+							trouver un remède ; mais les efforts de nos guérisseurs ont pour l'instant été voués à l'échec.
+							Aussi ai-je décidé de faire appel à quelqu'un d'autre... un guérisseur de la tribu du Cercle noir.
+							Il n'est pas dans nos habitudes de collaborer avec cette tribu, mais nous n'avons pas le choix...
+							Je vous demanderai donc de rester discrets. Portez cette lettre à $target$, dans la région de
 							$region_groveofumbra$. S'il accepte de nous aider, assistez-le dans sa tâche.\n
-							Avant de quitter $place_zora$, allez voir $stableboy$, aux écuries de la ville. 
+							Avant de quitter $place_zora$, allez voir $stableboy$, aux écuries de la ville.
 							Il a quelque chose à vous remettre.]
 
 }
@@ -374,14 +374,14 @@ ZV_FIGHT_MIS_02_STEP_1 (bot_name target, place region_groveofumbra, place place_
 ZV_FIGHT_MIS_02_STEP_2 (bot previous)
 {
 //Dialogue stableboy
-	zv_fight_mis_02_step_2				[Oh, ainsi $previous$ vous a engagé ! J'espère qu'avec votre aide, un remède sera découvert, je déteste 
-							voir mes bêtes souffrir ! Les premiers animaux sont morts, et de nombreuses montures sont 
+	zv_fight_mis_02_step_2				[Oh, ainsi $previous$ vous a engagé ! J'espère qu'avec votre aide, un remède sera découvert, je déteste
+							voir mes bêtes souffrir ! Les premiers animaux sont morts, et de nombreuses montures sont
 							malades...{break} je préfèrerais ne pas avoir à abattre toute mon écurie !
-							Prenez cette fiole, elle contient du sang venant d'une bête infectée. $previous$ m'a dit que cela serait 
+							Prenez cette fiole, elle contient du sang venant d'une bête infectée. $previous$ m'a dit que cela serait
 							sans doute utile au guérisseur.\n
-							J'ai essayé de savoir quelle pouvait être la source de l'épidémie. Les premiers animaux qui sont morts 
-							m'ont été vendus par un vieux Tryker. Il vit dans l'un des villages de notre région, et il 
-							entretient des liens commerciaux avec de nombreux marchands. Quand vous en aurez la possibilité, essayez 
+							J'ai essayé de savoir quelle pouvait être la source de l'épidémie. Les premiers animaux qui sont morts
+							m'ont été vendus par un vieux Tryker. Il vit dans l'un des villages de notre région, et il
+							entretient des liens commerciaux avec de nombreux marchands. Quand vous en aurez la possibilité, essayez
 							d'en savoir plus à son sujet... mais d'abord, le remède ! Bonne chance !]
 
 }
@@ -389,9 +389,9 @@ ZV_FIGHT_MIS_02_STEP_2 (bot previous)
 ZV_FIGHT_MIS_02_STEP_3 (bot counselor)
 {
 //Dialogue guérisseur
-	zv_fight_mis_02_step_3				[Des envoyés de $counselor$ ! Quel honneur... Nous recevons peu de visites ici, ce qui nous convient 
-							tout à fait.{break} Peu d'homins comprennent la portée de leurs propres actes, aussi leur est-il impossible 
-							de saisir l'ampleur de notre quête. La plupart sont terrorisés par la goo. Ils ne sont pas conscients 
+	zv_fight_mis_02_step_3				[Des envoyés de $counselor$ ! Quel honneur... Nous recevons peu de visites ici, ce qui nous convient
+							tout à fait.{break} Peu d'homins comprennent la portée de leurs propres actes, aussi leur est-il impossible
+							de saisir l'ampleur de notre quête. La plupart sont terrorisés par la goo. Ils ne sont pas conscients
 							du pouvoir qu'elle recèle... Mais dites-moi ce qui vous amène.]
 
 }
@@ -406,13 +406,13 @@ ZV_FIGHT_MIS_02_GIVEMENU_1 (int item_count)
 ZV_FIGHT_MIS_02_STEP_4 (bot counselor, place place_zora, item rm1, item rm2, item rm3)
 {
 //Dialogue guérisseur
-	zv_fight_mis_02_step_4			[Très intéressant. Une maladie inconnue liée à la goo... je comprends que $counselor$ soit inquiet. Imaginez 
-							que l'épidémie s'étende à toute la région, et même aux homins...{break} Cela serait certes fascinant, mais 
-							également très gênant si aucun remède n'est trouvé pour contrôler le phénomène. Et puis, il est difficile 
-							de résister à l'envie de faire du pouvoir en place à $place_zora$ le débiteur de notre tribu. Je vais donc 
+	zv_fight_mis_02_step_4			[Très intéressant. Une maladie inconnue liée à la goo... je comprends que $counselor$ soit inquiet. Imaginez
+							que l'épidémie s'étende à toute la région, et même aux homins...{break} Cela serait certes fascinant, mais
+							également très gênant si aucun remède n'est trouvé pour contrôler le phénomène. Et puis, il est difficile
+							de résister à l'envie de faire du pouvoir en place à $place_zora$ le débiteur de notre tribu. Je vais donc
 							vous aider.\n
-							Je pense pouvoir créer un remède. Mais je vais pour cela avoir besoin de quelques ingrédients. De la 
-							$rm1$, $rm2.pia$ $rm2.p$, un peu de $rm3$. Trouvez-moi tout cela dès 
+							Je pense pouvoir créer un remède. Mais je vais pour cela avoir besoin de quelques ingrédients. De la
+							$rm1$, $rm2.pia$ $rm2.p$, un peu de $rm3$. Trouvez-moi tout cela dès
 							que possible. Je vais maintenant étudier le sang que vous m'avez apporté.]
 
 }
@@ -439,8 +439,8 @@ ZV_FIGHT_MIS_02_STEP_5 ()
 {
 //Dialogue guérisseur
 	zv_fight_mis_02_step_5				[Bien, je dois avoir tout ce qu'il me faut pour créer un remède efficace.{break}\n
-							Après avoir examiné le sang contaminé, j'ai de bonnes raisons de penser que cette maladie n'a pas 
-							été causée directement par la goo. Des mains d'homins sont derrière cela. Avez-vous des informations 
+							Après avoir examiné le sang contaminé, j'ai de bonnes raisons de penser que cette maladie n'a pas
+							été causée directement par la goo. Des mains d'homins sont derrière cela. Avez-vous des informations
 							quant à l'origine de l'épidémie ?]
 
 }
@@ -476,13 +476,13 @@ ZV_FIGHT_MIS_02_TALKMENU_2 (bot giver, bot target)
 ZV_FIGHT_MIS_02_STEP_7 (bot target)
 {
 //Dialogue Tryker
-	zv_fight_mis_02_step_7				[Disons plutôt que j'ai servi d'intermédiaire pour la transaction... J'ai entendu des rumeurs comme 
-							quoi certains animaux seraient malades. Je n'y suis pour rien, les bêtes que j'ai négocié avaient 
+	zv_fight_mis_02_step_7				[Disons plutôt que j'ai servi d'intermédiaire pour la transaction... J'ai entendu des rumeurs comme
+							quoi certains animaux seraient malades. Je n'y suis pour rien, les bêtes que j'ai négocié avaient
 							l'air en parfaite santé !{break} Je ne suis pas éleveur !\n
-							Je me suis occupé de la transaction pour un jeune zoraï, qui ne connaissait pas les tarifs en vigueur 
-							et ne semblait guère enclin à marchander. Je n'allais pas laisser passer cette occasion... de rendre service ! 
+							Je me suis occupé de la transaction pour un jeune zoraï, qui ne connaissait pas les tarifs en vigueur
+							et ne semblait guère enclin à marchander. Je n'allais pas laisser passer cette occasion... de rendre service !
 							Il voulait vendre tout son troupeau rapidement. Je lui ai donné satisfaction !\n
-							Attendez que je me rappelle... il s'appelait... $target$, oui, c'est ça, $target$. Je crois qu'il venait 
+							Attendez que je me rappelle... il s'appelait... $target$, oui, c'est ça, $target$. Je crois qu'il venait
 							de l'ouest. C'est tout ce que je sais.]
 
 }
@@ -497,7 +497,7 @@ ZV_FIGHT_MIS_02_CUSTOM_OBJ_3 (bot giver, bot target)
 ZV_FIGHT_MIS_02_STEP_8 (place region_knotofdementia)
 {
 //Dialogue Zoraï
-	zv_fight_mis_02_step_8				[Pas... pas du tout. Je ne vois pas de quoi vous parlez ! De quel droit êtes-vous ici, au coeur de 
+	zv_fight_mis_02_step_8				[Pas... pas du tout. Je ne vois pas de quoi vous parlez ! De quel droit êtes-vous ici, au coeur de
 							$region_knotofdementia$ ?]
 
 }
@@ -505,7 +505,7 @@ ZV_FIGHT_MIS_02_STEP_8 (place region_knotofdementia)
 ZV_FIGHT_MIS_02_SYSTEM_MSG_1 (bot current)
 {
 //Systeme_msg dans le camp du Zoraï et de sa bande
-	zv_fight_mis_02_system_msg_1 			[$current$ échange des regards nerveux avec ses compagnons. Soudain il pousse un hurlement et 
+	zv_fight_mis_02_system_msg_1 			[$current$ échange des regards nerveux avec ses compagnons. Soudain il pousse un hurlement et
 							brandit son arme. Des yeux fous brillent derrière son masque.]
 
 }
@@ -541,11 +541,11 @@ ZV_FIGHT_MIS_02_GIVEMENU_3 (int item_count)
 ZV_FIGHT_MIS_02_STEP_9 (bot counselor)
 {
 //Dialogue guérisseur
-	zv_fight_mis_02_step_9				[Hmm... le symbole de la tribu des Illuminés est gravé sur cette fiole. Leur but est de répandre la goo 
-							dans tout le pays malade. Il n'est donc pas étonnant qu'ils soient derrière cette contamination.{break} Je décèle 
+	zv_fight_mis_02_step_9				[Hmm... le symbole de la tribu des Illuminés est gravé sur cette fiole. Leur but est de répandre la goo
+							dans tout le pays malade. Il n'est donc pas étonnant qu'ils soient derrière cette contamination.{break} Je décèle
 							toutefois une grande magie dans ce liquide, au pouvoir inhabituel...\n
-							Tenez, voici le remède demandé par $counselor$. Portez-le sans tarder au responsable des écuries. Je garde 
-							l'autre fiole afin d'en apprendre davantage. Donnez cette lettre à $counselor$. Nous nous reverrons 
+							Tenez, voici le remède demandé par $counselor$. Portez-le sans tarder au responsable des écuries. Je garde
+							l'autre fiole afin d'en apprendre davantage. Donnez cette lettre à $counselor$. Nous nous reverrons
 							peut-être...]
 
 }
@@ -553,7 +553,7 @@ ZV_FIGHT_MIS_02_STEP_9 (bot counselor)
 ZV_FIGHT_MIS_02_STEP_10 (bot counselor)
 {
 //Dialogue stableboy
-	zv_fight_mis_02_step_10				[Vous avez un remède ! Magnifique ! Je vais sur-le-champ l'administrer à mes bêtes ! $counselor$ 
+	zv_fight_mis_02_step_10				[Vous avez un remède ! Magnifique ! Je vais sur-le-champ l'administrer à mes bêtes ! $counselor$
 							va vous féliciter !]
 
 }
@@ -561,16 +561,16 @@ ZV_FIGHT_MIS_02_STEP_10 (bot counselor)
 ZV_FIGHT_MIS_02_END (bot target)
 {
 // Dialogue counselor
-	zv_fight_mis_02_end				[Parfait, vous avez mené votre mission à bien. Je ferai de nouveau appel à vous, si $target$ apprend 
-							quelque chose au sujet de la fiole des Illuminés... et nous fait part de sa découverte. Recevez ceci 
+	zv_fight_mis_02_end				[Parfait, vous avez mené votre mission à bien. Je ferai de nouveau appel à vous, si $target$ apprend
+							quelque chose au sujet de la fiole des Illuminés... et nous fait part de sa découverte. Recevez ceci
 							comme salaire de vos services.]
 
 }
 
 //reward 50000 + fame zorai + fame tribu Cercle noir
-	
+
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-	
+
 /*
 ZV_SUPPLY_MIS_01
 */
@@ -674,7 +674,7 @@ ZV_SUPPLY_MIS_01_MERCHANT_5 (bot c)
 {
 
 	zv_supply_mis_01_merchant_5		[I see that you are in a hurry, so let me give you an advice.\n
-									if you have an acreditation to give to $c$ be careful, he is very talkative, 
+									if you have an acreditation to give to $c$ be careful, he is very talkative,
 									you could lost a lot of time if you listen to him.]
 
 }

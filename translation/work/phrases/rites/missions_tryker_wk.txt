@@ -143,9 +143,9 @@ MISSION_TRYKER_03_P_LDCC_BRICK_UNKNOWN ()
 	mission_tryker_03_p_ldcc_brick_unknown	[Je ne crois pas. Retourne voir ton entraîneur et arrête de te payer ma tête.]
 }
 
-MISSION_TRYKER_03_P_LDCC_BRICK_KNOWN (item mp_hash_amber, item mp_motega_wood, item mp_sarina_seed)
+MISSION_TRYKER_03_P_LDCC_BRICK_KNOWN (item mp_hash_amber, item mp_sarina_seed)
 {
-	mission_tryker_03_p_ldcc_brick_known	[Parfait ! Maintenant tu sais extraire et prospecter des matières premières. Au-delà de ça, un bon récolteur doit être capable de développer ses propres techniques d'extraction et de prospection. Et ça tu vas vite t'en rendre compte, c'est essentiel. Sers toi de toutes les techniques de prospection que tu as apprises pour créer ta technique à toi.{break}Il faut qu'avec cette technique tu puisses trouver des matières de qualité fine, car ton prochain objectif sera de me ramener quoi ? Des matières premières de qualité fine... quelle perspicacité ! Il va falloir que tu me trouves $mp_sarina_seed.pia$ $mp_sarina_seed.p$, $mp_motega_wood.pia$ $mp_motega_wood.p$ et $mp_hash_amber.pia$ $mp_hash_amber.p$. Tu trouveras tout ça à quelques centaines de mètres au nord-est du campement, aide toi de ta boussole et ça devrait aller. Bon, j'en ai déjà trop dit, à toi maintenant de te dépatouiller ! Au boulot !]
+	mission_tryker_03_p_ldcc_brick_known	[Parfait ! Maintenant tu sais extraire et prospecter des matières premières. Au-delà de ça, un bon récolteur doit être capable de développer ses propres techniques d'extraction et de prospection. Et ça tu vas vite t'en rendre compte, c'est essentiel. Sers toi de toutes les techniques de prospection que tu as apprises pour créer ta technique à toi.{break}Il faut qu'avec cette technique tu puisses trouver des matières de qualité fine, car ton prochain objectif sera de me ramener quoi ? Des matières premières de qualité fine... quelle perspicacité ! Il va falloir que tu me trouves $mp_sarina_seed.pia$ $mp_sarina_seed.p$ et $mp_hash_amber.pia$ $mp_hash_amber.p$. Tu trouveras tout ça à quelques centaines de mètres au nord-est du campement, aide toi de ta boussole et ça devrait aller. Bon, j'en ai déjà trop dit, à toi maintenant de te dépatouiller ! Au boulot !]
 }
 
 MISSION_TRYKER_03_POPUP_TITLE_CREATE_ACTION_FORAGE ()
@@ -288,11 +288,6 @@ MISSION_TRYKER_06_P_OVL_LOOT_CRATE_1 (item i1, int qt1, int qual1)
 	mission_tryker_06_p_ovl_loot_crate_1	[Fouillez les caisses des bandits jusqu'à trouver un objet intéressant.]
 }
 
-MISSION_TRYKER_06_P_SYS_MSG ()
-{
-	mission_tryker_06_p_sys_msg	[Vous venez de trouver un objet exceptionnel]
-}
-
 MISSION_TRYKER_06_P_OVL_GIVE_DIADEM_1 (item i1, int qt1, int qual1, bot giver, bot givervar)
 {
 	mission_tryker_06_p_ovl_give_diadem_1	[Rapportez le diadème à $givervar$]
@@ -378,7 +373,7 @@ MISSION_TRYKER_09_MIS_DESC (bot giver)
 
 MISSION_TRYKER_09_P_LDCC_INTRO (faction tribu_chlorogoo)
 {
-	mission_tryker_09_p_ldcc_intro	[As-tu remarqué la présence d'un groupe de bandits au nord de notre îlot ? Ce sont $tribu_chlorogoo.mia$ $tribu_chlorogoo.name$, de véritables dingues. Ils infectent les plantes comme les Slaveni ou les Cratcha avec de la Goo, et ensuite ils récoltent le résultat et se l'injecte pendant des rituels effrayants. Au cas où tu ne le saurais pas, la Goo est un mal qui contamine Atys. Sa progression est lente mais nous n'arrivons pas à la stopper. Ces bandits, $tribu_chlorogoo.mia$ $tribu_chlorogoo.name$, rendent la région impraticable, ils s'attaquent à tous ceux qui ont la mauvaise idée de s'y aventurer, c'est un véritable fléau. De plus, ils infectent les malheureux qu'ils ont fait prisonniers avec leur satanée drogue. Je ne te raconte pas l'état dans lequel on en a retrouvés.{break}Bref, je ne pense pas que l'on soit de taille à les affronter l'arme à la main mais je connais un moyen de leur pourrir la vie. Et cette mission je te la réserve… quel honneur ! Il faut que tu trouves les points de Goo à proximité de leur campement et que tu verses dessus un petit mélange de notre confection : un produit que l'on utilise pour sécher nos mixtures. Juste quelques gouttes suffiront à polluer la Goo. Alors fais moi plaisir et verse-y toute cette flasque, ils ne devraient plus pouvoir s'en servir pour leur drogue.]
+	mission_tryker_09_p_ldcc_intro	[As-tu remarqué la présence d'un groupe de bandits au nord de notre îlot ? Ce sont $tribu_chlorogoo.mia$ $tribu_chlorogoo.name$, de véritables dingues. Ils infectent les plantes comme les Slaveni ou les Cratcha avec de la Goo, et ensuite ils récoltent le résultat et se l'injecte pendant des rituels effrayants. Au cas où tu ne le saurais pas, la Goo est un mal qui contamine Atys. Sa progression est lente mais nous n'arrivons pas à la stopper. Ces bandits, $tribu_chlorogoo.mia$ $tribu_chlorogoo.name$, rendent la région impraticable, ils s'attaquent à tous ceux qui ont la mauvaise idée de s'y aventurer, c'est un véritable fléau. De plus, ils infectent les malheureux qu'ils ont fait prisonniers avec leur satanée drogue. Je ne te raconte pas l'état dans lequel on en a retrouvés.{break}Bref, je ne pense pas que l'on soit de taille à les affronter l'arme à la main mais je connais un moyen de leur pourrir la vie. Et cette mission je te la réserve... quel honneur ! Il faut que tu trouves les points de Goo à proximité de leur campement et que tu verses dessus un petit mélange de notre confection : un produit que l'on utilise pour sécher nos mixtures. Juste quelques gouttes suffiront à polluer la Goo. Alors fais moi plaisir et verse-y toute cette flasque, ils ne devraient plus pouvoir s'en servir pour leur drogue.]
 }
 
 MISSION_TRYKER_09_P_OVL_GIVE_MIXTURE (faction tribu_chlorogoo)
@@ -406,6 +401,16 @@ MISSION_TRYKER_09_P_LDCC_DEBRIEF ()
 	mission_tryker_09_p_ldcc_debrief	[Ca a marché ? Formidable !! Ce n'est probablement pas ça qui nous débarrassera d'eux mais au moins, les imaginer face à de la Goo inutilisable me fait bien rire !{break}Tu as beaucoup fait pour nous les Trykers, et ça a été un immense plaisir que de t'apprendre ce que je sais et de travailler avec toi. Accepte ce modeste présent en remerciement de tous tes efforts, c'est le moins que je puisse faire pour toi.{break}C'est ici que nos routes se séparent, mais je ne suis pas inquiète pour toi, je pense que tu feras un grand récolteur. Ne perds pas ta curiosité et ton courage, et tu iras loin. Bon, côté adieux déchirants, je crois qu'on va stopper là, sinon je vais encore fondre en larmes. Aller file.{break}Ah, j'oubliais, tu devrais passer voir les gens de la Karavan, ils auront sûrement des missions intéressantes à te proposer.]
 }
 
+MISSION_TRYKER_01_GF_P_LDCC_INTRO (bot givervar, item mp_horny_shell)
+{
+	mission_tryker_01_gf_p_ldcc_intro	[Tiens, salut ! C'est toujours un plaisir de voir de nouvelles têtes, et puis je dois dire que j'aime bien la tienne : profil aérodynamique, d'aspect robuste, bien fixée sur les épaules, même la couleur me plait. Je me présente, $givervar$, Maître Tryker, foreuse d'exception et grande aventurière.{break}Alors, laisse-moi deviner... Tu voudrais voir des contrées lointaines et exotiques, trouver de merveilleux trésors perdus, sauver des Homins en détresse, et tout ça en vitesse pour gagner de jolies sommes en récompense que tu t'obstineras à refuser mais que l'on te forcera à accepter, hein ? Génial, j'adore ! Alors c'est parti.{break}Pour le moment laissons les contrées lointaines, les Homins en détresse et les jolies sommes de côté. Nous allons commencer par plus simple, mais tout aussi excitant : creuser. L'extraction c'est la base de tout. Tu vas voir, y'a pas plus simple !{break}Tu as deux bras, un sac et une pioche, tu peux donc te jeter à l'eau dés maintenant. Et comme la pratique est toujours plus instructive que la parole, tu vas aller de ce pas me chercher quelques matières premières : $mp_horny_shell.pia$ $mp_horny_shell.p$. Tu n'auras pas à aller bien loin, juste derrière moi à une trentaine de mètres, de l'autre côté des barrières se trouvent des gisements. File et ne reviens pas bredouille.]
+}
+
+MISSION_TRYKER_05_GF_MIS_DESC (bot giver, sphrase nocive)
+{
+	mission_tryker_05_gf_mis_desc	[Partez à la recherche de meilleures matières premières, utilisez $nocive$ , mais attention aux dangers !]
+}
+
 MISSION_TRYKER_10_MIS_TITLE (bot giver)
 {
 	mission_tryker_10_mis_title	[Essayer une autre profession]
@@ -425,3 +430,4 @@ MISSION_TRYKER_10_GOSEEMAYOR_1 (bot guide)
 {
 	mission_tryker_10_goseemayor_1	[Suivez votre radar pour trouver $guide$]
 }
+

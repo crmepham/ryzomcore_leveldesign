@@ -1,5 +1,4 @@
 ﻿
-
 ////////////////////////////////////////////////////////////////////////////////////
 /// sentences related to natural events (forage risks)
 ////////////////////////////////////////////////////////////////////////////////////
@@ -31,9 +30,16 @@ TOXIC_CLOUD_DEFENDER_HIT(int damage, int reduction)
 	toxic_cloud_defender_hit	[&DMG&A toxic cloud hits you for $damage$ damage.]
 }
 
+
+HEAL_CLOUD_HIT(score s, int v)
+{
+	heal_cloud_hit	[&SPLM&You feel the effects of benevolent magic and get a bonus of $s$ of $v$.]
+}
+
+
 SOURCE_EXPLOSION_SPECTATOR_HIT(entity defender, int damage)
 {
-	source_explosion_spectator_hit	[&SYS&An explosion hits $defender$ for $damage$ damage.]	
+	source_explosion_spectator_hit	[&SYS&An explosion hits $defender$ for $damage$ damage.]
 }
 
 TOXIC_CLOUD_SPECTATOR_HIT(entity defender, int damage)
@@ -55,6 +61,8 @@ FORAGE_ABSORB_DMG(int damage)
 {
 	forage_absorb_dmg	[&DMG&You absorb raw material source damage for $damage$ damage.]
 }
+
+
 
 ////////////////////////////////////////////////////////////////////////////////////
 // these sentences are related to forage
@@ -136,6 +144,16 @@ FORAGE_DEPOSIT_IS_EMPTY()
 FORAGE_QUALITY_TOO_LOW()
 {
 	forage_too_low			[&CHK&Your quality stanza is too low to be used on this forage source.]
+}
+
+FORAGE_TOOL_QUALITY_TOO_LOW()
+{
+	forage_tool_quality_too_low			[&CHK&Your quality pick is too low to be used on this forage source.]
+}
+
+CRAFT_NEED_RECOMMENDED_CRAFTING_TOOL()
+{
+	craft_need_recommended_crafting_tool			[&CHK&Your quality crafting tool is too low to craft this item.]
 }
 
 FORAGE_SOURCE_DEPLETED()
@@ -305,9 +323,8 @@ WOS_HARVEST_FOUND_MP_S (item i)
 	[&ITM&You found $i$.]
 }
 
-WOS_HARVEST_FAILED () 
+WOS_HARVEST_FAILED ()
 {
 	[&CHK&You failed to take the ressources you were trying to harvest.]
 }
-
 

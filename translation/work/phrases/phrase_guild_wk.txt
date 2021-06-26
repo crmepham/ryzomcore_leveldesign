@@ -75,7 +75,7 @@ GUILD_NOT_ENOUGH_MONEY (int m)
 }
 GUILD_CREATED ()
 {
-	[&AROUND&Vous avez réussi à créer une guilde.]	
+	[&AROUND&Vous avez réussi à créer une guilde.]
 }
 GUILD_DESTROYED()
 {
@@ -83,11 +83,11 @@ GUILD_DESTROYED()
 }
 GUILD_BAD_SESSION ()
 {
-	[&CHK&Please retry this operation : guild parameters have just been modified by someone.]		
+	[&CHK&Please retry this operation : guild parameters have just been modified by someone.]
 }
 GUILD_INSUFFICIENT_GRADE ()
 {
-	[&CHK&You dont have a sufficient grade in your guild.]		
+	[&CHK&You dont have a sufficient grade in your guild.]
 }
 GUILD_SET_GRADE_OFFICER(player a, string_id b, string_id str)
 {
@@ -107,15 +107,15 @@ GUILD_SET_LEADER(player a, string_id b, string_id str)
 }
 GUILD_GRADE_FULL (string_id p)
 {
-	[&CHK&There are not enough members in your guild to change the grade of $p$ to the one you chose.]		
+	[&CHK&There are not enough members in your guild to change the grade of $p$ to the one you chose.]
 }
 GUILD_ALREADY_HAS_JOIN_PROPOSAL (player p)
 {
-	[&CHK&$p$ already has a guild join proposal.]		
+	[&CHK&$p$ already has a guild join proposal.]
 }
 GUILD_ALREADY_MEMBER(player p)
 {
-	[&CHK&$p$ is already member of a guild.]		
+	[&CHK&$p$ is already member of a guild.]
 }
 GUILD_JOIN_PROPOSAL (player p, string_id g)
 {
@@ -123,7 +123,7 @@ GUILD_JOIN_PROPOSAL (player p, string_id g)
 }
 GUILD_REFUSE_JOIN(player a)
 {
-	[&AROUND&$a$ refuse de rejoindre votre guilde.]	
+	[&AROUND&$a$ refuse de rejoindre votre guilde.]
 }
 GUILD_YOU_JOIN(string_id str)
 {
@@ -157,14 +157,14 @@ GUILD_MAX_MEMBER_COUNT_INVITE ( int i )
 {
 	[&CHK&Votre guilde a déjà atteint le nombre maximum de membres ($i$).]
 }
-GUILD_ICOMPATIBLE_ALLEGIANCE( player p, faction b)
+GUILD_INCOMPATIBLE_ALLEGIANCE( player p, faction b)
 {
 	[&CHK&Le joueur $p$ a une allegeance $b$ incompatible avec les allegeances de votre guilde.]
 }
 
 GUILD_NOT_MEMBER ()
 {
-	[&SYS&You are not member of any guild.]		
+	[&SYS&You are not member of any guild.]
 }
 GUILD_USER_DELETED ( player a )
 {
@@ -192,7 +192,7 @@ GUILD_ROOM( string_id i )
 
 PLAYER_ROOM( player p )
 {
-	[To player "$p$".]
+	[Apartment of "$p$".]
 }
 
 TELEPORT_NO_PET ()

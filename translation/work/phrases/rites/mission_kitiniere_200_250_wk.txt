@@ -13,12 +13,12 @@ LOCALISER_SALLE_REINE_LOCALISER_SALLE_REINE_INTRO ()
 	localiser_salle_reine_localiser_salle_reine_intro	[Puis-je vous aider ?]
 }
 
-LOCALISER_SALLE_REINE_K01_INSTRUCTIONS ()
+LOCALISER_SALLE_REINE_K01_INSTRUCTIONS (bot givervar)
 {
 	( self.gender = male )
-		localiser_salle_reine_k01_instructions_m	[Bonjour jeune homin. Si tu souhaites te joindre à nous dans notre lutte contre ce fléau que sont les kitins, saches que tu es le bienvenu. \n\nNous avons besoin d'alliés tels que toi à nos côtés. Comme tu le sais sûrement, nous nous préparons à mener des assauts au sein même de leur antre. \n\nMais il serait suicidaire de se lancer dans de telles entreprises sans en savoir plus sur notre ennemi et sans connaître le terrain sur lequel se dérouleront les affrontements.{break}C'est pourquoi nous allons commencer par envoyer plusieurs expéditions de reconnaissance, dont celle que je te propose : localiser la salle de la reine. \n\nCette expédition risque fort de s'avérer dangereuse, je te conseille donc vivement de bien la préparer. \n\nMais rappelle-toi qu'il ne s'agit en aucun cas d'un assaut, évites donc tant que cela se peut les affrontements. \n\nPeut être existe-t-il un moyen d'accéder à cette salle tout en évitant le gros de leurs troupes...]
+		localiser_salle_reine_k01_instructions_m	[Bonjour jeune homin je me prénomme $givervar$, je suis le capitaine de ce camp de rangers. Saches qu'ici tu es à la lisière du monde que nous affrontons depuis des lustres pour notre survie et notre dignité d'homin. \n\nA quelques pas d'ici se trouve le coeur du pouvoir kitin, dans ce dédale de couloirs siège en effet l'élite de la race kitin ainsi que la reine elle même. \n\nNous recherchons de valeureux homins afin de nous aider à livrer l'ultime bataille contre cette nemesis qu'il nous faudra à tout prix anihiler. Notre avenir en dépend... {break}Si tu souhaites te joindre à nous dans notre lutte contre ce fléau que sont les kitins, saches que tu es le bienvenu. \n\nNous avons besoin d'alliés tels que toi à nos côtés. Comme tu le sais sûrement, nous nous préparons à mener des assauts au sein même de leur antre. \n\nMais il serait suicidaire de se lancer dans de telles entreprises sans en savoir plus sur notre ennemi et sans connaître le terrain sur lequel se dérouleront les affrontements.{break}C'est pourquoi nous allons commencer par envoyer plusieurs expéditions de reconnaissance, dont celle que je te propose : localiser la salle de la reine. \n\nCette expédition risque fort de s'avérer dangereuse, je te conseille donc vivement de bien la préparer. \n\nMais rappelle-toi qu'il ne s'agit en aucun cas d'un assaut, évites donc tant que cela se peut les affrontements. \n\nPeut être existe-t-il un moyen d'accéder à cette salle tout en évitant le gros de leurs troupes...]
 	( self.gender = female )
-		localiser_salle_reine_k01_instructions_f	[Bonjour jeune homine. Si tu souhaites te joindre à nous dans notre lutte contre ce fléau que sont les kitins, saches que tu es la bienvenue. \n\nNous avons besoin d'alliées telles que toi à nos côtés. Comme tu le sais sûrement, nous nous préparons à mener des assauts au sein même de leur antre. \n\nMais il serait suicidaire de se lancer dans de telles entreprises sans en savoir plus sur notre ennemi et sans connaître le terrain sur lequel se dérouleront les affrontements.{break}C'est pourquoi nous allons commencer par envoyer plusieurs expéditions de reconnaissance, dont celle que je te propose : localiser la salle de la reine. \n\nCette expédition risque fort de s'avérer dangereuse, je te conseille donc vivement de bien la préparer. \n\nMais rappelle-toi qu'il ne s'agit en aucun cas d'un assaut, évites donc tant que cela se peut les affrontements. \n\nPeut être existe-t-il un moyen d'accéder à cette salle tout en évitant le gros de leurs troupes...]
+		localiser_salle_reine_k01_instructions_f	[Bonjour jeune homine je me prénomme $givervar$, je suis le capitaine de ce camp de rangers. Saches qu'ici tu es à la lisière du monde que nous affrontons depuis des lustres pour notre survie et notre dignité d'homin. \n\nA quelques pas d'ici se trouve le coeur du pouvoir kitin, dans ce dédale de couloirs siège en effet l'élite de la race kitin ainsi que la reine elle même. \n\nNous recherchons de valeureux homins afin de nous aider à livrer l'ultime bataille contre cette nemesis qu'il nous faudra à tout prix anihiler. Notre avenir en dépend... {break}Si tu souhaites te joindre à nous dans notre lutte contre ce fléau que sont les kitins, saches que tu es la bienvenue. \n\nNous avons besoin d'alliées telles que toi à nos côtés. Comme tu le sais sûrement, nous nous préparons à mener des assauts au sein même de leur antre. \n\nMais il serait suicidaire de se lancer dans de telles entreprises sans en savoir plus sur notre ennemi et sans connaître le terrain sur lequel se dérouleront les affrontements.{break}C'est pourquoi nous allons commencer par envoyer plusieurs expéditions de reconnaissance, dont celle que je te propose : localiser la salle de la reine. \n\nCette expédition risque fort de s'avérer dangereuse, je te conseille donc vivement de bien la préparer. \n\nMais rappelle-toi qu'il ne s'agit en aucun cas d'un assaut, évites donc tant que cela se peut les affrontements. \n\nPeut être existe-t-il un moyen d'accéder à cette salle tout en évitant le gros de leurs troupes...]
 }
 
 LOCALISER_SALLE_REINE_KM01_OVERLOAD ()
@@ -29,6 +29,16 @@ LOCALISER_SALLE_REINE_KM01_OVERLOAD ()
 LOCALISER_SALLE_REINE_KM01_OK ()
 {
 	localiser_salle_reine_km01_ok	[Vous avez trouvé la salle de la reine !]
+}
+
+LOCALISER_SALLE_REINE_KM02_OK ()
+{
+	localiser_salle_reine_km02_ok	[Vous avez trouvé la salle de la reine !]
+}
+
+LOCALISER_SALLE_REINE_KM03_OK ()
+{
+	localiser_salle_reine_km03_ok	[Vous avez trouvé la salle de la reine !]
 }
 
 LOCALISER_SALLE_REINE_KM01_2_OVERLOAD (bot givervar)
@@ -173,7 +183,7 @@ LES_MINES_KITIN_KM04_DESC (bot giver)
 
 LES_MINES_KITIN_KM04_INSTRUCTIONS ()
 {
-	les_mines_kitin_km04_instructions	[Ils ne fabriquent peut-être pas d'objet, mais les kitins utilisent les ressources du sol d'Atys à leur façon. Et nous soupçonnons l'existence d'une mine dans leur antre. \n\nLes matériaux qu'il renferme peuvent nous aider à fabriquer de nouveaux objets plus solides et dont des armures plus puissantes. Ton objectif est de trouver cette mine, celle-ci d'après nos informations se situerait à l'Est de leur antre. \n\nBien sûr, il faudra aussi s'occuper des gardes de la mine, ceux-ci doivent jalousement la garder. Donc ça risque de ne pas être une partie de plaisir.]
+	les_mines_kitin_km04_instructions	[Ils ne fabriquent peut-être pas d'objet, mais les kitins utilisent les ressources du sol d'Atys à leur façon. Et nous soupçonnons l'existence d'une mine dans leur antre. \n\nLes matériaux qu'il renferme peuvent nous aider à fabriquer de nouveaux objets plus solides dont des armures plus puissantes. Ton objectif est de trouver cette mine, celle-ci d'après nos informations se situerait à l'Est de leur antre. \n\nBien sûr, il faudra aussi s'occuper des gardes de la mine, ceux-ci doivent jalousement la garder. Donc ça risque de ne pas être une partie de plaisir.]
 }
 
 LES_MINES_KITIN_KM04_OVERLOAD (place visite_salle_anciennes_mines)
@@ -453,7 +463,7 @@ CARTOGRAPHIER_AILE_EST_KM08_FINISH_PHRASE_1 (item i1, int qt1, int qual1, bot gi
 
 CARTOGRAPHIER_AILE_EST_KM08_FINISH_REWARD (bot player)
 {
-	cartographier_aile_est_km08_finish_reward	[Nos connaissances concernant la kitinière grandissent de jour en jour grâce à toi $player$. \n\nNous pourrons bientôt envisager un assaut direct contre les kitins. Merci pour ton aide, prends ceci tu l'as bien mérité.]
+	cartographier_aile_est_km08_finish_reward	[Nos connaissances concernant la kitinière grandissent de jour en jour grâce à toi $player$. \n\nNous pourrons bientôt envisager un assaut direct contre les kitins. Merci pour ton aide, prends ces quelques ressources tu l'as bien mérité.]
 }
 
 CARTOGRAPHIER_INTEGRALITE_KM09_TITLE (bot giver)
@@ -468,10 +478,7 @@ CARTOGRAPHIER_INTEGRALITE_KM09_DESC (bot giver)
 
 CARTOGRAPHIER_INTEGRALITE_KM09_INSTRUCTIONS ()
 {
-	( self.gender = male )
-		cartographier_integralite_km09_instructions_m	[Nous avons pu dresser des cartes des différentes parties de l'antre des kitins et en connaissons donc l'essentiel, mais il reste des zones d'ombre quant au fonctionnement exact de notre ennemi. \n\nNous devons donc envoyer une équipe afin de cartographier l'intégralité de cet antre.{break}Autant te dire que cette mission sera des plus dangereuses. Seuls les homins les plus forts et les plus courageux d'entre nous pourraient assurer une telle expédition. \n\nBien qu'il ne s'agisse pas d'une offensive, l'affrontement est inévitable, c'est une certitude. Entoure-toi des meilleurs guerriers que tu puisses trouver et armez-vous jusqu'aux dents. \n\nJe ne suis pas sûr que cela suffise, mais sans ça, vous n'avez pas la moindre chance.]
-	( self.gender = female )
-		cartographier_integralite_km09_instructions_f	[Nous avons pu dresser des cartes des différentes parties de l'antre des kitins et en connaissons donc l'essentiel, mais il reste des zones d'ombre quant au fonctionnement exact de notre ennemi. \n\nNous devons donc envoyer une équipe afin de cartographier l'intégralité de cet antre.{break}Autant te dire que cette mission sera des plus dangereuses. Seules les homines les plus fortes et les plus courageuses d'entre nous pourraient assurer une telle expédition. \n\nBien qu'il ne s'agisse pas d'une offensive, l'affrontement est inévitable, c'est une certitude. Entoure-toi des meilleurs guerriers que tu puisses trouver et armez-vous jusqu'aux dents. \n\nJe ne suis pas sûr que cela suffise, mais sans ça, vous n'avez pas la moindre chance.]
+	cartographier_integralite_km09_instructions	[Nous avons pu dresser des cartes des différentes parties de l'antre des kitins et en connaissons donc l'essentiel, mais il reste des zones d'ombre quant au fonctionnement exact de notre ennemi. \n\nNous devons donc envoyer une équipe afin de cartographier l'intégralité de cet antre.{break}Autant te dire que cette mission sera des plus dangereuses. Seuls les homins les plus forts et les plus courageux d'entre nous pourraient assurer une telle expédition. \n\nBien qu'il ne s'agisse pas d'une offensive, l'affrontement est inévitable, c'est une certitude. Entoure-toi des meilleurs guerriers que tu puisses trouver et armez-vous jusqu'aux dents. \n\nJe ne suis pas sûr que cela suffise, mais sans ça, vous n'avez pas la moindre chance.]
 }
 
 CARTOGRAPHIER_INTEGRALITE_P_1DEFENSES_FAILED (bot givervar)
@@ -1072,6 +1079,21 @@ TUER_LA_REINE_P_25_INVENTORY_OK ()
 	tuer_la_reine_p_25_inventory_ok	[Bien, voilà ce que je tenais à te donner.]
 }
 
+TUER_LA_REINE_P_26_FAILED (bot givervar)
+{
+	tuer_la_reine_p_26_failed	[Vous n'avez pas assez de place dans votre inventaire pour recevoir les objets de $givervar$. Faites de la place et parlez lui.]
+}
+
+TUER_LA_REINE_P_26_FAILED_RECEIVE (bot givervar)
+{
+	tuer_la_reine_p_26_failed_receive	[J'ai libéré un peu mon inventaire]
+}
+
+TUER_LA_REINE_P_26_INVENTORY_OK ()
+{
+	tuer_la_reine_p_26_inventory_ok	[Bien, voilà ce que je tenais à te donner.]
+}
+
 LARVES_KITINS_KM14_TITLE (bot giver)
 {
 	larves_kitins_km14_title	[Le plus précieux des matériaux.]
@@ -1095,11 +1117,6 @@ LARVES_KITINS_KP14_FORAGE_OVERLOAD ()
 LARVES_KITINS_KP14_SYSMSG (bot givervar)
 {
 	larves_kitins_kp14_sysmsg	[Vous avez trouvé les larves que $givervar$ convoite, allez les lui apporter pour obtenir votre récompense]
-}
-
-LARVES_KITINS_KP14_OVRLOAD_1 (item i1, int qt1, int qual1, bot givervar)
-{
-	larves_kitins_kp14_ovrload_1	[Donnez le fruit de votre prospection à $givervar$.]
 }
 
 LARVES_KITINS_KP14_TELL100 ()
@@ -1162,6 +1179,16 @@ LARVES_KITINS_KP14_FAMEK1_FYROS_RECV (bot player)
 	larves_kitins_kp14_famek1_fyros_recv	[Rends-toi à Pyr la capitale fyros et remets cette missive au sage de ces lieux. Tu y recevras ton tribut $player$, bonne route.]
 }
 
+LARVES_KITINS_P_2DEFENSES_FAILED (bot givervar)
+{
+	larves_kitins_p_2defenses_failed	[Vous n'avez pas assez de place dans votre inventaire pour recevoir les objets de $givervar$. Faites de la place et parlez lui.]
+}
+
+LARVES_KITINS_P_2DEFENSES_FAILED_RECEIVE (bot givervar)
+{
+	larves_kitins_p_2defenses_failed_receive	[J'ai libéré un peu mon inventaire]
+}
+
 LARVES_KITINS_P_2DEFENSES_INVENTORY_OK ()
 {
 	larves_kitins_p_2defenses_inventory_ok	[Bien, voilà ce que je tenais à te donner.]
@@ -1197,9 +1224,9 @@ LARVES_KITINS_KP14_FAMEK1_ZORAI_RECV (bot player)
 	larves_kitins_kp14_famek1_zorai_recv	[Rends-toi à Zora la capitale zorai et remets cette missive au sage de ces lieux. Tu y recevras ton tribut $player$, bonne route.]
 }
 
-LARVES_KITINS_KP14_FAMEK1_ZORAI_GIVE_1 (item i1, int qt1, int qual1, bot sage_zorai, bot givervar)
+LARVES_KITINS_KP14_FAMEK1_ZORAI_GIVE_1 (item i1, int qt1, int qual1, bot sage_zorai)
 {
-	larves_kitins_kp14_famek1_zorai_give_1	[Remets la lettre de recommandation émise par $givervar$ au sage de la capitale Zorai.]
+	larves_kitins_kp14_famek1_zorai_give_1	[Remets la lettre de recommandation émise par Lano Fergoto au sage de la capitale Zorai.]
 }
 
 LARVES_KITINS_KP14_FAMEK1_ZORAI_BOTCHAT (bot player)
@@ -1210,16 +1237,6 @@ LARVES_KITINS_KP14_FAMEK1_ZORAI_BOTCHAT (bot player)
 LARVES_KITINS_KP14_FAMEK1_TRYKER_RECV (bot player)
 {
 	larves_kitins_kp14_famek1_tryker_recv	[Rends-toi à Fairhaven la capitale tryker et remets cette missive au sage de ces lieux. Tu y recevras ton tribut $player$, bonne route.]
-}
-
-LARVES_KITINS_P_2DEFENSES_FAILED (bot givervar)
-{
-	larves_kitins_p_2defenses_failed	[Vous n'avez pas assez de place dans votre inventaire pour recevoir les objets de $givervar$. Faites de la place et parlez lui.]
-}
-
-LARVES_KITINS_P_2DEFENSES_FAILED_RECEIVE (bot givervar)
-{
-	larves_kitins_p_2defenses_failed_receive	[J'ai libéré un peu mon inventaire]
 }
 
 LARVES_KITINS_KP14_FAMEK1_TRYKER_GIVE_1 (item i1, int qt1, int qual1, bot sage_tryker, bot givervar)

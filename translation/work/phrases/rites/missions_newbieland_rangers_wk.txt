@@ -230,9 +230,9 @@ NEWBIELAND_RANGER_WELCOME_ANS_BYE ()
 NEWBIELAND_RANGER_WELCOME_ANS_BYE_2 ()
 {
 	( self.gender = male )
-		newbieland_ranger_welcome_ans_bye_2_m	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose… d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber. \nPrends soin de toi, mon ami.]
+		newbieland_ranger_welcome_ans_bye_2_m	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose... d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber. \nPrends soin de toi, mon ami.]
 	( self.gender = female )
-		newbieland_ranger_welcome_ans_bye_2_f	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose… d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber. \nPrends soin de toi, mon amie.]
+		newbieland_ranger_welcome_ans_bye_2_f	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose... d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber. \nPrends soin de toi, mon amie.]
 }
 
 NEWBIELAND_RANGER_WELCOME_ANS_BYE_WARN ()
@@ -370,10 +370,12 @@ NEWBIELAND_RANGER_WELCOME_GF_COMEAGAINTY (bot fyrosnpc, bot player)
 {
 	newbieland_ranger_welcome_gf_comeagainty	[Prêt pour l'entraînement de combat, $player$?\n$fyrosnpc$ t'attends chez les Fyros dans la partie nord du camp.\nReviens me voir quand tu voudra essayer une autre profession]
 }
+
 NEWBIELAND_RANGER_WELCOME_GF_COMEAGAINTY2 (bot zorainpc)
 {
 	newbieland_ranger_welcome_gf_comeagainty2	[Tu cherches à maîtriser la magie, alors tu dois parler à $zorainpc$ le sage, il se trouve juste à coté d'ici à l'est.\nReviens me voir quand tu voudra essayer une autre profession]
 }
+
 NEWBIELAND_RANGER_WELCOME_GF_COMEAGAINTY3 (bot matisnpc)
 {
 	newbieland_ranger_welcome_gf_comeagainty3	[Va voir $matisnpc$ le maître artisan, mais je te previens, il n'a pas l'air de bonne humeur. Il se trouve dans le camp Matis au sud-est.\nReviens me voir quand tu voudra essayer une autre profession]
@@ -481,8 +483,9 @@ NEWBIELAND_RANGER_WELCOME_GF_FOLLOWRADARMATIS_1 (bot matisnpc)
 
 NEWBIELAND_RANGER_WELCOME_GF_ANS_BYE_2 ()
 {
-	newbieland_ranger_welcome_gf_ans_bye_2	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose… d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber.]
+	newbieland_ranger_welcome_gf_ans_bye_2	[Tu peux revenir quand tu veux si tu as d'autres questions, ou si tu trouves quelque chose... d'inhabituel. \nAtys est grande et étrange, et on ne peut jamais savoir sur quoi on va tomber.]
 }
+
 NEWBIELAND_GRAVESTSIN1_MISG_TITLE (bot giver)
 {
 	newbieland_gravestsin1_misg_title	[Enquête chez les bandits.]
@@ -929,9 +932,9 @@ NEWBIELAND_RANGER_XLEAVETHELAND_KAMI_QUES ()
 		newbieland_ranger_xleavetheland_kami_ques_f	[A quitter ce continent je peux t'aider. \nMagie Kami téléporte homins vers grosses villes homines. \nMais continents très dangereux pour petits homins ! Entraînement important avant de partir ...\nHomin sure de partir d'ici ?]
 }
 
-NEWBIELAND_RANGER_XLEAVETHELAND_KAMI_QUES_YES ()
+NEWBIELAND_RANGER_XLEAVETHELAND_KAMI_QUES_NO ()
 {
-	newbieland_ranger_xleavetheland_kami_ques_yes	[{ros_exit}Oui, téléportez moi...]
+	newbieland_ranger_xleavetheland_kami_ques_no	[Non, je vais y réflechir ...]
 }
 
 NEWBIELAND_RANGER_XLEAVETHELAND_POPUP_TITLE_CHOOSE_DEST_WARNING ()
@@ -948,9 +951,10 @@ NEWBIELAND_RANGER_XLEAVETHELAND_KARA_QUES_CHOOSE_DEST_NONE ()
 {
 	newbieland_ranger_xleavetheland_kara_ques_choose_dest_none	[Je n'ai pas fait mon choix finalement]
 }
-NEWBIELAND_RANGER_XLEAVETHELAND_KAMI_QUES_NO ()
+
+NEWBIELAND_RANGER_XLEAVETHELAND_KAMI_QUES_YES ()
 {
-	newbieland_ranger_xleavetheland_kami_ques_no	[Non, je vais y réflechir ...]
+	newbieland_ranger_xleavetheland_kami_ques_yes	[{ros_exit}Oui, téléportez moi...]
 }
 
 NEWBIELAND_RANGER_XLEAVETHELAND_GOKARA ()
@@ -975,7 +979,7 @@ NEWBIELAND_RANGER_XLEAVETHELAND_P_TRIAL_TITLE ()
 
 NEWBIELAND_RANGER_XLEAVETHELAND_P_POPUP_TRIAL ()
 {
-	newbieland_ranger_xleavetheland_p_popup_trial	[@{W300}Pour aller plus avant dans le monde d'Atys, vous devez posséder un abonnement payant. Vous pouvez changer votre compte gratuit et abonnement payant en allant sur : @{F90F}https://secure.nevrax.com/payment_profile/@{FFFF}]
+	newbieland_ranger_xleavetheland_p_popup_trial	[@{W300}Pour aller plus avant dans le monde d'Atys, vous devez posséder un abonnement payant. Vous pouvez changer votre compte gratuit et abonnement payant en allant sur : @{F90F}https://secure.ryzom.com/payment_profile/@{FFFF}]
 }
 
 NEWBIELAND_SLAUGHTER_WEEK_INFO_P_MIS_TITLE (bot giver)

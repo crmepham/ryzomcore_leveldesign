@@ -1,4 +1,5 @@
 ﻿
+
 ////////////////////////////////////////////////////////////////////////////////////
 // team related messages
 ////////////////////////////////////////////////////////////////////////////////////
@@ -69,11 +70,11 @@ TEAM_DISOLVED()
 }
 TEAM_YOU_NEW_LEADER(player p)
 {
-	team_you_new_leader	[&SYS&Your team leader,$p$, has left the team, you are the new leader.]
+	team_you_new_leader	[&SYS&You are now the team leader.]
 }
 TEAM_NEW_LEADER(player former, player new)
 {
-	team_new_leader		[&SYS&Your team leader, $former$, has left the team, $new$ is the new leader.]
+	team_new_leader		[&SYS&$new$ is now your team leader.]
 }
 TEAM_KICKED_YOU(player p)
 {
@@ -97,7 +98,7 @@ TEAM_PVP_HELPER_KICKED_YOU(player v)
 }
 TEAM_PVP_HELPER_KICKED(player a, player v)
 {
-	[&SYS& $a$ a aidé $v$, un allié de sa faction. $a$ ne peut pas rester dans une team.] 
+	[&SYS& $a$ a aidé $v$, un allié de sa faction. $a$ ne peut pas rester dans une team.]
 }
 TEAM_MAX_SIZE_REACHED()
 {
@@ -142,4 +143,73 @@ TEAM_CANT_INVITE_ENEMIE()
 TEAM_CANT_INVITE()
 {
 	[&CHK& You must be team leader or not in a team to invite someone]
+}
+
+TEAM_KICKED_CHARACTER_MUST_BE_ONLINE()
+{
+	[&CHK&Character must be online.]
+}
+
+
+////////////////////////////////////////////////////////////////////////////////////
+// league related messages
+////////////////////////////////////////////////////////////////////////////////////
+
+LEAGUE_INVITOR_NOT_LEADER()
+{
+	[&CHK& You must be team leader to create or invite someone in your league]
+}
+INVALID_LEAGUE_TARGET()
+{
+	[&CHK& Your target cant be invited in a league]
+}
+LEAGUE_ALREADY_INVITED()
+{
+	[&CHK& Your target is already being invited in a league]
+}
+LEAGUE_ALREADY_IN_LEAGUE()
+{
+	[&CHK& Your target is already in a league]
+}
+LEAGUE_PROPOSAL(player p)
+{
+	(p.gender = male)
+		league_proposal_m	[$p$ offers you to join his league.]
+	league_proposal_f	[$p$ offers you to join her league.]
+}
+LEAGUE_INVITE(player p)
+{
+	legaue_invite	[&AROUND&You offer $p$ to join your league.]
+}
+LEAGUE_DECLINE(player p)
+{
+	league_decline	[&AROUND&$p$ declines your offer to join your league.]
+}
+LEAGUE_YOU_DECLINE(player p)
+{
+	league_you_decline	[&SYS&You refuse to join the league of $p$.]
+}
+TEAM_JOIN_LEAGUE()
+{
+	team_join_league	[&AROUND&You join a league.]
+}
+TEAM_QUIT_LEAGUE()
+{
+	team_quit_league	[&AROUND&You left the league.]
+}
+
+
+////////////////////////////////////////////////////////////////////////////////////
+// room related messages
+////////////////////////////////////////////////////////////////////////////////////
+
+ROOM_YOU_INVITE(player p)
+{
+	room_you_invite	[&AROUND&You invite $p$ into your room.]
+}
+ROOM_INVITED_BY(player p)
+{
+	(p.gender = male)
+		room_invited_by_m	[&AROUND&$p$ invites you into his room.]
+	room_invited_by_f	[&AROUND&$p$ invites you into her room.]
 }

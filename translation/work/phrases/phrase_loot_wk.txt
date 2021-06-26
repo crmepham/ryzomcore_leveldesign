@@ -32,7 +32,7 @@ AUTO_LOOT_SUCCESS (int nb, item i, int level)
 	(nb > 1)
 		auto_loot_success_pl	[&ITM&You obtain $nb$ $i.p$ of quality $level$ for your mission]
 	(nb = 1)
-		auto_loot_success_1	[&ITM&You obtain one $i$ of quality $level$ for your mission]	
+		auto_loot_success_1	[&ITM&You obtain one $i$ of quality $level$ for your mission]
 }
 
 LOOT_SUCCESS (int nb, item item, int quality)
@@ -40,7 +40,7 @@ LOOT_SUCCESS (int nb, item item, int quality)
 	(nb > 1)
 		loot_success_pl	[&ITM&You obtain $nb$ $item.p$ of quality $quality$.]
 	(nb = 1)
-		loot_success_1	[&ITM&You obtain one $item$ of quality $quality$.]		
+		loot_success_1	[&ITM&You obtain one $item$ of quality $quality$.]
 }
 
 LOOT_SUCCESS_OTHER (player p, int nb, item item, int quality)
@@ -48,7 +48,7 @@ LOOT_SUCCESS_OTHER (player p, int nb, item item, int quality)
 	(nb > 1)
 		loot_success_other_pl	[&ITMO&$p$ obtains $nb$ $item.p$ of quality $quality$.]
 	(nb = 1)
-		loot_success_other_1	[&ITMO&$p$ obtains one $item$ of quality $quality$.]		
+		loot_success_other_1	[&ITMO&$p$ obtains one $item$ of quality $quality$.]
 }
 
 //R2LOOT_SUCCESS (int nb, literal lit, int quality)
@@ -56,7 +56,7 @@ LOOT_SUCCESS_OTHER (player p, int nb, item item, int quality)
 //	(nb > 1)
 //		r2loot_success_pl	[&ITM&You obtain $nb$ $lit$ of quality $quality$.]
 //	(nb = 1)
-//		r2loot_success_1	[&ITM&You obtain one $lit$ of quality $quality$.]		
+//		r2loot_success_1	[&ITM&You obtain one $lit$ of quality $quality$.]
 //}
 
 HARVEST_SUCCESS (int nb, item item, int quality)
@@ -64,7 +64,7 @@ HARVEST_SUCCESS (int nb, item item, int quality)
 	(nb > 1)
 		harvest_success_pl	[&ITM&You obtain $nb$ $item.p$ of quality $quality$.]
 	(nb = 1)
-		harvest_success_1	[&ITM&You obtain one $item$ of quality $quality$.]		
+		harvest_success_1	[&ITM&You obtain one $item$ of quality $quality$.]
 }
 
 HARVEST_SUCCESS_OTHER (player p, int nb, item item, int quality)
@@ -72,7 +72,7 @@ HARVEST_SUCCESS_OTHER (player p, int nb, item item, int quality)
 	(nb > 1)
 		harvest_success_other_pl	[&ITMO&$p$ obtains $nb$ $item.p$ of quality $quality$.]
 	(nb = 1)
-		harvest_success_other_1		[&ITMO&$p$ obtains one $item$ of quality $quality$.]		
+		harvest_success_other_1		[&ITMO&$p$ obtains one $item$ of quality $quality$.]
 }
 
 HARVEST_QUARTER_ALREADY_IN_PROGRESS_OTHER(entity creature, entity harvester)

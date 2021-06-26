@@ -6,135 +6,115 @@ LITERAL ( literal lit )
 
 MELEESTATE1 ()
 {
-		meleestate1	[Come buy a sword. Best quality on the market!]
-
+	meleestate1	[Come buy a sword. Best quality on the market!]
 }
 
 MELEESTATE2 ()
 {
-		meleestate2	[Need a new mace ? We got what you want.]
-
+	meleestate2	[Need a new mace ? We got what you want.]
 }
 
 MELEESTATE3 ()
 {
-		meleestate3	[Get a weapon, get a sword. Best prices here!]
-
+	meleestate3	[Get a weapon, get a sword. Best prices here!]
 }
 
 MELEESTATE4 ()
 {
-		meleestate4	[Axes and two handed swords at best price.]
-
+	meleestate4	[Axes and two handed swords at best price.]
 }
 
 MELEESTATE5 ()
 {
-		meleestate5	[Staffs and daggers, nice quality. Make sure you check 'em out!]
-
+	meleestate5	[Staffs and daggers, nice quality. Make sure you check 'em out!]
 }
 
 MELEESTATE6 ()
 {
-		meleestate6	[Lances, swords, maces, only the best weapons at low prices.]
-
+	meleestate6	[Lances, swords, maces, only the best weapons at low prices.]
 }
 
-MENU_HOF ()
+MENU_HOF()
 {
-			[Consulter la Stèle de Valeur]
-
+	[Consulter la Stèle de Valeur]
 }
 
-MENU_STELE ()
+MENU_STELE()
 {
-			[Lire l'inscription]
-
+	[Lire l'inscription]
 }
 
-P_EPISODE2_KARAVAN_FORMATION_LEADER_1 ()
-{
-			[Soyez prêts à donner votre vie pour la Déesse !]
 
+P_EPISODE2_KARAVAN_FORMATION_LEADER_1()
+{
+	[Soyez prêts à donner votre vie pour la Déesse !]
 }
 
-P_EPISODE2_KARAVAN_FORMATION_LEADER_2 ()
+P_EPISODE2_KARAVAN_FORMATION_LEADER_2()
 {
-			[Section, en formation !]
-
+	[Section, en formation !]
 }
 
-P_EPISODE2_KARAVAN_FORMATION_LEADER_3 ()
+P_EPISODE2_KARAVAN_FORMATION_LEADER_3()
 {
-			[Les Kamistes seront sans pitié, préparez vous à un long combat !]
-
+	[Les Kamistes seront sans pitié, préparez vous à un long combat !]
 }
 
-P_EPISODE2_KARAVAN_FORMATION_LEADER_4 ()
+P_EPISODE2_KARAVAN_FORMATION_LEADER_4()
 {
-			[Serrez les rangs !]
-
+	[Serrez les rangs !]
 }
 
-P_EPISODE2_KARAVAN_FORMATION_LEADER_5 ()
+P_EPISODE2_KARAVAN_FORMATION_LEADER_5()
 {
-			[Pour Jena !]
-
+	[Pour Jena !]
 }
 
-P_LEVIERS_DOUANE_PYR_1 ()
+P_LEVIERS_DOUANE_PYR_1()
 {
-			[Toute marchandise Fyros qui sort du pays sera taxée.]
-
+	[Toute marchandise Fyros qui sort du pays sera taxée.]
 }
 
-P_LEVIERS_DOUANE_PYR_2 ()
+P_LEVIERS_DOUANE_PYR_2()
 {
-			[Ne faites pas confiance aux marchands étrangers !]
-
+	[Ne faites pas confiance aux marchands étrangers !]
 }
 
 RANGESTATE1 ()
 {
-		rangestate1	[Good range weapons, have a look!]
-
+	rangestate1	[Good range weapons, have a look!]
 }
 
 RANGESTATE2 ()
 {
-		rangestate2	[Don't want a sword ? Come check our goods!]
-
+	rangestate2	[Don't want a sword ? Come check our goods!]
 }
 
 RANGESTATE3 ()
 {
-		rangestate3	[Guns and Ammo, bows and arrows, feel free to check 'em out!]
-
+	rangestate3	[Guns and Ammo, bows and arrows, feel free to check 'em out!]
 }
 
 RANGESTATE4 ()
 {
-		rangestate4	[Best guns of Natae, come take a look!]
-
+	rangestate4	[Best guns of Natae, come take a look!]
 }
 
 RANGESTATE5 ()
 {
-		rangestate5	[New bowpistols and bowguns !]
-
+	rangestate5	[New bowpistols and bowguns !]
 }
 
 RANGESTATE6 ()
 {
-		rangestate6	[Best launcher on the market, get yours now!]
-
+	rangestate6	[Best launcher on the market, get yours now!]
 }
 
 RANGESTATE7 ()
 {
-		rangestate7	[Large variety of range weapons, feel free to check 'em out.]
-
+	rangestate7	[Large variety of range weapons, feel free to check 'em out.]
 }
+
 
 // 4 july
 RELEVESTATE1 ()
@@ -176,7 +156,7 @@ DRUNKSTATE4 ()
 {
      drunkstate4   [Oh my head, my poor head...It hurts!]
 }
- 
+
 STABLESTATE1 ()
 {
      stablestate1   [Good price on mektoub, good price!]
@@ -196,7 +176,7 @@ SHIELDSTATE2 ()
 {
      shieldstate2   [No more wasting time looking for a shield we got the best offer on market.]
 }
- 
+
 CIVILSTATE1 ()
 {
      civilstate1   [Good morning!]
@@ -234,17 +214,17 @@ SHOPKEEPER_NO_SELL(bot b)
 
 
 TOO_ENCUMBERED()
-{ 
+{
 	too_encumbered [&CHK& You are too encumbered.]
 }
 
 ROOM_TOO_ENCUMBERED ()
-{ 
+{
 	[&CHK& Your appartment is too encumbered.]
 }
 
 ANIMAL_PACKER_TOO_ENCUMBERED ()
-{ 
+{
 	[&CHK& Your mektoub is too encumbered.]
 }
 
@@ -258,6 +238,9 @@ TELEPORT_CANCELED()
 	[&SYS&Teleportation has been canceled.]
 }
 
+//*************************************************
+//*************************************************
+
 ABANDON_TEAM_MISSION_REFUSED()
 {
 	abandon_team_mission_refused [&CHK& only leaders can abandon a team mission.]
@@ -266,38 +249,6 @@ ABANDON_TEAM_MISSION_REFUSED()
 NO_ACTION_WHILE_EQUIPPING()
 {
 	[&CHK&you cannot use an action while equipping.]
-}
-
-////////////////////////////////////////////////////////////////////////////////////
-// item decay messages
-////////////////////////////////////////////////////////////////////////////////////
-ITEM_UNSPOILED(item item)
-{
-	[&ITMF&Your $item$ is unspoiled.]
-}
-ITEM_WORN_STATE_1(item item)
-{
-	[&ITMF&Your $item$ is slightly worned.]
-}
-ITEM_WORN_STATE_2(item item)
-{
-	[&ITMF&Your $item$ is moderately worned.]
-}
-ITEM_WORN_STATE_3(item item)
-{
-	[&ITMF&Your $item$ is heavily worned. You should start to think about replacing it.]
-}
-ITEM_WORN_STATE_4(item item)
-{
-	[&ITMF&Your $item$ is nearly completely worned. You should replace it as soon as possible.]
-}
-ITEM_WORNED(item item)
-{
-	[&ITMF&Your $item$ is now completely worned and you can no longer progress by using it. You should find a new one as soon as possible.]
-}
-ITEM_WORNED_DESTROYED(item item)
-{
-	[&ITMF&Your $item$ was so worned it has been destroyed.]
 }
 
 GMOTD (literal s)
@@ -370,6 +321,16 @@ WHO_REGION_LIST( player p )
 WHO_NO_ANSWER ()
 {
 	[&SYS&No character found.]
+}
+
+WHO_CHANNEL_NOT_FOUND ()
+{
+	[&SYS&Channel not found.]
+}
+
+WHO_CHANNEL_NOT_CONNECTED (literal name)
+{
+	[&SYS&You are not connected to channel "$name$".]
 }
 
 
@@ -619,6 +580,7 @@ CSR_UNIVERSE_MUTE_ENDS()
 	[&SYS&Vous n'êtes plus muet sur le channel universe.]
 }
 
+
 OPS_TEAM_MAX_SIZE_REACHED ()
 {
 	[&CHK&The team has reached its size limit and cannot accept anymore players.]
@@ -644,7 +606,7 @@ EGS_USE_LAST_AMMO ()
 	[&CHKCB&You have used your last ammo.]
 }
 
-OPS_NOT_ENOUGHT_SEED () 
+OPS_NOT_ENOUGHT_SEED ()
 {
 	[&CHK&You are not rich enough to buy this.]
 }
@@ -654,7 +616,7 @@ EGS_NOT_ENOUGHT_SP ()
 	[&CHK&You do not have enough skill points to buy this.]
 }
 
-OPS_PACT_GAIN_U (int i) 
+OPS_PACT_GAIN_U (int i)
 {
 	[&SYS&You have won a survival pact of level $i$.]
 }
@@ -744,6 +706,11 @@ MIS_FAME_GAIN (faction faction)
 	[&TSK&You gain fame with $faction.da$ $faction$]
 }
 
+
+NO_ACTION_WHILE_PVP()
+{
+	no_action_while_pvp	[&CHK&You cannot use actions if you have recently been involved in PvP actions.]
+}
 NO_ACTION_WHILE_SWIMMING()
 {
 	no_action_while_swimming	[&CHK&You cannot use actions while you are near water.]
@@ -791,7 +758,12 @@ DISCONNECT_CANCELED()
 
 OPERATION_OFFLINE()
 {
-	[&CHK&Le joueur n'existe pas ou n'est pas actuellement connecté.]
+	[&CHK&That character is offline.]
+}
+
+OPERATION_NOTEXIST()
+{
+	[&CHK&That character does not exist.]
 }
 
 NON_DROPABLE_ITEM()
@@ -847,7 +819,7 @@ ONLY_ENCHANTED_ITEMS_CAN_BE_RECHARGED()
 
 ROLL_DICE(entity e, int min, int max, int roll)
 {
-	[$e.da$ $e$ a fait $roll$ sur un tirage entre $min$ et $max$.]
+	[&AROUND&$e.da$ $e$ a fait $roll$ sur un tirage entre $min$ et $max$.]
 }
 
 CONSUMABLE_OVERDOSE_TIMER(item item, int m, int s)
@@ -894,17 +866,17 @@ XP_CATALYSER_CONSUME(int i, int j)
 
 COMBAT_PROC_VAMPIRISM_ATTACKER(entity defender, int drain)
 {
-	combat_proc_vampirism_attackers_n [&ISE&Déclenchement de l'effet vol de vie, votre arme vous donne $drain$ des points de vie de $defender.da$ $defender$.]
+	combat_proc_vampirism_attacker	[&ISE&Déclenchement de l'effet vol de vie, votre arme vous donne $drain$ des points de vie de $defender.da$ $defender$.]
 }
 
 COMBAT_PROC_VAMPIRISM_DEFENDER(entity attacker, int drain)
 {
-	combat_proc_vampirism_defenders_n [&ISE&L'arme de $attacker.da$ $attacker$ lui donne $drain$ de vos points de vie.]
+	combat_proc_vampirism_defender	[&ISE&L'arme de $attacker.da$ $attacker$ lui donne $drain$ de vos points de vie.]
 }
 
 COMBAT_PROC_VAMPIRISM_SPECTATORS(entity attacker, entity defender, int drain)
 {
-	combat_proc_vampirism_spectators_n [&ISE&L'arme de $attacker.da$ $attacker$ lui donne $drain$ des points de vie de $defender.da$ $defender$.]
+	combat_proc_vampirism_spectators_n	[&ISE&L'arme de $attacker.da$ $attacker$ lui donne $drain$ des points de vie de $defender.da$ $defender$.]
 }
 
 ISE_MAGIC_DIVINE_INTERVENTION()
@@ -1014,10 +986,16 @@ NO()
 	[Non.]
 }
 
+NO_TIME()
+{
+	[I doesn't have time to waste.]
+}
+
 SHUTDOWN_WARNING(int delay)
 {
 	[&SYS&The shard will be shutdown in $delay$ seconds, please disconnect ASAP.]
 }
+
 
 AMMO_BUYING_QUANTITY_TOO_LOW(int magazineSize)
 {
@@ -1033,3 +1011,20 @@ TRAITRE_CORSAIRE_ARRIVE()
 {
 	[Que faites-vous ici ?! Voleur ! Laissez cette perle là où elle est !]
 }
+
+EGS_CHANNEL_INVALID_NAME (literal name)
+{
+	[&SYS&Invalid channel name "$name$".]
+}
+
+EGS_CHANNEL_NO_RIGHTS (literal name)
+{
+	[&SYS&You don't have rights to connect to channel "$name$".]
+}
+
+WHO_CHANNEL_INTRO(literal name)
+{
+	[&SYS&Characters in channel "$name$":]
+}
+
+

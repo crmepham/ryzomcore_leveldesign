@@ -21,14 +21,9 @@ MISSION_MATIS_01_P_LDC_CONTINUE ()
 	mission_matis_01_p_ldc_continue	[Avant de traiter de choses compliquées, montre moi que tu es capable du plus simple : fabrique moi une paire de bottes, tu as l'outil qu'il te faut et même le plus stupide des Homins en a la capacité. Prends ces matières premières, elles sont de piètre qualité mais ont l'avantage de servir pour absolument tout type d'objet. Accomplis cette tâche et reviens me voir par la suite.]
 }
 
-MISSION_MATIS_01_P_MSG_FAILED_MPS (bot givervar)
-{
-	mission_matis_01_p_msg_failed_mps	[Vous n'avez pas assez de place dans votre inventaire pour recevoir les objets de $givervar$. Faites de la place et parler lui.]
-}
-
 MISSION_MATIS_01_P_OVL_ANY_BOTTES ()
 {
-	mission_matis_01_p_ovl_any_bottes	[Fabriquez une paire de bottes de qualité 10.]
+	mission_matis_01_p_ovl_any_bottes	[Fabriquez une paire de bottes de qualité 5]
 }
 
 MISSION_MATIS_01_P_BOXTITLE_CRAFT ()
@@ -49,6 +44,11 @@ MISSION_MATIS_01_P_OVL_ANY_GIVE_BOOTS (bot givervar)
 MISSION_MATIS_01_P_LDC_BOTTES ()
 {
 	mission_matis_01_p_ldc_bottes	[Bien, mais il n'y a pas vraiment de quoi pavoiser, la couture est grossière et la qualité globale de l'objet est vraiment médiocre. Cela dit, il faut bien débuter un jour, tu en es encore à tes premiers pas et je ne m'attendais pas à mieux pour un premier essai. Nous allons pouvoir commencer ta formation.]
+}
+
+MISSION_MATIS_01_P_MSG_FAILED_MPS (bot givervar)
+{
+	mission_matis_01_p_msg_failed_mps	[Vous n'avez pas assez de place dans votre inventaire pour recevoir les objets de $givervar$. Faites de la place et parler lui.]
 }
 
 MISSION_MATIS_01_P_T2_FAILED_RECEIVE (bot givervar)
@@ -96,12 +96,60 @@ MISSION_MATIS_02_P_LDC_VANNE (bot maitre_tryker)
 
 MISSION_MATIS_02_P_BOXTITLE_MP ()
 {
-	mission_matis_02_p_boxtitle_mp	[Les matières premières]
+	mission_matis_02_p_boxtitle_mp	[Les matières premières.]
 }
 
 MISSION_MATIS_02_P_MSGBOX_MP ()
 {
 	mission_matis_02_p_msgbox_mp	[@{W450}Chaque matière première se caractérise par 3 principaux critères : son @{F90F}type@{FFFF}, sa @{F90F}qualité@{FFFF} et sa @{F90F}provenance@{FFFF}. \nLe type d'une matière première va déterminer son utilité, c'est-à-dire les éléments constitutifs d'un objet qu'elle permet de produire. Prenons un exemple : une dent, quelle que soit la créature dont elle provient, servira toujours à fabriquer soit l'enveloppe d'un projectile, soit le revêtement intérieur d'une armure. \nLa qualité d'une matière première, déterminera la qualité de l'objet final qu'elle aura servit à fabriquer, et est définie par une double échelle : \n-@{T5}une échelle de @{F90F}qualité@{FFFF}, comportant 5 états, dans l'ordre croissant : Basic, Fin, de Choix, Excellent et Suprême.\n-@{T5}et une échelle de @{F90F}niveau@{FFFF} chiffrée, graduée de 1 à 250.\n La qualité la plus basse qui soit sera donc Basique de niveau 1, et la meilleure sera Suprême de niveau 250. Entre ces 2 extrêmes, toutes les combinaisons sont possibles. \n\nLa provenance d'une matière première va déterminer ses propriétés. Et bien entendu, les propriétés d'une matière première vont se répercuter sur l'objet final. Reprenons l'exemple de la dent : une dent de Rendor permettra de créer des projectiles plus solides et de portée accrue, tandis qu'une dent de Raspal permettra de créer des projectiles plus rapides et plus légers.\n\nRemarque : votre niveau de compétence en artisanat ne limite ni le type, ni la provenance, ni même la qualité des matières premières que vous pouvez utiliser. Cependant, ce même niveau de compétence limite la qualité de l'objet que vous allez produire. Il faut de plus savoir que la qualité de l'objet que vous allez créer ne pourra pas dépasser la qualité de la matière première la plus faible que vous emploierez.]
+}
+
+MISSION_MATIS_02_GF_MIS_TITLE (bot giver)
+{
+	mission_matis_02_gf_mis_title	[Un futur artisan #2]
+}
+
+MISSION_MATIS_02_GF_MIS_DESC (bot giver)
+{
+	mission_matis_02_gf_mis_desc	[Acheter des matières premières et les utiliser pour crafter des bottes.]
+}
+
+MISSION_MATIS_02_GF_P_LDC_INTRO ()
+{
+	mission_matis_02_gf_p_ldc_intro	[Pour fabriquer un objet de bonne qualité, il ne te suffit pas d'avoir l'outil approprié ni même la compétence. Le premier souci de tout artisan est de trouver les bonnes matières premières. Il faut bien évidemment qu'elles correspondent au type d'objet que l'on souhaite fabriquer : par exemple, pour créer le rembourrage d'une pièce d'armure tu peux utiliser de l'huile, mais en aucun cas du bois ou de l'écorce ne te seront utiles pour cette opération. Assure toi donc, avant de te lancer dans la fabrication d'un objet, d'avoir réuni les matériaux nécessaires. Il existe trois manières d'acquérir des matières premières : en te rendant chez un marchand spécialisé, en dépeçant des créatures que tu as chassées ou en creusant le sol.{break} Voyons déjà si tu es capable de réunir les matières premières nécessaires à la création d'un objet donné. Puisque tu as prouvé que tu savais fabriquer des bottes, nous allons continuer sur cette lancée. Prends cet argent, va voir un marchand de matières premières et achète lui ce qu'il faut pour fabriquer une paire de bottes. Créé ces bottes et rapporte les moi. C'est simple non ? Je t'attends.]
+}
+
+MISSION_MATIS_02_GF_P_OVL_ANY_BOTTES ()
+{
+	mission_matis_02_gf_p_ovl_any_bottes	[Fabriquez une paire de bottes.]
+}
+
+MISSION_MATIS_02_GF_P_OVL_ANY_GIVE_BOOTS (bot givervar)
+{
+	mission_matis_02_gf_p_ovl_any_give_boots	[Donnez la paire de bottes à $givervar$.]
+}
+
+MISSION_MATIS_02_GF_P_LDC_VANNE (bot maitre_tryker)
+{
+	( self.gender = male )
+		mission_matis_02_gf_p_ldc_vanne_m	[Tu sembles plus dégourdi que je ne le pensais. Tu as su réunir les bons matériaux. Ne néglige jamais cette étape, elle est essentielle. Apprends à différencier les matériaux, teste les, observe les résultats. Et garde bien en tête que les propriétés d'une même matière première diffèrent selon sa provenance : l'huile Pilan n'a pas les mêmes propriétés que l'huile de Gulatch, de même, un os de Yubo n'a pas les mêmes propriétés qu'un os de Capryni. Cette notion est très importante.{break}Bien, passons à la suite. Comme je te l'ai dit précédemment, il existe trois méthodes pour se procurer des matières premières : les acheter, les trouver dans le sol ou les prélever sur des créatures mortes. Il est temps pour toi d'aborder la seconde méthode : le forage, car je ne pense pas qu'un artisan puisse travailler correctement sans avoir la moindre notion dans ce domaine. Je te propose donc, avant de poursuivre ta formation, d'aller voir mon homologue Tryker : $maitre_tryker$, afin qu'il t'enseigne les bases du forage, à savoir, la prospection et l'extraction. Rassure-toi, cela ne devrait pas te prendre beaucoup de temps. Tu reviendras me voir par la suite.]
+	( self.gender = female )
+		mission_matis_02_gf_p_ldc_vanne_f	[Tu sembles plus dégourdie que je ne le pensais. Tu as su réunir les bons matériaux. Ne néglige jamais cette étape, elle est essentielle. Apprends à différencier les matériaux, teste les, observe les résultats. Et garde bien en tête que les propriétés d'une même matière première diffèrent selon sa provenance : l'huile Pilan n'a pas les mêmes propriétés que l'huile de Gulatch, de même, un os de Yubo n'a pas les mêmes propriétés qu'un os de Capryni. Cette notion est très importante.{break}Bien, passons à la suite. Comme je te l'ai dit précédemment, il existe trois méthodes pour se procurer des matières premières : les acheter, les trouver dans le sol ou les prélever sur des créatures mortes. Il est temps pour toi d'aborder la seconde méthode : le forage, car je ne pense pas qu'un artisan puisse travailler correctement sans avoir la moindre notion dans ce domaine. Je te propose donc, avant de poursuivre ta formation, d'aller voir mon homologue Tryker : $maitre_tryker$, afin qu'il t'enseigne les bases du forage, à savoir, la prospection et l'extraction. Rassure-toi, cela ne devrait pas te prendre beaucoup de temps. Tu reviendras me voir par la suite.]
+}
+
+MISSION_MATIS_02_GF_P_BOXTITLE_MP ()
+{
+	mission_matis_02_gf_p_boxtitle_mp	[Les matières premières.]
+}
+
+MISSION_MATIS_02_GF_P_MSGBOX_MP ()
+{
+	mission_matis_02_gf_p_msgbox_mp	[@{W450}Chaque matière première se caractérise par 3 principaux critères : son @{F90F}type@{FFFF}, sa @{F90F}qualité@{FFFF} et sa @{F90F}provenance@{FFFF}. \nLe type d'une matière première va déterminer son utilité, c'est-à-dire les éléments constitutifs d'un objet qu'elle permet de produire. Prenons un exemple : une dent, quelle que soit la créature dont elle provient, servira toujours à fabriquer soit l'enveloppe d'un projectile, soit le revêtement intérieur d'une armure. \nLa qualité d'une matière première, déterminera la qualité de l'objet final qu'elle aura servit à fabriquer, et est définie par une double échelle : \n-@{T5}une échelle de @{F90F}qualité@{FFFF}, comportant 5 états, dans l'ordre croissant : Basic, Fin, de Choix, Excellent et Suprême.\n-@{T5}et une échelle de @{F90F}niveau@{FFFF} chiffrée, graduée de 1 à 250.\n La qualité la plus basse qui soit sera donc Basique de niveau 1, et la meilleure sera Suprême de niveau 250. Entre ces 2 extrêmes, toutes les combinaisons sont possibles. \n\nLa provenance d'une matière première va déterminer ses propriétés. Et bien entendu, les propriétés d'une matière première vont se répercuter sur l'objet final. Reprenons l'exemple de la dent : une dent de Rendor permettra de créer des projectiles plus solides et de portée accrue, tandis qu'une dent de Raspal permettra de créer des projectiles plus rapides et plus légers.\n\nRemarque : votre niveau de compétence en artisanat ne limite ni le type, ni la provenance, ni même la qualité des matières premières que vous pouvez utiliser. Cependant, ce même niveau de compétence limite la qualité de l'objet que vous allez produire. Il faut de plus savoir que la qualité de l'objet que vous allez créer ne pourra pas dépasser la qualité de la matière première la plus faible que vous emploierez.]
+}
+
+MISSION_MATIS_02_GF_TALK_TRYKER (bot maitre_tryker)
+{
+	mission_matis_02_gf_talk_tryker	[Je viens apprendre le forage]
 }
 
 MISSION_MATIS_03_MIS_TITLE (bot giver)
@@ -136,7 +184,7 @@ MISSION_MATIS_03_P_DA_TRAINER_NO ()
 
 MISSION_MATIS_03_P_TITLEBOX_XP_TRAINER ()
 {
-	mission_matis_03_p_titlebox_xp_trainer	[Expérience et points de compétence]
+	mission_matis_03_p_titlebox_xp_trainer	[Expérience et points de compétence.]
 }
 
 MISSION_MATIS_03_P_MSGBOX_XP_TRAINER ()
@@ -156,7 +204,7 @@ MISSION_MATIS_03_P_T2_TRAINER (bot maitre_matis)
 
 MISSION_MATIS_03_P_BOXTITLE_CRAFT ()
 {
-	mission_matis_03_p_boxtitle_craft	[Les entraîneurs des artisans]
+	mission_matis_03_p_boxtitle_craft	[Les entraîneurs des artisans.]
 }
 
 MISSION_MATIS_03_P_MSGBOX_CRAFT ()
@@ -192,6 +240,91 @@ MISSION_MATIS_03_P_OVL_CRAFT_PARTS ()
 MISSION_MATIS_03_P_LDC_END ()
 {
 	mission_matis_03_p_ldc_end	[Bien, c'est un bon début, je commence vraiment à penser que tu es quelqu'un de valable. Nous allons pouvoir passer à la vitesse supérieure.]
+}
+
+MISSION_MATIS_03_GF_MIS_TITLE (bot giver)
+{
+	mission_matis_03_gf_mis_title	[Reconstruire l'avenir #1]
+}
+
+MISSION_MATIS_03_GF_MIS_DESC (bot giver)
+{
+	mission_matis_03_gf_mis_desc	[Apprendre à récupérer des matériaux en chassant ou exploitant les ressources d'Atys.]
+}
+
+MISSION_MATIS_03_GF_P_T2_START (bot givervar)
+{
+	mission_matis_03_gf_p_t2_start	[J'ai appris à prospecter et à extraire des matières premières, nous pouvons continuer.]
+}
+
+MISSION_MATIS_03_GF_P_DC_TRAINER ()
+{
+	mission_matis_03_gf_p_dc_trainer	[Ces connaissances ne te seront pas inutiles, loin de là. Tu vas désormais pouvoir acquérir les matières premières nécessaires à tes travaux sans avoir à dépenser d'argent et sans dépendre des autres. La dernière méthode, je te le redis, passe par la chasse. D'ailleurs, je te recommande vivement de développer tes compétences en combat, que ce soit par la magie ou par le maniement des armes.{break}Mes homologues Fyros et Zorai sont là pour te former. Au delà du fait que la chasse te permettra d'acquérir de nouvelles matières premières, être compétent en combat assurera ta survie sur ces terres hostiles. Libre à toi de suivre ce conseil, si tu es suicidaire, c'est ton problème. A vrai dire, je m'en lave les mains.{break}Bien, passons à la suite. Tu possèdes la compétence te permettant de fabriquer des pièces d'armure et c'est une bonne chose. Tu devrais donc pouvoir fabriquer des pantalons. Mais cela j'en doute fort, à moins que tu aies eu la présence d'esprit de te procurer un Plan de Pantalon auprès d'un entraîneur. Car tu l'auras compris, la technique ne suffit pas, il faut aussi posséder le plan correspondant à l'objet que tu veux créer.{break}Il est grand temps de mettre tes compétences à profit, et justement nous allons avoir besoin d'artisans capables de fabriquer des pantalons. Je vais donc te demander de te procurer ce Plan de Pantalon auprès d'un entraîneur en artisanat. Il est fort probable que tu n'aies pas l'expérience nécessaire pour faire cette acquisition, tu devras alors t'entraîner à fabriquer ce que tu peux, des bottes par exemple. Pour les matières premières, débrouille-toi, tu sais désormais comment faire. Reviens me voir avec le plan et je te présenterai ta mission.]
+}
+
+MISSION_MATIS_03_GF_P_DA_TRAINER ()
+{
+	mission_matis_03_gf_p_da_trainer	[Très bien, je vais aller voir l'entraîneur.]
+}
+
+MISSION_MATIS_03_GF_P_DA_TRAINER_NO ()
+{
+	mission_matis_03_gf_p_da_trainer_no	[J'ai déjà le Plan de Pantalon.]
+}
+
+MISSION_MATIS_03_GF_P_TITLEBOX_XP_TRAINER ()
+{
+	mission_matis_03_gf_p_titlebox_xp_trainer	[Expérience et points de compétence.]
+}
+
+MISSION_MATIS_03_GF_P_MSGBOX_XP_TRAINER ()
+{
+	mission_matis_03_gf_p_msgbox_xp_trainer	[@{W400}Il est temps pour vous de convertir l'expérience que vous avez gagnée.\nVous avez dû le remarquer, lorsque vous effectuez certaines tâches (en magie, en combat, en artisanat ou en forage) vous gagnez de @{F90F}l'expérience@{FFFF}, lorsque vous en avez acquis suffisamment, vous progressez d'un niveau dans la compétence correspondante. Ce passage d'un niveau à un autre vous est annoncé par une aura brillante entourant votre personnage, accompagnée d'un message. Pour consulter l'état d'avancement de votre expérience et de vos niveaux, allez dans la @{F90F}fenêtre Actions@{FFFF} (touche @{F90F}B@{FFFF}).\nA chaque fois que vous gagnez un niveau, vous recevez 10 points de compétence. Ce sont ces points de compétence que vous pourrez échanger contre de nouvelles techniques, pouvoirs ou améliorations de caractéristiques, auprès d'un entraîneur. Pour voir la quantité de points de compétence dont vous disposez, consultez l'encart @{F90F}Points de Compétence@{FFFF} de la fenêtre @{F90F}Identité@{FFFF} (touche @{F90F}P@{FFFF}).\n\n Chaque entraîneur est spécialisé dans l'un des quatre principaux domaines d'actions (magie, combat, artisanat ou forage) et ne peux convertir que les points que vous avez acquis dans son domaine. Plus votre niveau dans l'un de ces domaines est élevé et plus large sera le choix de techniques que vous pourrez acquérir.]
+}
+
+MISSION_MATIS_03_GF_P_T2OVL_TRAINER (bot maitre_matis, bot givervar)
+{
+	mission_matis_03_gf_p_t2ovl_trainer	[Allez voir l'entraîneur en artisanat afin qu'il vous fournisse le Plan de Pantalon, puis retournez voir $givervar$.]
+}
+
+MISSION_MATIS_03_GF_P_T2_TRAINER (bot maitre_matis)
+{
+	mission_matis_03_gf_p_t2_trainer	[Bonjour, je viens m'entraîner.]
+}
+
+MISSION_MATIS_03_GF_P_BOXTITLE_CRAFT ()
+{
+	mission_matis_03_gf_p_boxtitle_craft	[Les entraîneurs des artisans.]
+}
+
+MISSION_MATIS_03_GF_P_MSGBOX_CRAFT ()
+{
+	mission_matis_03_gf_p_msgbox_craft	[@{W450}Bien, vous avez trouvez un entraîneur.\nUn entraîneur vous permet de dépenser les points de compétence que vous avez acquis pour acheter de nouvelles @{F90F}stanzas@{FFFF}, de nouvelles @{F90F}actions@{FFFF}, des mises à niveau de @{F90F}caractéristiques@{FFFF} ou encore de nouveau @{F90F}plans de fabrication@{FFFF}. Une action est composée de plusieurs stanzas, l'achat d'une action équivaut donc à acheter l'ensemble des stanzas qui la compose.\n\nPour accéder aux services de cet entraîneur, cliquez de nouveau sur lui : une liste des éléments qu'il vous propose s'affiche alors. Pour obtenir des informations sur l'un des éléments présents, faites un clic droit sur l'icône correspondant.\n\nVous pouvez voir dans cette liste des mises à niveau de caractéristiques, elles sont de deux types :\n-@{T5}celles dont les icônes représentent deux gouttes sur un fond sombre correspondent à une augmentation du maximum d'une caractéristique (Constitution 1 et Dextérité 1 dans le cas présent)\n-@{T5}celles dont les icônes représentent une goutte à moitié pleine sur fond sombre correspondent à une amélioration de la vitesse de regain d'une caractéristique (Métabolisme 1 et Volonté 1).\n\nVous avez ensuite les plans qui vous permettent de fabriquer de nouveaux objets tels que des gilets ou des pantalons et les actions de créations qui vous ouvrent de nouveaux champs de compétence en artisanat tels que la fabrication de bijoux ou encore la fabrication d'armes de mêlée.\nL'apprentissage d'une action de création vous débloquera les plans correspondants. Exemple, si vous apprenez l'action Création d'Armes de Mêlée, l'entraîneur vous proposera les Plans vous permettant de créer des épées, des masses ou encore des lances.\nEnfin, vous trouverez des options qui vous permettront d'associer des pouvoirs aux objets que vous créez.\nVous pouvez maintenant apprendre le Plan de Pantalon.]
+}
+
+MISSION_MATIS_03_GF_P_OVL_T2_BACK_GIVER (bot giver)
+{
+	mission_matis_03_gf_p_ovl_t2_back_giver	[Allez prendre de nouvelles directives auprès de $giver$]
+}
+
+MISSION_MATIS_03_GF_P_T2_BACK_GIVER (bot giver)
+{
+	mission_matis_03_gf_p_t2_back_giver	[J'ai le plan de pantalon !]
+}
+
+MISSION_MATIS_03_GF_P_LDC_MENSONGE ()
+{
+	mission_matis_03_gf_p_ldc_mensonge	[Tu me mens, retourne l'acquérir, nous ne pourrons rien faire sans.]
+}
+
+MISSION_MATIS_03_GF_P_LDC_SUITE ()
+{
+	mission_matis_03_gf_p_ldc_suite	[Tu n'es pas sans savoir que nous sommes en train de rebâtir notre civilisation. La stupidité des Fyros a jadis attiré sur nous ce fléau que sont les Kitins, tu n'as pas connu cet épisode sombre de notre histoire, tu es bien trop jeune. Les Homins qui ont échappé au carnage se sont réfugiés dans les Primes Racines. Les moins chanceux ont survécus ont errés en quête d'une terre d'accueil. \nAujourd'hui nous refaisons surface sur ces nouvelles terres afin de reconstituer ce que nous avons perdu. Et c'est dans ce camp que nous formons les futurs bâtisseurs.{break} Nos armées ont constamment besoin d'armes et d'armures, tu n'es hélas pas encore suffisamment compétant pour soutenir notre effort de guerre. Mais ça viendra, du moins je l'espère. En attendant, tu vas nous aider à produire les équipements nécessaires aux réfugiés qui comme toi refont surface. Exploitons donc ce que tu sais faire : des bottes et des pantalons.\nFabrique 5 paires de bottes et 5 paires de pantalons, et apporte-les moi. Pour les matières premières, je vais te fournir ce qu'il faut. Si jamais cela ne suffit pas, tu sais comment compléter tes stocks.]
+}
+
+MISSION_MATIS_03_GF_P_LDC_END ()
+{
+	mission_matis_03_gf_p_ldc_end	[Bien, c'est un bon début, je commence vraiment à penser que tu es quelqu'un de valable. Nous allons pouvoir passer à la vitesse supérieure.]
 }
 
 MISSION_MATIS_04_MIS_TITLE (bot giver)
@@ -289,6 +422,16 @@ MISSION_MATIS_05_P_OVL_ANY (item mitexi_bark, race race_javing)
 	mission_matis_05_p_ovl_any	[Récoltez 15 $mitexi_bark$ ou tuez $race_javing.pia$ $race_javing.p$ pour récupérez une quinzaine de leurs os.]
 }
 
+MISSION_MATIS_05_P_OVL_MITEXI_1 (item i1, int qt1, int qual1, item mitexi_bark)
+{
+	mission_matis_05_p_ovl_mitexi_1	[ - Récoltez $qt1$ $mitexi_bark$]
+}
+
+MISSION_MATIS_05_P_OVL_JAVING_1 (item i1, int qt1, int qual1, race race_javing)
+{
+	mission_matis_05_p_ovl_javing_1	[ou\n - Tuez $race_javing.pia$ $race_javing.p$ pour récupérez $qt1$ de leurs os.]
+}
+
 MISSION_MATIS_05_P_OVL_END (bot giver, bot givervar)
 {
 	mission_matis_05_p_ovl_end	[Rapporte ce que tu as trouvé à $givervar$.]
@@ -302,6 +445,61 @@ MISSION_MATIS_05_P_T2_END (bot giver)
 MISSION_MATIS_05_P_LDC_END ()
 {
 	mission_matis_05_p_ldc_end	[Très bien, mets tout ça de côté, tu auras à t'en servir très prochainement. Tu travailles vite et bien, alors ne traînons pas, passons à l'étape suivante.]
+}
+
+MISSION_MATIS_05_GF_MIS_TITLE (bot giver)
+{
+	mission_matis_05_gf_mis_title	[Les secrets de Silan #1]
+}
+
+MISSION_MATIS_05_GF_MIS_DESC (bot giver)
+{
+	mission_matis_05_gf_mis_desc	[Récolter des matériaux en quantité.]
+}
+
+MISSION_MATIS_05_GF_P_LDC_START ()
+{
+	mission_matis_05_gf_p_ldc_start	[Le temps est venu de t'impliquer un peu plus dans nos affaires. Je pense pouvoir placer ma confiance en toi. Maintenant, à toi de voir si tu souhaites oeuvrer pour le peuple Matis.]
+}
+
+MISSION_MATIS_05_GF_P_OVL_DEVOTION (bot giver, bot givervar)
+{
+	mission_matis_05_gf_p_ovl_devotion	[Déclarez votre dévouement envers le peuple Matis auprès de $givervar$.]
+}
+
+MISSION_MATIS_05_GF_P_T2_DEVOTION (bot giver)
+{
+	mission_matis_05_gf_p_t2_devotion	[Vous pouvez me faire confiance, je vous servirai loyalement.]
+}
+
+MISSION_MATIS_05_GF_P_LDC_HARVEST ()
+{
+	mission_matis_05_gf_p_ldc_harvest	[Je savais que je pouvais compter sur toi. Je pense que nous allons pouvoir faire de grandes choses ensemble. Jusque là, nous avons oeuvré à la réinsertion des réfugiés qui occupent ce camp. Il est grand temps de laisser cette tâche ingrate aux débutants et de nous consacrer à la reconstruction de la grande civilisation Matis.{break}Je vais te parler de la cité de Silan dont les ruines gisent ici, sur cette île. Lorsque les Homins ont commencé à remonter vers ces nouvelles terres, quittant leurs caches des Primes Racines, nombre d'entre eux tremblaient encore. \nLa peur de revivre cet affrontement sanglant qui les décima les paralysaient. Ils s'étaient cachés des années durant et ne savaient plus faire que ça. Nombreux sont ceux qui avaient perdu leur combativité et leur fierté. Cette faiblesse des plus méprisables est aux antipodes de la nature des Matis.{break}Je t'accorde cependant que parmi ces faibles se trouvaient aussi des Matis, qui ont d'ailleurs prouvé, à cette occasion, qu'ils n'étaient pas dignes de servir notre civilisation. Le seul tombeau que nous puissions leur accorder est celui de l'oubli.{break} En arrivant sur cette île, les Matis ont donc laissé les faibles à leurs sanglots et ont commencé à rebâtir une cité : Silan. Mais ayant voulu trop bien faire, nous avons tenté de manipuler des plantes afin d'en faire des extracteurs de matières premières naturels. \nUne idée absolument brillante qui s'est soldée par un fiasco : des mutations auxquelles nous ne nous attendions pas sont apparues. Les plantes n'arrivaient pas à extraire de quantités satisfaisantes et étaient devenues incontrôlables, agressives et destructrices. Et nous n'étions pas suffisamment nombreux pour endiguer le fléau et avons dû abandonner notre cité.{break} Aujourd'hui, Silan n'est plus que ruines et les plantes qui en sont responsables sont toujours là, moins nombreuses qu'avant mais toujours présentes. \nLes Zorais se sont associés avec nous pour reprendre le contrôle de ces ruines. Leur objectif est d'éradiquer cette espèce mutante, le nôtre est de pouvoir accéder à ces ruines pour y récupérer nos biens. C'est aussi simple que ça, tout le monde s'y retrouve.{break}Tout ça pour en venir à ta prochaine mission. La technique la plus efficace pour venir à bout de ces plantes est le sort de Pourriture. Les plus aptes à remplir cette mission sont donc les mages. Et pour qu'un mage soit efficace, il lui faut des amplificateurs magiques.{break} Nous allons donc commencer par récolter les matières premières nécessaires à leur fabrication. Dans un premier temps, nous allons nous concentrer sur le premier élément constitutif d'un Gant, que l'on nomme Flèche, pour cela, je te conseille de trouver soit de l'écorce, soit des os de Javing. Dans les deux cas, tu trouveras ce qu'il faut autour des ruines. Mais méfie toi des Javing, ce sont des créatures dangereuses : si tu choisis cette voie, peut être a tu intérêt à te trouver des coéquipiers.]
+}
+
+MISSION_MATIS_05_GF_P_OVL_MITEXI_1 (item i1, int qt1, int qual1, item mitexi_bark)
+{
+	mission_matis_05_gf_p_ovl_mitexi_1	[ou\n - Récoltez $qt1$ $mitexi_bark$]
+}
+
+MISSION_MATIS_05_GF_P_OVL_JAVING_1 (item i1, int qt1, int qual1, race race_javing)
+{
+	mission_matis_05_gf_p_ovl_javing_1	[ - Tuez $race_javing.pia$ $race_javing.p$ pour récupérez $qt1$ de leurs os.]
+}
+
+MISSION_MATIS_05_GF_P_OVL_END (bot giver, bot givervar)
+{
+	mission_matis_05_gf_p_ovl_end	[Rapporte ce que tu as trouvé à $givervar$.]
+}
+
+MISSION_MATIS_05_GF_P_T2_END (bot giver)
+{
+	mission_matis_05_gf_p_t2_end	[ J'ai trouvé ce qu'il faut.]
+}
+
+MISSION_MATIS_05_GF_P_LDC_END ()
+{
+	mission_matis_05_gf_p_ldc_end	[Très bien, mets tout ça de côté, tu auras à t'en servir très prochainement. Tu travailles vite et bien, alors ne traînons pas, passons à l'étape suivante.]
 }
 
 MISSION_MATIS_06_MIS_TITLE (bot giver)
@@ -344,9 +542,9 @@ MISSION_MATIS_07_MIS_DESC (bot giver)
 	mission_matis_07_mis_desc	[Fabriquer des objets de plus haute qualité.]
 }
 
-MISSION_MATIS_07_P_LDC_START ()
+MISSION_MATIS_07_P_LDC_START (bot vendeur_outils)
 {
-	mission_matis_07_p_ldc_start	[Mais il te manque peut être la compétence pour, si c'est le cas, tu sais comment faire, gagner de l'expérience par le travail et acquérir les techniques voulues chez un entraîneur. \nPour information, la création d'amplifieurs magiques requiert la compétence de Création d'Armes de Mêlée, et le Plan d'Amplifieurs Magiques. Va maintenant, et rapporte m'en trois paires.]
+	mission_matis_07_p_ldc_start	[Mais il te manque peut être la compétence pour, si c'est le cas, tu sais comment faire, gagner de l'expérience par le travail et acquérir les techniques voulues chez un entraîneur. \nPour information, la création d'amplifieurs magiques requiert un outil de Création d'Armes de Mêlée que tu peux obtenir chez $vendeur_outils$, d'une compétence de Création d'Armes de Mêlée, et le Plan d'Amplifieurs Magiques. Va maintenant, et rapporte m'en trois paires.]
 }
 
 MISSION_MATIS_07_P_OVL_CRAFT (bot givervar)
@@ -367,6 +565,46 @@ MISSION_MATIS_07_P_T2_CRAFT_END (bot giver)
 MISSION_MATIS_07_P_LDC_END ()
 {
 	mission_matis_07_p_ldc_end	[Fort bien. Trois paires de gants peuvent te paraîtrent peu, mais si tous mes disciples s'avèrent aussi efficaces que toi, nous aurons vite de quoi causer bien des malheurs à ces plantes parasites. D'ailleurs, j'ai une dernière mission à te confier mon cher et fidèle apprenti.]
+}
+
+MISSION_MATIS_07_GF_MIS_TITLE (bot giver)
+{
+	mission_matis_07_gf_mis_title	[Les secrets de Silan #3]
+}
+
+MISSION_MATIS_07_GF_MIS_DESC (bot giver)
+{
+	mission_matis_07_gf_mis_desc	[Fabriquer des objets de plus haute qualité.]
+}
+
+MISSION_MATIS_07_GF_START_TALK (bot givervar)
+{
+	mission_matis_07_gf_start_talk	[Je suis prêt à crafter des aplificateurs.]
+}
+
+MISSION_MATIS_07_GF_P_LDC_START (bot vendeur_outils)
+{
+	mission_matis_07_gf_p_ldc_start	[Il te manque peut être la compétence pour, si c'est le cas, tu sais comment faire, gagner de l'expérience par le travail et acquérir les techniques voulues chez un entraîneur. \nPour information, la création d'amplifieurs magiques requiert un outil de Création d'Armes de Mêlée que tu peux obtenir chez $vendeur_outils$, d'une compétence de Création d'Armes de Mêlée, et le Plan d'Amplifieurs Magiques. Va maintenant, et rapporte m'en une paire.]
+}
+
+MISSION_MATIS_07_GF_TRAINER_TALK (bot maitre_matis)
+{
+	mission_matis_07_gf_trainer_talk	[J'aimerais acquérir de nouvelles compétences.]
+}
+
+MISSION_MATIS_07_GF_P_OVL_CRAFT_END (bot giver, bot givervar)
+{
+	mission_matis_07_gf_p_ovl_craft_end	[Montrez à $givervar$ ce que vous avez créé.]
+}
+
+MISSION_MATIS_07_GF_P_T2_CRAFT_END (bot giver)
+{
+	mission_matis_07_gf_p_t2_craft_end	[Voilà le fruit de mon travail.]
+}
+
+MISSION_MATIS_07_GF_P_LDC_END ()
+{
+	mission_matis_07_gf_p_ldc_end	[Fort bien. Une paire de gants peut te paraître peu, mais si tous mes disciples s'avèrent aussi efficaces que toi, nous aurons vite de quoi causer bien des malheurs à ces plantes parasites. D'ailleurs, j'ai une dernière mission à te confier mon cher et fidèle apprenti.]
 }
 
 MISSION_MATIS_08_MIS_TITLE (bot giver)

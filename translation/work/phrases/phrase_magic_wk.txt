@@ -504,7 +504,7 @@ MAGIC_SELF_HEAL_HP_SPECTATORS_CREATURE(creature c, int i)
 
 MAGIC_HEAL_FULL_SCORE_TARGET(score s)
 {
-	(s.score_ID = hit_points)	
+	(s.score_ID = hit_points)
 		magic_heal_full_score_target_hp	[&SYS&You are now at full health and no longer need healing.]
 
 	magic_heal_full_score_target	[&SYS&You are now at full $s$.]
@@ -564,6 +564,7 @@ MAGIC_MAGICIAN_STAFF_LOW_REQ()
 	magic_magician_staff_low_req	[&CHK&Your gloves quality is too low to canalyse the power of your spell, you won't benefits your gloves bonuses.]
 }
 
+
 ////////////////////////////////////////////////////////////////////////////////////
 // Magic related messages
 ////////////////////////////////////////////////////////////////////////////////////
@@ -579,6 +580,7 @@ EGS_MAGIC_LACK_MONEY ()
 {
 	egs_magic_lack_money [&CHKCB&You do not have enough sap load/money/seeds to cast this spell.]
 }
+
 
 EGS_MAGIC_TARGET_OUT_OF_RANGE ()
 {

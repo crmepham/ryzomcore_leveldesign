@@ -45,12 +45,12 @@ CHALLENGE_WON()
 }
 CHALLENGE_ACCEPTED( player p )
 {
-	[&CHK&$p$and you are now in a PVP challenge.]	
+	[&CHK&$p$and you are now in a PVP challenge.]
 }
 
 CHALLENGE_STARTS()
 {
-	[&CHK&You are now in a challenge versus other players. You will be teleported back when the challenge is over.]	
+	[&CHK&You are now in a challenge versus other players. You will be teleported back when the challenge is over.]
 }
 
 CHALLENGE_YOU_ABANDON( player p )
@@ -291,6 +291,7 @@ CHARACTER_MADE_THE_FINAL_BLOW(player p)
 	[Vous avez porté le coup fatal au personnage joueur $p$.]
 }
 
+
 PVP_FLAG_ALREADY_IN_THIS_MODE( int i )
 {
 	(i = 0)
@@ -309,7 +310,7 @@ PVP_FLAG_WAIT_FOR_TIMER( int i )
 
 PVP_TAG_PVP_NEED_ALLEGIANCE()
 {
-	[&CHK&Vous ne pouvez pas être taggé PVP sans avoir déclaré une allegeance au préalable.]
+	[&CHK&Vous ne pouvez pas activer le mode PVP sans avoir au moins une renommée supérieure ou égale à 25 ou inférieure ou égale a -25.]
 }
 
 PVP_FLAG_RESET_TAG_MINIMAL_TIME( time totalTimer, time timerLeft )
@@ -414,4 +415,29 @@ BS_TARGET_NOT_ATTACKABLE ()
 MAGIC_CANNOT_CAST_ON_PVP ()
 {
 	[&CHKCB&You cannot cast this spell on an opponent.]
+}
+
+FACTION_HOMINISTS()
+{
+	[Tenant]
+}
+
+FACTION_MARAUDERS()
+{
+	[Marauder]
+}
+
+FACTION_RANGER()
+{
+	[Ranger]
+}
+
+FACTION_AGNOS()
+{
+	[Antithe]
+}
+
+FACTION_URASIES()
+{
+	[Gnost]
 }
