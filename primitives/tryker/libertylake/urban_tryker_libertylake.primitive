@@ -18292,6 +18292,12 @@
                   <STRING>talk_to : oneolo : TF90_OUTOFROOM_PHRASE</STRING>
                   <STRING>bot_chat : tell : oneolo : TF90_OUTOFROOM_BOTCHAT</STRING>
                   <STRING>jump : step_failure_item_reward</STRING>
+                  <STRING># failure_item_reward2</STRING>
+                  <STRING>jump_point : failure_item_reward2</STRING>
+                  <STRING>set_obj : TF90_OUTOFROOM_OVERLOAD</STRING>
+                  <STRING>talk_to : oneolo : TF90_OUTOFROOM_PHRASE</STRING>
+                  <STRING>bot_chat : tell : oneolo : TF90_OUTOFROOM_BOTCHAT</STRING>
+                  <STRING>jump : step_failure_item_reward2</STRING>
                   <STRING># LDC_reward</STRING>
                   <STRING>jump_point : LDC_reward</STRING>
                   <STRING>dyn_chat : oneolo : TF90_FINISH_BOTCHAT : LDC_reward_resp ANSWER_OK</STRING>
@@ -18303,6 +18309,12 @@
                   <STRING>/failure</STRING>
                   <STRING># reward</STRING>
                   <STRING>recv_named_item : tf90_reward_armor1 1</STRING>
+                  <STRING># step_failure_item_reward2</STRING>
+                  <STRING>jump_point : step_failure_item_reward2</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	jump : failure_item_reward2</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING># reward2</STRING>
                   <STRING>recv_named_item : tf90_reward_armor2 1</STRING>
                   <STRING>chain_mission : TF100 : oneolo</STRING>
                   <STRING></STRING>
@@ -18413,6 +18425,13 @@
                   <STRING>talk_to : oneolo : TF60_OUTOFROOM_PHRASE</STRING>
                   <STRING>bot_chat : tell : oneolo : TF60_OUTOFROOM_BOTCHAT</STRING>
                   <STRING>jump : step_failure_item_reward</STRING>
+                  <STRING># failure_item_reward3</STRING>
+                  <STRING>jump_point : failure_item_reward3</STRING>
+                  <STRING>system_msg : TF60_OUTOFROOM_MSG</STRING>
+                  <STRING>set_obj : TF60_OUTOFROOM_OVERLOAD</STRING>
+                  <STRING>talk_to : oneolo : TF60_OUTOFROOM_PHRASE</STRING>
+                  <STRING>bot_chat : tell : oneolo : TF60_OUTOFROOM_BOTCHAT</STRING>
+                  <STRING>jump : step_failure_item_reward3</STRING>
                   <STRING># failure_item_reward2</STRING>
                   <STRING>jump_point : failure_item_reward2</STRING>
                   <STRING>system_msg : TF60_OUTOFROOM_MSG</STRING>
@@ -18440,6 +18459,12 @@
                   <STRING>/failure</STRING>
                   <STRING># reward</STRING>
                   <STRING>recv_named_item : tf100_reward_melee2 1</STRING>
+                  <STRING># step_failure_item_reward3</STRING>
+                  <STRING>jump_point : step_failure_item_reward3</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	jump : failure_item_reward3</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING># reward3</STRING>
                   <STRING>recv_named_item : tf100_reward_melee1 1</STRING>
                   <STRING>jump : fin</STRING>
                   <STRING># step_failure_item_reward2</STRING>
