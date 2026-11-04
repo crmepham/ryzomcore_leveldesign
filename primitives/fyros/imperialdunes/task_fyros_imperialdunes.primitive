@@ -13264,7 +13264,7 @@
                   <STRING>decl : place : cwff03_termites</STRING>
                   <STRING>decl : bot : cwff03_termit</STRING>
                   <STRING>decl : bot : cwff03_goari</STRING>
-                  <STRING>decl : item : tf70_dague</STRING>
+                  <STRING>decl : item : cwff03_egg</STRING>
                   <STRING></STRING>
                   <STRING>#pre-requisites</STRING>
                   <STRING>req_mission : CWFF02</STRING>
@@ -13304,7 +13304,7 @@
                   <STRING>	hide_obj</STRING>
                   <STRING>	wait_msg : mission_success</STRING>
                   <STRING>	popup_msg :  : CWFF03_STEP4_SYSMES</STRING>
-                  <STRING>	recv_item : tf70_dague 1 50</STRING>
+                  <STRING>	recv_item : cwff03_egg 1 50</STRING>
                   <STRING>	jump : step5</STRING>
                   <STRING>	hide_obj</STRING>
                   <STRING>	wait_msg : mission_failed</STRING>
@@ -13314,7 +13314,7 @@
                   <STRING># step5</STRING>
                   <STRING>jump_point : step5</STRING>
                   <STRING>add_compass_npc : cuisinier_imperial</STRING>
-                  <STRING>give_item : tf70_dague 1 50 : cuisinier_imperial</STRING>
+                  <STRING>give_item : cwff03_egg 1 50 : cuisinier_imperial</STRING>
                   <STRING>remove_compass_npc : cuisinier_imperial</STRING>
                   <STRING>jump : dialog_reward</STRING>
                   <STRING># failure_item_reward</STRING>
