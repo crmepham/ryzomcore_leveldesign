@@ -3440,6 +3440,7 @@
                 <STRING></STRING>
                 <STRING>deathMob()</STRING>
                 <STRING>{</STRING>
+                <STRING>jeSuisSpawn = 2;</STRING>
                 <STRING>()setTimer(mobDeathTimer,1);</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
@@ -3487,8 +3488,15 @@
                 <STRING>}</STRING>
                 <STRING>else</STRING>
                 <STRING>{</STRING>
-                <STRING>log("je suis d&#xE9;j&#xE0; spawn esp&#xE8;ce de boulet");</STRING>
+                <STRING>if (jeSuisSpawn == 2)</STRING>
+                <STRING>{</STRING>
+                <STRING>log("le mob est mort, pas encore depop");</STRING>
                 <STRING>()setEvent(1);</STRING>
+                <STRING>}</STRING>
+                <STRING>else</STRING>
+                <STRING>{</STRING>
+                <STRING>log("je suis d&#xE9;j&#xE0; spawn esp&#xE8;ce de boulet");</STRING>
+                <STRING>}</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
