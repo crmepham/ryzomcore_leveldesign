@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="716"/>
+    <ALIAS LAST_GENERATED="730"/>
     <CHILD TYPE="CPrimZone">
       <PROPERTY TYPE="string">
         <NAME>class</NAME>
@@ -1823,13 +1823,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING></STRING>
                 <STRING></STRING>
@@ -2027,6 +2024,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -2066,6 +2064,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -2180,6 +2183,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -2249,13 +2253,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -3201,13 +3202,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -3402,6 +3400,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -3441,6 +3440,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -3555,6 +3559,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -3624,13 +3629,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -4576,13 +4578,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -4777,6 +4776,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -4816,6 +4816,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -4930,6 +4935,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -4999,13 +5005,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -5951,13 +5954,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -6152,6 +6152,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -6191,6 +6192,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -6305,6 +6311,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -6374,13 +6381,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -7326,13 +7330,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -7527,6 +7528,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -7566,6 +7568,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -7680,6 +7687,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -7749,13 +7757,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -8701,13 +8706,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -8902,6 +8904,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
                 <STRING>initMe();</STRING>
               </PROPERTY>
@@ -8941,6 +8944,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -9055,6 +9063,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -9124,13 +9133,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -10076,13 +10082,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 0)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
                 <STRING>()rdm_machine.setEvent(4);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("aen dead pas le droit de stop le timer");</STRING>
                 <STRING>}</STRING>
                 <STRING>stop_emote = 1;</STRING>
                 <STRING>()timerDisable(1);</STRING>
@@ -10278,6 +10281,7 @@
                 <STRING>()setActivity("faction");</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -10316,6 +10320,11 @@
                 <STRING>()rdm_machine.setEvent(2);</STRING>
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>iamdead = 1;</STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -10430,6 +10439,7 @@
                 <STRING>()setAggro(0,12);</STRING>
                 <STRING>isfake = 0;</STRING>
                 <STRING>stop_emote = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -10499,13 +10509,10 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
-                <STRING>if (iamdead == 0)</STRING>
+                <STRING>if (infight == 1)</STRING>
                 <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
                 <STRING>()rdm_machine.setEvent(7);</STRING>
-                <STRING>}</STRING>
-                <STRING>else</STRING>
-                <STRING>{</STRING>
-                <STRING>log("AEN dead pas le droit de start le timer");</STRING>
                 <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
@@ -11890,6 +11897,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12036,6 +12044,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12071,6 +12080,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="717"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="718"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12251,6 +12343,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12397,6 +12490,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12432,6 +12526,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="719"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="720"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12612,6 +12789,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12758,6 +12936,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12793,6 +12972,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="721"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="722"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -12973,6 +13235,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13119,6 +13382,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13154,6 +13418,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="723"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="724"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13334,6 +13681,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13480,6 +13828,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13515,6 +13864,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="725"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="726"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13695,6 +14127,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13841,6 +14274,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -13876,6 +14310,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="727"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="728"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -14056,6 +14573,7 @@
                 <STRING>()setAggro(60,12);</STRING>
                 <STRING>()setRespawnTime(-1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -14202,6 +14720,7 @@
                 <NAME>parameters</NAME>
                 <STRING>()despawn(1);</STRING>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>infight = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -14237,6 +14756,89 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>()wander(); </STRING>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_under_attack</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="729"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 1;</STRING>
+                <STRING>()rdm_machine.setEvent(4);</STRING>
+                <STRING>}</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_event_handler</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>event</NAME>
+              <STRING>group_eliminated</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="730"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+            <CHILD TYPE="CPrimNode">
+              <PROPERTY TYPE="string">
+                <NAME>action</NAME>
+                <STRING>code</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>npc_event_handler_action</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string_array">
+                <NAME>parameters</NAME>
+                <STRING>if (infight == 1)</STRING>
+                <STRING>{</STRING>
+                <STRING>infight = 0;</STRING>
+                <STRING>()rdm_machine.setEvent(7);</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -14705,6 +15307,8 @@
                 <STRING>log ("emote fake :", v0);</STRING>
                 <STRING>log ("emote real :", v1);</STRING>
                 <STRING></STRING>
+                <STRING>fighting = 0;</STRING>
+                <STRING>finalphase = 0;</STRING>
                 <STRING>()setTimer(timeout,2);</STRING>
               </PROPERTY>
             </CHILD>
@@ -14830,6 +15434,9 @@
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
                 <STRING>is_spawned = 0;</STRING>
+                <STRING>fighting = 0;</STRING>
+                <STRING>finalphase = 0;</STRING>
+                <STRING>()timerDisable(2);</STRING>
                 <STRING>createTimer();</STRING>
                 <STRING>()dataSetVar("boss_mainland_status:boss_fyros_status",2);</STRING>
                 <STRING>()dataSave();</STRING>
@@ -14899,6 +15506,8 @@
                 <STRING>total_to_kill = 30; //do not change</STRING>
                 <STRING>is_spawned = 0;</STRING>
                 <STRING>underAttack =0;</STRING>
+                <STRING>fighting = 0; // groups in a fight</STRING>
+                <STRING>finalphase = 0; // the final Aen has its own timeout</STRING>
                 <STRING>//*************************</STRING>
                 <STRING></STRING>
                 <STRING>checkBoss()</STRING>
@@ -15193,6 +15802,8 @@
                 <STRING>()dataSetVar("boss_mainland_status:boss_fyros_failedCounter",boss_fyros_failedCounter);</STRING>
                 <STRING>()dataSave();</STRING>
                 <STRING>underAttack = 0;</STRING>
+                <STRING>fighting = 0;</STRING>
+                <STRING>finalphase = 0;</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -15302,6 +15913,7 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
+                <STRING>fighting++;</STRING>
                 <STRING>()timerDisable(2);</STRING>
                 <STRING>log("Aen timeout timer disable");</STRING>
                 <STRING>v3 = 1;</STRING>
@@ -15342,6 +15954,8 @@
                 <STRING>is_spawned = 1;</STRING>
                 <STRING>underAttack = 0;</STRING>
                 <STRING>()timerDisable(3);</STRING>
+                <STRING>finalphase = 1;</STRING>
+                <STRING>()timerDisable(2);</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -15376,9 +15990,17 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
+                <STRING>fighting--;</STRING>
+                <STRING>if (fighting &lt;= 0)</STRING>
+                <STRING>{</STRING>
+                <STRING>fighting = 0;</STRING>
+                <STRING>if (finalphase == 0)</STRING>
+                <STRING>{</STRING>
                 <STRING>()setTimer(timeout,2);</STRING>
                 <STRING>log("AEN timerout timer started");</STRING>
+                <STRING>}</STRING>
                 <STRING>underAttack = 0;</STRING>
+                <STRING>}</STRING>
               </PROPERTY>
             </CHILD>
           </CHILD>
@@ -15413,6 +16035,9 @@
               </PROPERTY>
               <PROPERTY TYPE="string_array">
                 <NAME>parameters</NAME>
+                <STRING>fighting = 0;</STRING>
+                <STRING>finalphase = 0;</STRING>
+                <STRING>()timerDisable(2);</STRING>
                 <STRING>is_spawned = 0;</STRING>
                 <STRING>()setTimer(timeout,3);</STRING>
                 <STRING>(boss_fyros_failedCounter)dataGetVar("boss_mainland_status:boss_fyros_failedCounter");</STRING>
