@@ -7010,13 +7010,13 @@
                   <STRING>decl : bot : fairhaven_welcomer_t1</STRING>
                   <STRING>decl : place : place_fairhaven</STRING>
                   <STRING>decl : bot : fairhaven_supplier_1_t1</STRING>
-                  <STRING>decl : item : m0187dxacb01</STRING>
+                  <STRING>decl : item : m0187dxacd01</STRING>
                   <STRING>decl : place : place_cwth03_mp1</STRING>
                   <STRING>decl : place : place_lieudit_libertylake_3</STRING>
                   <STRING>decl : faction : tribe_corsair</STRING>
                   <STRING></STRING>
                   <STRING>#pre-requisites</STRING>
-                  <STRING>req_mission : CWTH03</STRING>
+                  <STRING>req_mission : CWTH02</STRING>
                   <STRING></STRING>
                   <STRING>#script</STRING>
                   <STRING>mission_title : CWTH03_TITLE</STRING>
@@ -7033,11 +7033,11 @@
                   <STRING>jump_point : dialog_supplier_resp</STRING>
                   <STRING># step2</STRING>
                   <STRING>add_compass_place : place_cwth03_mp1</STRING>
-                  <STRING>forage : m0187dxacb01 20 20</STRING>
+                  <STRING>forage : m0187dxacd01 20 20</STRING>
                   <STRING>remove_compass_place : place_cwth03_mp1</STRING>
                   <STRING># step3</STRING>
                   <STRING>add_compass_npc : fairhaven_supplier_1_t1</STRING>
-                  <STRING>give_item : m0187dxacb01 20 30 : fairhaven_supplier_1_t1</STRING>
+                  <STRING>give_item : m0187dxacd01 20 30 : fairhaven_supplier_1_t1</STRING>
                   <STRING>remove_compass_npc : fairhaven_supplier_1_t1</STRING>
                   <STRING>jump : dialog_reward</STRING>
                   <STRING># failure_item_reward</STRING>
