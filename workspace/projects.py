@@ -25,6 +25,7 @@
 # 
 
 
+from scripts import *
 from buildsite_local import *
 import os
 
@@ -49,6 +50,7 @@ ProjectsToProcess += [ "common/sound" ]
 # Common client data and leveldesign projects
 ProjectsToProcess += [ "common/fonts" ]
 ProjectsToProcess += [ "common/gamedev" ]
+ProjectsToProcess += [ "common/examples" ]
 ProjectsToProcess += [ "common/leveldesign" ]
 ProjectsToProcess += [ "common/data_common" ]
 ProjectsToProcess += [ "common/exedll" ]
@@ -126,10 +128,10 @@ InstallShardDataPrimitivesDirectories = [ ]
 InstallShardDataPrimitivesDirectories += [ [ "data_game_share", [ "" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_mainland_common_primitives", [ "indoors", "test" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_r2_common_primitives", [ "r2" ] ] ]
-InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros", "fyros/nland", "fyros/dunesofexil", "fyros/frahartowers", "fyros/imperialdunes", "fyros/oflovaksoasis", "fyros/outlawcanyon", "fyros/sawdustmines", "fyros/thesavagedunes", "fyros/thescorchedcorridor" ] ] ]
-InstallShardDataPrimitivesDirectories += [ [ "data_tryker_primitives", [ "tryker", "tryker/nland", "tryker/bountybeaches", "tryker/dewdrops", "tryker/enchantedisle", "tryker/lagoonsofloria", "tryker/libertylake", "tryker/restingwater", "tryker/thefount", "tryker/windsofmuse" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_fyros_primitives", [ "fyros", "fyros/nland", "fyros/dunesofexil", "fyros/frahartowers", "fyros/imperialdunes", "fyros/oflovaksoasis", "fyros/outlawcanyon", "fyros/sawdustmines", "fyros/thesavagedunes", "fyros/thescorchedcorridor", "storyline/episode_2/fyros_island" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_tryker_primitives", [ "tryker", "tryker/nland", "tryker/bountybeaches", "tryker/dewdrops", "tryker/enchantedisle", "tryker/lagoonsofloria", "tryker/libertylake", "tryker/restingwater", "tryker/thefount", "tryker/windsofmuse", "storyline/episode_2/tryker_island" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_zorai_primitives", [ "zorai", "zorai/nland", "zorai/citiesofintuition", "zorai/groveofumbra", "zorai/havenofpurity", "zorai/knotofdementia", "zorai/maidengrove", "zorai/thevoid" ] ] ]
-InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog" ] ] ]
+InstallShardDataPrimitivesDirectories += [ [ "data_matis_primitives", [ "matis", "matis/nland", "matis/matis_island", "matis/fleetinggarden", "matis/groveofconfusion", "matis/hereticshovel", "matis/hiddensource", "matis/knollofdissent", "matis/majesticgarden", "matis/upperbog", "storyline/episode_2/matis_island" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_roots_primitives", [ "primeroots", "primeroots/nexus", "primeroots/forbidden_depths", "primeroots/gate_of_obscurity", "primeroots/the_abyss_of_ichor", "primeroots/the_elusive_forest", "primeroots/the_land_of_continuty", "primeroots/the_sunken_city", "primeroots/the_trench_of_trials", "primeroots/the_under_spring", "primeroots/the_windy_gate" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_newbieland_primitives", [ "newbieland" ] ] ]
 InstallShardDataPrimitivesDirectories += [ [ "data_kitiniere_primitives", [ "_unpublished_/kitinieres/kitiniere_250" ] ] ]
@@ -746,6 +748,13 @@ ICR2["Packages"] += [ [ "r2_forest_shapes", [ ] ] ]
 ICR2["Packages"] += [ [ "r2_desert_shapes", [ ] ] ]
 ICR2["Refs"] = [ ]
 InstallClientData += [ ICR2 ]
+
+
+if NeLConfigDir:
+	configWorkspaceDir = os.path.join(NeLConfigDir, "workspace")
+	sys.path.append(configWorkspaceDir)
+	if os.path.isfile(os.path.join(configWorkspaceDir, "projects_exedll.py")):
+		from projects_exedll import *
 
 
 # end of file
