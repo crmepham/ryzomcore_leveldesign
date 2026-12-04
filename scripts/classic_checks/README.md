@@ -3,8 +3,10 @@
 This repository holds the Ryzom Classic leveldesign: the original game's world, missions, creatures,
 items and balancing. It follows the arrangement of the core4 leveldesign (`ryzomcore4_leveldesign`,
 branch `core4`): the same folders, the same base (parent) sheet hierarchy, the same workspace and DFN,
-so that it builds on the core4 pipeline and runs on a core4 shard built with `WITH_RYZOM_CLASSIC`
-(the EGS also needs `ApplyAverageDodgeFactor = 1`, which the original creature sheets count on).
+so that it builds on the core4 pipeline and runs on a core4 shard. The EGS gameplay settings come
+with the leveldesign (`shard/egs/entities_game_service_gameplay.cfg`), here with classic's values,
+among them `ApplyAverageDodgeFactor = 1`, which the original creature sheets count on. A client built
+with `WITH_RYZOM_CLASSIC` shows the classic login screen.
 With the merge of core4 0bac96bf it becomes a downstream branch of core4: core4 fixes and
 translations come in with `git merge`.
 
@@ -13,6 +15,10 @@ translations come in with `git merge`.
 - The sheet values: classic balancing, never core4's. Where core4 generates a sheet of the same name
   (bricks, phrases, plans, items, creatures), the classic file sits at the same path with classic
   values. Core4's new parent sheets exist here with the values most classic sheets below them share.
+- The EGS gameplay settings, `shard/egs/entities_game_service_gameplay.cfg`: the values of the shard
+  configuration before core4's 2021 rebalance (the 2014 one): the weapon damage table (`MinDamage` 27,
+  `DamageStep` 1), regen, team XP, the physical characteristics at their code defaults,
+  `ApplyAverageDodgeFactor = 1`, PvP challenges off, no Ring loot or XP.
 - The primitives (world, missions, NPCs; `primitives.cfg` keeps the episode 2 island regions commented
   out), shard/ (named items, reserved names), r2_scenarios/, game_elem/createperso (starting roles),
   game_elem/mission, deposits, loot tables, outposts.
@@ -56,7 +62,9 @@ the episode 2 island regions in `primitives.cfg`.
    - files core4 adds: `git diff --name-status --diff-filter=AR HEAD^1 HEAD` lists them (new
      generated sheets, sample primitives, new lines in primitives.cfg or file_index.cfg);
    - a core4 hunk in a sheet that does not overlap a classic change: check every merge with the pack
-     comparison below; every difference must be a change you meant to take.
+     comparison below; every difference must be a change you meant to take;
+   - a core4 change in `shard/egs/entities_game_service_gameplay.cfg` on a line classic left alone
+     changes a game rule of classic too: take it only when it applies to classic.
 4. Known traps:
    - some core4-named parents cover more sheets in classic than in core4 (the ecosystem parents of the
      kitins, `_kitikil_pr` 155 creatures against 35; armor sets such as `_medium_*`): a core4 edit to
