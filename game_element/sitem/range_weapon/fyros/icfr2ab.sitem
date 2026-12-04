@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.9 $" State="modified">
+  <PARENT Filename="_c_r2a.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="burning autolaunch"/>
+      <ATOM Name="origin" Value="fyros"/>
+      <ATOM Name="CraftPlan" Value="bcfrea07.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="range weapon">
+      <ATOM Name="RangeWeaponType" Value="Gatlin"/>
+      <ATOM Name="GatlingHeight" Value="15"/>
+      <ATOM Name="GatlingBase" Value="5"/>
+      <ATOM Name="GatlingAngle" Value="45"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="fy_Wea_gatling.shape"/>
+      <ATOM Name="shape_female" Value="fy_Wea_gatling.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_fyros.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AdvantageFX" Value="Fy_Wea_gatling.ps"/>
+      </STRUCT>
+      <ATOM Name="has_fx" Value="true"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 08 11:10:25 2002 (favre) .basics.name = fyros autolaunch
+Fri Sep 19 16:07:18 2003 (coutelas) .basics.origin = fyros
+Fri Sep 19 16:07:18 2003 (coutelas) .faber.Skill = fyros special autolaunch craft
+Fri Sep 19 16:07:18 2003 (coutelas) .range weapon.skill = autolaunch fyros
+Fri Sep 19 16:08:06 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros.tga
+Fri Sep 19 16:08:06 2003 (coutelas) .faber.Create.MP 1 Family = Wood
+Tue Sep 23 17:33:10 2003 (coutelas) .AsBrick.Client.IconBack = BK_fyros_brick.tga
+Mon Dec 29 15:14:50 2003 (coutelas) .3d.fx.AdvantageFX = Fy_Wea_gatling.ps
+Fri Jan 09 10:32:25 2004 (gatto) .range weapon.RangeWeaponType = Gatlin
+Wed Jan 14 15:36:00 2004 (coutelas) .range weapon.GatlingAngle = 20
+Wed Jan 14 15:36:00 2004 (coutelas) .range weapon.GatlingBase = 1
+Wed Jan 14 15:36:00 2004 (coutelas) .range weapon.GatlingHeight = 15
+Tue Feb 03 12:13:24 2004 (coutelas) .basics.Saleable = false
+Tue Apr 27 17:17:41 2004 (coutelas) .3d.has_fx = true</LOG>
+</FORM>

@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.11 $" State="modified">
+  <PARENT Filename="_c_m2ms.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="outpost karavan magician gloves 2"/>
+      <ATOM Name="origin" Value="common"/>
+      <ATOM Name="ShardExchangeable" Value="false"/>
+      <ATOM Name="CraftPlan" Value="bcokarem2ms_2.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="GE_HOM_mission_reward_outpost_gauntlet.shape"/>
+      <ATOM Name="shape_female" Value="GE_HOF_mission_reward_outpost_gauntlet.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_outpost.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AdvantageFX" Value="outpost_karavan_type.ps"/>
+        <ARRAY Name="StaticFXs">
+          <STRUCT>
+            <ATOM Name="Name" Value="outpost_karavan_type.ps"/>
+            <ATOM Name="Bone" Value="Bip01 L Hand"/>
+          </STRUCT>
+          <STRUCT>
+            <ATOM Name="Name" Value="outpost_karavan_type.ps"/>
+            <ATOM Name="Bone" Value="Bip01 R Hand"/>
+          </STRUCT>
+        </ARRAY>
+      </STRUCT>
+      <ATOM Name="has_fx" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="Effects">
+      <ATOM Name="Effect1" Value="ISE_MAGIC_SHOOT_AGAIN:0.2:10"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Mon Oct 10 16:48:27 2005 (peloille) .basics.Saleable = false
+Mon Oct 17 15:00:34 2005 (peloille) .3d.fx.StaticFXs[0].Name = outpost_karavan_type.ps
+Mon Oct 17 15:00:34 2005 (peloille) formName Resized = 1
+Wed Oct 19 09:52:23 2005 (peloille) .Effects.Effect1 = ISE_MAGIC_SHOOT_AGAIN:0.2:2
+Fri Oct 21 15:18:47 2005 (peloille) .3d.shape = GE_HOM_mission_reward_outpost_gauntlet.shape
+Fri Oct 21 15:18:47 2005 (peloille) .3d.shape_female = GE_HOF_mission_reward_outpost_gauntlet.shape
+Wed Oct 26 17:02:02 2005 (peloille) .Effects.Effect1 = ISE_MAGIC_SHOOT_AGAIN:0.2:2
+Thu Oct 27 14:28:05 2005 (peloille) .3d.fx.AdvantageFX = outpost_karavan_type.ps
+Fri Oct 28 11:24:44 2005 (peloille) formName Pasted = 
+Fri Nov 18 15:34:58 2005 (peloille) .Effects.Effect1 = ISE_MAGIC_SHOOT_AGAIN:0.2:10</LOG>
+</FORM>

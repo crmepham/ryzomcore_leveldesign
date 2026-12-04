@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.9 $" State="modified">
+  <PARENT Filename="_c_r2l.sitem"/>
+  <STRUCT>
+    <STRUCT Name="basics">
+      <ATOM Name="name" Value="electric launcher"/>
+      <ATOM Name="origin" Value="zorai"/>
+      <ATOM Name="CraftPlan" Value="bczrea08.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d">
+      <ATOM Name="shape" Value="zo_Wea_lanceroquette.shape"/>
+      <ATOM Name="shape_female" Value="zo_Wea_lanceroquette.shape"/>
+      <ATOM Name="map_variant" Value="High Quality"/>
+      <ATOM Name="icon background" Value="BK_zorai.tga"/>
+      <STRUCT Name="fx">
+        <ATOM Name="AdvantageFX" Value="Zo_Wea_lanceroquette.ps"/>
+        <ATOM Name="AttackFX" Value="zo_wea_muzzle_1shot.ps"/>
+        <STRUCT Name="AttackFXOffset">
+          <ATOM Name="X" Value="-0.1"/>
+          <ATOM Name="Z" Value="1.12"/>
+        </STRUCT>
+      </STRUCT>
+      <ATOM Name="has_fx" Value="true"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 08 11:34:31 2002 (favre) .basics.name = zorai launcher
+Fri Sep 19 18:40:15 2003 (coutelas) .basics.origin = zorai
+Fri Sep 19 18:40:15 2003 (coutelas) .range weapon.skill = launcher zorai
+Fri Sep 19 18:40:51 2003 (coutelas) .faber.Skill = zorai launcher craft
+Fri Sep 19 18:42:24 2003 (coutelas) .faber.Create.MP 1 Family = Resin
+Fri Sep 19 18:42:51 2003 (coutelas) .AsBrick.Client.IconBack = BK_zorai.tga
+Tue Sep 23 17:32:22 2003 (coutelas) .AsBrick.Client.IconBack = BK_zorai_brick.tga
+Mon Dec 22 12:20:45 2003 (gatto) .3d.fx.AttackFX = zo_wea_muzzle_1shot.ps
+Mon Dec 22 12:20:45 2003 (gatto) .3d.fx.AttackFXOffset.X = -0.1
+Mon Dec 22 12:20:45 2003 (gatto) .3d.fx.AttackFXOffset.Z = 1.12
+Mon Dec 29 15:32:35 2003 (coutelas) .3d.fx.AdvantageFX = Zo_Wea_lanceroquette.ps
+Fri Jan 09 11:08:55 2004 (gatto) .range weapon.RangeWeaponType = Missile
+Wed Jan 14 15:34:46 2004 (coutelas) .range weapon.MissileMinFactor = 1
+Wed Jan 14 15:34:46 2004 (coutelas) .range weapon.MissileRadius = 10
+Tue Feb 03 12:12:49 2004 (coutelas) .basics.Saleable = false
+Tue Apr 27 17:17:06 2004 (coutelas) .3d.has_fx = true</LOG>
+</FORM>

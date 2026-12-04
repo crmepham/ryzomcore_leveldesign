@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <FORM Revision="$Revision: 1.1 $" State="modified">
-  <PARENT Filename="_gca_m.sitem"/>
+  <PARENT Filename="_c_am.sitem"/>
   <STRUCT>
     <STRUCT Name="basics">
       <ATOM Name="name" Value="tribe boss medium sleeves"/>
@@ -10,13 +10,17 @@
         <ARRAY Name="EquipmentSlots">
           <ATOM Value="Arms"/>
         </ARRAY>
+        <ATOM Name="WearEquipmentMalus" Value="0.04"/>
       </STRUCT>
       <ATOM Name="CraftPlan" Value="bccaea15.sbrick"/>
+      <ATOM Name="Saleable" Value="false"/>
     </STRUCT>
     <STRUCT Name="3d">
       <ATOM Name="shape" Value="GE_HOM_armor03_armpad.shape"/>
       <ATOM Name="shape_female" Value="GE_HOF_armor03_armpad.shape"/>
+      <ATOM Name="map_variant" Value="Low Quality"/>
       <ATOM Name="icon" Value="AR_armpad.tga"/>
+      <ATOM Name="icon background" Value="BK_generic.tga"/>
       <ATOM Name="color" Value="Turquoise"/>
     </STRUCT>
   </STRUCT>
