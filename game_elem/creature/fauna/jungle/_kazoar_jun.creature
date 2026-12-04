@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_kazoar.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="First Name" Value="jungle kazoar"/>
+      <ATOM Name="Ecosystem" Value="Jungle"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="default"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Texture" Value="Jungle/High Quality/Old"/>
+        </STRUCT>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP3">
+        <ATOM Name="Name" Value="kazoar egg"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ATOM Name="loot1" Value=""/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:23:07 2002 (corvazier) File converted from old format
+Thu Jun 20 10:19:27 2002 (gatto) .3d data.Equipment[0].Texture = Jungle/High Quality/Old
+Tue Jul 09 12:00:31 2002 (mauduit) .Basics.Equipment.Body.Texture = Jungle/High Quality/Old
+Thu Sep 26 14:52:27 2002 (favre) .Harvest.MP3.AssociatedItem = jungle_kazoar_egg_lvl_01.item
+Thu Sep 26 14:52:27 2002 (favre) .Harvest.MP3.Name = kazoar egg
+Mon Sep 30 11:15:21 2002 (favre) .Basics.Ecosystem = Jungle
+Wed Oct 09 11:26:39 2002 (favre) .Loot.loot1 = 
+Fri Oct 24 17:56:05 2003 (monnerot) .Harvest.MP3.AssociatedItem = </LOG>
+</FORM>

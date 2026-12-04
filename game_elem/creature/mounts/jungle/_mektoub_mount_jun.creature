@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.2 $" State="modified">
+  <PARENT Filename="_mektoub_mount.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="Ecosystem" Value="Jungle"/>
+      <STRUCT Name="Scores">
+        <ATOM Name="HitPoints" Value="high"/>
+        <ATOM Name="Stamina" Value="high"/>
+      </STRUCT>
+      <STRUCT Name="Equipment">
+        <STRUCT Name="Body">
+          <ATOM Name="Texture" Value="Jungle/High Quality/Old"/>
+        </STRUCT>
+        <STRUCT Name="Sheath0RightHand">
+          <ATOM Name="Item" Value="medium_slashing_creature_melee_weapon.item"/>
+        </STRUCT>
+        <STRUCT Name="Sheath1RightHand">
+          <ATOM Name="Item" Value="heavy_blunt_creature_melee_weapon.item"/>
+        </STRUCT>
+      </STRUCT>
+      <ATOM Name="First Name" Value="jungle mektoub mount"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP3">
+        <ATOM Name="AssociatedItem" Value="jungle_mektoub_trunk.item"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Loot">
+      <ATOM Name="loot1" Value="meat_loot_lvl_{$z2 int($filename/5)*5+1}_{$z2 int($filename/5+1)*5}.loot"/>
+      <ATOM Name="loot2" Value="meat_loot_lvl_{$z2 int($filename/5)*5+1}_{$z2 int($filename/5+1)*5}.loot"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <COMMENTS>Converted from old format</COMMENTS>
+  <LOG>Fri May 17 15:23:05 2002 (corvazier) File converted from old format
+Thu Jun 20 10:18:57 2002 (gatto) .3d data.Equipment[0].Texture = Jungle/High Quality/Old
+Tue Jul 09 12:03:15 2002 (mauduit) .Basics.Equipment.Body.Texture = Jungle/High Quality/Old
+Wed Aug 28 19:05:21 2002 (receveur) Form Parents = 
+Wed Aug 28 19:08:05 2002 (receveur) .Basics.Race = mektoub_packer_jungle
+Wed Aug 28 19:10:03 2002 (receveur) .Basics.Race = mektoub
+Wed Aug 28 19:45:15 2002 (receveur) .Basics.Race = mektoub packer
+Thu Sep 26 14:49:29 2002 (favre) .Harvest.MP3.AssociatedItem = jungle_mektoub_trunk_lvl_01.item
+Mon Sep 30 11:14:42 2002 (favre) .Basics.Ecosystem = Jungle
+Wed Oct 09 11:25:57 2002 (favre) .Loot.loot1 = meat_loot_lvl_{$z2 int($filename/5)*5+1}_{$z2 int($filename/5+1)*5}.loot
+Wed Oct 09 11:25:57 2002 (favre) .Loot.loot2 = meat_loot_lvl_{$z2 int($filename/5)*5+1}_{$z2 int($filename/5+1)*5}.loot</LOG>
+</FORM>

@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.84 $" State="modified">
+  <PARENT Filename="_pucetron_lac.creature"/>
+  <PARENT Filename="_ckhlc4_mp.creature"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="PlayerSkillLevel" Value="10"/>
+      <ATOM Name="NbPlayers" Value="2"/>
+      <ATOM Name="PlayerHpLevel" Value="11"/>
+      <ATOM Name="NbHitToKillPlayer" Value="3.7632"/>
+      <STRUCT Name="Characteristics">
+        <ATOM Name="DynamicEnergyValue" Value="0.000666666666666667"/>
+      </STRUCT>
+      <STRUCT Name="MovementSpeeds">
+        <ATOM Name="WalkSpeed" Value="3"/>
+        <ATOM Name="RunSpeed" Value="6"/>
+        <ATOM Name="GroupDispersion" Value="0.6"/>
+      </STRUCT>
+      <ATOM Name="life" Value="5031.6"/>
+      <ATOM Name="AttackSpeed" Value="3"/>
+      <ATOM Name="LifeRegen" Value="10.89090909"/>
+      <ATOM Name="AttackLevel" Value="102"/>
+      <ATOM Name="DefenseLevel" Value="102"/>
+      <ATOM Name="XPLevel" Value="102"/>
+      <ATOM Name="TauntLevel" Value="90"/>
+      <ATOM Name="MeleeReachValue" Value="7"/>
+      <ATOM Name="RegionForce" Value="3"/>
+      <ATOM Name="ForceLevel" Value="5"/>
+      <ATOM Name="LocalCode" Value="4"/>
+      <ATOM Name="DodgeAsDefense" Value="false"/>
+    </STRUCT>
+    <STRUCT Name="3d data">
+      <ATOM Name="Scale" Value="1.5"/>
+      <ATOM Name="SoundFamily" Value="0"/>
+      <ATOM Name="SoundVariation" Value="1"/>
+      <ATOM Name="ForceDisplayCreatureName" Value="true"/>
+    </STRUCT>
+    <STRUCT Name="Harvest">
+      <STRUCT Name="MP1">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP2">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP3">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP4">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP5">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP6">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP7">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP8">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP9">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+      <STRUCT Name="MP10">
+        <ATOM Name="MinQuantity" Value="0"/>
+        <ATOM Name="Quantity" Value="0"/>
+      </STRUCT>
+    </STRUCT>
+    <STRUCT Name="Properties">
+      <ATOM Name="LootHarvestState" Value="Harvestable"/>
+      <ATOM Name="XPGainCoef" Value="2"/>
+    </STRUCT>
+    <STRUCT Name="Combat">
+      <ATOM Name="AggroRadiusNotHungry" Value="18"/>
+      <ATOM Name="AggroRadiusHungry" Value="18"/>
+      <ATOM Name="AggroRadiusHunting" Value="18"/>
+      <ATOM Name="DistModulator" Value="0.2"/>
+      <ATOM Name="TargetModulator" Value="0.5"/>
+      <ATOM Name="LifeLevelModulator" Value="0.01"/>
+      <ATOM Name="CourageModulator" Value="1"/>
+      <ATOM Name="GroupCohesionModulator" Value="0.02"/>
+      <ATOM Name="AssistDist" Value="5"/>
+    </STRUCT>
+    <STRUCT Name="Protections">
+      <ATOM Name="PiercingMax" Value="765"/>
+      <ATOM Name="PiercingFactor" Value="25"/>
+      <ATOM Name="SlashingMax" Value="0"/>
+      <ATOM Name="SlashingFactor" Value="0"/>
+      <ATOM Name="BluntMax" Value="765"/>
+      <ATOM Name="BluntFactor" Value="25"/>
+      <ATOM Name="RotMax" Value="765"/>
+      <ATOM Name="RotFactor" Value="80"/>
+      <ATOM Name="AcidMax" Value="765"/>
+      <ATOM Name="AcidFactor" Value="100"/>
+      <ATOM Name="ColdMax" Value="0"/>
+      <ATOM Name="ColdFactor" Value="0"/>
+      <ATOM Name="FireMax" Value="765"/>
+      <ATOM Name="FireFactor" Value="30"/>
+      <ATOM Name="PoisonMax" Value="765"/>
+      <ATOM Name="PoisonFactor" Value="30"/>
+      <ATOM Name="ElectricityMax" Value="765"/>
+      <ATOM Name="ElectricityFactor" Value="30"/>
+      <ATOM Name="ShockMax" Value="765"/>
+      <ATOM Name="ShockFactor" Value="30"/>
+    </STRUCT>
+    <STRUCT Name="Resists">
+      <ATOM Name="Fear" Value="102"/>
+      <ATOM Name="Sleep" Value="102"/>
+      <ATOM Name="Stun" Value="102"/>
+      <ATOM Name="Root" Value="102"/>
+      <ATOM Name="Blind" Value="102"/>
+      <ATOM Name="Snare" Value="102"/>
+      <ATOM Name="Slow" Value="102"/>
+      <ATOM Name="Acid" Value="32767"/>
+      <ATOM Name="Cold" Value="102"/>
+      <ATOM Name="Electricity" Value="102"/>
+      <ATOM Name="Fire" Value="102"/>
+      <ATOM Name="Poison" Value="102"/>
+      <ATOM Name="Rot" Value="102"/>
+    </STRUCT>
+    <STRUCT Name="Damage Shield">
+      <ATOM Name="Damage" Value="0"/>
+      <ATOM Name="Drained HP" Value="0"/>
+    </STRUCT>
+    <ARRAY Name="melee_cfg">
+      <ATOM Value="pucetron_attack.actionlist"/>
+    </ARRAY>
+    <ATOM Name="category" Value="K"/>
+    <ATOM Name="race_code" Value="H"/>
+    <ATOM Name="group_assist" Value="kh"/>
+    <ATOM Name="creature_level" Value="10.2"/>
+    <ATOM Name="group_id" Value="KH"/>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+</FORM>
