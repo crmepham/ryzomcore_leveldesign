@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.10 $" State="modified">
+  <PARENT Filename="_bcbrea.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="11"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SCR 50"/>
+      <ATOM Name="Skill" Value="SCR1PEM"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="RW_pistol.tga"/>
+      <ATOM Name="IconOver2" Value=""/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Durability Factor" Value="0.5"/>
+      <ATOM Name="Item Max Level" Value="250"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="icbr1p_2.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Barrel"/>
+        <ATOM Name="Quantity 1" Value="2"/>
+        <ATOM Name="MP 2" Value="Raw Material for Trigger"/>
+        <ATOM Name="Quantity 2" Value="2"/>
+        <ATOM Name="MP 3" Value="Raw Material for Firing pin"/>
+        <ATOM Name="Quantity 3" Value="2"/>
+        <ATOM Name="MP 4" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 4" Value="1"/>
+        <ATOM Name="MP 5" Value=""/>
+        <ATOM Name="Quantity 5" Value="0"/>
+      </STRUCT>
+      <ATOM Name="HpBonusPerLevel" Value="1"/>
+      <ATOM Name="RequiredCharac" Value="Strength"/>
+      <ATOM Name="MinRequiredCharacLevel" Value="60"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Mar 01 10:19:39 2005 (peloille) .faber.Durability Factor = 0.75
+Tue Mar 01 12:19:01 2005 (peloille) .faber.Durability Factor = 0.5
+Thu Mar 24 12:18:41 2005 (peloille) .Basics.CivRestriction = common
+Wed Mar 30 16:55:39 2005 (peloille) .Client.IconBack = BK_training.tga</LOG>
+</FORM>

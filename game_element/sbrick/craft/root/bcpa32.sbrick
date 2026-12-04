@@ -1,26 +1,18 @@
 <?xml version="1.0"?>
 <FORM Revision="$Revision: 1.4 $" State="modified">
+  <PARENT Filename="_bcpa_tool.sbrick"/>
   <STRUCT>
     <STRUCT Name="Basics">
-      <ATOM Name="FamilyId" Value="BCPA"/>
       <ATOM Name="IndexInFamily" Value="$filename"/>
       <ATOM Name="Property 0" Value="FPLAN: BCOKAMT01 BCOKAMT02 BCOKART01 BCOKART02"/>
-      <ATOM Name="LearnRequiresOneOfSkills" Value="SC 0"/>
-      <ATOM Name="Action Nature" Value="CRAFT"/>
-      <ATOM Name="Skill" Value="SC"/>
       <ATOM Name="CivRestriction" Value="tryker"/>
     </STRUCT>
     <STRUCT Name="Client">
-      <ATOM Name="Icon" Value="FP_tools.tga"/>
       <ATOM Name="IconBack" Value="BK_Tryker.tga"/>
-      <ATOM Name="IconOver" Value="FP_Over.tga"/>
-      <ATOM Name="IconOver2"/>
+      <ATOM Name="IconOver2" Value=""/>
     </STRUCT>
     <STRUCT Name="Parameter">
       <ATOM Name="f0" Value="BCTTCA"/>
-    </STRUCT>
-    <STRUCT Name="faber">
-      <ATOM Name="Tool type" Value="ToolMaker"/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

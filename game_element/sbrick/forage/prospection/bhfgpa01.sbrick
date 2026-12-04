@@ -1,5 +1,6 @@
 <?xml version="1.0"?>
 <FORM Revision="$Revision: 1.5 $" State="modified">
+  <PARENT Filename="_bhfp_root.sbrick"/>
   <STRUCT>
     <STRUCT Name="Basics">
       <ATOM Name="FamilyId" Value="BHFGPA"/>
@@ -7,10 +8,25 @@
       <ATOM Name="SabrinaCost" Value="10"/>
       <ATOM Name="SPCost" Value="10"/>
       <ATOM Name="LearnRequiresOneOfSkills" Value="SH 260"/>
+      <ATOM Name="Skill" Value="None"/>
+      <ATOM Name="AvoidCyclic" Value="false"/>
     </STRUCT>
     <STRUCT Name="Client">
       <ATOM Name="Icon" Value="ICO_Gardening.tga"/>
-      <ATOM Name="IconBack" Value="FO_Back.tga"/>
+    </STRUCT>
+    <STRUCT Name="Optional">
+      <ATOM Name="f0" Value=""/>
+      <ATOM Name="f1" Value=""/>
+      <ATOM Name="f2" Value=""/>
+      <ATOM Name="f3" Value=""/>
+      <ATOM Name="f4" Value=""/>
+      <ATOM Name="f5" Value=""/>
+      <ATOM Name="f6" Value=""/>
+      <ATOM Name="f7" Value=""/>
+      <ATOM Name="f8" Value=""/>
+    </STRUCT>
+    <STRUCT Name="Credit">
+      <ATOM Name="f0" Value=""/>
     </STRUCT>
   </STRUCT>
   <STRUCT/>

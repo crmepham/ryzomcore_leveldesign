@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.14 $" State="modified">
+  <PARENT Filename="_bcbmea.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="18"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SCM1D 150"/>
+      <ATOM Name="Skill" Value="SCM1DEM"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="MW_dagger.tga"/>
+      <ATOM Name="IconOver2" Value=""/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Durability Factor" Value="0.5"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="icbm1pd_3.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Blade"/>
+        <ATOM Name="Quantity 1" Value="3"/>
+        <ATOM Name="MP 2" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 2" Value="3"/>
+        <ATOM Name="MP 3" Value="Raw Material for Grip"/>
+        <ATOM Name="Quantity 3" Value="2"/>
+        <ATOM Name="MP 4" Value="Raw Material for Counterweight"/>
+        <ATOM Name="Quantity 4" Value="2"/>
+        <ATOM Name="MP 5" Value=""/>
+        <ATOM Name="Quantity 5" Value="0"/>
+      </STRUCT>
+      <ATOM Name="SapBonusPerLevel" Value="1.0"/>
+      <ATOM Name="StaBonusPerLevel" Value="1"/>
+      <ATOM Name="RequiredCharac" Value="Strength"/>
+      <ATOM Name="MinRequiredCharacLevel" Value="60"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Oct 21 16:11:25 2003 (coutelas) .faber.Create.MP 1 Group = Wood
+Tue Aug 17 21:39:13 2004 (puzin) .faber.Create.Quantity 3 = 1
+Tue Mar 01 10:17:01 2005 (peloille) .faber.Durability Factor = 0.75
+Tue Mar 01 12:15:34 2005 (peloille) .faber.Durability Factor = 0.5
+Tue Mar 22 12:13:31 2005 (peloille) .faber.MinRequiredCharacLevel = 60
+Tue Mar 22 12:13:31 2005 (peloille) .faber.RequiredCharac = Intelligence
+Tue Mar 22 12:13:31 2005 (peloille) .faber.SapBonusPerLevel = 1.0
+Thu Mar 24 12:07:35 2005 (peloille) .Basics.CivRestriction = common
+Wed Mar 30 16:27:03 2005 (peloille) .Client.IconBack = BK_training.tga</LOG>
+</FORM>
