@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<FORM Revision="$Revision: 1.11 $" State="modified">
+  <PARENT Filename="_bcbmea.sbrick"/>
+  <STRUCT>
+    <STRUCT Name="Basics">
+      <ATOM Name="IndexInFamily" Value="22"/>
+      <ATOM Name="LearnRequiresOneOfSkills" Value="SC 0"/>
+      <ATOM Name="Skill" Value="SCM1MEM"/>
+      <ATOM Name="Level" Value="8"/>
+    </STRUCT>
+    <STRUCT Name="Client">
+      <ATOM Name="Icon" Value="MW_mace.tga"/>
+      <ATOM Name="IconOver2" Value=""/>
+    </STRUCT>
+    <STRUCT Name="faber">
+      <ATOM Name="Durability Factor" Value="0.5"/>
+      <ATOM Name="Item Max Level" Value="250"/>
+      <STRUCT Name="Create">
+        <ATOM Name="Crafted Item" Value="icbm1bm.sitem"/>
+        <ATOM Name="Nb built items" Value="1"/>
+        <ATOM Name="MP 1" Value="Raw Material for Hammer"/>
+        <ATOM Name="Quantity 1" Value="6"/>
+        <ATOM Name="MP 2" Value="Raw Material for Shaft"/>
+        <ATOM Name="Quantity 2" Value="6"/>
+        <ATOM Name="MP 3" Value="Raw Material for Grip"/>
+        <ATOM Name="Quantity 3" Value="6"/>
+        <ATOM Name="MP 4" Value="Raw Material for Counterweight"/>
+        <ATOM Name="Quantity 4" Value="5"/>
+        <ATOM Name="MP 5" Value=""/>
+        <ATOM Name="Quantity 5" Value="0"/>
+      </STRUCT>
+      <ATOM Name="SapBonusPerLevel" Value="1.0"/>
+      <ATOM Name="RequiredCharac" Value="Strength"/>
+      <ATOM Name="MinRequiredCharacLevel" Value="60"/>
+    </STRUCT>
+  </STRUCT>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <STRUCT/>
+  <LOG>Tue Aug 17 21:12:27 2004 (puzin) .faber.Create.Quantity 1 = 5
+Tue Aug 17 21:12:27 2004 (puzin) .faber.Create.Quantity 2 = 3
+Tue Aug 17 21:12:27 2004 (puzin) .faber.Create.Quantity 4 = 3
+Tue Mar 01 10:16:39 2005 (peloille) .faber.Durability Factor = 0.75
+Tue Mar 01 12:15:09 2005 (peloille) .faber.Durability Factor = 0.5
+Tue Mar 22 12:14:45 2005 (peloille) .faber.MinRequiredCharacLevel = 60
+Tue Mar 22 12:14:45 2005 (peloille) .faber.RequiredCharac = Intelligence
+Tue Mar 22 12:14:45 2005 (peloille) .faber.SapBonusPerLevel = 1.0
+Thu Mar 24 12:09:10 2005 (peloille) .Basics.CivRestriction = common
+Wed Mar 30 16:32:21 2005 (peloille) .Client.IconBack = BK_training.tga</LOG>
+</FORM>
