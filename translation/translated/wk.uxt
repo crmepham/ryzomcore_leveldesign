@@ -8606,9 +8606,9 @@ uimForgetPhrase	[FORGET ACTION]
 // INDEX 2085
 uimForgetMacro	[FORGET MACRO]
 
-// HASH_VALUE 46F2302652C1B04C
+// HASH_VALUE BD7D4C324DF2B80F
 // INDEX 2086
-uimCristalize	[CRYSTALLIZE]
+uimCristalize	[CRYSTALLIZE (COSTS DAPPERS)]
 
 // HASH_VALUE 2C66B0612A24EC7E
 // INDEX 2087
@@ -10231,13 +10231,13 @@ uihelpItemNoRent	[@{F80B}Item No Rent: @{FFFF}]
 uihelpItemNoRentDesc	[@{F80B}Cet item sera détruit lorsque vous vous deconnecterez@{FFFF}\n
 	]
 
-// HASH_VALUE 68DDFECD9FC79CEE
+// HASH_VALUE DF1BF85CDB87CC3D
 // INDEX 2471
 uihelpItemCosmetic	[\n
 	\n
 	\n
 	\n
-	%cansell@{FFFF}%desc]
+	%cansell@{FFFF}%desc%custom_text]
 
 // HASH_VALUE EA125F4DF699651A
 // INDEX 2472
@@ -10304,7 +10304,7 @@ uihelpItemRangeWeaponFormat	[@{FFF9}@{HuittInfoOrigin}Origine :@{H}@{T12}@{FFFF}
 	@{FFF9}@{HuittInfoMalus}Pénalité de l'Action :@{H}@{T12}@{FFFF}+%actmalus\n
 	%magic_bonus%buffs%special_effects%skill_mod_vs_type%desc%custom_text%enchantment]
 
-// HASH_VALUE 1589D2AD17955FDD
+// HASH_VALUE EC5F8F2110738176
 // INDEX 2475
 uihelpItemAmmoFormat	[@{FFF9}@{HuittInfoOrigin}Origine :@{H}@{T12}@{FFFF}%origin\n
 	@{FFF9}@{HuittInfoWeaponQuality}Qualité :@{H}@{T12}@{FFFF}%quality\n
@@ -10318,9 +10318,9 @@ uihelpItemAmmoFormat	[@{FFF9}@{HuittInfoOrigin}Origine :@{H}@{T12}@{FFFF}%origin
 	@{FFF9}@{HuittInfoAmmoDamage}Dégâts :@{H}@{T12}@{FFFF}%dmg (@{T12}@{FFFF}%max_dmg)\n
 	@{FFF9}@{HuittInfoAmmoHitMin}Coups/Minute :@{H}@{T12}@{FFFF}%speed\n
 	@{FFF9}@{HuittInfoAmmoRange}Portée :@{H}@{T12}@{FFFF}%range\n
-	%desc]
+	%desc%custom_text]
 
-// HASH_VALUE 83398662F7CD3D0A
+// HASH_VALUE 196C9FDD6D7A3FE9
 // INDEX 2476
 uihelpItemMPFormat	[@{FFF9}@{HuittInfoMpQuality}Qualité :@{H}@{T12}@{FFFF}%quality\n
 	@{FFF9}@{HuittInfoWeight}Poids :@{H}@{T12}@{FFFF}%weight Kg\n
@@ -10329,16 +10329,16 @@ uihelpItemMPFormat	[@{FFF9}@{HuittInfoMpQuality}Qualité :@{H}@{T12}@{FFFF}%qual
 	@{FFF9}@{HuittInfoMpEco}Ecosystème :@{H}@{T12}@{FFFF}%ecosystem\n
 	@{FFF9}@{HuittInfoMpFam}Famille :@{H}@{T12}@{FFFF}%family\n
 	@{FFF9}@{HuittInfoMpColor}Couleur :@{H}@{T12}@{FFFF}%mpcolor\n
-	%desc%craft]
+	%desc%custom_text%craft]
 
 // HASH_VALUE 9634984ED277B4A5
 // INDEX 2477
 uihelpItemScroll	[@{FFFF}%custom_text]
 
-// HASH_VALUE 65AC42BD4923A2E4
+// HASH_VALUE 3C82FF314201C47D
 // INDEX 2478
 uihelpItemScrollR2	[@{ffff}%r2_description_text\n
-	 @{ffff}%r2_comment_text]
+	 @{ffff}%r2_comment_text%custom_text]
 
 // HASH_VALUE 4FA97D2A655ED26E
 // INDEX 2479
@@ -24549,9 +24549,9 @@ uiR2EDShard	[Shards :]
 // INDEX 5875
 uiR2EDCombatLevel	[Combat level]
 
-// HASH_VALUE 4C80AC2789814F0E
+// HASH_VALUE 7E50E025C43EF037
 // INDEX 5876
-uiR2EDGlobalAccess	[ALLOW NEWCOMERS]
+uiR2EDGlobalAccess	[LOOKING FOR PLAYERS]
 
 // HASH_VALUE 48D0140848D01408
 // INDEX 5877
@@ -25295,7 +25295,7 @@ uiR2EDEditScenario	[Resume]
 
 // HASH_VALUE 67B87B8127D566A3
 // INDEX 6059
-uiR2EDNewScenario	[Reset Editor]
+uiCharSelNewScenario	[Reset Editor]
 
 // HASH_VALUE F008FB192E1DB51E
 // INDEX 6060
@@ -26935,9 +26935,9 @@ uiPvpPoints	[PVP POINTS]
 // INDEX 6449
 uiPvpTotal	[Total]
 
-// HASH_VALUE CD01881EC690942C
+// HASH_VALUE 8381DC4083B2B83F
 // INDEX 6450
-uiOrganization	[FACTION]
+uiOrganization	[ORGANIZATION]
 
 // HASH_VALUE 9F4850976B09B4A9
 // INDEX 6451
@@ -26947,9 +26947,9 @@ uiOrganization_5	[Marauders]
 // INDEX 6452
 uiOrganization_7	[Ranger]
 
-// HASH_VALUE D17100514DC2A035
+// HASH_VALUE 62C7348CE738649D
 // INDEX 6453
-uiOrganization_0	[ifUNDEFINED]
+uiOrganization_0	[Undefined]
 
 // HASH_VALUE 22FAEC96E434B371
 // INDEX 6454
@@ -27311,410 +27311,894 @@ uiSaveUI	[Save]
 // INDEX 6543
 uiInterfaceScale	[Interface scale]
 
-// HASH_VALUE 77AF6FF4C1C0D2F2
+// HASH_VALUE 9B8AE76A2B9A5CC3
 // INDEX 6544
+uiInterfaceScaleAuto	[Automatic interface scale]
+
+// HASH_VALUE 77AF6FF4C1C0D2F2
+// INDEX 6545
 uitabInvPAZig1	[ZIG 1]
 
 // HASH_VALUE B7AF73F5C1D0D6F3
-// INDEX 6545
+// INDEX 6546
 uitabInvPAZig2	[ZIG 2]
 
 // HASH_VALUE F7AF77F6C1E0DAF4
-// INDEX 6546
+// INDEX 6547
 uitabInvPAZig3	[ZIG 3]
 
 // HASH_VALUE 77AF6FF4C1C0D2F2
-// INDEX 6547
+// INDEX 6548
 uiPABagTitleMount4	[ZIG 1]
 
 // HASH_VALUE B7AF73F5C1D0D6F3
-// INDEX 6548
+// INDEX 6549
 uiPABagTitleMount5	[ZIG 2]
 
 // HASH_VALUE F7AF77F6C1E0DAF4
-// INDEX 6549
+// INDEX 6550
 uiPABagTitleMount6	[ZIG 3]
 
 // HASH_VALUE 87B36F14D1C45212
-// INDEX 6550
+// INDEX 6551
 uiPATitleMount5	[Zig 1]
 
 // HASH_VALUE C7B37315D1D45613
-// INDEX 6551
+// INDEX 6552
 uiPATitleMount6	[Zig 2]
 
 // HASH_VALUE 07B37716D1E45A14
-// INDEX 6552
+// INDEX 6553
 uiPATitleMount7	[Zig 3]
 
 // HASH_VALUE 44BA1C01D1DDC0A2
-// INDEX 6553
+// INDEX 6554
 uittInBag	[The animal is in your bag.\n
 	@{6F6F}Right click @{FFFF}to give an order.]
 
 // HASH_VALUE 649A14CAE8181224
-// INDEX 6554
+// INDEX 6555
 uimEnterBag	[Enter on the bag]
 
 // HASH_VALUE 6ED2B0829544BF4E
-// INDEX 6555
+// INDEX 6556
 uimLeaveBag	[Leave from the bag]
 
 // HASH_VALUE 843E4EA6D3404359
-// INDEX 6556
+// INDEX 6557
 msgRollDiceLocal	[&SYS&@{FF1F}You pulled %roll in a draw between %min and %max.]
 
 // HASH_VALUE A506B06C29D47491
-// INDEX 6557
+// INDEX 6558
 uiGuildTabIsland	[Island]
 
 // HASH_VALUE F7F6CC407B89B9D3
-// INDEX 6558
+// INDEX 6559
 uiWelcome_around	[Roleplay is one of major interests of Ryzom, and around channel is an important place to practice it.]
 
 // HASH_VALUE B061D9467D44EA31
-// INDEX 6559
+// INDEX 6560
 uiWelcome_region	[Chat here with other players having their avatar in the same region as where yours is.]
 
 // HASH_VALUE DB96555152E1C24F
-// INDEX 6560
+// INDEX 6561
 uiWelcome_universe	[The Universe Channel is first of all intended for players asking help about the game and for those helping them. It's a friendly channel that also can be used for chatting related to Ryzom.]
 
 // HASH_VALUE 7C727C9DF8FD147A
-// INDEX 6561
+// INDEX 6562
 uiWelcome_kami	[Chat here with players having their avatar sharing the same cult as yours.]
 
 // HASH_VALUE 7C727C9DF8FD147A
-// INDEX 6562
+// INDEX 6563
 uiWelcome_karavan	[Chat here with players having their avatar sharing the same cult as yours.]
 
 // HASH_VALUE 83F0F7CB75FA4A0B
-// INDEX 6563
+// INDEX 6564
 uiWelcome_fyros	[Chat here with players having their avatar being also a patriot.]
 
 // HASH_VALUE 41F017BE7599221C
-// INDEX 6564
+// INDEX 6565
 uiWelcome_tryker	[Chat here with players having their avatar being also a citizen.]
 
 // HASH_VALUE 418FCFE09AC93216
-// INDEX 6565
+// INDEX 6566
 uiWelcome_zorai	[Chat here with players having their avatar being also an initiate.]
 
 // HASH_VALUE C3E0F7D1EA953E03
-// INDEX 6566
+// INDEX 6567
 uiWelcome_matis	[Chat here with players having their avatar being also a vassal.]
 
 // HASH_VALUE 3FD0F7F686091E17
-// INDEX 6567
+// INDEX 6568
 uiWelcome_marauder	[Chat here with players having their avatar being also a marauder.]
 
 // HASH_VALUE C08FF7CDEA955607
-// INDEX 6568
+// INDEX 6569
 uiWelcome_ranger	[Chat here with players having their avatar being also a ranger.]
 
 // HASH_VALUE CEAE0F5379D05435
-// INDEX 6569
+// INDEX 6570
 uiArtefactRestrict	[@{C02F}Your allegiance or level of fame does not allow to use this item.]
 
 // HASH_VALUE 8F2D062BF5B9C40F
-// INDEX 6570
+// INDEX 6571
 uiArtefactHelp	[Purchase a pact before running out of stock.]
 
 // HASH_VALUE 2399649083687012
-// INDEX 6571
+// INDEX 6572
 uimIhideBanner	[Hide faction banner]
 
 // HASH_VALUE 6949609B83899C11
-// INDEX 6572
+// INDEX 6573
 uimIshowBanner	[Show faction banner]
 
 // HASH_VALUE ABC89C4230B523CE
-// INDEX 6573
+// INDEX 6574
 uimIcloseOnTp	[Teleport close window]
 
 // HASH_VALUE AC39905229BA7F54
-// INDEX 6574
+// INDEX 6575
 uimIopenOnTp	[Teleport keep window]
 
 // HASH_VALUE EB1A8C8F22674C92
-// INDEX 6575
+// INDEX 6576
 uimIrefresh	[Refresh]
 
 // HASH_VALUE 210983972690C4AB
-// INDEX 6576
+// INDEX 6577
 uimIcompact	[Toggle compact mode]
 
 // HASH_VALUE 649C144C649C144C
-// INDEX 6577
+// INDEX 6578
 uimChanSave	[Save]
 
 // HASH_VALUE AA977387EA09F021
-// INDEX 6578
+// INDEX 6579
 uiChanSaveCB	[Save Dynamic Channels]
 
 // HASH_VALUE 2D6AB02BF4A8CCB9
-// INDEX 6579
+// INDEX 6580
 uiChanAutoCB	[Restore Dynamic Channels]
 
 // HASH_VALUE 6E62AFABF9C9FF64
-// INDEX 6580
+// INDEX 6581
 uittChanSave	[If checked, dynamic chat channels are stored at disconnection or character selection.\n
 	You can also use the command @{6F6F}/saveChannel@{FFFF} to export channels manually.]
 
 // HASH_VALUE 1937B73191F88AC6
-// INDEX 6581
+// INDEX 6582
 uittChanAuto	[If checked, your dynamic chat channels will be restored if not already opened.\n
 	Will prevent the loss of channels at reboot or in case of server crash.]
 
 // HASH_VALUE A9CBC85A8532D0B3
-// INDEX 6582
+// INDEX 6583
 uiMissionCatalog	[Mission Catalog]
 
 // HASH_VALUE AA540E4CE618BC5D
-// INDEX 6583
+// INDEX 6584
 uiS2	[La saison en noir contre blanc]
 
 // HASH_VALUE 06588D16CC507DD7
-// INDEX 6584
+// INDEX 6585
 uiS2E0	[Episode Prologue: Celui où l'on s'informe]
 
 // HASH_VALUE 609C1408705844C8
-// INDEX 6585
+// INDEX 6586
 uimGcmChat	[Bavarder]
 
 // HASH_VALUE D808A99F289008AE
-// INDEX 6586
+// INDEX 6587
 uimGcmBullying	[Interroger (en tentant d'intimider)]
 
 // HASH_VALUE 25098CA3E84980B6
-// INDEX 6587
+// INDEX 6588
 uiitAlmati	[almati]
 
 // HASH_VALUE A64970B7258AB4AA
-// INDEX 6588
+// INDEX 6589
 uiitRangerCamp	[ranger]
 
 // HASH_VALUE 6B1994AE6B0BBCB1
-// INDEX 6589
+// INDEX 6590
 uiitShatteredRuins	[shattered]
 
 // HASH_VALUE 69F8A4B2EBC9C4B1
-// INDEX 6590
+// INDEX 6591
 uiitShiningLake	[shining]
 
 // HASH_VALUE 2DD9ECB16ABAC8AA
-// INDEX 6591
+// INDEX 6592
 uiitDunesOfExil	[dunes]
 
 // HASH_VALUE 70FAF8BAEEEAECB3
-// INDEX 6592
+// INDEX 6593
 uiitDyron	[dyron]
 
 // HASH_VALUE 6CA8FC8EEEF8FC89
-// INDEX 6593
+// INDEX 6594
 uiitFraharTowers	[frahar]
 
 // HASH_VALUE AA39E0B06AD888B1
-// INDEX 6594
+// INDEX 6595
 uiitOflovaksOasis	[oflovak]
 
 // HASH_VALUE 709A38B3B24940A5
-// INDEX 6595
+// INDEX 6596
 uiitOutlawCanyon	[outlaw]
 
 // HASH_VALUE 32EC54CB74CC38D4
-// INDEX 6596
+// INDEX 6597
 uiitPyr	[pyr]
 
 // HASH_VALUE 617B24C3614B34B7
-// INDEX 6597
+// INDEX 6598
 uiitSavageDunes	[savage]
 
 // HASH_VALUE 6F4BC8AF2A0BF0CF
-// INDEX 6598
+// INDEX 6599
 uiitSawdustMines	[sawdust]
 
 // HASH_VALUE 70D834CC6458848C
-// INDEX 6599
+// INDEX 6600
 uiitScorchedCorridor	[scorched]
 
 // HASH_VALUE AEE9DCBCECDA08B7
-// INDEX 6600
+// INDEX 6601
 uiitThesos	[thesos]
 
 // HASH_VALUE 6DFAB8B4EDE9D4B1
-// INDEX 6601
+// INDEX 6602
 uiitGroveOfUmbra	[grove]
 
 // HASH_VALUE E959B89C68E974B1
-// INDEX 6602
+// INDEX 6603
 uiitHavenOfPurity	[haven]
 
 // HASH_VALUE 6638C4A16928C4A1
-// INDEX 6603
+// INDEX 6604
 uiitHoiCho	[hoicho]
 
 // HASH_VALUE E98880A32748909A
-// INDEX 6604
+// INDEX 6605
 uiitJenLai	[jenlai]
 
 // HASH_VALUE 74D8E4AC74D8E4AC
-// INDEX 6605
+// INDEX 6606
 uiitKnotOfDementia	[knot]
 
 // HASH_VALUE 255854A8649888A0
-// INDEX 6606
+// INDEX 6607
 uiitMaidenGrove	[maiden]
 
 // HASH_VALUE E52894B06718ACAB
-// INDEX 6607
+// INDEX 6608
 uiitMinCho	[mincho]
 
 // HASH_VALUE 6458F4D86458F4D8
-// INDEX 6608
+// INDEX 6609
 uiitVoid	[void]
 
 // HASH_VALUE 609CF4E8609CF4E8
-// INDEX 6609
+// INDEX 6610
 uiitZora	[zora]
 
 // HASH_VALUE AE0AC0A92A0AA8C0
-// INDEX 6610
+// INDEX 6611
 uiitAbyssOfIchor	[abyss]
 
 // HASH_VALUE 2C8BF8B9ADC9B4A9
-// INDEX 6611
+// INDEX 6612
 uiitElusiveForest	[elusive]
 
 // HASH_VALUE A869A49DE54888AC
-// INDEX 6612
+// INDEX 6613
 uiitForbiddenDepths	[forbidden]
 
 // HASH_VALUE 641C149C641C149C
-// INDEX 6613
+// INDEX 6614
 uiitGateOfObscurity	[gate]
 
 // HASH_VALUE 649814B0649814B0
-// INDEX 6614
+// INDEX 6615
 uiitLandOfContinuity	[land]
 
 // HASH_VALUE B01AFCBB6FFAF0CE
-// INDEX 6615
+// INDEX 6616
 uiitNexus	[nexus]
 
 // HASH_VALUE AC5910B92FAAF4AB
-// INDEX 6616
+// INDEX 6617
 uiitSunkenCity	[sunken]
 
 // HASH_VALUE EC29ECB0ED1AC49F
-// INDEX 6617
+// INDEX 6618
 uiitTrenchOfTrials	[trench]
 
 // HASH_VALUE A9D9E8BA6AAAECB0
-// INDEX 6618
+// INDEX 6619
 uiitUnderSpring	[under]
 
 // HASH_VALUE 6C3920BDEB8AF8C2
-// INDEX 6619
+// INDEX 6620
 uiitWindyGate	[windy]
 
 // HASH_VALUE 6C58648464181490
-// INDEX 6620
+// INDEX 6621
 uiitAvendale	[avendale]
 
 // HASH_VALUE 6F1B18ADAFEA40BF
-// INDEX 6621
+// INDEX 6622
 uiitBountyBeaches	[bounty]
 
 // HASH_VALUE ECB994A5293ACCBC
-// INDEX 6622
+// INDEX 6623
 uiitCrystabell	[crystabell]
 
 // HASH_VALUE ACDACCA4681AA4B5
-// INDEX 6623
+// INDEX 6624
 uiitDewDrops	[dewdrop]
 
 // HASH_VALUE E6B874A269C96C9A
-// INDEX 6624
+// INDEX 6625
 uiitEnchantedIsle	[enchanted]
 
 // HASH_VALUE E7F86CAF682A94A4
-// INDEX 6625
+// INDEX 6626
 uiitFairhaven	[fairhaven]
 
 // HASH_VALUE F099FCB76CFAE0BD
-// INDEX 6626
+// INDEX 6627
 uiitFount	[fount]
 
 // HASH_VALUE A9A880AE26F8B4B1
-// INDEX 6627
+// INDEX 6628
 uiitLagoonsOfLoria	[lagoon]
 
 // HASH_VALUE EBFAD8BEEE2AB4B0
-// INDEX 6628
+// INDEX 6629
 uiitRestingWater	[resting]
 
 // HASH_VALUE 6889CCAE6889C8AF
-// INDEX 6629
+// INDEX 6630
 uiitWindermeer	[windermeer]
 
 // HASH_VALUE EA3908B7EB2AE0BC
-// INDEX 6630
+// INDEX 6631
 uiitWindsOfMuse	[winds]
 
 // HASH_VALUE 2C58F884AE58B484
-// INDEX 6631
+// INDEX 6632
 uiitAvalae	[avalae]
 
 // HASH_VALUE A6D9848B661930A0
-// INDEX 6632
+// INDEX 6633
 uiitDavae	[davae]
 
 // HASH_VALUE 6458C498649894D0
-// INDEX 6633
+// INDEX 6634
 uiitFleetingGarden	[fleeting]
 
 // HASH_VALUE 6DFAB8B4EDE9D4B1
-// INDEX 6634
+// INDEX 6635
 uiitGroveOfConfusion	[grove]
 
 // HASH_VALUE A85AC4A4683968A8
-// INDEX 6635
+// INDEX 6636
 uiitHereticsHovel	[heretic]
 
 // HASH_VALUE 2768949968A8A896
-// INDEX 6636
+// INDEX 6637
 uiitHiddenSource	[hidden]
 
 // HASH_VALUE AC58D4B16B58C8B2
-// INDEX 6637
+// INDEX 6638
 uiitKnollOfDissent	[knoll]
 
 // HASH_VALUE 2659A495689958A8
-// INDEX 6638
+// INDEX 6639
 uiitNatae	[natae]
 
 // HASH_VALUE 2DBB20BCEE8CF4BC
-// INDEX 6639
+// INDEX 6640
 uiitUpperBog	[upper]
 
 // HASH_VALUE 2948B4B72CAB20C3
-// INDEX 6640
+// INDEX 6641
 uiitYrkanis	[yrkanis]
 
 // HASH_VALUE F25F5861435C0FC9
-// INDEX 6641
+// INDEX 6642
 uiMP3SoundDisabled	[Media player requires sound to be enabled]
 
 // HASH_VALUE 5625C0951A26AC98
-// INDEX 6642
+// INDEX 6643
 uiWindowSnapDistance	[Window snap distance]
 
 // HASH_VALUE 64B7F3EAD415ACC5
-// INDEX 6643
+// INDEX 6644
 uiWindowSnapInvert	[Snap only when SHIFT is held down]
 
 // HASH_VALUE 661A3BAA69A32459
-// INDEX 6644
+// INDEX 6645
 uiWindowSnap	[Window snap]
+
+// HASH_VALUE 42642426B2D24BD3
+// INDEX 6646
+uiQuicNoResponse	[The server did not answer on its secure connection port (UDP %port).]
+
+// HASH_VALUE B686FB5C7B7747B1
+// INDEX 6647
+uiQuicUnreachable	[The server's secure connection port (UDP %port) could not be reached.]
+
+// HASH_VALUE 3507411FCBACE819
+// INDEX 6648
+uiQuicRefused	[The server refused the secure connection.]
+
+// HASH_VALUE A28A285FC064DFCF
+// INDEX 6649
+uiQuicCertificate	[The server's identity could not be verified (certificate rejected).]
+
+// HASH_VALUE DC0E5F1119BF8B28
+// INDEX 6650
+uiQuicProtocol	[The server does not support this client's connection protocol.]
+
+// HASH_VALUE 70D4D398A096ED29
+// INDEX 6651
+uiQuicFailed	[The secure connection to the server failed (%status).]
+
+// HASH_VALUE BEEB47FDAFDEDE22
+// INDEX 6652
+uiQuicHintNetwork	[The server may be offline, or a firewall may be blocking that port.]
+
+// HASH_VALUE 1E157045E551AA14
+// INDEX 6653
+uiQuicHintCertificate	[Check your computer's date and time, or contact the server team.]
+
+// HASH_VALUE A984DC4E68C163A4
+// INDEX 6654
+uiQuicHintLater	[Please try again later.]
+
+// HASH_VALUE 0761FC17453CACF9
+// INDEX 6655
+uiQuicHintUpdate	[The client or the server needs to be updated.]
+
+// HASH_VALUE DF6DD16E84345BF0
+// INDEX 6656
+uiQReplaceGuildHall	[Buying this guild hall gives up the building your guild has now. The guild inventory stays with the guild.\nDo you really want to do this?]
+
+// HASH_VALUE 17D9C48657D5207C
+// INDEX 6657
+uiDLFileErr	[Cannot download file:]
+
+// HASH_VALUE 19B80753E3B53495
+// INDEX 6658
+uiFxMaxWaterReflections	[Max Water Reflections]
+
+// HASH_VALUE 5317D478DC657C98
+// INDEX 6659
+uiFxMaxWaterReflectionTextures	[Max Reflection Textures]
+
+// HASH_VALUE D102476361433F9A
+// INDEX 6660
+uiGPUSkinning	[Enable GPU Skinning]
+
+// HASH_VALUE 23E40F9C5AE72B85
+// INDEX 6661
+uigcSoundDriver	[Sound Driver:]
+
+// HASH_VALUE 2A26C4626A34987D
+// INDEX 6662
+uiGuildMemberEnterDate	[Joined]
+
+// HASH_VALUE CC055250000D222E
+// INDEX 6663
+uiQConfirmMissionAbandon	[Do you really want to abandon this mission?]
+
+// HASH_VALUE F1AA751A0392F931
+// INDEX 6664
+uiSoundDeviceNotFound	[The sound is off: the sound driver has no device named '%device'. Empty the SoundDevice key of client.cfg to use the default device, or set it to one of the device names listed in client.log.]
+
+// HASH_VALUE 5BF800786AB57B64
+// INDEX 6665
+uiCharSel_CloseSession	[Close Scenario]
+
+// HASH_VALUE 8B307EF1BEEDCE43
+// INDEX 6666
+uiCharSel_CloseSessionConfirm	[Close the Ring Scenario that this character left running? The players who are still in it are sent back to the mainland, and the scenario cannot be resumed.]
+
+// HASH_VALUE ABB3820ECB840533
+// INDEX 6667
+uiCharSel_CloseSessionFailed	[The Ring Scenario could not be closed. Please try again later.]
+
+// HASH_VALUE BB514FBC9FA5419F
+// INDEX 6668
+uiPatchNotWritable	[The patcher can't write to '%dir'. It keeps its files in the directory that holds client_default.cfg and never writes anywhere else: the downloads in unpack, the game data in data, the program files in the directory itself. Make that directory writable for your account, or install the game in a directory you can write to.]
+
+// HASH_VALUE 3BD728533B33E83C
+// INDEX 6669
+uiDLRetry	[New attempt in %delay s (attempt %attempt of %max)]
+
+// HASH_VALUE 2DD904474DD373B7
+// INDEX 6670
+uiRAP_InviteTitle	[Invite a player]
+
+// HASH_VALUE 3687599C30E1C1CB
+// INDEX 6671
+uiRAP_ListedAndConnected	[This character is in the list of this session and is currently connected. By clicking on the name and using either the right mouse button or the @{6F6F}'tell'@{FFFF} button at the bottom right of the window, you can talk to the character.]
+
+// HASH_VALUE 421FDD7796BBB08A
+// INDEX 6672
+uiRAP_ListedAndNotConnected	[This character is in the list of this session and is currently not connected. Once the character is connected, you can talk to them by clicking on the name and using either the right mouse button or the @{6F6F}'tell'@{FFFF} button at the bottom right of the window.]
+
+// HASH_VALUE 67FCC1C6A8C77B00
+// INDEX 6673
+uiRingInviteNoAnswer	[The server did not answer the invitation of %name in time. It may still be carried out: check the list of invited players before inviting again.]
+
+// HASH_VALUE BB7BA27C99457DBE
+// INDEX 6674
+uiRingInviteCharNotFound	[No character named %name was found. Check the name.]
+
+// HASH_VALUE 431B4D63A35FCFA4
+// INDEX 6675
+uiRingInviteAlreadyInvited	[%name already has an invitation to this Ring Scenario. If the character was kicked, lift the kick in the list of invited players.]
+
+// HASH_VALUE 4EDFE887D65519BF
+// INDEX 6676
+uiRingInviteNotStarted	[%name cannot be invited yet: the scenario has not started. Invite again once it is running.]
+
+// HASH_VALUE C4D1E8B0031141AD
+// INDEX 6677
+uiRingInviteRefused	[The server refused the invitation of %name (error %code). The client log has the reason.]
+
+// HASH_VALUE 4678413F63D849C2
+// INDEX 6678
+uiRAP_CharNameTooltipListOnly	[Name of a player of this session. You can send a @{6F6F}tell@{FFFF} to this player, using the right click menu, or the button at the bottom right corner of that window. Click to sort by this criterion.]
+
+// HASH_VALUE 9D561ACAE08D2068
+// INDEX 6679
+uiRingRequestNoAnswer	[The server did not answer the request in time. It may still be carried out: check before trying again.]
+
+// HASH_VALUE 5A9A3FBBD408D40F
+// INDEX 6680
+uiFarTPBackToMainland	[You are sent back to the mainland.]
+
+// HASH_VALUE 27A6E91BFE7D00D2
+// INDEX 6681
+uiFarTPKicked	[You have been kicked from this Ring session.]
+
+// HASH_VALUE FC7181F1F39B8903
+// INDEX 6682
+uiFarTPNotInvited	[You are not invited to this Ring session.]
+
+// HASH_VALUE 9CA9369C2D884407
+// INDEX 6683
+uiFarTPSessionClosed	[This Ring session is closed.]
+
+// HASH_VALUE 35DF79EE81C55C47
+// INDEX 6684
+uiFarTPBanned	[Your account is banned from the Ring.]
+
+// HASH_VALUE A5776C44CB07E1AD
+// INDEX 6685
+uiFarTPFreeTrial	[This scenario is not open to free trial accounts.]
+
+// HASH_VALUE 1FCD83B8A67ED762
+// INDEX 6686
+uiFarTPNewcomer	[This Ring session is not open to your character: newcomers and other characters play in separate sessions.]
+
+// HASH_VALUE 24830A4B60A42BF6
+// INDEX 6687
+uiFarTPNoAnswer	[The server did not answer the request to join in time.]
+
+// HASH_VALUE 9312EC7ABD1296E8
+// INDEX 6688
+uiFarTPRefused	[The server refused the connection (error %code). The client log has the reason.]
+
+// HASH_VALUE 919C59E84FC213AE
+// INDEX 6689
+uiRAP_AskForInviteMsg	[I would like to join your Ring scenario. Could you invite me?]
+
+// HASH_VALUE AD4B98814EB2CCAF
+// INDEX 6690
+uiRAP_EditSession	[Editing session]
+
+// HASH_VALUE 710FC82E46526AC3
+// INDEX 6691
+uiRAP_HowToJoinEdit	[You are invited to edit this Ring Scenario with its owner. You can enter the editing session by double clicking on it or by selecting it and using the @{6F6F}'join'@{FFFF} button in the bottom right corner of this window.]
+
+// HASH_VALUE 0FF1951125936014
+// INDEX 6692
+uiRingInviteEditNotification	[<R2_INVITE>You've been invited to edit a Ring scenario with its owner. If you select the editing session at a Ring Terminal you will be able to join it directly.]
+
+// HASH_VALUE 0ED3003ECE31C43A
+// INDEX 6693
+uigcNetwork	[NETWORK]
+
+// HASH_VALUE ED9BF872C7D3FCBE
+// INDEX 6694
+uigcNetworkTitle	[Network Options]
+
+// HASH_VALUE 6B57A88BA8B7BC85
+// INDEX 6695
+uigcConnection	[Connection]
+
+// HASH_VALUE 16A6AC5166D88731
+// INDEX 6696
+uigcConnectionUdp	[UDP (Unencrypted)]
+
+// HASH_VALUE 0EE52B539F502F46
+// INDEX 6697
+uigcConnectionQuicDatagrams	[QUIC (Datagram only)]
+
+// HASH_VALUE 5BB54B6A57C31B3B
+// INDEX 6698
+uigcConnectionQuicStreams	[QUIC (Recommended)]
+
+// HASH_VALUE DFB21C83149BC8AE
+// INDEX 6699
+uigcConnectionCurrent	[Current connection:]
+
+// HASH_VALUE D76A6858B0488BA9
+// INDEX 6700
+uigcConnectionCurrentNone	[not connected]
+
+// HASH_VALUE 16A6AC5166DA0731
+// INDEX 6701
+uigcConnectionCurrentUdp	[UDP (unencrypted)]
+
+// HASH_VALUE E35213778BE86B0B
+// INDEX 6702
+uigcConnectionCurrentQuicDatagrams	[QUIC (datagrams only)]
+
+// HASH_VALUE BE87488789387B45
+// INDEX 6703
+uigcConnectionCurrentQuicStreams	[QUIC (datagrams and streams)]
+
+// HASH_VALUE 6F15AF8FE067B4B1
+// INDEX 6704
+uigcConnectionType	[Connection type]
+
+// HASH_VALUE A5E80C812A29C8C5
+// INDEX 6705
+uigcConnectionTypeAuto	[Automatic]
+
+// HASH_VALUE B440F66BA8141F0E
+// INDEX 6706
+uigcConnectionType56K	[56K modem]
+
+// HASH_VALUE 4C1034244C103424
+// INDEX 6707
+uigcConnectionTypeIsdn	[ISDN]
+
+// HASH_VALUE 4DFEEB3809C29A01
+// INDEX 6708
+uigcConnectionType512K	[512 kbit/s]
+
+// HASH_VALUE 605000C470C844A4
+// INDEX 6709
+uigcConnectionType1M	[1 Mbit/s]
+
+// HASH_VALUE 605000C870C844A4
+// INDEX 6710
+uigcConnectionType2M	[2 Mbit/s]
+
+// HASH_VALUE 605000D870C844A4
+// INDEX 6711
+uigcConnectionType6M	[6 Mbit/s]
+
+// HASH_VALUE 34AF2547DAD7E305
+// INDEX 6712
+uigcConnectionType16M	[16 Mbit/s]
+
+// HASH_VALUE B48F1D4BDAD7E3FF
+// INDEX 6713
+uigcConnectionType50M	[50 Mbit/s]
+
+// HASH_VALUE CB0AF33B9867460F
+// INDEX 6714
+uigcConnectionType100M	[100 Mbit/s or more]
+
+// HASH_VALUE 8E860F4B9E75D33C
+// INDEX 6715
+uigcConnectionTypeCustom	[Custom (%rate bit/s)]
+
+// HASH_VALUE BD785F547C7E95C5
+// INDEX 6716
+uigcConnectionTypeNote	[Tells the server how fast your connection is, so that large data (texts, the Ring) arrives quickly without delaying the game. "Automatic" lets the server find out. Only used with the QUIC (Recommended) connection.]
+
+// HASH_VALUE 507715CD7698B1CE
+// INDEX 6717
+uigcConnectionRestartNote	[Changes take effect after the client is restarted.]
+
+// HASH_VALUE EBC9A492E3D87C97
+// INDEX 6718
+uiR2EDes	[Spanish]
+
+// HASH_VALUE 291A14ADA9995C8A
+// INDEX 6719
+uiR2EDru	[Russian]
+
+// HASH_VALUE AE8B040D7AEBACA8
+// INDEX 6720
+uigcGraphicsDriverCurrent	[Current graphics driver:]
+
+// HASH_VALUE EFA9F43CDD27C6A5
+// INDEX 6721
+uigcGraphicsCardCurrent	[Current graphics card:]
+
+// HASH_VALUE F0BA00919DDA1323
+// INDEX 6722
+uigcSoundDriverCurrent	[Current sound driver:]
+
+// HASH_VALUE AD9ACC9E5ADA1323
+// INDEX 6723
+uigcSoundDeviceCurrent	[Current sound device:]
+
+// HASH_VALUE 869C0A2222BC3BC0
+// INDEX 6724
+uigcSoundDriverCurrentNone	[none (the sound is off or did not start)]
+
+// HASH_VALUE 6498F4B86498F4B8
+// INDEX 6725
+uigcSoundDeviceCurrentNone	[none]
+
+// HASH_VALUE 265A54A412395BB0
+// INDEX 6726
+uigcSoundDeviceCurrentDefault	[default device]
+
+// HASH_VALUE 002C660B93FC4956
+// INDEX 6727
+uigcJapanese	[日本語]
+
+// HASH_VALUE 601C142864DC54B8
+// INDEX 6728
+uiR2EDja	[Japanese]
+
+// HASH_VALUE E9B8D8571F403061
+// INDEX 6729
+uiFxWaterReflections	[Enable Water Reflections]
+
+// HASH_VALUE 19823486D3E6C989
+// INDEX 6730
+uiFxTooltipWaterReflections	[On: the water has its modern look, with realtime reflections up to Max Water Reflections. Off: the water has its original look.]
+
+// HASH_VALUE 64185450749CF4C0
+// INDEX 6731
+uimR2EDTooltipTeleport	[Teleport]
+
+// HASH_VALUE E53A269E6EA1F060
+// INDEX 6732
+uimR2EDTooltipGoEdition	[Return to edit mode]
+
+// HASH_VALUE 6CD84CE66E7ABCAA
+// INDEX 6733
+uiR2EDScenarioFilters	[Scenario filters]
+
+// HASH_VALUE 9E494F8CA962EC55
+// INDEX 6734
+uimR2EDCancelTool	[Cancel tool]
+
+// HASH_VALUE 6C58043C3008C41C
+// INDEX 6735
+uiConfigOpenGL3	[OpenGL 3]
+
+// HASH_VALUE 55517A534611A7F7
+// INDEX 6736
+uiConfigOpenGLES3	[OpenGL ES 3]
+
+// HASH_VALUE 72C6345671743477
+// INDEX 6737
+uiConfigSoundDriver	[Driver]
+
+// HASH_VALUE B440B07B5F0F5CB5
+// INDEX 6738
+uiConfigMissingVariables	[The configuration files have no value for:]
+
+// HASH_VALUE 5392BC8E5B9AABC8
+// INDEX 6739
+uiConfigCantLaunch	[Ryzom could not be started:]
+
+// HASH_VALUE 9B343C2A58146025
+// INDEX 6740
+uiConfigDisplayOpenGL3Info	[OpenGL 3 information]
+
+// HASH_VALUE 91858B84D3A22765
+// INDEX 6741
+uiConfigDisplayOpenGLES3Info	[OpenGL ES 3 information]
+
+// HASH_VALUE 1C790C615AA4DB25
+// INDEX 6742
+uiConfigSystemInfoAutoDriver	[Driver used for Auto: ]
+
+// HASH_VALUE 6C58043C208CC41C
+// INDEX 6743
+uiConfigSystemInfoOpenGL	[OpenGL: ]
+
+// HASH_VALUE 8BEF3EF096C02B35
+// INDEX 6744
+uiConfigSystemInfoOpenGL3	[OpenGL 3: ]
+
+// HASH_VALUE CC410714E1D48B53
+// INDEX 6745
+uiConfigSystemInfoDirect3D	[Direct3D: ]
+
+// HASH_VALUE 4D41DE4A897F7411
+// INDEX 6746
+uiConfigSystemInfoOpenGLES3	[OpenGL ES 3: ]
+
+// HASH_VALUE 7458444C208C34D4
+// INDEX 6747
+uiConfigDriverState	[Status: ]
+
+// HASH_VALUE 8D649F3F58328F6F
+// INDEX 6748
+uiConfigDriverChecking	[Checking...]
+
+// HASH_VALUE 308B8BA42221AFC4
+// INDEX 6749
+uiConfigDriverStarts	[Starts on this computer]
+
+// HASH_VALUE ABEBBF41E121EC6F
+// INDEX 6750
+uiConfigDriverDoesNotStart	[Does not start on this computer]
+
+// HASH_VALUE 8FF96795E4F2909C
+// INDEX 6751
+uiConfigDriverNotChecked	[Not checked]
+
+// HASH_VALUE AF1AEC8BA26FB185
+// INDEX 6752
+uiConfigDriverReport	[Driver report: ]
+
+// HASH_VALUE 497AD09D872584BB
+// INDEX 6753
+uiConfigDriverFailure	[Why the driver does not start]
+
+// HASH_VALUE B1B65762ECC9BB0F
+// INDEX 6754
+uiConfigDriverLastLines	[Last lines of the driver]
+
+// HASH_VALUE 180524789226CCA4
+// INDEX 6755
+uiConfigDriverIdentity	[Driver and device]
+
+// HASH_VALUE 63D7A785E8C51C61
+// INDEX 6756
+uiConfigDriverFeatures	[Game features]
+
+// HASH_VALUE E62A545CE8E9747B
+// INDEX 6757
+uiConfigDriverCapabilities	[Capabilities]
+
+// HASH_VALUE EAB7BC79EAA5E4A1
+// INDEX 6758
+uiConfigDriverLimits	[Limits]
+
+// HASH_VALUE 6CF88393ED593A8E
+// INDEX 6759
+uiConfigDriverDecisions	[Decisions and quirks]
+
+// HASH_VALUE FEDF8FAAA4BEA1C7
+// INDEX 6760
+uiConfigDriverGpuNote	[Windows selects the graphics card per program: the game may run on another one than this tool.]
+
+// HASH_VALUE 2E17388A2E171095
+// INDEX 6761
+uiConfigDriverExtensions	[Extensions]
+
+// HASH_VALUE ED0A4035FC7C68AE
+// INDEX 6762
+uiConfigSystemInfoPrimaryAdapter	[Primary display adapter: ]
+
+// HASH_VALUE 9E4CF70E2A94DF13
+// INDEX 6763
+uiConfigSoundDriverDoesNotLoad	[%s (does not load)]
+
+// HASH_VALUE 9986074F899663C4
+// INDEX 6764
+uiConfigSystemInfoVideoNotKnown	[Not known: no 3D driver started]
+
+// HASH_VALUE 97878720EC85FB6B
+// INDEX 6765
+uiConfigSystemInfoSoftwareRenderer	[%s (software renderer)]
 

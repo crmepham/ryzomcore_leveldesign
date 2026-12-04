@@ -32,10 +32,10 @@ ALREADY_TELEPORTING ()
 }
 
 // DIFF ADD
-// HASH_VALUE 76604828FF938C16
+// HASH_VALUE 0A28B8E2FD3BDE27
 ALTAR_RESTRICTION ()
 {
-			[&SYS& A vossa fidelidade ou o vosso nível de fama não vos permite ter acesso aos pactos deste altar.]
+			[&CHK&A vossa fidelidade ou o vosso nível de fama não vos permite ter acesso aos pactos deste altar.]
 
 }
 
@@ -6661,6 +6661,13 @@ CSR_IS_UNROOTED_BY ( player p )
 
 }
 
+// HASH_VALUE B412C7989BE49CA8
+CSR_MISSION_MONITORED ()
+{
+			[&CHK&<CSR COMMAND ERROR>As missões deste jogador já estão sendo monitoradas.]
+
+}
+
 // DIFF ADD
 // HASH_VALUE 83235F1E1F570FD6
 CSR_MUTE_ENDS ()
@@ -6738,6 +6745,20 @@ CSR_OFFLINE_PLAYER (literal p)
 CSR_PENDING_CHARACTER_LOG ()
 {
 			[&SYS&<CSR COMMAND PENDING> O alvo não encontrado, seu comando voltou ao sistema pendente para uma execução mais atrasada quando seu alvo so logar numa sessão.]
+
+}
+
+// HASH_VALUE A13CB9B162561137
+CSR_POS_FLAG_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Este marcador de posição já existe.]
+
+}
+
+// HASH_VALUE 118191BCD1961927
+CSR_POS_FLAG_NOT_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Este marcador de posição não existe.]
 
 }
 
@@ -8161,6 +8182,13 @@ DUEL_TARGET_ALREADY_IN_PVP (player p)
 DUEL_TARGET_TEAM_ALREADY_IN_PVP (player p)
 {
 			[&CHK& você não pode começar um desafio porque $p$ , um membro da equipa adversaria, ja combate outros jogadores.]
+
+}
+
+// HASH_VALUE 3A282DBB8BA71C79
+DUEL_TEAM_MEMBER_ALREADY_IN_PVP (player p)
+{
+			[&CHK&Você não pode começar um desafio porque $p$, um membro da sua equipa, já combate outros jogadores.]
 
 }
 
@@ -9746,6 +9774,13 @@ EGS_CANT_CONSTRUCT_ANYTHING ()
 EGS_CANT_SELL_ANYTHING ()
 {
 			[&SYS&Eu não tenho nada de interessante para você comprar, desculpe mas volte mais tarde.]
+
+}
+
+// HASH_VALUE 8A3FB601B2451DBE
+EGS_CANT_TAKE_GUILD_MONEY_IS_TRIAL_PLAYER ()
+{
+			[&CHK&Você não pode retirar dinheiro do inventário da guilda porque está em período de teste gratuito. Você precisa atualizar sua conta para fazer isso.]
 
 }
 
@@ -16471,10 +16506,10 @@ EMOTE_WARY_TARGET (entity a, entity t)
 }
 
 // DIFF ADD
-// HASH_VALUE C8BD53182971719E
+// HASH_VALUE 50CB1117EB1BDE0D
 EMOTE_WAVE_NOBODY (entity a)
 {
-		emote_wave_nobody	[&EMT& $a$  tenta começar uma onda. Todos juntos!]
+		emote_wave_nobody	[&EMT&$a$ acena, sem se dirigir a ninguém em particular.]
 
 }
 
@@ -25931,6 +25966,13 @@ EXCHANGE_DECLINE (player p)
 EXCHANGE_END (player p)
 {
 		exchange_end [&SYS& $p$ terminou troca.]
+
+}
+
+// HASH_VALUE A1B73CC5BD3947D6
+EXCHANGE_GIFT_NOT_NEEDED (bot b)
+{
+			[&CHK&$b$ não precisa mais disso.]
 
 }
 
@@ -39952,6 +39994,13 @@ MIS_LOOT_MP_4 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, in
 
 }
 
+// HASH_VALUE 8D126CB8F3CEFEE2
+MIS_OPTION_NOT_NOW (bot b)
+{
+			[&CHK&$b$ não pode ajudar você com isso agora. Volte em outro momento.]
+
+}
+
 // DIFF ADD
 //generic outside place constraint 3d message
 // HASH_VALUE F27B563FF2F14B35
@@ -41468,7 +41517,7 @@ NEWBIELAND_GRAVESTSIN4_CHIANG_KITINS ()
 
 }
 
-// HASH_VALUE 4F482A2470560D89
+// HASH_VALUE 9DA0DB2F150E34B4
 NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 {
 	(self.gender = male)
@@ -43235,6 +43284,13 @@ OPS_HARVEST_MP_IN_PROGRESS_E (entity entity)
 
 }
 
+// HASH_VALUE 7A96CA7955F74662
+OPS_NOT_ENOUGHT_FACTION_POINTS ()
+{
+			[&CHK&Você não tem pontos de facção suficientes para comprar isto.]
+
+}
+
 // DIFF ADD
 // HASH_VALUE 254E0565F9CE1042
 OPS_NOT_ENOUGHT_SEED ()
@@ -43796,6 +43852,20 @@ OUTPOST_PLAYER_BANISHED_ATTACK ()
 OUTPOST_PLAYER_BANISHED_DEFENSE ()
 {
 			[&SYS&você há pouco foi banido da defesa deste posto avançado.]
+
+}
+
+// HASH_VALUE ED59AF0B37FE908A
+OUTPOST_SIDE_ATTACKER (outpost o)
+{
+			[&SYS&Você está do lado dos atacantes na batalha pelo posto avançado $o.name$.]
+
+}
+
+// HASH_VALUE EDE9DB0FB30D9C8A
+OUTPOST_SIDE_DEFENDER (outpost o)
+{
+			[&SYS&Você está do lado dos defensores na batalha pelo posto avançado $o.name$.]
 
 }
 
@@ -44837,6 +44907,13 @@ RING_ANI ()
 RING_ARI ()
 {
 			[Ari de Canal de anel.]
+
+}
+
+// HASH_VALUE 6289C71A1744789F
+RING_CHANNEL (literal name)
+{
+			[Canal do Anel $name$]
 
 }
 
@@ -52141,10 +52218,31 @@ TELL_PLAYER_AFK (player p)
 
 }
 
-// HASH_VALUE B108E60E1ECBC9B4
-TELL_PLAYER_UNKNOWN (literal name)
+// HASH_VALUE 8B6607A3C8105184
+TELL_PLAYER_UNKNOWN ()
 {
-			[&SYS& $name$  desconhecido ou no online. Sua mensagem no pode ser entregada.]
+			[&SYS&Este jogador é desconhecido ou não está online. Sua mensagem não pode ser entregue.]
+
+}
+
+// HASH_VALUE C9412FEC0A8D97AC
+CHAT_TOO_FAST ()
+{
+			[&SYS&Você está enviando mensagens rápido demais. Sua mensagem não foi enviada.]
+
+}
+
+// HASH_VALUE A30F12F62AF406CB
+BOTCHAT_TOO_FAR (bot b)
+{
+			[&CHK&Você está longe demais de $b$.]
+
+}
+
+// HASH_VALUE 3018F350FA989387
+BOTCHAT_NOT_OFFERED (bot b)
+{
+			[&CHK&$b$ não oferece este serviço.]
 
 }
 
@@ -67942,6 +68040,33 @@ zm80_reward ()
 
 }
 
+// HASH_VALUE 15488F88FAF8E654
+EGS_ACTION_BROKEN ()
+{
+			[&CHK&Esta ação está com defeito neste servidor e não pode ser usada.]
+
+}
+
+// HASH_VALUE 4AC574E49D11BD08
+EGS_ACTION_UNKNOWN_STANZA ()
+{
+			[&CHK&Não conhece todas as fórmulas desta ação, ela não pode ser usada.]
+
+}
+
+// HASH_VALUE 5B81C89EDE8AC8B7
+EGS_ACTION_INVALID ()
+{
+			[&CHK&As fórmulas desta ação não formam uma ação válida, ela não pode ser usada. Edite-a ou elimine-a.]
+
+}
+
+// HASH_VALUE D9DF69C88FC86480
+EGS_ENCHANTMENT_INVALID ()
+{
+			[&CHK&O encantamento deste objecto não é uma ação válida, não pode ser usado.]
+
+}
 
 // REMOVE THE FOLOWING LINE WHEN TRANSLATION IS DONE
 // DIFF NOT TRANSLATED

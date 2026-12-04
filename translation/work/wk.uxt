@@ -4450,7 +4450,7 @@ uimForgetPhrase	[FORGET ACTION]
 
 uimForgetMacro	[FORGET MACRO]
 
-uimCristalize	[CRYSTALLIZE]
+uimCristalize	[CRYSTALLIZE (COSTS DAPPERS)]
 
 uittHelmet	[Helmet]
 
@@ -5386,14 +5386,11 @@ uihelpItemNoRentDesc	[@{F80B}Cet item sera détruit lorsque vous vous deconnecte
 
 // HELP - ITEM - Cosmetic
 // **************
-uihelpItemCosmetic 
-[
-\n
-\n
-\n
-\n
-%cansell@{FFFF}%desc
-]
+uihelpItemCosmetic	[\n
+	\n
+	\n
+	\n
+	%cansell@{FFFF}%desc%custom_text]
 
 // HELP - ITEM - Armor
 // **************
@@ -5490,7 +5487,7 @@ uihelpItemAmmoFormat	[@{FFF9}@{HuittInfoOrigin}Origine :@{H}@{T12}@{FFFF}%origin
 	@{FFF9}@{HuittInfoAmmoDamage}Dégâts :@{H}@{T12}@{FFFF}%dmg (@{T12}@{FFFF}%max_dmg)\n
 	@{FFF9}@{HuittInfoAmmoHitMin}Coups/Minute :@{H}@{T12}@{FFFF}%speed\n
 	@{FFF9}@{HuittInfoAmmoRange}Portée :@{H}@{T12}@{FFFF}%range\n
-	%desc]
+	%desc%custom_text]
 
 // HELP - ITEM - RawMaterial
 // **************
@@ -5504,8 +5501,7 @@ uihelpItemMPFormat	[@{FFF9}@{HuittInfoMpQuality}Qualité :@{H}@{T12}@{FFFF}%qual
 	@{FFF9}@{HuittInfoMpEco}Ecosystème :@{H}@{T12}@{FFFF}%ecosystem\n
 	@{FFF9}@{HuittInfoMpFam}Famille :@{H}@{T12}@{FFFF}%family\n
 	@{FFF9}@{HuittInfoMpColor}Couleur :@{H}@{T12}@{FFFF}%mpcolor\n
-	%desc
-	%craft]
+	%desc%custom_text%craft]
 
 // HELP - ITEM - Scroll
 // **************
@@ -5517,7 +5513,7 @@ uihelpItemScroll
 // HELP - ITEM - Scroll
 //***************
 uihelpItemScrollR2	[@{ffff}%r2_description_text\n
-			 @{ffff}%r2_comment_text]
+	 @{ffff}%r2_comment_text%custom_text]
 
 
 // Craft
@@ -12699,7 +12695,7 @@ uiR2EDReligionNeutral				[Neutral]
 uiR2EDNonGuildPlayers				[Non-guild players]
 uiR2EDShard							[Shards :]
 uiR2EDCombatLevel					[Combat level]
-uiR2EDGlobalAccess					[ALLOW NEWCOMERS]
+uiR2EDGlobalAccess					[LOOKING FOR PLAYERS]
 uiR2EDChooseScenario				[BACK]
 uiR2EDScenarioName					[Scenario name]
 uiR2EDScenarioFileName				[Scenario file name]
@@ -12925,7 +12921,7 @@ uiR2EDde				[German]
 uiR2EDother_lang			[Other]
 
 uiR2EDEditScenario			[Resume]
-uiR2EDNewScenario			[Reset Editor]
+uiCharSelNewScenario			[Reset Editor]
 uiR2EDNewScenarioWarning		[Press OK to reset the editor and create a new scenario from scratch]
 
 
@@ -13445,10 +13441,10 @@ uiKeyDASH	[DASH]
 uiJoinLeagueProposal [JOIN LEAGUE PROPOSAL]
 uiPvpPoints [PVP POINTS]
 uiPvpTotal [Total]
-uiOrganization [FACTION]
+uiOrganization [ORGANIZATION]
 uiOrganization_5 [Marauders]
 uiOrganization_7 [Ranger]
-uiOrganization_0 [ifUNDEFINED]
+uiOrganization_0 [Undefined]
 uiPoints [Points:]
 uiOrganizationStatus [Rank:]
 uittOrganization [Organization tooltip]
@@ -13580,6 +13576,7 @@ uimMCCopy [COPY]
 
 uiSaveUI [Save]
 uiInterfaceScale [Interface scale]
+uiInterfaceScaleAuto [Automatic interface scale]
 
 //zigs
 uitabInvPAZig1	[ZIG 1]
@@ -13704,4 +13701,244 @@ uiMP3SoundDisabled	[Media player requires sound to be enabled]
 uiWindowSnapDistance	[Window snap distance]
 uiWindowSnapInvert	[Snap only when SHIFT is held down]
 uiWindowSnap	[Window snap]
+
+uiQuicNoResponse	[The server did not answer on its secure connection port (UDP %port).]
+
+uiQuicUnreachable	[The server's secure connection port (UDP %port) could not be reached.]
+
+uiQuicRefused	[The server refused the secure connection.]
+
+uiQuicCertificate	[The server's identity could not be verified (certificate rejected).]
+
+uiQuicProtocol	[The server does not support this client's connection protocol.]
+
+uiQuicFailed	[The secure connection to the server failed (%status).]
+
+uiQuicHintNetwork	[The server may be offline, or a firewall may be blocking that port.]
+
+uiQuicHintCertificate	[Check your computer's date and time, or contact the server team.]
+
+uiQuicHintLater	[Please try again later.]
+
+uiQuicHintUpdate	[The client or the server needs to be updated.]
+
+uiQReplaceGuildHall	[Buying this guild hall gives up the building your guild has now. The guild inventory stays with the guild.\nDo you really want to do this?]
+
+uiDLFileErr	[Cannot download file:]
+
+uiFxMaxWaterReflections	[Max Water Reflections]
+
+uiFxMaxWaterReflectionTextures	[Max Reflection Textures]
+
+uiGPUSkinning	[Enable GPU Skinning]
+
+uigcSoundDriver	[Sound Driver:]
+
+uiGuildMemberEnterDate	[Joined]
+
+uiQConfirmMissionAbandon	[Do you really want to abandon this mission?]
+
+uiSoundDeviceNotFound	[The sound is off: the sound driver has no device named '%device'. Empty the SoundDevice key of client.cfg to use the default device, or set it to one of the device names listed in client.log.]
+
+uiCharSel_CloseSession	[Close Scenario]
+
+uiCharSel_CloseSessionConfirm	[Close the Ring Scenario that this character left running? The players who are still in it are sent back to the mainland, and the scenario cannot be resumed.]
+
+uiCharSel_CloseSessionFailed	[The Ring Scenario could not be closed. Please try again later.]
+
+uiPatchNotWritable	[The patcher can't write to '%dir'. It keeps its files in the directory that holds client_default.cfg and never writes anywhere else: the downloads in unpack, the game data in data, the program files in the directory itself. Make that directory writable for your account, or install the game in a directory you can write to.]
+
+uiDLRetry	[New attempt in %delay s (attempt %attempt of %max)]
+
+uiRAP_InviteTitle	[Invite a player]
+
+uiRAP_ListedAndConnected	[This character is in the list of this session and is currently connected. By clicking on the name and using either the right mouse button or the @{6F6F}'tell'@{FFFF} button at the bottom right of the window, you can talk to the character.]
+
+uiRAP_ListedAndNotConnected	[This character is in the list of this session and is currently not connected. Once the character is connected, you can talk to them by clicking on the name and using either the right mouse button or the @{6F6F}'tell'@{FFFF} button at the bottom right of the window.]
+
+uiRingInviteNoAnswer	[The server did not answer the invitation of %name in time. It may still be carried out: check the list of invited players before inviting again.]
+
+uiRingInviteCharNotFound	[No character named %name was found. Check the name.]
+
+uiRingInviteAlreadyInvited	[%name already has an invitation to this Ring Scenario. If the character was kicked, lift the kick in the list of invited players.]
+
+uiRingInviteNotStarted	[%name cannot be invited yet: the scenario has not started. Invite again once it is running.]
+
+uiRingInviteRefused	[The server refused the invitation of %name (error %code). The client log has the reason.]
+
+uiRAP_CharNameTooltipListOnly	[Name of a player of this session. You can send a @{6F6F}tell@{FFFF} to this player, using the right click menu, or the button at the bottom right corner of that window. Click to sort by this criterion.]
+
+uiRingRequestNoAnswer	[The server did not answer the request in time. It may still be carried out: check before trying again.]
+
+uiFarTPBackToMainland	[You are sent back to the mainland.]
+
+uiFarTPKicked	[You have been kicked from this Ring session.]
+
+uiFarTPNotInvited	[You are not invited to this Ring session.]
+
+uiFarTPSessionClosed	[This Ring session is closed.]
+
+uiFarTPBanned	[Your account is banned from the Ring.]
+
+uiFarTPFreeTrial	[This scenario is not open to free trial accounts.]
+
+uiFarTPNewcomer	[This Ring session is not open to your character: newcomers and other characters play in separate sessions.]
+
+uiFarTPNoAnswer	[The server did not answer the request to join in time.]
+
+uiFarTPRefused	[The server refused the connection (error %code). The client log has the reason.]
+
+uiRAP_AskForInviteMsg	[I would like to join your Ring scenario. Could you invite me?]
+
+uiRAP_EditSession	[Editing session]
+
+uiRAP_HowToJoinEdit	[You are invited to edit this Ring Scenario with its owner. You can enter the editing session by double clicking on it or by selecting it and using the @{6F6F}'join'@{FFFF} button in the bottom right corner of this window.]
+
+uiRingInviteEditNotification	[<R2_INVITE>You've been invited to edit a Ring scenario with its owner. If you select the editing session at a Ring Terminal you will be able to join it directly.]
+
+uigcNetwork	[NETWORK]
+
+uigcNetworkTitle	[Network Options]
+
+uigcConnection	[Connection]
+
+uigcConnectionUdp	[UDP (Unencrypted)]
+
+uigcConnectionQuicDatagrams	[QUIC (Datagram only)]
+
+uigcConnectionQuicStreams	[QUIC (Recommended)]
+
+uigcConnectionCurrent	[Current connection:]
+
+uigcConnectionCurrentNone	[not connected]
+
+uigcConnectionCurrentUdp	[UDP (unencrypted)]
+
+uigcConnectionCurrentQuicDatagrams	[QUIC (datagrams only)]
+
+uigcConnectionCurrentQuicStreams	[QUIC (datagrams and streams)]
+
+uigcConnectionType	[Connection type]
+
+uigcConnectionTypeAuto	[Automatic]
+
+uigcConnectionType56K	[56K modem]
+
+uigcConnectionTypeIsdn	[ISDN]
+
+uigcConnectionType512K	[512 kbit/s]
+
+uigcConnectionType1M	[1 Mbit/s]
+
+uigcConnectionType2M	[2 Mbit/s]
+
+uigcConnectionType6M	[6 Mbit/s]
+
+uigcConnectionType16M	[16 Mbit/s]
+
+uigcConnectionType50M	[50 Mbit/s]
+
+uigcConnectionType100M	[100 Mbit/s or more]
+
+uigcConnectionTypeCustom	[Custom (%rate bit/s)]
+
+uigcConnectionTypeNote	[Tells the server how fast your connection is, so that large data (texts, the Ring) arrives quickly without delaying the game. "Automatic" lets the server find out. Only used with the QUIC (Recommended) connection.]
+
+uigcConnectionRestartNote	[Changes take effect after the client is restarted.]
+
+uiR2EDes	[Spanish]
+
+uiR2EDru	[Russian]
+
+uigcGraphicsDriverCurrent	[Current graphics driver:]
+
+uigcGraphicsCardCurrent	[Current graphics card:]
+
+uigcSoundDriverCurrent	[Current sound driver:]
+
+uigcSoundDeviceCurrent	[Current sound device:]
+
+uigcSoundDriverCurrentNone	[none (the sound is off or did not start)]
+
+uigcSoundDeviceCurrentNone	[none]
+
+uigcSoundDeviceCurrentDefault	[default device]
+
+uigcJapanese	[日本語]
+
+uiR2EDja	[Japanese]
+
+uiFxWaterReflections	[Enable Water Reflections]
+
+uiFxTooltipWaterReflections	[On: the water has its modern look, with realtime reflections up to Max Water Reflections. Off: the water has its original look.]
+
+uimR2EDTooltipTeleport	[Teleport]
+
+uimR2EDTooltipGoEdition	[Return to edit mode]
+
+uiR2EDScenarioFilters	[Scenario filters]
+
+uimR2EDCancelTool	[Cancel tool]
+
+uiConfigOpenGL3	[OpenGL 3]
+
+uiConfigOpenGLES3	[OpenGL ES 3]
+
+uiConfigSoundDriver	[Driver]
+
+uiConfigMissingVariables	[The configuration files have no value for:]
+
+uiConfigCantLaunch	[Ryzom could not be started:]
+
+uiConfigDisplayOpenGL3Info	[OpenGL 3 information]
+
+uiConfigDisplayOpenGLES3Info	[OpenGL ES 3 information]
+
+uiConfigSystemInfoAutoDriver	[Driver used for Auto: ]
+
+uiConfigSystemInfoOpenGL	[OpenGL: ]
+
+uiConfigSystemInfoOpenGL3	[OpenGL 3: ]
+
+uiConfigSystemInfoDirect3D	[Direct3D: ]
+
+uiConfigSystemInfoOpenGLES3	[OpenGL ES 3: ]
+
+uiConfigDriverState	[Status: ]
+
+uiConfigDriverChecking	[Checking...]
+
+uiConfigDriverStarts	[Starts on this computer]
+
+uiConfigDriverDoesNotStart	[Does not start on this computer]
+
+uiConfigDriverNotChecked	[Not checked]
+
+uiConfigDriverReport	[Driver report: ]
+
+uiConfigDriverFailure	[Why the driver does not start]
+
+uiConfigDriverLastLines	[Last lines of the driver]
+
+uiConfigDriverIdentity	[Driver and device]
+
+uiConfigDriverFeatures	[Game features]
+
+uiConfigDriverCapabilities	[Capabilities]
+
+uiConfigDriverLimits	[Limits]
+
+uiConfigDriverDecisions	[Decisions and quirks]
+
+uiConfigDriverGpuNote	[Windows selects the graphics card per program: the game may run on another one than this tool.]
+
+uiConfigDriverExtensions	[Extensions]
+
+uiConfigSystemInfoPrimaryAdapter	[Primary display adapter: ]
+
+uiConfigSoundDriverDoesNotLoad	[%s (does not load)]
+
+uiConfigSystemInfoVideoNotKnown	[Not known: no 3D driver started]
+
+uiConfigSystemInfoSoftwareRenderer	[%s (software renderer)]
 

@@ -40,10 +40,10 @@ ALREADY_TELEPORTING ()
 
 }
 
-// HASH_VALUE 76604828FF938C16
+// HASH_VALUE 0A28B8E2FD3BDE27
 ALTAR_RESTRICTION ()
 {
-			[&SYS&Deine Verpflichtung einer Fraktion gegenüber oder die Höhe deines Ruhmes erlauben es dir nicht, diesen Altar zu benutzen.]
+			[&CHK&Deine Verpflichtung einer Fraktion gegenüber oder die Höhe deines Ruhmes erlauben es dir nicht, diesen Altar zu benutzen.]
 
 }
 
@@ -1803,21 +1803,21 @@ BOSS_MAINLAND_MATIS_TRICK3_03 ()
 // HASH_VALUE 7DD1198A057CACED
 BOSS_MAINLAND_MATIS_TRICK3_04 ()
 {
-		boss_mainland_matis_trick3_04	[Lixie, die Zornige !]
+		boss_mainland_matis_trick3_04	[Lixie, die Furie!]
 
 }
 
 // HASH_VALUE CDBFD961D92C8DC4
 BOSS_MAINLAND_MATIS_TRICK3_05 ()
 {
-		boss_mainland_matis_trick3_05	[Pei-Ziao, der Verruchte !]
+		boss_mainland_matis_trick3_05	[Pei-Ziao, der Verdorbene!]
 
 }
 
 // HASH_VALUE F582CC0953AEA6AC
 BOSS_MAINLAND_MATIS_TRICK3_06 ()
 {
-		boss_mainland_matis_trick3_06	[Lasst uns mit Aen beginnen... Waghalsig dachten unsere Abenteurer, dass sie der Wüstenklinge entgegentreten können... Lasst uns doch eine Wiederholung des Kampfes ansehen!]
+		boss_mainland_matis_trick3_06	[Lasst uns mit Aen beginnen... Waghalsig dachten unsere Abenteurer, dass sie der Klinge der Wüste entgegentreten können... Lasst uns doch eine Wiederholung des Kampfes ansehen!]
 
 }
 
@@ -1831,7 +1831,7 @@ BOSS_MAINLAND_MATIS_TRICK3_07 ()
 // HASH_VALUE 321AB5E89F9BAAAF
 BOSS_MAINLAND_MATIS_TRICK3_08 ()
 {
-		boss_mainland_matis_trick3_08	[Ihr nächstes Ziel war Lixie, die Zornige... unsere Abenteurer hatten keine Chance!]
+		boss_mainland_matis_trick3_08	[Ihr nächstes Ziel war Lixie, die Furie... unsere Abenteurer hatten keine Chance!]
 
 }
 
@@ -6867,6 +6867,13 @@ CSR_IS_UNROOTED_BY ( player p )
 
 }
 
+// HASH_VALUE B412C7989BE49CA8
+CSR_MISSION_MONITORED ()
+{
+			[&CHK&<CSR COMMAND ERROR>Die Missionen dieses Spielers werden bereits betrachtet.]
+
+}
+
 // HASH_VALUE 83235F1E1F570FD6
 CSR_MUTE_ENDS ()
 {
@@ -6938,6 +6945,20 @@ CSR_OFFLINE_PLAYER (literal p)
 CSR_PENDING_CHARACTER_LOG ()
 {
 			[&SYS&<CSR COMMAND PENDING> Das Ziel wurde nicht gefunden, Dein Befehl wurde gespeichert und wird später ausgeführt, wenn das Ziel online ist.]
+
+}
+
+// HASH_VALUE A13CB9B162561137
+CSR_POS_FLAG_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Diese Positionsmarkierung existiert bereits.]
+
+}
+
+// HASH_VALUE 118191BCD1961927
+CSR_POS_FLAG_NOT_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Diese Positionsmarkierung existiert nicht.]
 
 }
 
@@ -8161,10 +8182,10 @@ CWMC01_STEP2_OVERLOAD ()
 
 }
 
-// HASH_VALUE 43BEC29BA9232E8C
-CWMC01_STEP3_OVERLOAD (bot chef)
+// HASH_VALUE 6FC66FFAE7361BC5
+CWMC01_STEP3_OVERLOAD (bot artisan)
 {
-		cwmc01_step3_overload	[Überreiche $chef$ die Stiefel.]
+		cwmc01_step3_overload	[Überreiche $artisan$ die Stiefel.]
 
 }
 
@@ -10880,6 +10901,13 @@ DUEL_TARGET_TEAM_ALREADY_IN_PVP (player p)
 
 }
 
+// HASH_VALUE 3A282DBB8BA71C79
+DUEL_TEAM_MEMBER_ALREADY_IN_PVP (player p)
+{
+			[&CHK&Du kannst zu keinem Wettstreit herausfordern, da $p$, ein Mitglied deines Teams, bereits in einen Kampf verwickelt ist.]
+
+}
+
 // HASH_VALUE 782E8920AB97B8D2
 DUEL_TELEPORT ()
 {
@@ -12503,6 +12531,13 @@ EGS_CANT_EQUIP_ITEM_IS_TRIAL_PLAYER ()
 EGS_CANT_SELL_ANYTHING ()
 {
 			[&SYS&Ich habe nichts interessantes für Dich zu kaufen. Entschuldigung, aber komm später wieder.]
+
+}
+
+// HASH_VALUE 8A3FB601B2451DBE
+EGS_CANT_TAKE_GUILD_MONEY_IS_TRIAL_PLAYER ()
+{
+			[&CHK&Du kannst kein Geld aus dem Gildeninventar nehmen, weil du in der Free Trial bist. Du musst hierfür erst deinen Account aktivieren.]
 
 }
 
@@ -18537,10 +18572,10 @@ EMOTE_WARY_TARGET (entity a, entity t)
 
 }
 
-// HASH_VALUE C8BD53182971719E
+// HASH_VALUE 50CB1117EB1BDE0D
 EMOTE_WAVE_NOBODY (entity a)
 {
-		emote_wave_nobody	[&EMT&$a$ versucht eine Welle zu starten. Nun alle!]
+		emote_wave_nobody	[&EMT&$a$ winkt niemandem Bestimmten zu.]
 
 }
 
@@ -27001,6 +27036,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE A1B73CC5BD3947D6
+EXCHANGE_GIFT_NOT_NEEDED (bot b)
+{
+			[&CHK&$b$ braucht das nicht mehr.]
+
+}
+
 // HASH_VALUE FB4C1446D0C06A42
 EXCHANGE_INVITATION (player p)
 {
@@ -33759,10 +33801,10 @@ INSTRUCTOR_MIS_09_TITLE (bot giver)
 
 }
 
-// HASH_VALUE 56EC3B434025AFC2
+// HASH_VALUE E941237E82D87DA4
 INTERLOCUTOR_TOO_ENCUMBERED_FOR_EXCHANGE (player p)
 {
-			[&CHK&Charaktere $p$ sind zu beladen, um diesen Austausch vorzunehmen.]
+			[&CHK&$p$ ist zu schwer beladen, um diesen Austausch vorzunehmen.]
 
 }
 
@@ -44278,6 +44320,13 @@ MIS_LOOT_MP_4 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, in
 
 }
 
+// HASH_VALUE 8D126CB8F3CEFEE2
+MIS_OPTION_NOT_NOW (bot b)
+{
+			[&CHK&$b$ kann dir dabei jetzt nicht helfen. Komm zu einer anderen Zeit wieder.]
+
+}
+
 //generic outside place constraint 3d message
 // HASH_VALUE F27B563FF2F14B35
 MIS_OUTSIDE (place p)
@@ -45732,7 +45781,7 @@ NEWBIELAND_GRAVESTSIN4_CHIANG_KITINS ()
 
 }
 
-// HASH_VALUE 4F482A2470560D89
+// HASH_VALUE 9DA0DB2F150E34B4
 NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 {
 	( self.gender = male )
@@ -47178,7 +47227,7 @@ NO_TIME ()
 
 }
 
-// HASH_VALUE 4A566D7A49B4FD0A
+// HASH_VALUE 21E01F0365DA8870
 NPE_FIGHT_DOH ()
 {
 		npe_fight_doh	[Herrje, da bin ich wohl etwas forsch rangegangen. Nun gut, die Karavan oder Kami werden Dich wiederbeleben... Hoffe ich jedenfalls.]
@@ -47227,10 +47276,10 @@ NPE_FIGHT_I_LOSE_02 ()
 
 }
 
-// HASH_VALUE 464EE7B7C2BF0752
+// HASH_VALUE 41F8D078C61B0829
 NPE_FIGHT_I_LOSE_03 ()
 {
-		npe_fight_i_lose_03	[Hey ! Du hättest mich fast getötet!? Hören wir auf, das ist mir zu gefährlich.]
+		npe_fight_i_lose_03	[Hey! Du hättest mich fast getötet!? Hören wir auf, das ist mir zu gefährlich.]
 
 }
 
@@ -47915,6 +47964,13 @@ OPS_HARVEST_MP_IN_PROGRESS_E (entity entity)
 
 }
 
+// HASH_VALUE 7A96CA7955F74662
+OPS_NOT_ENOUGHT_FACTION_POINTS ()
+{
+			[&CHK&Du hast nicht genug Fraktionspunkte, um dies zu kaufen.]
+
+}
+
 // Clause 0 : text changed.
 // HASH_VALUE 254E0565F9CE1042
 OPS_NOT_ENOUGHT_SEED ()
@@ -48406,6 +48462,20 @@ OUTPOST_PLAYER_BANISHED_ATTACK ()
 OUTPOST_PLAYER_BANISHED_DEFENSE ()
 {
 			[&SYS&Du wurdest soeben von der Verteidigung dieses vorgeschobenen Postens verbannt.]
+
+}
+
+// HASH_VALUE ED59AF0B37FE908A
+OUTPOST_SIDE_ATTACKER (outpost o)
+{
+			[&SYS&Du stehst in der Schlacht um den Außenposten $o.name$ auf der Seite der Angreifer.]
+
+}
+
+// HASH_VALUE EDE9DB0FB30D9C8A
+OUTPOST_SIDE_DEFENDER (outpost o)
+{
+			[&SYS&Du stehst in der Schlacht um den Außenposten $o.name$ auf der Seite der Verteidiger.]
 
 }
 
@@ -49781,6 +49851,13 @@ RING_ANI ()
 RING_ARI ()
 {
 			[Ring Channel ari.]
+
+}
+
+// HASH_VALUE 6289C71A1744789F
+RING_CHANNEL (literal name)
+{
+			[Ring-Kanal $name$]
 
 }
 
@@ -57642,10 +57719,31 @@ TELL_PLAYER_AFK ( player p )
 
 }
 
-// HASH_VALUE B108E60E1ECBC9B4
-TELL_PLAYER_UNKNOWN ( literal name )
+// HASH_VALUE 8B6607A3C8105184
+TELL_PLAYER_UNKNOWN ()
 {
-			[&SYS&$name$ ist unbekannt oder nicht online. Ihre Nachricht kann nicht weiter geleitet werden.]
+			[&SYS&Dieser Spieler ist unbekannt oder nicht online. Ihre Nachricht kann nicht weitergeleitet werden.]
+
+}
+
+// HASH_VALUE C9412FEC0A8D97AC
+CHAT_TOO_FAST ()
+{
+			[&SYS&Sie senden Nachrichten zu schnell. Ihre Nachricht wurde nicht gesendet.]
+
+}
+
+// HASH_VALUE A30F12F62AF406CB
+BOTCHAT_TOO_FAR (bot b)
+{
+			[&CHK&Du bist zu weit von $b$ entfernt.]
+
+}
+
+// HASH_VALUE 3018F350FA989387
+BOTCHAT_NOT_OFFERED (bot b)
+{
+			[&CHK&$b$ bietet diesen Dienst nicht an.]
 
 }
 
@@ -64856,10 +64954,10 @@ TOO_ENCUMBERED ()
 
 }
 
-// HASH_VALUE 8255561F8ED51AA4
+// HASH_VALUE EBB4B6BEA190CE0B
 TOO_ENCUMBERED_FOR_EXCHANGE ()
 {
-			[&CHK&Sie sind zu beladen,um diesen Austausch vorzunehmen.]
+			[&CHK&Du bist zu schwer beladen, um diesen Austausch vorzunehmen.]
 
 }
 
@@ -74750,3 +74848,30 @@ zm80_reward ()
 
 }
 
+// HASH_VALUE 15488F88FAF8E654
+EGS_ACTION_BROKEN ()
+{
+			[&CHK&Diese Aktion ist auf diesem Server fehlerhaft und kann nicht verwendet werden.]
+
+}
+
+// HASH_VALUE 4AC574E49D11BD08
+EGS_ACTION_UNKNOWN_STANZA ()
+{
+			[&CHK&Du kennst nicht alle Formeln dieser Aktion, sie kann nicht verwendet werden.]
+
+}
+
+// HASH_VALUE 5B81C89EDE8AC8B7
+EGS_ACTION_INVALID ()
+{
+			[&CHK&Die Formeln dieser Aktion ergeben keine gültige Aktion, sie kann nicht verwendet werden. Bearbeite oder lösche sie.]
+
+}
+
+// HASH_VALUE D9DF69C88FC86480
+EGS_ENCHANTMENT_INVALID ()
+{
+			[&CHK&Die Verzauberung dieses Gegenstands ist keine gültige Aktion, sie kann nicht verwendet werden.]
+
+}

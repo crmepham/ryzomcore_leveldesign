@@ -33,10 +33,10 @@ ALREADY_TELEPORTING ()
 
 }
 
-// HASH_VALUE 76604828FF938C16
+// HASH_VALUE 0A28B8E2FD3BDE27
 ALTAR_RESTRICTION ()
 {
-			[&SYS&Tu lealtad o tu nivel de fama no te permite comprar pactos en este altar.]
+			[&CHK&Tu lealtad o tu nivel de fama no te permite comprar pactos en este altar.]
 
 }
 
@@ -1782,7 +1782,7 @@ BOSS_MAINLAND_MATIS_TRICK3_02 ()
 // HASH_VALUE 8EDCB0CCA55DD4E0
 BOSS_MAINLAND_MATIS_TRICK3_03 ()
 {
-		boss_mainland_matis_trick3_03	[¡Ten cuidado! ¡Aquí viene... Aen, Espada del Desierto!]
+		boss_mainland_matis_trick3_03	[¡Ten cuidado! ¡Aquí viene... Aen, la Cuchilla del Desierto!]
 
 }
 
@@ -1803,7 +1803,7 @@ BOSS_MAINLAND_MATIS_TRICK3_05 ()
 // HASH_VALUE F582CC0953AEA6AC
 BOSS_MAINLAND_MATIS_TRICK3_06 ()
 {
-		boss_mainland_matis_trick3_06	[Empecemos con Aen... la Temeraria, a pesar que nuestros aventureros pudieron enfrentar a la Espada del Desierto... ¡Veamos una repetición de esta pelea!]
+		boss_mainland_matis_trick3_06	[Empecemos con Aen... Temerarios, nuestros aventureros creyeron que podrían enfrentarse a la Cuchilla del Desierto... ¡Veamos una repetición de esta pelea!]
 
 }
 
@@ -1824,7 +1824,7 @@ BOSS_MAINLAND_MATIS_TRICK3_08 ()
 // HASH_VALUE DC15D25DEC3E3A7D
 BOSS_MAINLAND_MATIS_TRICK3_09 ()
 {
-		boss_mainland_matis_trick3_09	[Tu no estás siendo muy cooperativo. Continuemos...]
+		boss_mainland_matis_trick3_09	[No estáis siendo muy cooperativos. Continuemos...]
 
 }
 
@@ -1838,7 +1838,7 @@ BOSS_MAINLAND_MATIS_TRICK3_10 ()
 // HASH_VALUE D0283B336BBDE5BA
 BOSS_MAINLAND_MATIS_TRICK3_11 ()
 {
-		boss_mainland_matis_trick3_11	[¡Pero... tu arruinaste mi historia! Correcto, ¡yo mismo escribiré el final!]
+		boss_mainland_matis_trick3_11	[¡Pero... habéis arruinado mi historia! ¡Muy bien, yo mismo escribiré el final!]
 
 }
 
@@ -6851,6 +6851,13 @@ CSR_IS_UNROOTED_BY ( player p )
 
 }
 
+// HASH_VALUE B412C7989BE49CA8
+CSR_MISSION_MONITORED ()
+{
+			[&CHK&<CSR COMMAND ERROR> Las misiones de este jugador ya están siendo monitoreadas.]
+
+}
+
 // HASH_VALUE 83235F1E1F570FD6
 CSR_MUTE_ENDS ()
 {
@@ -6918,6 +6925,20 @@ CSR_OFFLINE_PLAYER (literal p)
 CSR_PENDING_CHARACTER_LOG ()
 {
 			[&SYS&<CSR COMMAND PENDING> Objetivo no encontrado, tu comando ha sido enviado, pendiente de ejecución posterior cuando tu objetivo inicie la sesión.]
+
+}
+
+// HASH_VALUE A13CB9B162561137
+CSR_POS_FLAG_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR> Este marcador de posición ya existe.]
+
+}
+
+// HASH_VALUE 118191BCD1961927
+CSR_POS_FLAG_NOT_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR> Este marcador de posición no existe.]
 
 }
 
@@ -8138,10 +8159,10 @@ CWMC01_STEP2_OVERLOAD ()
 
 }
 
-// HASH_VALUE 43BEC29BA9232E8C
-CWMC01_STEP3_OVERLOAD (bot chef)
+// HASH_VALUE 6FC66FFAE7361BC5
+CWMC01_STEP3_OVERLOAD (bot artisan)
 {
-		cwmc01_step3_overload	[Entrega las botas a $chef$]
+		cwmc01_step3_overload	[Entrega las botas a $artisan$]
 
 }
 
@@ -10846,6 +10867,13 @@ DUEL_TARGET_TEAM_ALREADY_IN_PVP (player p)
 
 }
 
+// HASH_VALUE 3A282DBB8BA71C79
+DUEL_TEAM_MEMBER_ALREADY_IN_PVP (player p)
+{
+			[&CHK&No puedes iniciar un reto porque $p$, un miembro de tu equipo, ya está en combate contra otros jugadores.]
+
+}
+
 // HASH_VALUE 782E8920AB97B8D2
 DUEL_TELEPORT ()
 {
@@ -12269,6 +12297,13 @@ EGS_CANT_EQUIP_ITEM_IS_TRIAL_PLAYER ()
 EGS_CANT_SELL_ANYTHING ()
 {
 			[&SYS&No tengo nada que te interese comprar; regresa más tarde.]
+
+}
+
+// HASH_VALUE 8A3FB601B2451DBE
+EGS_CANT_TAKE_GUILD_MONEY_IS_TRIAL_PLAYER ()
+{
+			[&CHK&No puedes tomar dinero del inventario del gremio porque estás en la versión de prueba gratuita. Debes cambiar la categoría de tu cuenta para poder hacer esto.]
 
 }
 
@@ -18245,10 +18280,10 @@ EMOTE_WARY_TARGET (entity a, entity t)
 
 }
 
-// HASH_VALUE C8BD53182971719E
+// HASH_VALUE 50CB1117EB1BDE0D
 EMOTE_WAVE_NOBODY (entity a)
 {
-		emote_wave_nobody	[&EMT&$a$ hace una señal con la mano, a nadie en particular.]
+		emote_wave_nobody	[&EMT&$a$ saluda con la mano sin dirigirse a nadie en particular.]
 
 }
 
@@ -26356,23 +26391,23 @@ ENCY_THM_TXT_12_19 ()
 {
 			[La Audacia de Loria\n
 			\n
-			Loria era la única chica criada por una humilde familia de limpia playas. Todo el día jugaría y observaría a sus primos rodando troncos río abajo en vez de hacer las tareas del hogar en los aposentos para su tía. A pesar de los regaños de su tía, ella siempre terminaba abajo en la orilla. Brillante, despreocupada y libre como el viento, era Loria, después de saltar al yubo y atravesar los rápidos mejor que un muchacho. Un buen día de verano, estaba saltando sobre peldaños cerca de Bay Barley cuando tropezó con una piedra suelta y destapó una cueva como de dos pies de ancho, lo suficientemente grande para que una chica de once años se introdujera por esta.\n
+			Loria era la única niña criada por una humilde familia que vivía de lo que el agua dejaba en la playa. En vez de ayudar a su tía con las tareas de la casa, se pasaba el día jugando y mirando a sus primos, que allá en el río se subían a troncos flotantes y los hacían girar con los pies. A pesar de los regaños de su tía, siempre acababa a la orilla del agua. Alegre, despreocupada y libre como el viento era Loria, correteando tras los yubos y bajando los rápidos mejor que cualquier muchacho. Un buen día de verano, mientras saltaba sobre las piedras del vado cerca de Bahía Barley, tropezó con una piedra suelta y destapó un agujero de unos dos pies de ancho, justo lo bastante grande para que una niña de once años se colara por él.\n
 			\n
-			 Ella se aventuró a entrar y dio un salto hacia abajo sobre una gran raíz protuberante y para su sorpresa llegó a una caverna de ruinas antiguas. Con un puñado de piedras blancas de coral que había recogido a lo largo de la costa del lago, pasó toda la tarde en exploración de las grandes cámaras utilizando las bellas flores luminosas de ahí para alumbrar su camino. A la mañana siguiente, en vez de ir a la escuela corrió hacia el templo y entretuvo a los ancianos con historia de las cavernas y las extrañas plantas luminosas. Los viejos sabios se rieron de su imaginación salvaje pero al día siguiente ella les tenía una sorpresa.\n
+			Se aventuró a entrar, bajó por una gran raíz que brotaba del suelo y, para su sorpresa, llegó a una caverna de ruinas antiguas. Con el bolsillo lleno de piedrecitas de coral blanco que había recogido en la orilla del lago, pasó toda la tarde explorando las grandes cámaras y alumbrándose el camino con las bellas flores luminosas que allí crecían. A la mañana siguiente, en vez de ir a la escuela, corrió hacia el templo y entretuvo a los ancianos con historias de cavernas y extrañas plantas luminosas. Los viejos sabios se rieron de su desbordante imaginación, pero al día siguiente les tenía preparada una sorpresa.\n
 			\n
-			Enfadada por la burla de los ancianos, al día siguiente Loria llevó bellas plantas al templo. Los ancianos difícilmente creyeron lo que sus ojos estaban viendo y pidieron a Loria que les mostrara esta caverna. Al llegar a la cueva el viejo hombre retrocedió horrorizado al saber que ella se había aventurado en las prohibidas Raíces Primarias, transgrediendo así la Ley de Jena cuyos discípulos estarían sobre ella como una tonelada de ladrillos si lo supieran. A Loria le prohibieron salir por veinte días y la entrada fue sellada con limo y arcilla. Su confinamiento enseño a Loria una valiosa lección y ella no regresó más a la cueva, ni tampoco dijo nada cuando descubrió otra.\n
+			Enfadada por las burlas de los ancianos, al día siguiente Loria llevó tres bellas plantas al templo. Los ancianos apenas podían creer lo que veían y pidieron a Loria que les mostrara esa caverna. Al llegar al agujero, retrocedieron horrorizados: ella se había aventurado en las prohibidas Raíces Primarias y había transgredido así la Ley de Jena, cuyos discípulos se le echarían encima sin piedad si llegaran a saberlo. A Loria le prohibieron salir durante veinte días y la entrada fue sellada con limo y arcilla. Su encierro le enseñó a Loria una valiosa lección: no volvió a aquel agujero ni dijo nada cuando descubrió otro.\n
 			\n
-			Un día ocurrió un terrible accidente abajo en el lago cuando su primo Bodley, habiendo caído y golpeado su cabeza, fue sacado de las aguas medio ahogado. El necesitaba algunas semillas de vida desesperadamente, pero la familia era muy pobre para comprar algunas, y muy orgullosos para aceptar caridades. Loria sabía que a veces los comerciantes Tryker vendían flores del lago a los Matis y ella sabía que iban a pagar muy caro por una planta rara con propiedades de iluminación. Se dirigió hacia las Raíces Primarias con una mochila llena de piedras de coral para explorar más las galerías que conducen debajo de la gran montaña  que divide los vastos bosques Matis de las tierras del lago.\n
+			Un día ocurrió un terrible accidente en el lago: su primo Bodley se cayó, se dio un golpe en la cabeza y lo sacaron del agua medio ahogado. Necesitaba con urgencia semillas de vida, pero la familia era demasiado pobre para comprarlas y demasiado orgullosa para aceptar caridad. Loria sabía que a veces los comerciantes Tryker vendían flores del lago a los Matis, que sin duda pagarían muy caro por una planta rara con propiedades luminosas. Se adentró en las Raíces Primarias con un morral lleno de piedrecitas de coral para seguir explorando las galerías que pasaban por debajo de la gran montaña que separaba los vastos bosques Matis de las tierras de los lagos.\n
 			\n
-			En poco tiempo el aire cambió, se puso más frío y tenía un olor totalmente diferente. Luego, alcanzando el punto de luz al final del túnel escuchó una charla en una lengua desconocida para ella. Sacó su pico. Ahí, en una poza de agua clara rodeada por árboles altos, ella espió a un grupo de doncellas bañándose. Cerca de un arbusto, observó algunas vestimentas extrañas pero bellas y no pudo resistir tocar el material del que estaban elaboradas. Recogió un gran zapato para verlo brillar al sol y dentro encontró la más bella caja de semillas.\n
+			Al poco tiempo el aire cambió: se volvió más fresco y tenía un olor completamente distinto. Luego, al llegar al punto de luz al final de un túnel, oyó un parloteo en una lengua que no conocía. Asomó la cabeza. Allí, en un estanque de agua cristalina rodeado de árboles altísimos, divisó a un grupo de doncellas que se bañaban. Junto a un arbusto reparó en unas ropas extrañas pero hermosas, y no pudo resistirse a tocar la tela de la que estaban hechas. Levantó un zapato grande para verlo centellear al sol, y dentro encontró la caja de semillas más hermosa que había visto nunca.\n
 			\n
-			Ella abrió la caja de semillas de coral y mayleaf para encontrar la respuesta a sus oraciones, tres preciosas semillas de vida. La charla pronto se hizo más cercana, sin mucho tiempo para pensar, se guardó las semillas y dejó las flores luminosas que había recogido como pago antes de salir corriendo otra vez hacia la entrada de la cueva. Mirando desde la parte trasera de un arbusto observó la escena y el asombro en los rostros de las damas de elevada estatura que ahora sabía eran Matis. Se dio cuenta que en realidad había viajado por debajo de la gran montaña en escasas dos horas dentro de territorio Matis que normalmente se toma una semana completa por el camino de la montaña. De regreso a casa aplastó las preciosas semillas y vertió el polvo en el tónico de Bodley para que nadie supiera y evitar ser reprendida por violar la ley de los confirmados discípulos de Jena, los Karavan.\n
+			Abrió la caja de semillas, hecha de coral y mayleaf, y encontró la respuesta a sus plegarias: tres preciosas semillas de vida. De pronto el parloteo se oyó más cerca y, casi sin tiempo para pensar, se guardó las semillas en el bolsillo y dejó como pago las flores luminosas que había recogido antes de volver corriendo a la entrada del agujero. Espiando desde detrás de un arbusto, observó la escena y el asombro en los rostros de aquellas damas tan altas que, como ahora sabía, eran Matis. Se dio cuenta también de que en apenas dos horas había viajado por debajo de la gran montaña hasta el territorio Matis, un trayecto que por el camino de la montaña solía llevar una semana entera. De vuelta en casa, machacó las preciosas semillas y echó el polvo en el tónico de Bodley para que nadie se enterara, por miedo a que la regañaran por haber violado la ley que hacían cumplir los discípulos de Jena, los Karavan.\n
 			\n
-			A la mañana siguiente partió de nuevo al viaje por debajo la gran montaña. Junto a la piscina clara y fresca vio la bella caja de semillas abierta y rebosando de semillas. Esperó hasta que estaba segura que la costa estaba despejada, por si acaso, no fuera a ser una trampa. Primero, arrojó las preciosas flores cerca de la caja, viendo que nadie  las tomaba se precipitó a buscar las semillas y regresar por debajo de la montaña y llegar a administrar la semilla a su primo enfermo para que se recuperase. Había suficientes semillas para cinco días de tratamiento y ya estaba comenzando a recuperarse. Pero luego una ola de calor golpeó y rompió en fiebre. De nuevo Loria tomó el camino hacia las frescas Raíces Primarias, recogió algunas flores y regresó al lugar donde se habían bañado las damas Matis. Pero no había nadie alrededor. Colocó una solitaria flor en el mismo punto con la esperanza que las damas regresaran al día siguiente y así ella podría obtener más semillas.\n
+			A la mañana siguiente volvió a emprender el viaje bajo la gran montaña. Junto al estanque fresco y cristalino vio la bella caja abierta y rebosante de semillas. Esperó hasta estar segura de que no había nadie cerca y de que no se trataba de una trampa. Primero arrojó las preciosas flores junto a la caja y, al ver que nadie las tomaba, corrió a buscar las semillas y volvió bajo la gran montaña hasta su casa para dárselas a su primo enfermo. Había semillas suficientes para cinco días de tratamiento, y Bodley empezaba a recuperarse. Pero entonces llegó la ola de calor y le subió la fiebre. Loria volvió a internarse en las frescas Raíces Primarias, recogió algunas flores y regresó al lugar donde se bañaban las doncellas Matis. Pero no había nadie. Dejó una sola flor en el sitio de siempre, con la esperanza de que las doncellas volvieran al día siguiente y así pudiera conseguir más semillas.\n
 			\n
-			A la mañana siguiente, partió hacia su viaje con su corazón acongojado por la angustia pero lleno de esperanzas. Para su gran alivio, vio en la poza la caja de semillas llena hasta el borde con las preciosas semillas. Repitió apresuradamente sus pasos de precaución y luego se dio prisa y se apoderó de la caja. Solo esta vez, mientras se daba la vuelta, tuvo que mantener su mano sobre su boca para evitar que su corazón se saliera por esta, porque su camino estaba bloqueado por un viejo sabio Matis flanqueado por dos doncellas. Lo peor, dos hombres ahora estaban arrastrándose detrás de ella con una red.\n
+			A la mañana siguiente emprendió de nuevo el viaje, con el corazón cargado de angustia y lleno de esperanza. ¡Para su gran alivio, junto al estanque vio la caja llena hasta el borde de las preciosas semillas! Repitió a toda prisa sus precauciones, luego corrió hacia la caja y la agarró. Pero esta vez, al darse la vuelta, tuvo que taparse la boca con la mano para que no se le escapara el corazón, ¡porque un viejo sabio Matis, flanqueado por dos doncellas, le cerraba el paso! Peor aún, dos hombres se le acercaban sigilosamente por detrás con una red.\n
 			\n
-			De lo que pudo captar del viejo hombre era que le estaba advirtiendo que no podría regresar a las Raíces Primarias, porque utilizó las palabras "Jena" y "Karavan" que es el mismo nombre en todas las lenguas homin, y utilizaba las mismas expresiones para reprender que los ancianos en su aldea. Pero Loria no estaba de humor para un sermón y lanzó las flores a las doncellas para crear distracción, se guardó la caja de semillas, se escabulló entre las piernas del hombre viejo y corrió tan rápido como pudo entre los arbustos y abajo en la cueva. Una vez en casa fue capaz de dar la preciosa semilla a su pobre primo quien se recuperó por completo por mucho más a partir de allí. Y a partir de ese momento la familia siempre se las arregló para de alguna manera llegar a fin de mes. En cuanto a la caja de semillas, Loria la mantiene escondida de todas las miradas inquisidoras porque sabía que algún día podría ser de utilidad... Pero esa es otra historia.]
+			Por lo que pudo entender, el anciano le advertía que no podía volver a las Raíces Primarias, pues usaba las palabras "Jena" y "Karavan", que son iguales en todas las lenguas homin, y tenía la misma expresión de reproche que los ancianos de su pueblo. Pero Loria no estaba de humor para sermones: a modo de distracción, lanzó las flores a las doncellas para que las atraparan, se guardó la caja de semillas en el bolsillo, se coló entre las piernas del anciano y se lanzó a toda velocidad entre los arbustos y bajó por el agujero. Una vez en casa, pudo dar las preciosas semillas a su primo enfermo, que se recuperó por completo y durante muchos años siguió haciendo girar troncos en el río. Y desde entonces la familia siempre se las arregló, de un modo u otro, para llegar a fin de mes. En cuanto a la caja de semillas, Loria la mantuvo oculta de todas las miradas curiosas, pues sabía que algún día podría serle útil... Pero esa es otra historia.]
 
 }
 
@@ -26720,6 +26755,13 @@ EXCHANGE_DECLINE (player p)
 EXCHANGE_END (player p)
 {
 		exchange_end	[&SYS&$p$ el intercambio terminó.]
+
+}
+
+// HASH_VALUE A1B73CC5BD3947D6
+EXCHANGE_GIFT_NOT_NEEDED (bot b)
+{
+			[&CHK&$b$ ya no necesita esto.]
 
 }
 
@@ -33308,7 +33350,7 @@ INSTRUCTOR_MIS_09_TITLE (bot giver)
 
 }
 
-// HASH_VALUE 56EC3B434025AFC2
+// HASH_VALUE E941237E82D87DA4
 INTERLOCUTOR_TOO_ENCUMBERED_FOR_EXCHANGE (player p)
 {
 			[&CHK&$p$ está muy sobrecargado para hacer este intercambio.]
@@ -43851,6 +43893,13 @@ MIS_LOOT_MP_4 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, in
 
 }
 
+// HASH_VALUE 8D126CB8F3CEFEE2
+MIS_OPTION_NOT_NOW (bot b)
+{
+			[&CHK&$b$ no puede ayudarte con esto ahora. Vuelve en otro momento.]
+
+}
+
 //generic outside place constraint 3d message
 // HASH_VALUE F27B563FF2F14B35
 MIS_OUTSIDE (place p)
@@ -45304,7 +45353,7 @@ NEWBIELAND_GRAVESTSIN4_CHIANG_KITINS ()
 
 }
 
-// HASH_VALUE 4F482A2470560D89
+// HASH_VALUE 9DA0DB2F150E34B4
 NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 {
 	( self.gender = male )
@@ -45313,7 +45362,7 @@ NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 			Todo Atys está conectado, homin. El lago es alimentado por aguas subterráneas, sabes eso. ¿Pero sabes hacia dónde va el agua? \n
 			Los homins del lago infectados por el Goo, dejaron sus plantas y los rastros del Goo que contaminan el lago. Las aguas del lago no son estáticas, fluyen, muy rápido y profundamente, hacia el corazón de Atys a las Raíces Primarias. \n
 			En las profundidades de Atys, las cosas duermen, pero han sido despertadas por la corrupción y por el Goo llevado a ellos por el agua del lago. {break}Tu cuida de ti, Homin. \n
-			En la esquina sureste del lago, los Kami descubren un pequeño túnel en el agua. Nada por el túnel y descubre qué es lo que se ha despertado. Luego advierte a los homins del final de esta región y del final de los homins que no huyan de aquí.]
+			En la esquina suroeste del lago, los Kami descubren un pequeño túnel en el agua. Nada por el túnel y descubre qué es lo que se ha despertado. Luego advierte a los homins del final de esta región y del final de los homins que no huyan de aquí.]
 
 	( self.gender = female )
 		newbieland_gravestsin4_kami_kitins_f	[¡Homina debe demostrar su fe a Ma-Duk! Porque Kami teme que los actos de los Chlorogoos hayan maldecido a todos los homins.\n
@@ -45321,7 +45370,7 @@ NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 			Todo Atys está conectado, homina. El lago es alimentado por aguas subterráneas, sabes eso. ¿Pero sabes hacia dónde va el agua? \n
 			Los homins del lago infectados por el Goo, dejaron sus plantas y los rastros del Goo que contaminan el lago. Las aguas del lago no son estáticas, fluyen, muy rápido y profundamente, hacia el corazón de Atys a las Raíces Primarias. \n
 			En las profundidades de Atys, las cosas duermen, pero han sido despertadas por la corrupción y por el Goo llevado a ellos por el agua del lago. {break}Tu cuida de ti, Homina. \n
-			En la esquina sureste del lago, los Kami descubren un pequeño túnel en el agua. Nada por el túnel y descubre qué es lo que se ha despertado. Luego advierte a los homins del final de esta región y del final de los homins que no huyan de aquí.]
+			En la esquina suroeste del lago, los Kami descubren un pequeño túnel en el agua. Nada por el túnel y descubre qué es lo que se ha despertado. Luego advierte a los homins del final de esta región y del final de los homins que no huyan de aquí.]
 
 }
 
@@ -46780,10 +46829,10 @@ NO_TIME ()
 
 }
 
-// HASH_VALUE 4A566D7A49B4FD0A
+// HASH_VALUE 21E01F0365DA8870
 NPE_FIGHT_DOH ()
 {
-		npe_fight_doh	[Ve. No tengo dudas que ha ido demasiado rápido, pero los Karavan o los Kami te resucitarán... Lo espero.]
+		npe_fight_doh	[Ay. Seguramente me he pasado un poco. Bueno, los Karavan o los Kami te resucitarán... Eso espero.]
 
 }
 
@@ -46829,7 +46878,7 @@ NPE_FIGHT_I_LOSE_02 ()
 
 }
 
-// HASH_VALUE 464EE7B7C2BF0752
+// HASH_VALUE 41F8D078C61B0829
 NPE_FIGHT_I_LOSE_03 ()
 {
 		npe_fight_i_lose_03	[¡Hey! ¡Casi me matas! Detente, eres muy peligroso.]
@@ -47491,6 +47540,13 @@ OPS_HARVEST_MP_IN_PROGRESS_E (entity entity)
 
 }
 
+// HASH_VALUE 7A96CA7955F74662
+OPS_NOT_ENOUGHT_FACTION_POINTS ()
+{
+			[&CHK&No tienes suficientes puntos de facción para comprar esto.]
+
+}
+
 // HASH_VALUE 254E0565F9CE1042
 OPS_NOT_ENOUGHT_SEED ()
 {
@@ -47979,6 +48035,20 @@ OUTPOST_PLAYER_BANISHED_ATTACK ()
 OUTPOST_PLAYER_BANISHED_DEFENSE ()
 {
 			[&SYS&Has sido rechazado del lado de los defensores de este puesto de avanzada.]
+
+}
+
+// HASH_VALUE ED59AF0B37FE908A
+OUTPOST_SIDE_ATTACKER (outpost o)
+{
+			[&SYS&Estás del lado de los atacantes en la batalla por el puesto $o.name$.]
+
+}
+
+// HASH_VALUE EDE9DB0FB30D9C8A
+OUTPOST_SIDE_DEFENDER (outpost o)
+{
+			[&SYS&Estás del lado de los defensores en la batalla por el puesto $o.name$.]
 
 }
 
@@ -49319,6 +49389,13 @@ RING_ANI ()
 RING_ARI ()
 {
 			[Anillo de Canal Ari.]
+
+}
+
+// HASH_VALUE 6289C71A1744789F
+RING_CHANNEL (literal name)
+{
+			[Canal del Anillo $name$]
 
 }
 
@@ -57120,10 +57197,31 @@ TELL_PLAYER_AFK ( player p )
 
 }
 
-// HASH_VALUE B108E60E1ECBC9B4
-TELL_PLAYER_UNKNOWN ( literal name )
+// HASH_VALUE 8B6607A3C8105184
+TELL_PLAYER_UNKNOWN ()
 {
-			[&SYS&$name$ es desconocido o no está conectado. Tu mensaje no puede ser enviado.]
+			[&SYS&Este jugador es desconocido o no está conectado. Tu mensaje no puede ser enviado.]
+
+}
+
+// HASH_VALUE C9412FEC0A8D97AC
+CHAT_TOO_FAST ()
+{
+			[&SYS&Estás enviando mensajes demasiado rápido. Tu mensaje no ha sido enviado.]
+
+}
+
+// HASH_VALUE A30F12F62AF406CB
+BOTCHAT_TOO_FAR (bot b)
+{
+			[&CHK&Estás demasiado lejos de $b$.]
+
+}
+
+// HASH_VALUE 3018F350FA989387
+BOTCHAT_NOT_OFFERED (bot b)
+{
+			[&CHK&$b$ no ofrece este servicio.]
 
 }
 
@@ -64331,7 +64429,7 @@ TOO_ENCUMBERED ()
 
 }
 
-// HASH_VALUE 8255561F8ED51AA4
+// HASH_VALUE EBB4B6BEA190CE0B
 TOO_ENCUMBERED_FOR_EXCHANGE ()
 {
 			[&CHK&Estás demasiado sobrecargado para realizar este intercambio.]
@@ -74208,3 +74306,30 @@ zm80_reward ()
 
 }
 
+// HASH_VALUE 15488F88FAF8E654
+EGS_ACTION_BROKEN ()
+{
+			[&CHK&Esta acción está defectuosa en este servidor y no se puede usar.]
+
+}
+
+// HASH_VALUE 4AC574E49D11BD08
+EGS_ACTION_UNKNOWN_STANZA ()
+{
+			[&CHK&No conoces todas las estrofas de esta acción, no se puede usar.]
+
+}
+
+// HASH_VALUE 5B81C89EDE8AC8B7
+EGS_ACTION_INVALID ()
+{
+			[&CHK&Las estrofas de esta acción no forman una acción válida, no se puede usar. Edítala o elimínala.]
+
+}
+
+// HASH_VALUE D9DF69C88FC86480
+EGS_ENCHANTMENT_INVALID ()
+{
+			[&CHK&El encantamiento de este objeto no es una acción válida, no se puede usar.]
+
+}

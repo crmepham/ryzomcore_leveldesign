@@ -339,9 +339,34 @@ TELL_PLAYER_AFK( player p )
 	[&SYS&$p$ is "away from keybord".]
 }
 
-TELL_PLAYER_UNKNOWN( literal name )
+TELL_PLAYER_UNKNOWN()
 {
-	[&SYS&$name$ is unknown or not online. Your message cannot be delivered.]
+	[&SYS&This player is unknown or not online. Your message cannot be delivered.]
+}
+
+CHAT_TOO_FAST()
+{
+	[&SYS&You are sending messages too fast. Your message was not sent.]
+}
+
+BOTCHAT_TOO_FAR (bot b)
+{
+	[&CHK&You are too far away from $b$.]
+}
+
+BOTCHAT_NOT_OFFERED (bot b)
+{
+	[&CHK&$b$ does not offer this service.]
+}
+
+EXCHANGE_GIFT_NOT_NEEDED (bot b)
+{
+	[&CHK&$b$ does not need this anymore.]
+}
+
+MIS_OPTION_NOT_NOW (bot b)
+{
+	[&CHK&$b$ cannot help you with this now. Come back at another time.]
 }
 
 ////////////////////////////////////////////////////////////////////////////////////
@@ -433,6 +458,21 @@ CSR_HAS_MISSION ()
 CSR_BAD_MISSION ()
 {
 	[&CHK&<CSR COMMAND ERROR>The chosen mission is invalid.]
+}
+
+CSR_MISSION_MONITORED ()
+{
+	[&CHK&<CSR COMMAND ERROR>The missions of this player are already monitored.]
+}
+
+CSR_POS_FLAG_EXISTS ()
+{
+	[&CHK&<CSR COMMAND ERROR>This position flag already exists.]
+}
+
+CSR_POS_FLAG_NOT_EXISTS ()
+{
+	[&CHK&<CSR COMMAND ERROR>This position flag does not exist.]
 }
 
 CSR_BAD_RIGHTS()
@@ -609,6 +649,11 @@ EGS_USE_LAST_AMMO ()
 OPS_NOT_ENOUGHT_SEED ()
 {
 	[&CHK&You are not rich enough to buy this.]
+}
+
+OPS_NOT_ENOUGHT_FACTION_POINTS ()
+{
+	[&CHK&You do not have enough faction points to buy this.]
 }
 
 EGS_NOT_ENOUGHT_SP ()
@@ -977,6 +1022,10 @@ RING_TRE()
 {
 	[Ring Channel tre.]
 }
+RING_CHANNEL (literal name)
+{
+	[Ring Channel $name$]
+}
 YES()
 {
 	[Oui.]
@@ -1027,4 +1076,24 @@ WHO_CHANNEL_INTRO(literal name)
 	[&SYS&Characters in channel "$name$":]
 }
 
+
+EGS_ACTION_BROKEN ()
+{
+	[&CHK&This action is broken on this shard and cannot be used.]
+}
+
+EGS_ACTION_UNKNOWN_STANZA ()
+{
+	[&CHK&You do not know all the stanzas of this action, it cannot be used.]
+}
+
+EGS_ACTION_INVALID ()
+{
+	[&CHK&The stanzas of this action do not make a valid action, it cannot be used. Edit or delete it.]
+}
+
+EGS_ENCHANTMENT_INVALID ()
+{
+	[&CHK&The enchantment of this item is not a valid action, it cannot be used.]
+}
 

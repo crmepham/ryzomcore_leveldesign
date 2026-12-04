@@ -33,10 +33,10 @@ ALREADY_TELEPORTING ()
 
 }
 
-// HASH_VALUE 76604828FF938C16
+// HASH_VALUE 0A28B8E2FD3BDE27
 ALTAR_RESTRICTION ()
 {
-			[&SYS&Votre allégeance ou votre niveau de renommée ne vous permet pas d'avoir accès aux pactes de cet autel.]
+			[&CHK&Votre allégeance ou votre niveau de renommée ne vous permet pas d'avoir accès aux pactes de cet autel.]
 
 }
 
@@ -6870,6 +6870,13 @@ CSR_IS_UNROOTED_BY ( player p )
 
 }
 
+// HASH_VALUE B412C7989BE49CA8
+CSR_MISSION_MONITORED ()
+{
+			[&CHK&<CSR COMMAND ERROR>Les missions de ce joueur sont déjà contrôlées.]
+
+}
+
 // HASH_VALUE 83235F1E1F570FD6
 CSR_MUTE_ENDS ()
 {
@@ -6940,6 +6947,20 @@ CSR_OFFLINE_PLAYER (literal p)
 CSR_PENDING_CHARACTER_LOG ()
 {
 			[&SYS&<CSR COMMAND PENDING> Target not found, your command are fowarded to pending system for later execution when your target are login.]
+
+}
+
+// HASH_VALUE A13CB9B162561137
+CSR_POS_FLAG_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Ce marqueur de position existe déjà.]
+
+}
+
+// HASH_VALUE 118191BCD1961927
+CSR_POS_FLAG_NOT_EXISTS ()
+{
+			[&CHK&<CSR COMMAND ERROR>Ce marqueur de position n'existe pas.]
 
 }
 
@@ -8166,10 +8187,10 @@ CWMC01_STEP2_OVERLOAD ()
 
 }
 
-// HASH_VALUE 43BEC29BA9232E8C
-CWMC01_STEP3_OVERLOAD (bot chef)
+// HASH_VALUE 6FC66FFAE7361BC5
+CWMC01_STEP3_OVERLOAD (bot artisan)
 {
-		cwmc01_step3_overload	[Donner les bottes à $chef$]
+		cwmc01_step3_overload	[Donner les bottes à $artisan$]
 
 }
 
@@ -10876,6 +10897,13 @@ DUEL_TARGET_TEAM_ALREADY_IN_PVP (player p)
 
 }
 
+// HASH_VALUE 3A282DBB8BA71C79
+DUEL_TEAM_MEMBER_ALREADY_IN_PVP (player p)
+{
+			[&CHK&Vous ne pouvez pas lancer un défi car $p$, un membre de votre équipe, se bat déjà contre d'autres joueurs.]
+
+}
+
 // HASH_VALUE 782E8920AB97B8D2
 DUEL_TELEPORT ()
 {
@@ -12393,6 +12421,13 @@ EGS_CANT_EQUIP_ITEM_IS_TRIAL_PLAYER ()
 EGS_CANT_SELL_ANYTHING ()
 {
 			[&SYS&Je n'ai rien d'intéressant à vous vendre, revenez plus tard.]
+
+}
+
+// HASH_VALUE 8A3FB601B2451DBE
+EGS_CANT_TAKE_GUILD_MONEY_IS_TRIAL_PLAYER ()
+{
+			[&CHK&Vous ne pouvez pas prendre d'argent de l'inventaire de guilde car vous êtes en période d'essai. Vous devez mettre à niveau votre compte pour être en mesure de le faire.]
 
 }
 
@@ -19099,10 +19134,10 @@ EMOTE_WARY_TARGET (entity a, entity t)
 
 }
 
-// HASH_VALUE C8BD53182971719E
+// HASH_VALUE 50CB1117EB1BDE0D
 EMOTE_WAVE_NOBODY (entity a)
 {
-		emote_wave_nobody	[&EMT&$a$ essaie de lancer une ola. Tout le monde maintenant !]
+		emote_wave_nobody	[&EMT&$a$ salue de la main, sans s'adresser à personne en particulier.]
 
 }
 
@@ -27608,6 +27643,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE A1B73CC5BD3947D6
+EXCHANGE_GIFT_NOT_NEEDED (bot b)
+{
+			[&CHK&$b$ n'en a plus besoin.]
+
+}
+
 // HASH_VALUE FB4C1446D0C06A42
 EXCHANGE_INVITATION (player p)
 {
@@ -34233,7 +34275,7 @@ INSTRUCTOR_MIS_09_TITLE (bot giver)
 
 }
 
-// HASH_VALUE 56EC3B434025AFC2
+// HASH_VALUE E941237E82D87DA4
 INTERLOCUTOR_TOO_ENCUMBERED_FOR_EXCHANGE (player p)
 {
 			[&CHK&$p$ est trop encombré(e) pour faire cet échange.]
@@ -35828,7 +35870,7 @@ MAGIC_HEAL_FOCUS_TARGET (entity e, int i)
 // HASH_VALUE 45C80D68F2E0B3D1
 MAGIC_HEAL_FULL_SCORE_ACTOR (entity e, score s)
 {
-		magic_heal_full_score_actor	[&SYS&$e.da$ $e$ est maintenant au maximum $s$ et n'a plus besoin de sorts de guérison $s$.]
+		magic_heal_full_score_actor	[&SYS&$e.da$ $e$ a maintenant ses $s.points$ au maximum et n'a plus besoin de sorts de soin.]
 
 }
 
@@ -35838,7 +35880,7 @@ MAGIC_HEAL_FULL_SCORE_TARGET (score s)
 	(s.score_ID = hit_points)
 		magic_heal_full_score_target_hp	[&SYS&Vous êtes maintenant en pleine forme et n'avez plus besoin de soin.]
 
-		magic_heal_full_score_target	[&SYS&Vous êtes au maximum $s$.]
+		magic_heal_full_score_target	[&SYS&Vos $s.points$ sont au maximum.]
 
 }
 
@@ -45669,6 +45711,13 @@ MIS_LOOT_MP_4 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, in
 
 }
 
+// HASH_VALUE 8D126CB8F3CEFEE2
+MIS_OPTION_NOT_NOW (bot b)
+{
+			[&CHK&$b$ ne peut pas vous aider pour cela maintenant. Revenez à un autre moment.]
+
+}
+
 // HASH_VALUE F27B563FF2F14B35
 MIS_OUTSIDE (place p)
 {
@@ -47093,7 +47142,7 @@ NEWBIELAND_GRAVESTSIN4_CHIANG_KITINS ()
 
 }
 
-// HASH_VALUE 4F482A2470560D89
+// HASH_VALUE 9DA0DB2F150E34B4
 NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 {
 	( self.gender = male )
@@ -47109,7 +47158,7 @@ NEWBIELAND_GRAVESTSIN4_KAMI_KITINS ()
 			\n
 			Tout Atys est connecté, homin. Lac nourri par eau sous la terre, toi savoir ça. Mais tu sais où eau aller ?\n
 			Homins du lac infectés par Goo, ils ont laissé leur plantes et traces de Goo polluer lac. Eau du lac pas statique, elle coule, très loin et très profond dans coeur d'Atys dans Primes Racines.\n
-			Dans profondeurs Atys, des choses dorment, mais elles réveillées par corruption et Goo emenées chez eux par eau du lac.{break}Toi voir par toi même, homine.\n
+			Dans profondeurs Atys, des choses dorment, mais elles réveillées par corruption et Goo emmenées chez eux par eau du lac.{break}Toi voir par toi même, homine.\n
 			Dans coin sud ouest du lac, Kami découvert petit tunnel dans l'eau. Nage dans tunnel et découvre ce qui s'est réveillé. Après préviens homins de fin de cette région et de fin des homins qui ne s'enfuient pas d'ici]
 
 }
@@ -48534,10 +48583,10 @@ NO_TIME ()
 
 }
 
-// HASH_VALUE 4A566D7A49B4FD0A
+// HASH_VALUE 21E01F0365DA8870
 NPE_FIGHT_DOH ()
 {
-		npe_fight_doh	[Aie. J'y suis sans doute allé un peu fort. Bon, et bien la Karavan ou les Kamis te ressusciteront... J'espère.]
+		npe_fight_doh	[Aïe. J'y suis sans doute allé un peu fort. Bon, eh bien la Karavan ou les Kamis te ressusciteront... J'espère.]
 
 }
 
@@ -48583,7 +48632,7 @@ NPE_FIGHT_I_LOSE_02 ()
 
 }
 
-// HASH_VALUE 464EE7B7C2BF0752
+// HASH_VALUE 41F8D078C61B0829
 NPE_FIGHT_I_LOSE_03 ()
 {
 		npe_fight_i_lose_03	[Hey ! Tu as failli me tuer !? On arrête, tu es trop dangereux.]
@@ -49253,6 +49302,13 @@ OPS_HARVEST_MP_IN_PROGRESS_E (entity entity)
 
 }
 
+// HASH_VALUE 7A96CA7955F74662
+OPS_NOT_ENOUGHT_FACTION_POINTS ()
+{
+			[&CHK&Vous n'avez pas assez de points de faction pour acheter cela.]
+
+}
+
 // HASH_VALUE 254E0565F9CE1042
 OPS_NOT_ENOUGHT_SEED ()
 {
@@ -49741,6 +49797,20 @@ OUTPOST_PLAYER_BANISHED_ATTACK ()
 OUTPOST_PLAYER_BANISHED_DEFENSE ()
 {
 			[&SYS&Vous venez d'être banni de la défense de cet avant-poste.]
+
+}
+
+// HASH_VALUE ED59AF0B37FE908A
+OUTPOST_SIDE_ATTACKER (outpost o)
+{
+			[&SYS&Vous êtes du côté des attaquants dans la bataille pour l'avant-poste $o.name$.]
+
+}
+
+// HASH_VALUE EDE9DB0FB30D9C8A
+OUTPOST_SIDE_DEFENDER (outpost o)
+{
+			[&SYS&Vous êtes du côté des défenseurs dans la bataille pour l'avant-poste $o.name$.]
 
 }
 
@@ -51078,6 +51148,13 @@ RING_ANI ()
 RING_ARI ()
 {
 			[Canal Ring ari.]
+
+}
+
+// HASH_VALUE 6289C71A1744789F
+RING_CHANNEL (literal name)
+{
+			[Canal Ring $name$]
 
 }
 
@@ -59037,10 +59114,31 @@ TELL_PLAYER_AFK ( player p )
 
 }
 
-// HASH_VALUE B108E60E1ECBC9B4
-TELL_PLAYER_UNKNOWN ( literal name )
+// HASH_VALUE 8B6607A3C8105184
+TELL_PLAYER_UNKNOWN ()
 {
-			[&SYS&$name$ est inconnu(e) ou déconnecté(e). Votre message ne peut pas être envoyé.]
+			[&SYS&Ce joueur est inconnu ou déconnecté. Votre message ne peut pas être envoyé.]
+
+}
+
+// HASH_VALUE C9412FEC0A8D97AC
+CHAT_TOO_FAST ()
+{
+			[&SYS&Vous envoyez des messages trop rapidement. Votre message n'a pas été envoyé.]
+
+}
+
+// HASH_VALUE A30F12F62AF406CB
+BOTCHAT_TOO_FAR (bot b)
+{
+			[&CHK&Vous êtes trop loin de $b$.]
+
+}
+
+// HASH_VALUE 3018F350FA989387
+BOTCHAT_NOT_OFFERED (bot b)
+{
+			[&CHK&$b$ ne propose pas ce service.]
 
 }
 
@@ -66124,7 +66222,7 @@ TOO_ENCUMBERED ()
 
 }
 
-// HASH_VALUE 8255561F8ED51AA4
+// HASH_VALUE EBB4B6BEA190CE0B
 TOO_ENCUMBERED_FOR_EXCHANGE ()
 {
 			[&CHK&Vous êtes trop encombré(e) pour faire cet échange.]
@@ -76126,3 +76224,30 @@ zm80_reward ()
 
 }
 
+// HASH_VALUE 15488F88FAF8E654
+EGS_ACTION_BROKEN ()
+{
+			[&CHK&Cette action est défectueuse sur ce serveur et ne peut pas être utilisée.]
+
+}
+
+// HASH_VALUE 4AC574E49D11BD08
+EGS_ACTION_UNKNOWN_STANZA ()
+{
+			[&CHK&Vous ne connaissez pas toutes les formules de cette action, elle ne peut pas être utilisée.]
+
+}
+
+// HASH_VALUE 5B81C89EDE8AC8B7
+EGS_ACTION_INVALID ()
+{
+			[&CHK&Les formules de cette action ne forment pas une action valide, elle ne peut pas être utilisée. Modifiez-la ou supprimez-la.]
+
+}
+
+// HASH_VALUE D9DF69C88FC86480
+EGS_ENCHANTMENT_INVALID ()
+{
+			[&CHK&L'enchantement de cet objet n'est pas une action valide, il ne peut pas être utilisé.]
+
+}
