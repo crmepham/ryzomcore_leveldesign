@@ -74168,20 +74168,9 @@ TELEPORTER_FAME_TOO_LOW ()
 
 }
 
-TELEPORTER_TICKET_ALREADY_OWNED ()
-{
-			[&CHK&You already own this teleport ticket.]
-
-}
 
 TELEPORTER_TICKETS_GIVEN (int n)
 {
-			[&SYS&You received $n$ teleport ticket(s) for the teleporters you had learned. A ticket is permanent and stays in your bag; each use costs its price.]
-
-}
-
-TELEPORTER_TICKETS_REFUNDED (int n, money m)
-{
-			[&SYS&You held more teleport tickets than needed (one per destination). The extra $n$ ticket(s) were removed and you were refunded $m$ dappers.]
+			[&SYS&You received $n$ teleport ticket(s) for the teleporters you had learned.]
 
 }
