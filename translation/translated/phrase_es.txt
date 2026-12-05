@@ -74333,3 +74333,39 @@ EGS_ENCHANTMENT_INVALID ()
 			[&CHK&El encantamiento de este objeto no es una acción válida, no se puede usar.]
 
 }
+
+TELEPORTER_ACQUIRED (item i)
+{
+			[&SYS&Has aprendido el teletransportador $i$. Ahora puedes teletransportarte allí desde cualquier teletransportador que conozcas.]
+
+}
+
+TELEPORTER_ALREADY_KNOWN (item i)
+{
+			[&SYS&Ya conoces el teletransportador $i$. El pacto se ha consumido.]
+
+}
+
+TELEPORTER_TICKETS_CONVERTED (int n)
+{
+			[&SYS&Tus $n$ pactos de teletransporte se han convertido en teletransportadores que puedes usar desde cualquier altar de teletransporte que conozcas.]
+
+}
+
+TELEPORTER_NOT_ENOUGH_MONEY (money m)
+{
+			[&CHK&Necesitas $m$ dappers para usar este teletransportador.]
+
+}
+
+TELEPORTER_FAME_TOO_LOW ()
+{
+			[&CHK&Tu lealtad o tu fama no son suficientes para usar este altar de teletransporte.]
+
+}
+
+TELEPORTER_UNKNOWN ()
+{
+			[&CHK&No conoces este destino, o estás demasiado lejos de un altar de teletransporte que conozcas.]
+
+}

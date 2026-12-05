@@ -76251,3 +76251,39 @@ EGS_ENCHANTMENT_INVALID ()
 			[&CHK&L'enchantement de cet objet n'est pas une action valide, il ne peut pas être utilisé.]
 
 }
+
+TELEPORTER_ACQUIRED (item i)
+{
+			[&SYS&Vous avez appris le téléporteur $i$. Vous pouvez désormais vous y téléporter depuis n'importe quel téléporteur que vous connaissez.]
+
+}
+
+TELEPORTER_ALREADY_KNOWN (item i)
+{
+			[&SYS&Vous connaissez déjà le téléporteur $i$. Le pacte est consommé.]
+
+}
+
+TELEPORTER_TICKETS_CONVERTED (int n)
+{
+			[&SYS&Vos $n$ pactes de téléportation sont devenus des téléporteurs utilisables depuis n'importe quel autel de téléportation que vous connaissez.]
+
+}
+
+TELEPORTER_NOT_ENOUGH_MONEY (money m)
+{
+			[&CHK&Il vous faut $m$ dappers pour utiliser ce téléporteur.]
+
+}
+
+TELEPORTER_FAME_TOO_LOW ()
+{
+			[&CHK&Votre allégeance ou votre renommée n'est pas assez élevée pour utiliser cet autel de téléportation.]
+
+}
+
+TELEPORTER_UNKNOWN ()
+{
+			[&CHK&Vous ne connaissez pas cette destination, ou vous êtes trop loin d'un autel de téléportation que vous connaissez.]
+
+}
