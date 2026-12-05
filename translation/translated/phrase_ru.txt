@@ -78295,1386 +78295,1386 @@ TELEPORTER_TICKETS_GIVEN (int n)
 // HASH_VALUE 0000000000000000
 R_02_08_MIS_TITLE (bot giver)
 {
-		r_02_08_mis_title	[La tradition de l'échange]
+		r_02_08_mis_title	[Традиция обмена]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_MIS_DESC (bot giver)
 {
-		r_02_08_mis_desc	[Créer des armes et assurer un échange rituel entre deux tribus]
+		r_02_08_mis_desc	[Изготовить оружие и провести ритуальный обмен между двумя племенами]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_LDC_INTRO (bot chef_tutors, place lieu_havenpurity, faction tribu_tutors)
 {
-		r_02_08_p_ldc_intro	[Bonjour à vous. Vous allez nous servir d'ambassadeur et honorer l'une de nos plus anciennes traditions. Les tribus les plus proches de notre peuple ont pour coutume de s'échanger des objets d'artisanat provenant de leurs régions respectives. Bien que ces échanges ne nous concernent pas directement, nous souhaitons y participer à notre façon. Ainsi nous entretenons les bons rapports qui nous unissent à ces tribus.{break}Je vous propose donc de partir sur le champs et d'aller trouver $chef_tutors$, le chef de la tribu des $tribu_tutors.member$, dans la région de $lieu_havenpurity$. Si vous menez cette mission à bien, je vous récompenserai en vous apprenant à forger une mace spéciale.]
+		r_02_08_p_ldc_intro	[Приветствую тебя. Ты будешь нашим послом и поможешь нам почтить одну из самых древних традиций. У племен, ближайших к нашему народу, принято обмениваться изделиями ремесленников из своих областей. Хотя этот обмен нас напрямую не касается, мы хотим участвовать в нем по-своему. Так мы поддерживаем добрые отношения с этими племенами.{break}Поэтому предлагаю тебе немедленно отправиться в область $lieu_havenpurity$ и найти там $chef_tutors$, вождя племени $tribu_tutors.member$. Если ты успешно выполнишь это поручение, я вознагражу тебя и научу ковать особую булаву.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_T2_PARLER_CHEF_TUTORS (bot chef_tutors, bot givervar)
 {
-		r_02_08_p_t2_parler_chef_tutors	[Bonjour, $givervar$ m'envoie]
+		r_02_08_p_t2_parler_chef_tutors	[Приветствую. Меня прислал $givervar$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_BC_PARLER_CHEF_TUTORS (bot chef_sacredsap, faction faction, place lieu_fleetinggarden, faction tribu_sacredsap)
 {
-		r_02_08_p_bc_parler_chef_tutors	[Bien, j'apprécie cette contribution. Nous voulons échanger avec la tribu des $tribu_sacredsap.member$ des armes, plus précisément des masses d'arme.{break}Mais si les $faction.member$ veulent vraiment participer à cet échange, alors vous aller aussi nous servir d'artisan. Si cette tâche ne vous convient pas, nous perdons notre temps et je ne vous retiens pas plus longtemps.{break}Sinon, votre mission est simple : créez une dizaine de masses $faction$ et portez les à $chef_sacredsap$, le chef de la tribu des $tribu_sacredsap.member$. Vous les trouverez sur le continent Matis, dans la région de $lieu_fleetinggarden$. Vous pouvez disposer.]
+		r_02_08_p_bc_parler_chef_tutors	[Хорошо, я ценю твой вклад. Мы хотим обменяться оружием, а точнее булавами, с племенем $tribu_sacredsap.member$.{break}Но если $faction.member$ действительно хотят участвовать в этом обмене, тебе придется поработать и ремесленником. Если эта задача тебе не по душе, мы зря теряем время, и я тебя больше не задерживаю.{break}Если же согласен, то задание простое: изготовь около десяти булав $faction$ и отнеси их $chef_sacredsap$, вождю племени $tribu_sacredsap.member$. Ты найдешь его на континенте Матисов, в области $lieu_fleetinggarden$. Можешь идти.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_BC_PARLER_CHEF_SACREDSAP (bot chef_tutors, faction tribu_tutors)
 {
-		r_02_08_p_bc_parler_chef_sacredsap	[Vous pourrez remercier $chef_tutors$ pour ce présent. Puisque vous vous êtes proposé pour effectuer cet échange rituel, vous n'avez plus qu'à leur rendre la pareil en créant une dizaine de masses d'arme Matis et en les ramenant à $chef_tutors$, chef de la tribu des $tribu_tutors.member$, avec nos plus humbles remerciements. Bon courage.]
+		r_02_08_p_bc_parler_chef_sacredsap	[Можешь поблагодарить $chef_tutors$ за этот дар. Раз ты вызвался провести этот ритуальный обмен, тебе остается лишь ответить тем же: изготовить около десяти булав Матисов и отнести их $chef_tutors$, вождю племени $tribu_tutors.member$, с нашей глубочайшей благодарностью. Удачи.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_BC_PARLER_CHEF_TUTORS_2 (bot givervar)
 {
-		r_02_08_p_bc_parler_chef_tutors_2	[Je dois admettre que vous avez honoré votre mission de manière louable. Veuillez accépter mes remerciements et les transmettre à $givervar$. Bonne route.]
+		r_02_08_p_bc_parler_chef_tutors_2	[Должен признать, ты выполнил задание достойно. Прими мою благодарность и передай ее $givervar$. Доброго пути.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_T2_DEBRIEF (bot givervar)
 {
-		r_02_08_p_t2_debrief	[Ma mission est terminée]
+		r_02_08_p_t2_debrief	[Мое задание выполнено.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_08_P_BC_DEBRIEF ()
 {
-		r_02_08_p_bc_debrief	[Parfait, vous avez fait du bon travail. Voici votre réompense.]
+		r_02_08_p_bc_debrief	[Отлично, ты хорошо потрудился. Вот твоя награда.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_MIS_TITLE (bot giver)
 {
-		r_02_12_mis_title	[La grande traversée]
+		r_02_12_mis_title	[Великий переход]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_MIS_DESC (bot giver)
 {
-		r_02_12_mis_desc	[Faire un pèlerinage de Pyr à Zora en traversant les Primes Racines]
+		r_02_12_mis_desc	[Совершить паломничество из Пира в Зору через Изначальные Корни]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_LDC_INTRO (bot lesage_pyr, bot lesage_zora)
 {
-		r_02_12_p_ldc_intro	[Bonjour aventurier. Il est grand temps pour vous de nous prouver votre valeur. Pour cela vous allez devoir effectuer un pèlerinage.{break}Vous partirez de la ville de Pyr ou $lesage_pyr$ le sage vous remettra un parchemin à destination de son homologue de Zora. Vous devrez alors faire la grande traversée jusqu'à la ville de Zora sur le continent Zorai. Une fois là bas, $lesage_zora$ le sage vous remettra un présent que vous devrez rapporter à son homologue de la ville de Pyr.{break}Dans un sens aussi bien que dans l'autre, vous ne devrez pas utiliser de téléports et serez obligé, pour rallier ces deux points, d'emprunter la Route du Gouffre.{break}Si vous réussissez, je vous apprendrai à forger une hache spéciale... bon courage.]
+		r_02_12_p_ldc_intro	[Приветствую, искатель приключений. Тебе давно пора доказать нам, чего ты стоишь. Для этого тебе предстоит совершить паломничество.{break}Ты отправишься из города Пир, где мудрец $lesage_pyr$ вручит тебе свиток для своего собрата в Зоре. Затем тебе нужно будет совершить великий переход в город Зора на континенте Зораи. Там мудрец $lesage_zora$ вручит тебе дар, который ты должен принести его собрату в городе Пир.{break}Ни туда, ни обратно ты не должен пользоваться телепортами: чтобы добраться из одного города в другой, тебе придется пройти по Route du Gouffre.{break}Если ты справишься, я научу тебя ковать особый топор... Удачи.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_T2_SAGE_PYR (bot lesage_pyr)
 {
-		r_02_12_p_t2_sage_pyr	[Bonjour, je viens pour le pèlerinage]
+		r_02_12_p_t2_sage_pyr	[Приветствую, я пришел ради паломничества.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_BC_SAGE_PYR (bot givervar, bot lesage_zora)
 {
-		r_02_12_p_bc_sage_pyr	[Bonjour. J'imagine que $givervar$ a dû vous présenter les conditions de votre pèlerinage. Je n'ai donc rien à ajouté, sinon vous remettre cette lettre à destination de $lesage_zora$, le sage de Zora.{break}Je vous souhaite bonne route.]
+		r_02_12_p_bc_sage_pyr	[Приветствую. Полагаю, $givervar$ объяснил тебе условия паломничества. Мне нечего добавить, кроме как передать тебе это письмо для $lesage_zora$, мудреца Зоры.{break}Доброго тебе пути.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_BC_SAGE_ZORA (bot lesage_pyr)
 {
-		r_02_12_p_bc_sage_zora	[Je vous salue. J'espère que vous avez fait bonne route. Prenez cette hache que vous remettrez à $lesage_pyr$, le sage de Pyr, ainsi que mes amitiés.{break}Bon retour.]
+		r_02_12_p_bc_sage_zora	[Приветствую тебя. Надеюсь, путь был легким. Возьми этот топор и передай его $lesage_pyr$, мудрецу Пира, вместе с моими наилучшими пожеланиями.{break}Счастливого возвращения.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_BC_SAGE_PYR_RETOUR (bot givervar)
 {
-		r_02_12_p_bc_sage_pyr_retour	[Parfait. Vous avez accompli ce pèlerinage comme il le fallait. Mes félicitations. Vous pouvez retourner voir $givervar$, il vous récompensera.]
+		r_02_12_p_bc_sage_pyr_retour	[Отлично. Ты совершил это паломничество, как подобает. Поздравляю. Можешь вернуться к $givervar$, он тебя наградит.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_T2_DEBRIEF (bot givervar)
 {
-		r_02_12_p_t2_debrief	[J'ai effectué mon pèlerinage comme vous me l'aviez demandé.]
+		r_02_12_p_t2_debrief	[Я совершил паломничество, как ты просил.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_02_12_P_BC_DEBRIF ()
 {
-		r_02_12_p_bc_debrif	[Très bien, vous etes bien courageux. Voici comme convenu votre récompense.]
+		r_02_12_p_bc_debrif	[Очень хорошо, ты весьма отважен. Вот твоя награда, как и было условлено.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_MIS_TITLE (bot giver)
 {
-		r_03_02_mis_title	[Le rite d'acceptation]
+		r_03_02_mis_title	[Обряд принятия]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_MIS_DESC (bot giver)
 {
-		r_03_02_mis_desc	[La tribu des Antekamis n'aime pas les intrus mais si vous vous montrez digne, peut-être vous accepteront-ils.]
+		r_03_02_mis_desc	[Племя антекамов не любит чужаков, но если ты проявишь себя достойным, возможно, они тебя примут.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_INTRO ()
 {
-		r_03_02_p_dc_intro	[Hein ? Quoi ? Qui es-tu ? Et que fais-tu là ? Tu n'as personne d'autre à déranger ?]
+		r_03_02_p_dc_intro	[А? Что? Кто ты такой? И что ты тут делаешь? Больше некого беспокоить?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_1 ()
 {
-		r_03_02_p_da_intro_1	[C'est plutôt moi qui devrais vous demander si vous n'avez personne d'autre à déranger !]
+		r_03_02_p_da_intro_1	[Скорее уж мне надо спросить, не нашлось ли у вас кого-нибудь другого, чтобы побеспокоить!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_2 ()
 {
-		r_03_02_p_da_intro_2	[J'aimerais en apprendre plus sur votre tribu.]
+		r_03_02_p_da_intro_2	[Я хотел бы побольше узнать о вашем племени.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_INTRO_1 (bot welcomer)
 {
-		r_03_02_p_bc_intro_1	[Haha, tu me plais, toi ! Tu as l'air d'un homin déçu de la civilisation. Comme beaucoup d'autres ici-même. Si ça te dit, j'ai quelques épreuves à te faire passer qui devraient te plaire. Tu devras aller plusieurs membres de notre tribu qui te demanderont une première tâche avant de te défier dans un concours d'insultes. Maintenant va voir $welcomer$.]
+		r_03_02_p_bc_intro_1	[Ха-ха, ты мне нравишься! Похоже, ты хомин, разочаровавшийся в цивилизации. Как и многие другие здесь. Если хочешь, у меня есть для тебя несколько испытаний, которые тебе придутся по душе. Тебе нужно будет обойти нескольких членов нашего племени: каждый даст тебе первое задание, а затем вызовет тебя на состязание в оскорблениях. А теперь иди к $welcomer$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_INTRO_2 ()
 {
-		r_03_02_p_dc_intro_2	[Au moins on peut dire que tu es direct, toi. Mais on n'apprend pas comme ça le savoir de notre tribu. Qu'est-ce qui me dit que je pourrais te faire confiance jeune insouciant ?]
+		r_03_02_p_dc_intro_2	[По крайней мере, ты прямолинеен. Но знания нашего племени так не получают. Откуда мне знать, что тебе можно доверять, беспечный юнец?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_2_1 ()
 {
-		r_03_02_p_da_intro_2_1	[Vous pourriez me faire passer des épreuves.]
+		r_03_02_p_da_intro_2_1	[Вы могли бы подвергнуть меня испытаниям.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_2_2 ()
 {
-		r_03_02_p_da_intro_2_2	[Faites-moi confiance et vous ne le regretterez pas.]
+		r_03_02_p_da_intro_2_2	[Доверьтесь мне, и вы не пожалеете.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_INTRO_2_1 ()
 {
-		r_03_02_p_dc_intro_2_1	[Oui, pourquoi pas. Il est vrai que nous faisons parfois passer des épreuves à certains homins. Mais je te préviens, ce ne seront pas des épreuves ordinaires.]
+		r_03_02_p_dc_intro_2_1	[Что ж, почему бы и нет. Действительно, иногда мы подвергаем некоторых хоминов испытаниям. Но предупреждаю: они будут необычными.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_2_1_1 ()
 {
-		r_03_02_p_da_intro_2_1_1	[Je suis prêt à passer toutes les épreuves que vous avez.]
+		r_03_02_p_da_intro_2_1_1	[Я готов пройти любые ваши испытания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_INTRO_2_1_2 ()
 {
-		r_03_02_p_da_intro_2_1_2	[Quelles sont ces épreuves ?]
+		r_03_02_p_da_intro_2_1_2	[Что это за испытания?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_INTRO_2_1_1 (bot welcomer)
 {
-		r_03_02_p_bc_intro_2_1_1	[Alors va voir $welcomer$.]
+		r_03_02_p_bc_intro_2_1_1	[Тогда иди к $welcomer$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_INTRO_2_1_2 (bot welcomer)
 {
-		r_03_02_p_bc_intro_2_1_2	[Tu devras aller plusieurs membres de notre tribu qui te demanderont une première tâche avant de te défier dans un concours d'insultes. Maintenant va voir $welcomer$.]
+		r_03_02_p_bc_intro_2_1_2	[Тебе нужно будет обойти нескольких членов нашего племени: каждый даст тебе первое задание, а затем вызовет тебя на состязание в оскорблениях. А теперь иди к $welcomer$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_INTRO_2_2 (bot welcomer)
 {
-		r_03_02_p_bc_intro_2_2	[Ahah ! Je ne fais pas confiance aussi facilement. Tu vas plutôt aller relever une série d'épreuves. Commence par aller voir $welcomer$.]
+		r_03_02_p_bc_intro_2_2	[Ха-ха! Я не доверяю так легко. Тебе придется пройти череду испытаний. Начни с визита к $welcomer$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_WELCOMER_1 (bot welcomer, bot givervar)
 {
-		r_03_02_m_t2_welcomer_1	[$givervar$ m'envoit.]
+		r_03_02_m_t2_welcomer_1	[Меня прислал $givervar$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_WELCOMER_1 (creature_model creature_1)
 {
-		r_03_02_p_bc_welcomer_1	[Bonjour, homin. C'est donc le chef qui t'envoie à moi. Bon alors va tuer $creature_1.ia$ $creature_1$ et reviens me voir quand tu seras prêt.]
+		r_03_02_p_bc_welcomer_1	[Здравствуй, хомин. Значит, вождь послал тебя ко мне. Что ж, убей $creature_1.ia$ $creature_1$ и возвращайся, когда будешь готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_WELCOMER_2 (bot welcomer)
 {
-		r_03_02_m_t2_welcomer_2	[Je suis prêt.]
+		r_03_02_m_t2_welcomer_2	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_WELCOMER_1 ()
 {
-		r_03_02_p_dc_welcomer_1	[Bien, je vais pouvoir te tester maintenant au concours d'insultes. {break} Tu te bats encore plus mal que ma petite soeur.]
+		r_03_02_p_dc_welcomer_1	[Хорошо, теперь я могу проверить тебя в состязании в оскорблениях. {break} Ты дерешься хуже моей младшей сестренки.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_1 ()
 {
-		r_03_02_p_da_welcomer_1_1	[Sûrement pas !]
+		r_03_02_p_da_welcomer_1_1	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2 ()
 {
-		r_03_02_p_da_welcomer_1_2	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_welcomer_1_2	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_3 ()
 {
-		r_03_02_p_da_welcomer_1_3	[C'est parce que tu venais de l'embrasser ?]
+		r_03_02_p_da_welcomer_1_3	[Это потому, что ты только что ее поцеловал?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_4 ()
 {
-		r_03_02_p_da_welcomer_1_4	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_welcomer_1_4	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_5 ()
 {
-		r_03_02_p_da_welcomer_1_5	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_welcomer_1_5	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_6 ()
 {
-		r_03_02_p_da_welcomer_1_6	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_welcomer_1_6	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_7 ()
 {
-		r_03_02_p_da_welcomer_1_7	[Mais pas autant qu'un Mektoub.]
+		r_03_02_p_da_welcomer_1_7	[Но не настолько, как Мектуб.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_8 ()
 {
-		r_03_02_p_da_welcomer_1_8	[Avec toi, elle s'est rendue compte que ça ne servait à rien.]
+		r_03_02_p_da_welcomer_1_8	[С тобой она поняла, что это бесполезно.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_FAILURE ()
 {
-		r_03_02_p_bc_failure	[Quel échec lamentable ! Tu n'es même pas capable de relever un petit duel d'insultes.]
+		r_03_02_p_bc_failure	[Какой жалкий провал! Ты не способен даже на маленькую перепалку.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_WELCOMER_1_2 ()
 {
-		r_03_02_p_dc_welcomer_1_2	[Arrête de bafouiller, on ne comprend pas ce que tu dis.]
+		r_03_02_p_dc_welcomer_1_2	[Хватит бормотать, не разобрать, что ты говоришь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_1 ()
 {
-		r_03_02_p_da_welcomer_1_2_1	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_welcomer_1_2_1	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_2 ()
 {
-		r_03_02_p_da_welcomer_1_2_2	[Sûrement pas !]
+		r_03_02_p_da_welcomer_1_2_2	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3 ()
 {
-		r_03_02_p_da_welcomer_1_2_3	[Dommage que tu ne puisses pas voir l'état de tes oreilles.]
+		r_03_02_p_da_welcomer_1_2_3	[Жаль, что ты не видишь, в каком состоянии твои уши.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_4 ()
 {
-		r_03_02_p_da_welcomer_1_2_4	[Et alors ?]
+		r_03_02_p_da_welcomer_1_2_4	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_5 ()
 {
-		r_03_02_p_da_welcomer_1_2_5	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_welcomer_1_2_5	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_6 ()
 {
-		r_03_02_p_da_welcomer_1_2_6	[Et cette mare à tes pieds, c'est quoi ?]
+		r_03_02_p_da_welcomer_1_2_6	[А что это за лужа у твоих ног?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_7 ()
 {
-		r_03_02_p_da_welcomer_1_2_7	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_welcomer_1_2_7	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_8 ()
 {
-		r_03_02_p_da_welcomer_1_2_8	[Bizarrement ça ne m'arrive que lorsque tu es avec moi.]
+		r_03_02_p_da_welcomer_1_2_8	[Странно, но со мной такое бывает, только когда ты рядом.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_WELCOMER_1_2_3 ()
 {
-		r_03_02_p_dc_welcomer_1_2_3	[Même les yubos se marrent en te voyant.]
+		r_03_02_p_dc_welcomer_1_2_3	[Даже юбо хохочут, когда видят тебя.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_1 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_1	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_welcomer_1_2_3_1	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_2 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_2	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_welcomer_1_2_3_2	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_3 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_3	[Et alors ?]
+		r_03_02_p_da_welcomer_1_2_3_3	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_4 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_4	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_welcomer_1_2_3_4	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_5 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_5	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_welcomer_1_2_3_5	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_6 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_6	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_welcomer_1_2_3_6	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_7 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_7	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_welcomer_1_2_3_7	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_WELCOMER_1_2_3_8 ()
 {
-		r_03_02_p_da_welcomer_1_2_3_8	[Bizarrement ça ne m'arrive que lorsque tu es avec moi.]
+		r_03_02_p_da_welcomer_1_2_3_8	[Странно, но со мной такое бывает, только когда ты рядом.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_WELCOMER_END (bot foreman)
 {
-		r_03_02_p_bc_welcomer_end	[Je dois avouer que tu me surprends, tu connais les insultes. tu es donc digne d'aller voir $foreman$.]
+		r_03_02_p_bc_welcomer_end	[Должен признать, ты меня удивил: ты знаешь толк в оскорблениях. Значит, ты достоин пойти к $foreman$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_FOREMAN_1 (bot foreman, bot welcomer)
 {
-		r_03_02_m_t2_foreman_1	[$welcomer$ m'envoit.]
+		r_03_02_m_t2_foreman_1	[Меня прислал $welcomer$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_FOREMAN_1 (creature_model creature_3)
 {
-		r_03_02_p_bc_foreman_1	[Tiens ça faisait un moment que je n'avais pas eu quelqu'un pour goûter à mes insultes en duel. Aller, va me tuer $creature_3.ia$ $creature_3$ et on dira que tu seras presque prêt.]
+		r_03_02_p_bc_foreman_1	[Надо же, давненько у меня не было желающих отведать моих оскорблений в поединке. Ну, давай, убей мне $creature_3.ia$ $creature_3$, и тогда скажем, что ты почти готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_FOREMAN_2 (bot foreman)
 {
-		r_03_02_m_t2_foreman_2	[Je suis prêt.]
+		r_03_02_m_t2_foreman_2	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_FOREMAN_1 ()
 {
-		r_03_02_p_dc_foreman_1	[De toute façon tu ne tiendras pas deux secondes contre moi, comme le dernier à y être passé avant toi. {break} Ce n'est pas en tremblant ainsi que tu feras peur à un kitin.]
+		r_03_02_p_dc_foreman_1	[Все равно ты и двух секунд против меня не продержишься, как и последний, кто пытался до тебя. {break} От такой дрожи китин не испугается.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_1 ()
 {
-		r_03_02_p_da_foreman_1_1	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_foreman_1_1	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_2 ()
 {
-		r_03_02_p_da_foreman_1_2	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_foreman_1_2	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_3 ()
 {
-		r_03_02_p_da_foreman_1_3	[Mais pas autant qu'un Mektoub.]
+		r_03_02_p_da_foreman_1_3	[Но не настолько, как Мектуб.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_4 ()
 {
-		r_03_02_p_da_foreman_1_4	[Un jour je t'apprendrais à lancer des sorts de cette puissance.]
+		r_03_02_p_da_foreman_1_4	[Когда-нибудь я научу тебя творить такие мощные заклинания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_5 ()
 {
-		r_03_02_p_da_foreman_1_5	[Et alors ?]
+		r_03_02_p_da_foreman_1_5	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_6 ()
 {
-		r_03_02_p_da_foreman_1_6	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_foreman_1_6	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7 ()
 {
-		r_03_02_p_da_foreman_1_7	[Arrête d'entrechoquer tes genoux, je n'entends pas ce que tu dis.]
+		r_03_02_p_da_foreman_1_7	[Перестань стучать коленками, я не слышу, что ты говоришь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_8 ()
 {
-		r_03_02_p_da_foreman_1_8	[Et cette mare à tes pieds, c'est quoi ?]
+		r_03_02_p_da_foreman_1_8	[А что это за лужа у твоих ног?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_FOREMAN_1_7 ()
 {
-		r_03_02_p_dc_foreman_1_7	[Jena n'a pas béni ta naissance.]
+		r_03_02_p_dc_foreman_1_7	[Йена не благословила твое рождение.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_1 ()
 {
-		r_03_02_p_da_foreman_1_7_1	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_foreman_1_7_1	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_2 ()
 {
-		r_03_02_p_da_foreman_1_7_2	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_foreman_1_7_2	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3 ()
 {
-		r_03_02_p_da_foreman_1_7_3	[Avec toi, elle s'est rendue compte que ça ne servait à rien.]
+		r_03_02_p_da_foreman_1_7_3	[С тобой она поняла, что это бесполезно.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_4 ()
 {
-		r_03_02_p_da_foreman_1_7_4	[Qui voudrait d'un esclave impossible à asservir ?]
+		r_03_02_p_da_foreman_1_7_4	[Кому нужен раб, которого невозможно поработить?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_5 ()
 {
-		r_03_02_p_da_foreman_1_7_5	[C'est parce que tu venais de l'embrasser ?]
+		r_03_02_p_da_foreman_1_7_5	[Это потому, что ты только что ее поцеловал?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_6 ()
 {
-		r_03_02_p_da_foreman_1_7_6	[Et alors ?]
+		r_03_02_p_da_foreman_1_7_6	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_7 ()
 {
-		r_03_02_p_da_foreman_1_7_7	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_foreman_1_7_7	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_8 ()
 {
-		r_03_02_p_da_foreman_1_7_8	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_foreman_1_7_8	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_FOREMAN_1_7_3 ()
 {
-		r_03_02_p_dc_foreman_1_7_3	[La dernière fois que tu as sauté dans un lac, tu l'as vidé.]
+		r_03_02_p_dc_foreman_1_7_3	[В последний раз, когда ты прыгнул в озеро, ты его осушил.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_1 ()
 {
-		r_03_02_p_da_foreman_1_7_3_1	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_foreman_1_7_3_1	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_2 ()
 {
-		r_03_02_p_da_foreman_1_7_3_2	[Sûrement pas !]
+		r_03_02_p_da_foreman_1_7_3_2	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_3 ()
 {
-		r_03_02_p_da_foreman_1_7_3_3	[Tu n'avais qu'à éviter de sauter avec moi.]
+		r_03_02_p_da_foreman_1_7_3_3	[Не надо было прыгать вместе со мной.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_4 ()
 {
-		r_03_02_p_da_foreman_1_7_3_4	[J'essaye de nettoyer ta puanteur.]
+		r_03_02_p_da_foreman_1_7_3_4	[Я пытаюсь смыть твою вонь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_5 ()
 {
-		r_03_02_p_da_foreman_1_7_3_5	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_foreman_1_7_3_5	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_6 ()
 {
-		r_03_02_p_da_foreman_1_7_3_6	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_foreman_1_7_3_6	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_7 ()
 {
-		r_03_02_p_da_foreman_1_7_3_7	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_foreman_1_7_3_7	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_FOREMAN_1_7_3_8 ()
 {
-		r_03_02_p_da_foreman_1_7_3_8	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_foreman_1_7_3_8	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_FOREMAN_END (bot supplier)
 {
-		r_03_02_p_bc_foreman_end	[Je n'arrive pas à croire qu'un homin comme toi a pu contrer mes insultes. Pars de ma vue et va voir $supplier$.]
+		r_03_02_p_bc_foreman_end	[Не могу поверить, что хомин вроде тебя сумел отразить мои оскорбления. Убирайся с глаз моих и ступай к $supplier$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_SUPPLIER_1 (bot supplier, bot foreman)
 {
-		r_03_02_m_t2_supplier_1	[$foreman$ m'envoit.]
+		r_03_02_m_t2_supplier_1	[Меня прислал $foreman$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_SUPPLIER_1 (creature_model creature_4)
 {
-		r_03_02_p_bc_supplier_1	[Pourquoi est-ce qu'on m'envoie toujours des homins dans ton genre ? Enfin bon tant pis, va chercher $creature_4.ia$ $creature_4$ et essaye de mourir, ça m'évitera d'avoir à te gratifier de mes insultes.]
+		r_03_02_p_bc_supplier_1	[Почему мне вечно присылают хоминов вроде тебя? Ладно, неважно, найди $creature_4.ia$ $creature_4$ и постарайся умереть, тогда мне не придется одаривать тебя своими оскорблениями.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_SUPPLIER_2 (bot supplier)
 {
-		r_03_02_m_t2_supplier_2	[Je suis prêt.]
+		r_03_02_m_t2_supplier_2	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_SUPPLIER_1 ()
 {
-		r_03_02_p_dc_supplier_1	[Je t'avais demandé de mourir ! Alors tant pis, un duel est un duel. Prépare-toi à succomber sous les coups de mes insultes. {break} L'herbe meurt là où tu poses le pied.]
+		r_03_02_p_dc_supplier_1	[Я же просил тебя умереть! Что ж, поединок есть поединок. Приготовься пасть под ударами моих оскорблений. {break} Трава умирает там, где ты ступаешь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_1 ()
 {
-		r_03_02_p_da_supplier_1_1	[Avec toi, elle s'est rendue compte que ça ne servait à rien.]
+		r_03_02_p_da_supplier_1_1	[С тобой она поняла, что это бесполезно.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2 ()
 {
-		r_03_02_p_da_supplier_1_2	[La Goo suit ses disciples.]
+		r_03_02_p_da_supplier_1_2	[Гуу следует за своими учениками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_3 ()
 {
-		r_03_02_p_da_supplier_1_3	[Et cette mare à tes pieds, c'est quoi ?]
+		r_03_02_p_da_supplier_1_3	[А что это за лужа у твоих ног?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_4 ()
 {
-		r_03_02_p_da_supplier_1_4	[Dommage que tu ne puisses pas voir l'état de tes oreilles.]
+		r_03_02_p_da_supplier_1_4	[Жаль, что ты не видишь, в каком состоянии твои уши.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_5 ()
 {
-		r_03_02_p_da_supplier_1_5	[J'essaye de nettoyer ta puanteur.]
+		r_03_02_p_da_supplier_1_5	[Я пытаюсь смыть твою вонь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_6 ()
 {
-		r_03_02_p_da_supplier_1_6	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_supplier_1_6	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_7 ()
 {
-		r_03_02_p_da_supplier_1_7	[C'est parce que tu venais de l'embrasser ?]
+		r_03_02_p_da_supplier_1_7	[Это потому, что ты только что ее поцеловал?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_8 ()
 {
-		r_03_02_p_da_supplier_1_8	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_supplier_1_8	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_SUPPLIER_1_2 ()
 {
-		r_03_02_p_bc_supplier_1_2	[Même un Kami ne voudrait pas de toi comme esclave.]
+		r_03_02_p_bc_supplier_1_2	[Даже Ками не захотел бы тебя в рабы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_1 ()
 {
-		r_03_02_p_da_supplier_1_2_1	[C'est parce que tu venais de l'embrasser ?]
+		r_03_02_p_da_supplier_1_2_1	[Это потому, что ты только что ее поцеловал?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_2 ()
 {
-		r_03_02_p_da_supplier_1_2_2	[Et alors ?]
+		r_03_02_p_da_supplier_1_2_2	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_3 ()
 {
-		r_03_02_p_da_supplier_1_2_3	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_supplier_1_2_3	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4 ()
 {
-		r_03_02_p_da_supplier_1_2_4	[Qui voudrait d'un esclave impossible à asservir ?]
+		r_03_02_p_da_supplier_1_2_4	[Кому нужен раб, которого невозможно поработить?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_5 ()
 {
-		r_03_02_p_da_supplier_1_2_5	[Tu n'avais qu'à éviter de sauter avec moi.]
+		r_03_02_p_da_supplier_1_2_5	[Не надо было прыгать вместе со мной.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_6 ()
 {
-		r_03_02_p_da_supplier_1_2_6	[Sûrement pas !]
+		r_03_02_p_da_supplier_1_2_6	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_7 ()
 {
-		r_03_02_p_da_supplier_1_2_7	[Avec toi, elle s'est rendue compte que ça ne servait à rien.]
+		r_03_02_p_da_supplier_1_2_7	[С тобой она поняла, что это бесполезно.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_8 ()
 {
-		r_03_02_p_da_supplier_1_2_8	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_supplier_1_2_8	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_SUPPLIER_1_2_4 ()
 {
-		r_03_02_p_bc_supplier_1_2_4	[Arrête d'agiter ton cure-dents quand tu te bats.]
+		r_03_02_p_bc_supplier_1_2_4	[Перестань размахивать своей зубочисткой, когда дерешься.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_1 ()
 {
-		r_03_02_p_da_supplier_1_2_4_1	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_supplier_1_2_4_1	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_2 ()
 {
-		r_03_02_p_da_supplier_1_2_4_2	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_supplier_1_2_4_2	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_3 ()
 {
-		r_03_02_p_da_supplier_1_2_4_3	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_supplier_1_2_4_3	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_4 ()
 {
-		r_03_02_p_da_supplier_1_2_4_4	[J'essaye de nettoyer ta puanteur.]
+		r_03_02_p_da_supplier_1_2_4_4	[Я пытаюсь смыть твою вонь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_5 ()
 {
-		r_03_02_p_da_supplier_1_2_4_5	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_supplier_1_2_4_5	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_6 ()
 {
-		r_03_02_p_da_supplier_1_2_4_6	[Dommage que tu ne puisses pas voir l'état de tes oreilles.]
+		r_03_02_p_da_supplier_1_2_4_6	[Жаль, что ты не видишь, в каком состоянии твои уши.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_7 ()
 {
-		r_03_02_p_da_supplier_1_2_4_7	[Et alors ?]
+		r_03_02_p_da_supplier_1_2_4_7	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_SUPPLIER_1_2_4_8 ()
 {
-		r_03_02_p_da_supplier_1_2_4_8	[Tu n'en portes pas parce que tu ne sais pas en faire ?]
+		r_03_02_p_da_supplier_1_2_4_8	[Ты ее не носишь, потому что не умеешь делать?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_SUPPLIER_END (bot prospector)
 {
-		r_03_02_p_bc_supplier_end	[La prochaine fois, tu t'attacheras à mourir avant de me défier s'il te plait, c'est insupportable d'avoir à t'envoyer vers $prospector$.]
+		r_03_02_p_bc_supplier_end	[В следующий раз, пожалуйста, постарайся умереть до того, как бросишь мне вызов, невыносимо каждый раз отправлять тебя к $prospector$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_PROSPECTOR_1 (bot prospector, bot supplier)
 {
-		r_03_02_m_t2_prospector_1	[$supplier$ m'envoit.]
+		r_03_02_m_t2_prospector_1	[Меня прислал $supplier$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_PROSPECTOR_1 (creature_model creature_5)
 {
-		r_03_02_p_bc_prospector_1	[Tu ne vois pas que je suis occupé ? Va tuer $creature_5.ia$ $creature_5$ et reviens quand ce sera bon, ça me laissera le temps de terminer.]
+		r_03_02_p_bc_prospector_1	[Разве ты не видишь, что я занят? Убей $creature_5.ia$ $creature_5$ и возвращайся, когда будет готово, у меня как раз будет время закончить.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_PROSPECTOR_2 (bot prospector)
 {
-		r_03_02_m_t2_prospector_2	[Je suis prêt.]
+		r_03_02_m_t2_prospector_2	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_PROSPECTOR_1 ()
 {
-		r_03_02_p_dc_prospector_1	[Tu as de la chance, je viens de terminer. Viens donc te mesurer au maître de l'insulte. {break} Tu serais capable de t'endormir en plein combat.]
+		r_03_02_p_dc_prospector_1	[Тебе повезло, я как раз закончил. Иди сюда, потягайся с мастером оскорблений. {break} Ты способен уснуть прямо посреди боя.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_1 ()
 {
-		r_03_02_p_da_prospector_1_1	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_prospector_1_1	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_2 ()
 {
-		r_03_02_p_da_prospector_1_2	[Un jour je t'apprendrais à lancer des sorts de cette puissance.]
+		r_03_02_p_da_prospector_1_2	[Когда-нибудь я научу тебя творить такие мощные заклинания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_3 ()
 {
-		r_03_02_p_da_prospector_1_3	[Sûrement pas !]
+		r_03_02_p_da_prospector_1_3	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_4 ()
 {
-		r_03_02_p_da_prospector_1_4	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_prospector_1_4	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_5 ()
 {
-		r_03_02_p_da_prospector_1_5	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_prospector_1_5	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_6 ()
 {
-		r_03_02_p_da_prospector_1_6	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_prospector_1_6	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_7 ()
 {
-		r_03_02_p_da_prospector_1_7	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_prospector_1_7	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8 ()
 {
-		r_03_02_p_da_prospector_1_8	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_prospector_1_8	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_PROSPECTOR_1_8 ()
 {
-		r_03_02_p_bc_prospector_1_8	[Un jour je t'apprendrais à lancer des sorts dans ton dos.]
+		r_03_02_p_bc_prospector_1_8	[Когда-нибудь я научу тебя творить заклинания себе за спину.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_1 ()
 {
-		r_03_02_p_da_prospector_1_8_1	[Un jour je t'apprendrais à lancer des sorts de cette puissance.]
+		r_03_02_p_da_prospector_1_8_1	[Когда-нибудь я научу тебя творить такие мощные заклинания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_2 ()
 {
-		r_03_02_p_da_prospector_1_8_2	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_prospector_1_8_2	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3 ()
 {
-		r_03_02_p_da_prospector_1_8_3	[Je ne fuis jamais en combat, moi.]
+		r_03_02_p_da_prospector_1_8_3	[Я-то в бою никогда не бегу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_4 ()
 {
-		r_03_02_p_da_prospector_1_8_4	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_prospector_1_8_4	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_5 ()
 {
-		r_03_02_p_da_prospector_1_8_5	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_prospector_1_8_5	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_6 ()
 {
-		r_03_02_p_da_prospector_1_8_6	[Arrête d'entrechoquer tes genoux, je n'entends pas ce que tu dis.]
+		r_03_02_p_da_prospector_1_8_6	[Перестань стучать коленками, я не слышу, что ты говоришь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_7 ()
 {
-		r_03_02_p_da_prospector_1_8_7	[Qui voudrait d'un esclave impossible à asservir ?]
+		r_03_02_p_da_prospector_1_8_7	[Кому нужен раб, которого невозможно поработить?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_8 ()
 {
-		r_03_02_p_da_prospector_1_8_8	[Et alors ?]
+		r_03_02_p_da_prospector_1_8_8	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_PROSPECTOR_1_8_3 ()
 {
-		r_03_02_p_bc_prospector_1_8_3	[Tu es même capable de te blesser en lançant tes sorts.]
+		r_03_02_p_bc_prospector_1_8_3	[Ты даже умудряешься ранить себя своими заклинаниями.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_1 ()
 {
-		r_03_02_p_da_prospector_1_8_3_1	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_prospector_1_8_3_1	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_2 ()
 {
-		r_03_02_p_da_prospector_1_8_3_2	[Un jour je t'apprendrais à lancer des sorts de cette puissance.]
+		r_03_02_p_da_prospector_1_8_3_2	[Когда-нибудь я научу тебя творить такие мощные заклинания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_3 ()
 {
-		r_03_02_p_da_prospector_1_8_3_3	[Arrête d'entrechoquer tes genoux, je n'entends pas ce que tu dis.]
+		r_03_02_p_da_prospector_1_8_3_3	[Перестань стучать коленками, я не слышу, что ты говоришь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_4 ()
 {
-		r_03_02_p_da_prospector_1_8_3_4	[Sûrement pas !]
+		r_03_02_p_da_prospector_1_8_3_4	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_5 ()
 {
-		r_03_02_p_da_prospector_1_8_3_5	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_prospector_1_8_3_5	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_6 ()
 {
-		r_03_02_p_da_prospector_1_8_3_6	[Dommage que tu ne puisses pas voir l'état de tes oreilles.]
+		r_03_02_p_da_prospector_1_8_3_6	[Жаль, что ты не видишь, в каком состоянии твои уши.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_7 ()
 {
-		r_03_02_p_da_prospector_1_8_3_7	[Dans ta famille, même ton yubo domestique arrive à te battre.]
+		r_03_02_p_da_prospector_1_8_3_7	[В твоей семье тебя может победить даже домашний юбо.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_PROSPECTOR_1_8_3_8 ()
 {
-		r_03_02_p_da_prospector_1_8_3_8	[Tu n'avais qu'à éviter de sauter avec moi.]
+		r_03_02_p_da_prospector_1_8_3_8	[Не надо было прыгать вместе со мной.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_PROSPECTOR_END (bot hunter)
 {
-		r_03_02_p_bc_prospector_end	[Ce n'est pas possible, je suis en plein cauchemar. Le maître de l'insulte doit envoyer quelqu'un voir $hunter$ ? Non je n'ose y croire, je vais me réveiller, ce n'est pas possible.]
+		r_03_02_p_bc_prospector_end	[Не может быть, мне снится кошмар. Мастер оскорблений посылает кого-то к $hunter$? Нет, не верю, я сейчас проснусь, этого не может быть.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_HUNTER_1 (bot hunter, bot prospector)
 {
-		r_03_02_m_t2_hunter_1	[$prospector$ m'envoit.]
+		r_03_02_m_t2_hunter_1	[Меня прислал $prospector$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_HUNTER_1 (creature_model creature_6)
 {
-		r_03_02_p_bc_hunter_1	[Et alors ? Je m'en fous qu'on t'envoie à moi. Je choisis qui je reçois ! Alors va chasser $creature_6.ia$ $creature_6$ et on va dire que ça te laissera espérer être prêt.]
+		r_03_02_p_bc_hunter_1	[И что? Мне плевать, что тебя прислали ко мне. Я сам решаю, кого принимать! Так что иди и поохоться на $creature_6.ia$ $creature_6$, и тогда, пожалуй, у тебя появится надежда, что ты готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_HUNTER_2 (bot hunter)
 {
-		r_03_02_m_t2_hunter_2	[Je suis prêt.]
+		r_03_02_m_t2_hunter_2	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DC_HUNTER_1 ()
 {
-		r_03_02_p_dc_hunter_1	[C'est déjà bien que tu sois parvenu jusque là, tu n'as qu'à t'estimer content de pouvoir tomber sous mes insultes. {break} Tu n'arrives même pas à extraire du bois en forant le sol.]
+		r_03_02_p_dc_hunter_1	[Уже хорошо, что ты добрался досюда, считай себя счастливчиком, раз тебе довелось пасть под моими оскорблениями. {break} Ты даже древесину не можешь добыть, бурясь в землю.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_1 ()
 {
-		r_03_02_p_da_hunter_1_1	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_hunter_1_1	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_2 ()
 {
-		r_03_02_p_da_hunter_1_2	[Au moins tu connais quelqu'un qui se lave.]
+		r_03_02_p_da_hunter_1_2	[По крайней мере, ты знаком с тем, кто моется.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_3 ()
 {
-		r_03_02_p_da_hunter_1_3	[Et alors ?]
+		r_03_02_p_da_hunter_1_3	[И что с того?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_4 ()
 {
-		r_03_02_p_da_hunter_1_4	[La Goo suit ses disciples.]
+		r_03_02_p_da_hunter_1_4	[Гуу следует за своими учениками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_5 ()
 {
-		r_03_02_p_da_hunter_1_5	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_hunter_1_5	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6 ()
 {
-		r_03_02_p_da_hunter_1_6	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_hunter_1_6	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_7 ()
 {
-		r_03_02_p_da_hunter_1_7	[Bizarrement ça ne m'arrive que lorsque tu es avec moi.]
+		r_03_02_p_da_hunter_1_7	[Странно, но со мной такое бывает, только когда ты рядом.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_8 ()
 {
-		r_03_02_p_da_hunter_1_8	[Au moins, je suis plus intelligent qu'un Kami, moi.]
+		r_03_02_p_da_hunter_1_8	[По крайней мере, я умнее Ками.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_HUNTER_1_6 ()
 {
-		r_03_02_p_bc_hunter_1_6	[Ton armure est tellement moche que je dirais que tu l'as fabriquée tout seul.]
+		r_03_02_p_bc_hunter_1_6	[Твои доспехи такие уродливые, что, наверное, ты сам их и сделал.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_1 ()
 {
-		r_03_02_p_da_hunter_1_6_1	[Tu n'avais qu'à éviter de sauter avec moi.]
+		r_03_02_p_da_hunter_1_6_1	[Не надо было прыгать вместе со мной.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_2 ()
 {
-		r_03_02_p_da_hunter_1_6_2	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_hunter_1_6_2	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_3 ()
 {
-		r_03_02_p_da_hunter_1_6_3	[Sûrement pas !]
+		r_03_02_p_da_hunter_1_6_3	[Ни за что!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_4 ()
 {
-		r_03_02_p_da_hunter_1_6_4	[C'est parce que tu venais de l'embrasser ?]
+		r_03_02_p_da_hunter_1_6_4	[Это потому, что ты только что ее поцеловал?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_5 ()
 {
-		r_03_02_p_da_hunter_1_6_5	[Je comprends l'état de tes dents maintenant.]
+		r_03_02_p_da_hunter_1_6_5	[Теперь понятно, почему у тебя такие зубы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6 ()
 {
-		r_03_02_p_da_hunter_1_6_6	[Tu n'en portes pas parce que tu ne sais pas en faire ?]
+		r_03_02_p_da_hunter_1_6_6	[Ты ее не носишь, потому что не умеешь делать?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_7 ()
 {
-		r_03_02_p_da_hunter_1_6_7	[Dommage que tu ne puisses pas voir l'état de tes oreilles.]
+		r_03_02_p_da_hunter_1_6_7	[Жаль, что ты не видишь, в каком состоянии твои уши.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_8 ()
 {
-		r_03_02_p_da_hunter_1_6_8	[Attention, derrière toi, un kitin à trois têtes !]
+		r_03_02_p_da_hunter_1_6_8	[Осторожно, у тебя за спиной трехголовый китин!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_HUNTER_1_6_6 ()
 {
-		r_03_02_p_bc_hunter_1_6_6	[Tu pues tellement que tu attires les kitins.]
+		r_03_02_p_bc_hunter_1_6_6	[Ты так воняешь, что привлекаешь китинов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_1 ()
 {
-		r_03_02_p_da_hunter_1_6_6_1	[Un jour je t'apprendrais à lancer des sorts de cette puissance.]
+		r_03_02_p_da_hunter_1_6_6_1	[Когда-нибудь я научу тебя творить такие мощные заклинания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_2 ()
 {
-		r_03_02_p_da_hunter_1_6_6_2	[Tu n'avais qu'à éviter de sauter avec moi.]
+		r_03_02_p_da_hunter_1_6_6_2	[Не надо было прыгать вместе со мной.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_3 ()
 {
-		r_03_02_p_da_hunter_1_6_6_3	[J'essaye de nettoyer ta puanteur.]
+		r_03_02_p_da_hunter_1_6_6_3	[Я пытаюсь смыть твою вонь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_4 ()
 {
-		r_03_02_p_da_hunter_1_6_6_4	[Je n'aurais pas dû passer chez toi avant.]
+		r_03_02_p_da_hunter_1_6_6_4	[Зря я раньше заходил к тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_5 ()
 {
-		r_03_02_p_da_hunter_1_6_6_5	[Bizarrement ça ne m'arrive que lorsque tu es avec moi.]
+		r_03_02_p_da_hunter_1_6_6_5	[Странно, но со мной такое бывает, только когда ты рядом.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_6 ()
 {
-		r_03_02_p_da_hunter_1_6_6_6	[Et cette mare à tes pieds, c'est quoi ?]
+		r_03_02_p_da_hunter_1_6_6_6	[А что это за лужа у твоих ног?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_7 ()
 {
-		r_03_02_p_da_hunter_1_6_6_7	[Je préfère déterrer des cadavres.]
+		r_03_02_p_da_hunter_1_6_6_7	[Я лучше буду раскапывать трупы.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_DA_HUNTER_1_6_6_8 ()
 {
-		r_03_02_p_da_hunter_1_6_6_8	[Il n'y a que ton haleine qui m'empêche de dormir.]
+		r_03_02_p_da_hunter_1_6_6_8	[Только твое дыхание не дает мне спать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_HUNTER_END (bot givervar)
 {
-		r_03_02_p_bc_hunter_end	[Je t'ai vu tricher ! Vermine. Bon aller va voir $givervar$ avant que je ne te sorte mes vraies insultes qui te terrasseraient sur le champ.]
+		r_03_02_p_bc_hunter_end	[Я видел, как ты жульничал! Мерзавец. Ладно, ступай к $givervar$, пока я не пустил в ход свои настоящие оскорбления, от которых ты рухнешь на месте.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_M_T2_CHEF_2 (bot giver, bot hunter)
 {
-		r_03_02_m_t2_chef_2	[$hunter$ m'envoit.]
+		r_03_02_m_t2_chef_2	[Меня прислал $hunter$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_02_P_BC_DEBRIEF ()
 {
-		r_03_02_p_bc_debrief	[Donc tu as passé les épreuves préliminaires, je ne pensais pas que tu reviendrais à moi. {break} Tu n'es donc pas un si mauvais homin. Tu pourrais même être digne de recevoir la connaissance de notre tribu par ce cube d'ambre ainsi que notre arme que voici. Porte-la fièrement !]
+		r_03_02_p_bc_debrief	[Итак, ты прошел предварительные испытания, я не думал, что ты вернешься ко мне. {break} Значит, ты не такой уж плохой хомин. Ты даже можешь быть достоин получить знания нашего племени в этом янтарном кубе, а также наше оружие, вот оно. Носи его с гордостью!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_MIS_TITLE (bot giver)
 {
-		r_03_03_mis_title	[Les artisans fiers]
+		r_03_03_mis_title	[Гордые мастера]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_MIS_DESC (bot giver)
 {
-		r_03_03_mis_desc	[La tribu des barkers est spécialisée dans la collecte de ressources et les constructions admirables. Fiers de leur art, ils ne permettent à personne d'autre de l'enseigner mais transmettent parfois leur savoir à des homins dévoués.]
+		r_03_03_mis_desc	[Племя баркеров специализируется на добыче ресурсов и великолепных постройках. Гордясь своим искусством, они никому другому не позволяют его преподавать, но иногда передают свои знания преданным хоминам.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_P_LDF_BRIEF_1 ()
 {
-		r_03_03_p_ldf_brief_1	[Bonjour jeune homin, je vois que notre réputation est parvenue jusqu'à tes oreilles. Je suppose que tu souhaites vérifier par toi-même si ce que l'on dit de notre tribu est vrai. Mais, tu sais, il n'est pas donné à tout le monde de voir en œuvre d'aussi grands artistes que nos membres. Si tu souhaites être enseigné, tu devras me montrer que le dévouement est ta plus grande vertu. La récompense en cas de réussite sera à la hauteur de ton achèvement Viens me voir quand tu te considéreras comme étant parfaitement prêt.]
+		r_03_03_p_ldf_brief_1	[Здравствуй, юный хомин, вижу, наша слава дошла и до твоих ушей. Полагаю, ты хочешь сам проверить, правду ли говорят о нашем племени. Но знаешь, не каждому дано увидеть за работой таких великих мастеров, как наши соплеменники. Если ты хочешь получить обучение, тебе придется показать мне, что преданность - твоя величайшая добродетель. Награда в случае успеха будет соответствовать твоему достижению. Приходи ко мне, когда сочтешь себя полностью готовым.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_M_T2_CHIEF_1 (bot giver)
 {
-		r_03_03_m_t2_chief_1	[Je suis prêt.]
+		r_03_03_m_t2_chief_1	[Я готов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_P_T2_CHIEF_1 ()
 {
-		r_03_03_p_t2_chief_1	[Nous allons vérifier si tu es réellement prêt. J'espère au moins que tu feras mieux que ton prédécesseur, il n'est jamais revenu de sa cueillette. Ah ah encore un froussard qui se voyait trop beau ! {break} Si mon défi ne te fait pas peur, la première étape sera d'aller forer 25 unités des manières premières permettant de construire une superbe hache à deux mains. Va accomplir cette tâche. Mais attention, tu dois uniquement me ramener des ressources que tu auras trouvées dans cette région.]
+		r_03_03_p_t2_chief_1	[Мы проверим, действительно ли ты готов. Надеюсь, ты справишься хотя бы лучше своего предшественника, он так и не вернулся со сбора. Ха-ха, еще один трусишка, возомнивший о себе слишком много! {break} Если мое испытание тебя не пугает, то на первом этапе тебе нужно будет добыть 25 единиц сырья, необходимого для создания великолепного двуручного топора. Ступай и выполни это задание. Но помни: ты должен принести мне только те ресурсы, которые найдешь в этой области.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_O_MFG_CHIEF_1 ()
 {
-		r_03_03_o_mfg_chief_1	[Va forer 25 MPs de chaque élément constitutif d'une hache à deux mains.]
+		r_03_03_o_mfg_chief_1	[Добыть по 25 единиц сырья каждого компонента двуручного топора.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_P_T2_CHIEF_2 ()
 {
-		r_03_03_p_t2_chief_2	[Je vois que tu as bien parcouru nos terres pour trouver ces magnifiques ressources. Laisse-moi les admirer. {break} Reviens me voir dans quelques temps, j'aurais une récompense pour ce savoir que tu as acquis.]
+		r_03_03_p_t2_chief_2	[Вижу, ты хорошо исходил наши земли, чтобы найти эти великолепные ресурсы. Дай-ка мне ими полюбоваться. {break} Приходи ко мне через некоторое время, у меня найдется награда за знания, которые ты приобрел.]
 
 }
 
@@ -79688,735 +79688,735 @@ R_03_03_M_T2_CHIEF_2 (bot giver)
 // HASH_VALUE 0000000000000000
 R_03_03_P_DEBRIEF_CHIEF_1 ()
 {
-		r_03_03_p_debrief_chief_1	[Toutes mes félicitations, jeune homin, tu as découvert par toi-même l'accomplissement véritable. Seuls des êtres dévoués à l'art peuvent atteindre la maîtrise que tu as. Grâce aux matières que tu m'as rapportées, j'ai pu te fabriquer cette arme, prends-la en souvenir de ton passage en notre sein. Sois fier de recevoir également ce cube d'ambre en récompense de ta réussite à nos épreuves. {break} Nos terres te sont désormais ouvertes mais n'oublie pas que cet art ne peut jamais être considéré comme acquis et qu'il te faudra toujours travailler durement.]
+		r_03_03_p_debrief_chief_1	[Поздравляю, юный хомин, ты сам постиг истинное мастерство. Только те, кто предан искусству, способны достичь такого уровня. Из сырья, которое ты мне принес, я смог изготовить для тебя это оружие, возьми его на память о времени, проведенном среди нас. Гордись и этим янтарным кубом, который ты получаешь в награду за прохождение наших испытаний. {break} Наши земли теперь открыты для тебя, но не забывай, что это искусство нельзя считать окончательно освоенным, и тебе всегда придется упорно трудиться.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER_MIS_TITLE (bot giver)
 {
-		r_03_03_inter_mis_title	[Intermédiaire initial du rite 03 03.]
+		r_03_03_inter_mis_title	[Начальное промежуточное звено обряда 03 03.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER_MIS_DESC (bot giver)
 {
-		r_03_03_inter_mis_desc	[Sans description.]
+		r_03_03_inter_mis_desc	[Нет описания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER1_MIS_TITLE (bot giver)
 {
-		r_03_03_inter1_mis_title	[Intermédiaire 1 du rite 03 03.]
+		r_03_03_inter1_mis_title	[Промежуточное звено 1 обряда 03 03.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER1_MIS_DESC (bot giver)
 {
-		r_03_03_inter1_mis_desc	[Sans description.]
+		r_03_03_inter1_mis_desc	[Нет описания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER2_MIS_TITLE (bot giver)
 {
-		r_03_03_inter2_mis_title	[Intermédiaire 2 du rite 03 03.]
+		r_03_03_inter2_mis_title	[Промежуточное звено 2 обряда 03 03.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER2_MIS_DESC (bot giver)
 {
-		r_03_03_inter2_mis_desc	[Sans description.]
+		r_03_03_inter2_mis_desc	[Нет описания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER3_MIS_TITLE (bot giver)
 {
-		r_03_03_inter3_mis_title	[Intermédiaire 3 du rite 03 03.]
+		r_03_03_inter3_mis_title	[Промежуточное звено 3 обряда 03 03.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER3_MIS_DESC (bot giver)
 {
-		r_03_03_inter3_mis_desc	[Sans description.]
+		r_03_03_inter3_mis_desc	[Нет описания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER4_MIS_TITLE (bot giver)
 {
-		r_03_03_inter4_mis_title	[Intermédiaire 4 du rite 03 03.]
+		r_03_03_inter4_mis_title	[Промежуточное звено 4 обряда 03 03.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_03_INTER4_MIS_DESC (bot giver)
 {
-		r_03_03_inter4_mis_desc	[Sans description.]
+		r_03_03_inter4_mis_desc	[Нет описания.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_LDF_INTRO (faction fact_tutors, place lieu_havenpurity)
 {
-		r_03_38_p_ldf_intro	[Nous avons du mal à faire nos livraisons, car trop de tribus ont commandé les armes que nous fabriquons. Si tu nous aides à effectuer quelques livraisons, nous t'enseignerons la technique de fabrication de notre fusil.{break}Tu dois commencer par aller livrer ces armes à la tribu des $fact_tutors.member$ dans la région de $lieu_havenpurity$. Mais fais vite car ils en ont un besoin urgent pour lutter contre la goo.]
+		r_03_38_p_ldf_intro	[Нам трудно выполнять поставки, потому что слишком многие племена заказали оружие, которое мы делаем. Если ты поможешь нам с несколькими доставками, мы научим тебя изготавливать наше ружье.{break}Для начала тебе нужно доставить это оружие племени $fact_tutors.member$ в области $lieu_havenpurity$. Но поторопись, оно им срочно нужно для борьбы с Гуу.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_OVL_RETOUR_VILLAGE (place lieu_village_shadowrunners, faction faction)
 {
-		r_03_38_p_ovl_retour_village	[Retourner au camp des $faction.member$]
+		r_03_38_p_ovl_retour_village	[Вернуться в лагерь $faction.member$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_LDCC_SECOND_BRIEF (race crea_mektoub, faction fact_hamazans)
 {
-		r_03_38_p_ldcc_second_brief	[Très bien. Ce contrat était difficile à honorer et tu nous y as aidé. Cela prouve que tu es capable de prendre en main un cas un peu plus délicat.{break}Nous avons reçu une commande des $fact_hamazans.member$. Nous n'avons pas de très bons souvenirs à leur sujet, mais elles payent bien. Le chargement que tu devras leur livrer est bien plus important que le précédant. Nous l'avons donc chargé sur $crea_mektoub.ia$ $crea_mektoub$ que tu escorteras jusque là bas.{break}Mais fais attention, les bandits qui les harcèlent pourraient très bien tenter de t'empêcher de passer également !]
+		r_03_38_p_ldcc_second_brief	[Отлично. Этот контракт было трудно выполнить, и ты нам помог. Это доказывает, что ты способен справиться и с более сложным делом.{break}Мы получили заказ от $fact_hamazans.member$. Мы не слишком хорошо их вспоминаем, но платят они щедро. Груз, который тебе предстоит им доставить, намного больше предыдущего. Поэтому мы погрузили его на $crea_mektoub.ia$ $crea_mektoub$, которого ты будешь сопровождать до самого места.{break}Но будь осторожен: бандиты, которые их донимают, вполне могут попытаться не пропустить и тебя!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_OVL_ESCORT (faction fact_hamazans)
 {
-		r_03_38_p_ovl_escort	[Mener le mektoub au campement des $fact_hamazans.member$]
+		r_03_38_p_ovl_escort	[Отвести мектуба в лагерь $fact_hamazans.member$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_DA_MEKTOUB ()
 {
-		r_03_38_p_da_mektoub	[Prenez le Mektoub mais laissez-moi la vie sauve !]
+		r_03_38_p_da_mektoub	[Забирайте мектуба, только оставьте мне жизнь!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_BC_MONEY ()
 {
-		r_03_38_p_bc_money	[Très bien imbécile, tu peux continuer tranquillement.]
+		r_03_38_p_bc_money	[Хорошо, дурень, можешь спокойно идти дальше.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_OVL_PERTE_MEKTOUB ()
 {
-		r_03_38_p_ovl_perte_mektoub	[Tu as échoué ta mission]
+		r_03_38_p_ovl_perte_mektoub	[Ты провалил задание]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_OVL_KILL_BANDITS (bot_name group_bandits)
 {
-		r_03_38_p_ovl_kill_bandits	[Débarrassez vous de ces malfrats]
+		r_03_38_p_ovl_kill_bandits	[Избавься от этих негодяев]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_T2_LIVRER_RECEIVER_2 (bot receiver_2, bot givervar)
 {
-		r_03_38_p_t2_livrer_receiver_2	[Bonjour, je viens vous livrer ceci de la part de $givervar$]
+		r_03_38_p_t2_livrer_receiver_2	[Здравствуйте, я принес вам это от $givervar$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_03_38_P_T2_DEBRIEF (bot givervar)
 {
-		r_03_38_p_t2_debrief	[La marchandise a été livrée comme convenu !]
+		r_03_38_p_t2_debrief	[Товар доставлен, как и было условлено!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_MIS_TITLE (bot giver)
 {
-		r_04_10_mis_title	[La grande collecte d'écorces]
+		r_04_10_mis_title	[Великий сбор коры]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_MIS_DESC (bot giver)
 {
-		r_04_10_mis_desc	[Réunir des échantillons de tous les types d'écorce existants]
+		r_04_10_mis_desc	[Собрать образцы всех существующих видов коры]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_LDC_INTRO (place lieu_pyr)
 {
-		r_04_10_p_ldc_intro	[Bonjour. Il est temps pour vous de nous démontrer vos talents de foreur. Mon homologue de la ville de $lieu_pyr$ chapeaute une étude sur les matières premières. Il cherche actuellement un foreur pour lui ramener des matières bien spécifiques.{break}Je n'en sais hélas pas vraiment plus. Je vous invite donc à aller le voir et à en discuter avec lui. Si vous menez cette mission à bien, je vous entraînerai afin de faire progresser votre capacité de concentration.]
+		r_04_10_p_ldc_intro	[Здравствуй. Пора тебе показать нам свое умение добытчика. Мой коллега в городе $lieu_pyr$ руководит исследованием сырья. Сейчас он ищет добытчика, который принесет ему вполне определенные материалы.{break}Увы, больше я ничего не знаю. Поэтому предлагаю тебе пойти к нему и поговорить с ним. Если ты успешно выполнишь это задание, я обучу тебя, чтобы повысить твою способность к сосредоточению.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_OVL_RENCONTRER_CHEF_RECHERCHE (bot chef_recherche)
 {
-		r_04_10_p_ovl_rencontrer_chef_recherche	[Rencontrer $chef_recherche$, l'intendant de Pyr]
+		r_04_10_p_ovl_rencontrer_chef_recherche	[Встретиться с $chef_recherche$, управителем Пира]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_T2_RENCONTRER_CHEF_RECHERCHE (bot chef_recherche, bot givervar)
 {
-		r_04_10_p_t2_rencontrer_chef_recherche	[Bonjour, je viens de la part de $givervar$]
+		r_04_10_p_t2_rencontrer_chef_recherche	[Здравствуйте, я от $givervar$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_BC_RENCONTRER_CHEF_RECHERCHE (faction fact_matis, faction fact_zorai, faction faction, bot givervar)
 {
-		r_04_10_p_bc_rencontrer_chef_recherche	[Bonjour, je suis heureux que $givervar$ ait trouvé quelqu'un pour nous aider dans notre recherche. Je vous préviens, il s'agit d'un travail de longue haleine. Nous travaillons actuellement sur les différents types d'écorce existants.{break}Je voudrais donc que vous réunissiez des échantillons de tous les types d'écorce, des régions $fact_matis$, $faction$ et $fact_zorai$. Mais il nous faut des échantillons fraîchement extraits : vous devrez donc les forer vous-même. Allez-y de suite et bon courage.]
+		r_04_10_p_bc_rencontrer_chef_recherche	[Здравствуй, я рад, что $givervar$ нашел кого-то, кто поможет нам в исследовании. Предупреждаю: это кропотливая работа. Сейчас мы изучаем различные существующие виды коры.{break}Поэтому я хотел бы, чтобы ты собрал образцы всех видов коры из областей $fact_matis$, $faction$ и $fact_zorai$. Но нам нужны свежедобытые образцы: значит, добывать их придется самому. Отправляйся немедленно и удачи тебе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_BC_RAPPORTER_MP ()
 {
-		r_04_10_p_bc_rapporter_mp	[Parfait, vous avez fait du bon travail !]
+		r_04_10_p_bc_rapporter_mp	[Отлично, ты хорошо поработал!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_T2_DEBRIEF (bot givervar)
 {
-		r_04_10_p_t2_debrief	[J'ai terminé ma mission]
+		r_04_10_p_t2_debrief	[Я выполнил задание]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_04_10_P_BC_DEBRIEF ()
 {
-		r_04_10_p_bc_debrief	[Bon travail. Je vais vous entraîner en concentration, comme convenu.]
+		r_04_10_p_bc_debrief	[Хорошая работа. Я обучу тебя сосредоточению, как и договаривались.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_15_O_KI_BANDITS_1 (bot_name group_bandits_1)
 {
-		r_05_15_o_ki_bandits_1	[Régler leur compte aux bandits]
+		r_05_15_o_ki_bandits_1	[Расправиться с бандитами]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_39_P_T2_LEAD_BARKERS (bot lead_barkers, bot giver)
 {
-		r_05_39_p_t2_lead_barkers	[Bonjour, je viens de la part de $giver$, il m'as parlé de vos problèmes avec une créature hostile.]
+		r_05_39_p_t2_lead_barkers	[Здравствуйте, я от $giver$, он рассказал мне о ваших неприятностях с враждебным существом.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_39_SYS_MSG_HEAR_ROAR_1 ()
 {
-		r_05_39_sys_msg_hear_roar_1	[&AMB&Vous trouvez des empreintes fraîches qui vous indiquent la piste d'une bête énorme. Au même moment, vous entendez des cris affolés venant de cette direction.]
+		r_05_39_sys_msg_hear_roar_1	[&AMB&Вы находите свежие следы, по которым можно проследить путь огромного зверя. В тот же миг вы слышите испуганные крики, доносящиеся с той стороны.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_39_SYS_MSG_ESCAPE_1 ()
 {
-		r_05_39_sys_msg_escape_1	[&AMB&Alors que la bête aux foulées rapides s'enfuit, vous perdez tout espoir de la retrouver.]
+		r_05_39_sys_msg_escape_1	[&AMB&Быстроногий зверь убегает, и вы теряете всякую надежду его найти.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_39_P_BC_SAVE_PEON_1 ()
 {
-		r_05_39_p_bc_save_peon_1	[Aidez nous, je vous en prie ! Nous avons été attaqué par une bête féroce, les autres chasseurs sont restés pour essayer de retenir cette monstruosité. J'ai besoin d'assistance pour conduire nos récolteurs en sécurité. En route, nous n'avons pas de temps à perdre en bavardage, le danger est grand.]
+		r_05_39_p_bc_save_peon_1	[Помогите нам, прошу вас! На нас напал свирепый зверь, остальные охотники остались, чтобы попытаться сдержать это чудовище. Мне нужна помощь, чтобы вывести наших сборщиков в безопасное место. В путь, у нас нет времени на болтовню, опасность велика.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_LDC_INTRO (bot chef_tribu, race crea_javing, place lieu_maidengrove, faction tribu_hamazans)
 {
-		r_05_41_p_ldc_intro	[La situation est très grave car une volée de $crea_javing.p$ sème la panique dans la région de $lieu_maidengrove$. Il arrive que ces créatures provoquent quelques incidents, mais cette fois-ci il s'agit de véritables meutes attaquant en différents endroits du territoire. Si vous parvenez à les repousser, je vous enseignerais une technique à laquelle les oiseaux sont très sensibles. Les dernières attaques ont visé la tribu des $tribu_hamazans.member$. Allez voir $chef_tribu$, le chef de leur tribu, elle vous en dira plus.]
+		r_05_41_p_ldc_intro	[Положение очень серьезное: стая $crea_javing.p$ сеет панику в области $lieu_maidengrove$. Эти существа иногда устраивают небольшие происшествия, но на этот раз целые стаи нападают в разных местах территории. Если тебе удастся их отогнать, я научу тебя приему, к которому птицы очень чувствительны. Последние нападения были направлены на племя $tribu_hamazans.member$. Найди $chef_tribu$, вождя этого племени, она расскажет тебе больше.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_CHEF_HAMAZANS (bot chef_tribu, race crea_javing)
 {
-		r_05_41_p_t2_parler_chef_hamazans	[Bonjour, je viens vous débarrasser des $crea_javing.p$]
+		r_05_41_p_t2_parler_chef_hamazans	[Здравствуйте, я пришел избавить вас от $crea_javing.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_PARLER_CHEF_HAMAZANS (race crea_javing)
 {
-		r_05_41_p_bc_parler_chef_hamazans	[Une aide n'est pas de refus, merci d'être venu. La plupart de nos chasseurs sont occupés à repousser ces nuées de $crea_javing.p$ et nous n'avons pas de nouvelles de trois de nos foreuses parties la veille.{break}Elles devraient déjà être rentrées au campement, je commence sérieusement à me faire du souci. Je vais vous indiquer sur votre carte l'endroit où elles ont l'habitude de creuser.{break}Partez à leur recherche je vous prie.]
+		r_05_41_p_bc_parler_chef_hamazans	[Помощь не помешает, спасибо, что пришел. Большинство наших охотников заняты тем, что отгоняют эти тучи $crea_javing.p$, и мы не имеем вестей о трех наших добытчицах, ушедших вчера.{break}Они уже должны были вернуться в лагерь, я начинаю всерьез беспокоиться. Я отмечу на твоей карте место, где они обычно копают.{break}Прошу тебя, отправляйся на поиски.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_TROUVER_FOREUSES (place lieu_foreuses)
 {
-		r_05_41_p_ovl_trouver_foreuses	[Retrouver les trois foreuses]
+		r_05_41_p_ovl_trouver_foreuses	[Найти трех добытчиц]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_NETTOYER_ZONE_FOREUSES (bot_name javing_swarm_1, race crea_javing)
 {
-		r_05_41_p_ovl_nettoyer_zone_foreuses	[Nettoyer la zone en exterminant tous $crea_javing.pda$ $crea_javing.p$]
+		r_05_41_p_ovl_nettoyer_zone_foreuses	[Очистить зону, истребив всех $crea_javing.pda$ $crea_javing.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_PARLER_FOREUSES ()
 {
-		r_05_41_p_ovl_parler_foreuses	[Trouver le groupe de foreuses et parler leur]
+		r_05_41_p_ovl_parler_foreuses	[Найти группу добытчиц и поговорить с ними]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_FOREUSE_01 (bot foreuse_01)
 {
-		r_05_41_p_t2_parler_foreuse_01	[La voie est libre, je vais vous escorter jusqu'à votre campement]
+		r_05_41_p_t2_parler_foreuse_01	[Путь свободен, я провожу вас до вашего лагеря]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_FOREUSE_02 (bot foreuse_02)
 {
-		r_05_41_p_t2_parler_foreuse_02	[La voie est libre, je vais vous escorter jusqu'à votre campement]
+		r_05_41_p_t2_parler_foreuse_02	[Путь свободен, я провожу вас до вашего лагеря]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_FOREUSE_03 (bot foreuse_03)
 {
-		r_05_41_p_t2_parler_foreuse_03	[La voie est libre, je vais vous escorter jusqu'à votre campement]
+		r_05_41_p_t2_parler_foreuse_03	[Путь свободен, я провожу вас до вашего лагеря]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_SAUVEES_01 ()
 {
-		r_05_41_p_bc_sauvees_01	[On est sauvées]
+		r_05_41_p_bc_sauvees_01	[Мы спасены]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_SAUVEES_02 ()
 {
-		r_05_41_p_bc_sauvees_02	[Merci infiniment]
+		r_05_41_p_bc_sauvees_02	[Огромное спасибо]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_SAUVEES_03 ()
 {
-		r_05_41_p_bc_sauvees_03	[Allons-y]
+		r_05_41_p_bc_sauvees_03	[Идем]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_ESCORTER_FOREUSES ()
 {
-		r_05_41_p_ovl_escorter_foreuses	[Escorter les foreuses jusqu'à leur campement]
+		r_05_41_p_ovl_escorter_foreuses	[Сопроводить добытчиц до их лагеря]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_02 (bot chef_tribu)
 {
-		r_05_41_p_ovl_parler_chef_hamazans_02	[Retourner voir $chef_tribu$, le chef de la tribu]
+		r_05_41_p_ovl_parler_chef_hamazans_02	[Вернуться к $chef_tribu$, вождю племени]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_CHEF_HAMAZANS_02 (bot chef_tribu)
 {
-		r_05_41_p_t2_parler_chef_hamazans_02	[Je vous ramène vos trois foreuses égarées]
+		r_05_41_p_t2_parler_chef_hamazans_02	[Я привел обратно ваших трех пропавших добытчиц]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_PARLER_CHEF_HAMAZANS_02 (race crea_javing)
 {
-		r_05_41_p_bc_parler_chef_hamazans_02	[Je vous remercie, au nom de la tribu. Mais le danger n'est pas écarté pour autant. Un groupe de $crea_javing.p$ rôde au sud de notre campement. Cela ne présage rien de bon.{break}S'il vous plait, occupez-vous en !]
+		r_05_41_p_bc_parler_chef_hamazans_02	[Благодарю тебя от имени племени. Но опасность еще не миновала. Группа $crea_javing.p$ бродит к югу от нашего лагеря. Это не предвещает ничего хорошего.{break}Прошу, займись ими!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_JAVINGS_MENACANTS (bot_name javing_swarm_2, race crea_javing)
 {
-		r_05_41_p_ovl_javings_menacants	[Elliminer $crea_javing.pda$ $crea_javing.p$ menaçants au sud du campement]
+		r_05_41_p_ovl_javings_menacants	[Уничтожить угрожающих $crea_javing.pda$ $crea_javing.p$ к югу от лагеря]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_03 (bot chef_tribu)
 {
-		r_05_41_p_ovl_parler_chef_hamazans_03	[Retourner voir $chef_tribu$, le chef de la tribu]
+		r_05_41_p_ovl_parler_chef_hamazans_03	[Вернуться к $chef_tribu$, вождю племени]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_T2_PARLER_CHEF_HAMAZANS_03 (bot chef_tribu, race crea_javing)
 {
-		r_05_41_p_t2_parler_chef_hamazans_03	[La menace des $crea_javing.p$ a été écartée]
+		r_05_41_p_t2_parler_chef_hamazans_03	[Угроза со стороны $crea_javing.p$ устранена]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_M_T2_DEBRIEF (bot givervar, bot chef_tribu)
 {
-		r_05_41_m_t2_debrief	[J'ai terminé ma mission et $chef_tribu$ est satisfaite.]
+		r_05_41_m_t2_debrief	[Я выполнил задание, и $chef_tribu$ довольна.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_05_41_P_BC_DEBRIEF ()
 {
-		r_05_41_p_bc_debrief	[Ah vous voilà de retour ! Le récit de vos exploits est parvenu jusqu'à mes oreilles et je tiens à vous féliciter. Prenez ce cube d'Ambre et préparez vous à recevoir mon enseignement.]
+		r_05_41_p_bc_debrief	[А, ты вернулся! Рассказ о твоих подвигах дошел до моих ушей, и я хочу тебя поздравить. Возьми этот янтарный куб и приготовься принять мое обучение.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_08_P_LDF_INTRO (race kincher, place region_fount, place region_resting)
 {
-		r_06_08_p_ldf_intro	[Salut à vous ! Ainsi, vous venez me voir afin de faire vos preuves ! C'est rassurant de constater que des personnes se soucient de la sécurité de nos îlots. Je vais vous fournir l'occasion de montrer votre dévouement. Nous observons constamment les mouvements des kitins dans les régions avoisinantes afin de préparer les défenses en cas d'invasion. {break}Je suis particulièrement attentif au mouvement des $kincher.p$, les chasseurs de l'Essaim. Ces créatures traquent des proies pour nourrir la horde kitine, et elles sont particulièrement aggressives. Je veux que vous me fassiez un relevé de la présence des $kincher.p$ $region_resting.pr$ $region_resting$ et $region_fount.pr$ $region_fount$. {break}  Évidemment, si vous abattez quelques-unes de ces horreurs, ça n'en sera que mieux. Soyez prudent !]
+		r_06_08_p_ldf_intro	[Приветствую тебя! Значит, ты пришел ко мне, чтобы проявить себя! Приятно видеть, что люди заботятся о безопасности наших островков. Я предоставлю тебе возможность показать свою преданность. Мы постоянно наблюдаем за передвижениями китинов в соседних областях, чтобы подготовить оборону на случай вторжения. {break}Особенно меня беспокоят передвижения $kincher.p$, охотников Роя. Эти существа выслеживают добычу, чтобы кормить орду китинов, и они особенно агрессивны. Я хочу, чтобы ты составил для меня отчет о присутствии $kincher.p$ $region_resting.pr$ $region_resting$ и $region_fount.pr$ $region_fount$. {break}Разумеется, если ты убьешь нескольких из этих тварей, будет еще лучше. Будь осторожен!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_08_P_OVL_TARGET_1 (creature_model creature_target, place region_resting)
 {
-		r_06_08_p_ovl_target_1	[Allez dans $region_resting$ pour repérer $creature_target.ia$ $creature_target$]
+		r_06_08_p_ovl_target_1	[Отправиться в $region_resting$, чтобы найти $creature_target.ia$ $creature_target$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_08_P_T2_DEBRIEF (bot givervar, race kincher)
 {
-		r_06_08_p_t2_debrief	[J'ai pu noter la présence des $kincher.p$.]
+		r_06_08_p_t2_debrief	[Мне удалось отметить присутствие $kincher.p$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_08_P_BC_DEBRIEF (race kincher)
 {
-		r_06_08_p_bc_debrief	[Vraiment ? Parfait, ces informations sont précieuses et nous permettent de mieux connaître notre ennemi. Je constate que vous vous êtes impliqué dans votre mission, je ne peux que vous féliciter ! Les honneurs sont une chose, mais vous méritez plus qu'une simple poignée de main. {break} Voici un cube d'ambre qui va vous révéler les connaissances que nous avons sur $kincher.pda$ $kincher.p$. Mais ce n'est pas tout, je vais vous apprendre une technique de combat particulièrement efficace, qui vous permettra de porter des coups dévastateurs. Attention toutefois à ne pas en abuser, car mêmes les meilleures armes ne peuvent résister longtemps sous le choc.]
+		r_06_08_p_bc_debrief	[Правда? Отлично, эти сведения ценны и помогают нам лучше узнать врага. Я вижу, ты всерьез взялся за дело, могу лишь поздравить тебя! Почести - это одно, но ты заслуживаешь большего, чем простое рукопожатие. {break} Вот янтарный куб, который откроет тебе знания, что у нас есть о $kincher.pda$ $kincher.p$. Но это еще не все: я научу тебя особо эффективному боевому приему, который позволит наносить сокрушительные удары. Только не злоупотребляй им, ведь даже лучшее оружие недолго выдерживает такие нагрузки.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_09_P_LDF_INTRO (item item_to_loot, place lieu_fleetinggarden, place lieu_majesticgarden, race race_kizoar)
 {
-		r_06_09_p_ldf_intro	[Les Kitins sont un véritable fléau pour l'hominité. Connaître leur constitution, leurs forces et leurs faiblesses s'avère la meilleure façon de les combattre.{break}Si vous me ramenez des informations précieuses sur certaines de ces créatures, je vous enseignerai une de mes techniques défensives préférée, très utile pour les magiciens.{break}Nous nous intéressons tout particulièrement aux $race_kizoar.p$. Vous devrez donc tuer et dépecer suffisamment de $race_kizoar.p$ pour obtenir une dizaine de $item_to_loot.p$. $race_kizoar.pda$ $race_kizoar.p$ se font rares dans la région de $lieu_majesticgarden$, aussi vous faudra-t-il voyager jusqu'au $lieu_fleetinggarden$.{break}Bonne route et bonne chance.]
+		r_06_09_p_ldf_intro	[Китины - настоящий бич хоминов. Лучший способ с ними бороться - узнать их строение, сильные и слабые стороны.{break}Если ты принесешь мне ценные сведения о некоторых из этих существ, я научу тебя одному из моих любимых защитных приемов, очень полезному для магов.{break}Нас особенно интересуют $race_kizoar.p$. Поэтому тебе нужно убить и освежевать достаточно $race_kizoar.p$, чтобы получить около десяти $item_to_loot.p$. $race_kizoar.pda$ $race_kizoar.p$ становится все меньше в области $lieu_majesticgarden$, так что тебе придется отправиться в $lieu_fleetinggarden$.{break}Счастливого пути и удачи.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_09_P_BC_RAMENER_MP (race race_kizoar)
 {
-		r_06_09_p_bc_ramener_mp	[Je vois que vous avez fait une bonne prise. Regardez bien ces mandibules : on peut y observer de fines rainures dues à l'usure. Il parait évident que les mandibules de $race_kizoar.p$ n'ont pas pour première vocation de servir d'armes, mais d'outils d'extraction.{break}Maintenant, il serait bon de savoir quels types de matériaux ces créatures extraient. Nous devons faire des tests : ramenez moi un échantillon de chacune des grandes familles de matières premières.{break}Peu importe leur provenance, forez-les, volez-les ou achetez-les... faites comme bon vous semble, mais ramenez-les moi.]
+		r_06_09_p_bc_ramener_mp	[Вижу, добыча хорошая. Присмотрись к этим жвалам: на них видны тонкие бороздки от износа. Очевидно, что жвала $race_kizoar.p$ предназначены не столько для оружия, сколько для добычи.{break}Теперь хорошо бы узнать, какие материалы добывают эти существа. Нам нужно провести испытания: принеси мне по образцу из каждого крупного семейства сырья.{break}Неважно, откуда они взялись: добудь их, укради или купи... поступай как знаешь, но принеси их мне.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_09_P_BC_DEBRIEF (race race_kizoar)
 {
-		r_06_09_p_bc_debrief	[Très bien ! Nous allons maintenant pouvoir procéder aux tests, cela prendra du temps. Cela dit, vous avez parfaitement remplie votre part du contrat, et la suite des opération ne vous concerne pas.{break}Donc comme promis, je vais vous apprendre une technique de défense appréciée des magiciens combattants. Prenez également ce cube d'ambre, il contient des informations sur les $race_kizoar.p$.]
+		r_06_09_p_bc_debrief	[Очень хорошо! Теперь мы сможем провести испытания, это займет время. Тем не менее ты отлично выполнил свою часть договора, а дальнейшее тебя не касается.{break}Итак, как и обещал, я научу тебя защитному приему, который ценят боевые маги. Возьми также этот янтарный куб, в нем содержатся сведения о $race_kizoar.p$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_13_P_LDF_INTRO (bot npc_talk_1)
 {
-		r_06_13_p_ldf_intro	[Sous le commandement de la régente Leanon, les premiers colons luttèrent contre les Kitins qui hantaient le désert et établirent des routes vers les matières premières indispensables à la reconstruction de notre empire. En accomplissant un rite en la mémoire de ces pionniers, tu suivras leurs traces et rendra honneur à leur sacrifice et à leur détermination. {break}$npc_talk_1$ est la fille de l'un de ces valeureux homins, elle te dira où et comment tu peux prouver ton attachement aux Fyros. Reviens me voir lorsque tu estimeras ta mission accomplie. Que le feu du grand Dragon brûle dans tes veines !]
+		r_06_13_p_ldf_intro	[Под командованием регентши Леанон первые колонисты боролись с китинами, населявшими пустыню, и проложили дороги к сырью, необходимому для восстановления нашей империи. Совершив обряд в память об этих первопроходцах, ты пойдешь по их следам и почтишь их жертву и решимость. {break}$npc_talk_1$ - дочь одного из этих доблестных хоминов, она расскажет тебе, где и как ты можешь доказать свою преданность файросам. Возвращайся ко мне, когда сочтешь свое задание выполненным. Пусть огонь великого Дракона пылает в твоих жилах!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_13_P_BC_DEBRIEF ()
 {
-		r_06_13_p_bc_debrief	[Très bien, vous avez mené ce pelerinage avec succès. Voici donc la récompense que je vous avais promise.]
+		r_06_13_p_bc_debrief	[Очень хорошо, ты успешно совершил это паломничество. Вот награда, которую я тебе обещал.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_MIS_TITLE (bot giver, race crea_kitin)
 {
-		r_06_18_mis_title	[A la découverte des $crea_kitin.p$]
+		r_06_18_mis_title	[В поисках $crea_kitin.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_MIS_DESC (bot giver, race crea_kitin)
 {
-		r_06_18_mis_desc	[Passer des épreuves destinées à mieux connaitre $crea_kitin.pda$ $crea_kitin.p$]
+		r_06_18_mis_desc	[Пройти испытания, чтобы лучше узнать $crea_kitin.pda$ $crea_kitin.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_LDC_INTRO (bot chasseur, race crea_kitin, place lieu_imperialdunes)
 {
-		r_06_18_p_ldc_intro	[Bonjour. Il est temps pour vous de passer l'épreuve des $crea_kitin.p$. Cette épreuve se déroulera en trois étapes.{break}Dans un premier temps, vous irez voir $chasseur$, l'un de nos meilleurs chasseurs, c'est un expert en ce qui concerne $crea_kitin.pda$ $crea_kitin.p$. Il vous apprendra de nombreuses choses. Soyez très attentif à son enseignement.{break}Dans un deuxième temps vous passerez à la pratique en allant chasser quelque spécimens de $crea_kitin.p$ que vous aurez étudiés et me rapporterez leurs mandibules.{break}Enfin, je vous ferai passer un test oral afin de contrôler vos connaissances.{break}Pour commencer, allez voir $chasseur$, vous le trouverez dans la région de $lieu_imperialdunes$, au sud de Pyr. Si vous réussissez cette mission, je vous entraînerai afin de vous rendre plus résistant.]
+		r_06_18_p_ldc_intro	[Здравствуй. Пришло время пройти испытание $crea_kitin.p$. Оно состоит из трех этапов.{break}Сначала ты пойдешь к $chasseur$, одному из наших лучших охотников, знатоку $crea_kitin.pda$ $crea_kitin.p$. Он научит тебя многому. Будь очень внимателен к его урокам.{break}Затем перейдешь к практике: поохотишься на нескольких $crea_kitin.p$, которых ты изучил, и принесешь мне их жвалы.{break}Наконец, я устрою тебе устный экзамен, чтобы проверить твои знания.{break}Для начала иди к $chasseur$, ты найдешь его в области $lieu_imperialdunes$, к югу от Пира. Если справишься с этим заданием, я потренирую тебя, чтобы ты стал выносливее.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_T2_PARLER_CHASSEUR (bot chasseur, race crea_kitin, bot givervar)
 {
-		r_06_18_p_t2_parler_chasseur	[Bonjour, $givervar$ m'envoie pour l'épreuve des $crea_kitin.p$.]
+		r_06_18_p_t2_parler_chasseur	[Здравствуй, меня прислал $givervar$ для испытания $crea_kitin.p$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_BC_PARLER_CHASSEUR (race crea_kiban, race crea_kidinak, race crea_kincher, race crea_kinrey, race crea_kipee, race crea_kipesta, race crea_kipucka, race crea_kirosta, race crea_kitin, race crea_kizoar, bot givervar, place lieu_scorchedcorridor)
 {
-		r_06_18_p_bc_parler_chasseur	[Très bien, commençons la leçon et soyez attentif car $givervar$ vous fera passer un test sur ce que vous aurez appris.{break}Tout d'abord, vous devez savoir qu'il existe 4 grandes classes de $crea_kitin.p$ : $crea_kitin.pda$ $crea_kitin.p$ ouvriers, $crea_kitin.pda$ $crea_kitin.p$ combattants, $crea_kitin.pda$ $crea_kitin.p$ d'élite et $crea_kitin.pda$ $crea_kitin.p$ royaux.{break}Les ouvriers ont pour fonctions la construction des nids et la collecte de matières premières. On trouve dans cette catégorie : $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ et $crea_kiban.pda$ $crea_kiban.p$. Ces $crea_kitin.p$ ne sont pas de nature agressive mais se défendent si vous les attaquez.{break}Nous avons ensuite les combattants qui eux aussi se trouvent au nombre de 3 : $crea_kincher.pda$ $crea_kincher.p$, $crea_kipesta.pda$ $crea_kipesta.p$ et $crea_kirosta.pda$ $crea_kirosta.p$. $crea_kincher.pda$ $crea_kincher.p$ sont des chasseurs, $crea_kipesta.pda$ $crea_kipesta.p$ des éclaireurs et $crea_kirosta.pda$ $crea_kirosta.p$ sont des guerriers chargés de protéger la colonie. $crea_kitin.pda$ $crea_kitin.p$ combattants sont agressifs, ils attaquent à vue.{break}Enfin, $crea_kitin.pda$ $crea_kitin.p$ royaux assurent la descendance de la race $crea_kitin$ et sont encadrés par $crea_kitin.pda$ $crea_kitin.p$ d'élite qui sont : $crea_kipucka.pda$ $crea_kipucka.p$, $crea_kinrey.pda$ $crea_kinrey.p$ et $crea_kidinak.pda$ $crea_kidinak.p$.{break}Voila, vous connaissez l'essentiel sur $crea_kitin.pda$ $crea_kitin.p$. Allez maintenant combattre $crea_kitin.ia$ $crea_kitin$ de chaque race d'ouvriers et de combattants dans la région de $lieu_scorchedcorridor$ et rapportez leurs mandibules à $givervar$.]
+		r_06_18_p_bc_parler_chasseur	[Хорошо, начнем урок, и будь внимателен, потому что $givervar$ проверит тебя на том, чему ты научился.{break}Прежде всего, ты должен знать, что существует 4 больших класса $crea_kitin.p$: $crea_kitin.pda$ $crea_kitin.p$-рабочие, $crea_kitin.pda$ $crea_kitin.p$-бойцы, элитные $crea_kitin.pda$ $crea_kitin.p$ и королевские $crea_kitin.pda$ $crea_kitin.p$.{break}Рабочие занимаются строительством гнезд и сбором сырья. К этой категории относятся: $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ и $crea_kiban.pda$ $crea_kiban.p$. Эти $crea_kitin.p$ не агрессивны по натуре, но защищаются, если на них нападать.{break}Затем идут бойцы, их тоже 3: $crea_kincher.pda$ $crea_kincher.p$, $crea_kipesta.pda$ $crea_kipesta.p$ и $crea_kirosta.pda$ $crea_kirosta.p$. $crea_kincher.pda$ $crea_kincher.p$ - охотники, $crea_kipesta.pda$ $crea_kipesta.p$ - разведчики, а $crea_kirosta.pda$ $crea_kirosta.p$ - воины, охраняющие колонию. $crea_kitin.pda$ $crea_kitin.p$-бойцы агрессивны, они нападают, едва завидев тебя.{break}Наконец, королевские $crea_kitin.pda$ $crea_kitin.p$ обеспечивают потомство расы $crea_kitin$, а охраняют их элитные $crea_kitin.pda$ $crea_kitin.p$: $crea_kipucka.pda$ $crea_kipucka.p$, $crea_kinrey.pda$ $crea_kinrey.p$ и $crea_kidinak.pda$ $crea_kidinak.p$.{break}Вот и все, ты знаешь главное о $crea_kitin.pda$ $crea_kitin.p$. Теперь иди и сразись с $crea_kitin.ia$ $crea_kitin$ каждой расы рабочих и бойцов в области $lieu_scorchedcorridor$ и принеси их жвалы $givervar$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_BC_RAPPORTER_TROPHEE ()
 {
-		r_06_18_p_bc_rapporter_trophee	[Très bien, il ne vous reste plus qu'à passer l'épreuve orale : je vais vous poser 10 affirmations. A chaque fois, vous devrez me dire si elle est vraie ou fausse. Allons-y.]
+		r_06_18_p_bc_rapporter_trophee	[Хорошо, тебе осталось пройти устный экзамен: я назову тебе 10 утверждений. Каждый раз ты должен сказать, верно оно или нет. Начнем.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_01 (race crea_kitin)
 {
-		r_06_18_p_question_01	[Très bien, il ne vous reste plus qu'à passer l'épreuve orale : je vais vous poser 10 affirmations. A chaque fois, vous devrez me dire si elle est vraie ou fausse. Allons-y.{break}Il existe 4 grandes classes de $crea_kitin.p$]
+		r_06_18_p_question_01	[Хорошо, тебе осталось пройти устный экзамен: я назову тебе 10 утверждений. Каждый раз ты должен сказать, верно оно или нет. Начнем.{break}Существует 4 больших класса $crea_kitin.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_01 ()
 {
-		r_06_18_p_vrai_01	[Vrai]
+		r_06_18_p_vrai_01	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_01 ()
 {
-		r_06_18_p_faux_01	[Faux]
+		r_06_18_p_faux_01	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_02 (race crea_kipee)
 {
-		r_06_18_p_question_02	[$crea_kipee.pda$ $crea_kipee.p$ font partie de la classe des combattants]
+		r_06_18_p_question_02	[$crea_kipee.pda$ $crea_kipee.p$ относятся к классу бойцов]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_02 ()
 {
-		r_06_18_p_vrai_02	[Vrai]
+		r_06_18_p_vrai_02	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_02 ()
 {
-		r_06_18_p_faux_02	[Faux]
+		r_06_18_p_faux_02	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_03 (race crea_kizoar)
 {
-		r_06_18_p_question_03	[$crea_kizoar.pda$ $crea_kizoar.p$ font partie de la classe des combattants]
+		r_06_18_p_question_03	[$crea_kizoar.pda$ $crea_kizoar.p$ относятся к классу бойцов]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_03 ()
 {
-		r_06_18_p_vrai_03	[Vrai]
+		r_06_18_p_vrai_03	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_03 ()
 {
-		r_06_18_p_faux_03	[Faux]
+		r_06_18_p_faux_03	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_04 (race crea_kipesta)
 {
-		r_06_18_p_question_04	[$crea_kipesta.pda$ $crea_kipesta.p$ font partie de la classe des combattants]
+		r_06_18_p_question_04	[$crea_kipesta.pda$ $crea_kipesta.p$ относятся к классу бойцов]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_04 ()
 {
-		r_06_18_p_vrai_04	[Vrai]
+		r_06_18_p_vrai_04	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_04 ()
 {
-		r_06_18_p_faux_04	[Faux]
+		r_06_18_p_faux_04	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_05 (race crea_kipucka)
 {
-		r_06_18_p_question_05	[$crea_kipucka.pda$ $crea_kipucka.p$ font partie de la classe des combattants]
+		r_06_18_p_question_05	[$crea_kipucka.pda$ $crea_kipucka.p$ относятся к классу бойцов]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_05 ()
 {
-		r_06_18_p_vrai_05	[Vrai]
+		r_06_18_p_vrai_05	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_05 ()
 {
-		r_06_18_p_faux_05	[Faux]
+		r_06_18_p_faux_05	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_06 (race crea_kiban, race crea_kipee, race crea_kizoar)
 {
-		r_06_18_p_question_06	[Les ouvriers sont $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ et $crea_kiban.pda$ $crea_kiban.p$]
+		r_06_18_p_question_06	[Рабочие - это $crea_kipee.pda$ $crea_kipee.p$, $crea_kizoar.pda$ $crea_kizoar.p$ и $crea_kiban.pda$ $crea_kiban.p$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_06 ()
 {
-		r_06_18_p_vrai_06	[Vrai]
+		r_06_18_p_vrai_06	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_06 ()
 {
-		r_06_18_p_faux_06	[Faux]
+		r_06_18_p_faux_06	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_07 (race crea_kipesta)
 {
-		r_06_18_p_question_07	[$crea_kipesta.pda$ $crea_kipesta.p$ sont des chasseurs]
+		r_06_18_p_question_07	[$crea_kipesta.pda$ $crea_kipesta.p$ - охотники]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_07 ()
 {
-		r_06_18_p_vrai_07	[Vrai]
+		r_06_18_p_vrai_07	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_07 ()
 {
-		r_06_18_p_faux_07	[Faux]
+		r_06_18_p_faux_07	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_08 (race crea_kipesta)
 {
-		r_06_18_p_question_08	[$crea_kipesta.pda$ $crea_kipesta.p$ sont des éclaireurs]
+		r_06_18_p_question_08	[$crea_kipesta.pda$ $crea_kipesta.p$ - разведчики]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_08 ()
 {
-		r_06_18_p_vrai_08	[Vrai]
+		r_06_18_p_vrai_08	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_08 ()
 {
-		r_06_18_p_faux_08	[Faux]
+		r_06_18_p_faux_08	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_09 (race crea_kitin)
 {
-		r_06_18_p_question_09	[Le rôle des $crea_kitin.p$ d'élite est de découvrir de nouveaux territoires]
+		r_06_18_p_question_09	[Задача элитных $crea_kitin.p$ - открывать новые территории]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_09 ()
 {
-		r_06_18_p_vrai_09	[Vrai]
+		r_06_18_p_vrai_09	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_09 ()
 {
-		r_06_18_p_faux_09	[Faux]
+		r_06_18_p_faux_09	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_QUESTION_10 (race crea_kitin)
 {
-		r_06_18_p_question_10	[Tous $crea_kitin.pda$ $crea_kitin.p$ sans exceptions sont agressifs et attaquent à vue]
+		r_06_18_p_question_10	[Все $crea_kitin.pda$ $crea_kitin.p$ без исключения агрессивны и нападают, едва завидев добычу]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_VRAI_10 ()
 {
-		r_06_18_p_vrai_10	[Vrai]
+		r_06_18_p_vrai_10	[Верно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_FAUX_10 ()
 {
-		r_06_18_p_faux_10	[Faux]
+		r_06_18_p_faux_10	[Неверно]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_BC_ECHEC ()
 {
-		r_06_18_p_bc_echec	[Visiblement vous n'étiez pas prêt pour ce test. C'est bien dommage ! Mais vous pourrez réessayer quand vous vous sentirez prêt.]
+		r_06_18_p_bc_echec	[Очевидно, ты не был готов к этому испытанию. Очень жаль! Но ты можешь попробовать еще раз, когда почувствуешь себя готовым.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_18_P_BC_DEBRIEF (race crea_kitin)
 {
-		r_06_18_p_bc_debrief	[Très bien. Vous commencez à avoir de bonnes connaissances sur $crea_kitin.pda$ $crea_kitin.p$.{break}Vous avez passé cette épreuve avec succès. Voici maintenant la récompense qui vous est due.]
+		r_06_18_p_bc_debrief	[Очень хорошо. У тебя уже неплохие знания о $crea_kitin.pda$ $crea_kitin.p$.{break}Ты успешно прошел это испытание. Вот награда, которая тебе причитается.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_20_O_KI_RAID_1 (bot_name group_kitin_1)
 {
-		r_06_20_o_ki_raid_1	[Tuez le prochain raid de kitins.]
+		r_06_20_o_ki_raid_1	[Убейте следующий набег китинов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_06_20_O_KI_BIGKITIN_1 (bot_name group_kitin_2)
 {
-		r_06_20_o_ki_bigkitin_1	[Allez exterminer les kitins de la souche.]
+		r_06_20_o_ki_bigkitin_1	[Идите и истребите китинов из гнезда.]
 
 }
 
@@ -80430,49 +80430,49 @@ R_07_05_P_OVL_KILL_GROUP (bot_name group_1)
 // HASH_VALUE 0000000000000000
 R_07_13_MIS_TITLE (bot giver)
 {
-		r_07_13_mis_title	[Combattre les mercenaires de la Karavane]
+		r_07_13_mis_title	[Сразиться с наемниками Каравана]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_MIS_DESC (bot giver)
 {
-		r_07_13_mis_desc	[Les kamis contre la Karavan]
+		r_07_13_mis_desc	[Ками против Каравана]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_LDF_INTRO_1 ()
 {
-		r_07_13_p_ldf_intro_1	[Oui, Moi vois en vous allié potentiel. Groupes de mercenaires payés par Karavan pourchasser adorateurs de nous. \nNous pas pouvoir agir directement. Vous aller la-bas et combattre chef mercenaire. Moi récompenser si vous réussir mission.\nVous aller vite, mercenaires pas rester en place longtemps.]
+		r_07_13_p_ldf_intro_1	[Да, Я видеть в тебе возможный союзник. Группы наемников, платить Караван, охотиться на наши почитатели. \nМы не мочь действовать напрямую. Ты идти туда и сражаться с вождь наемников. Я награждать, если ты выполнить задание.\nТы идти быстро, наемники не стоять долго на месте.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_VIS_VISITE (place place_boss)
 {
-		r_07_13_p_vis_visite	[Trouver le groupe de mercenaires.]
+		r_07_13_p_vis_visite	[Найти группу наемников.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_AIM_OK ()
 {
-		r_07_13_p_aim_ok	[Glop]
+		r_07_13_p_aim_ok	[Хорошо]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_AIM_NOK ()
 {
-		r_07_13_p_aim_nok	[Pas glop]
+		r_07_13_p_aim_nok	[Нехорошо]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_SM_WAIT ()
 {
-		r_07_13_p_sm_wait	[Les mercenaires ne sont pas tous là, attendez que le groupe soit au complet.]
+		r_07_13_p_sm_wait	[Наемники собрались не все, подожди, пока группа будет в сборе.]
 
 }
 
@@ -80486,133 +80486,133 @@ R_07_13_P_AIM_RESET ()
 // HASH_VALUE 0000000000000000
 R_07_13_P_AIM_KILLED ()
 {
-		r_07_13_p_aim_killed	[Il faut abbatre le groupe de mercenaires.]
+		r_07_13_p_aim_killed	[Нужно перебить группу наемников.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_T2_FAIL_1 (bot givervar)
 {
-		r_07_13_p_t2_fail_1	[Je n'ai pu vaincre ces sympatisants à la Karavan]
+		r_07_13_p_t2_fail_1	[Мне не удалось одолеть этих сторонников Каравана]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_BC_FAIL_1 ()
 {
-		r_07_13_p_bc_fail_1	[Moi comprendre, mais nous toujours avoir besoin de vous. Vous essayer à nouveau.]
+		r_07_13_p_bc_fail_1	[Я понимать, но мы всегда нуждаться в тебе. Ты пытаться снова.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_T2_DEBRIEF_1 (bot givervar)
 {
-		r_07_13_p_t2_debrief_1	[J'ai vaincu ce groupe de mercenaires.]
+		r_07_13_p_t2_debrief_1	[Я одолел эту группу наемников.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_07_13_P_BC_DEBRIEF_1 ()
 {
-		r_07_13_p_bc_debrief_1	[Félicitations. Mission succès, Karavan embarassée. Vous bien aider nous. \nMaintenant, vous recevoir récompense. Histoire de Kamis vous apprendre. \nVous aussi recevoir faculté à se téléporter vers nous.]
+		r_07_13_p_bc_debrief_1	[Поздравлять. Задание успех, Караван смущен. Ты нам сильно помочь. \nТеперь ты получить награда. История Ками ты узнать. \nТы также получить способность телепортироваться к нам.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_04_MIS_TITLE (bot giver)
 {
-		r_08_04_mis_title	[Combat contre un chef ennemi]
+		r_08_04_mis_title	[Бой с вражеским вожаком]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_04_MIS_DESC (bot giver)
 {
-		r_08_04_mis_desc	[L'aide de la Karavan aux Fyros fut incomprise. Revivez cette époque troublée.]
+		r_08_04_mis_desc	[Помощь Каравана файросам была неправильно понята. Переживите эту смутную эпоху вновь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_04_P_LDF_INTRO_1 ()
 {
-		r_08_04_p_ldf_intro_1	[Les Fyros nous gardent rancoeur de notre manque de participation lors des combats contre les Kitins. Cependant, nous avons envoyés des champions lutter contre les chefs des meutes ennemies. Nos plus vaillants guerriers ont lutté contre les Kitins abattant les specimens les plus dangereux. Nos actions furent malheureusement incomprises. Suis cette voie difficile et je t'enseignerai cette partie de notre histoire ainsi que les méthodes pour lutter contre les primitifs qui pullulent sur Atys. La Karavan est ton guide.]
+		r_08_04_p_ldf_intro_1	[Файросы держат на нас обиду за то, что мы не участвовали в боях с китинами. Однако мы послали чемпионов сражаться с предводителями вражеских стай. Наши отважнейшие воины бились с китинами, сразив самых опасных особей. К сожалению, наши действия были неправильно поняты. Следуй этим трудным путем, и я научу тебя этой части нашей истории, а также способам борьбы с примитивными племенами, которыми кишит Атис. Караван - твой проводник.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_04_P_BC_DEBRIEF1 ()
 {
-		r_08_04_p_bc_debrief1	[La mort de cette créature ne mit pas un terme aux attaques Kitins mais permis aux Fyros de prendre le pas sur son adversaire. Malheureusement, l'action de la Karavan resta méconnue et les Fyros nous en veulent encore.{BREAK}Tu as montré ton attachement à la Karavan et à rendre justice à ses actes passés. Tu es digne de recevoir l'enseignement du passé. Recois ce cube d'ambre qui contient notre mémoire. Je vais t'enseigner maintenant une méthode pour combattre plus efficacement les tribus primitives.]
+		r_08_04_p_bc_debrief1	[Смерть этого существа не положила конец нападениям китинов, но позволила файросам получить преимущество над противником. К сожалению, поступок Каравана остался неизвестным, и файросы до сих пор на нас в обиде.{BREAK}Ты показал свою преданность Каравану и желание восстановить справедливость в отношении его прошлых деяний. Ты достоин получить наследие прошлого. Прими этот янтарный куб, в котором хранится наша память. Теперь я научу тебя способу эффективнее сражаться с примитивными племенами.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_MIS_TITLE (bot giver)
 {
-		r_08_11_mis_title	[La reconnaissance des tribus]
+		r_08_11_mis_title	[Признание племен]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_MIS_DESC (bot giver)
 {
-		r_08_11_mis_desc	[La Karavan reçoit des offrandes, il faut les récolter.]
+		r_08_11_mis_desc	[Караван получает дары, их нужно собрать.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_LDF_BRIEF_1 (faction tribe_1, faction tribe_2)
 {
-		r_08_11_p_ldf_brief_1	[Les tribus de l'Ouest d'Aeden Aqueous sont très favorables à la Karavan. Comme à chaque saison, \nil convient d'aller les visiter en notre nom et de récolter leurs offrandes. Vous êtes un assistant fidèle \nde la cause Karavan, aussi nous vous faisons confiance pour cette tâche. {break} Les $tribe_1$ sont si zêlés qu'ils sont déjà plusieurs fois \nentrés en conflit contre les $tribe_2$. En effet, ces derniers nous avaient fait davantage d'offrandes. \nNous ne souhaitons pas de dissensions, car pendant qu'ils bataillent, ils ne font rien pour nous. \nVa donc voir les $tribe_1$ en premier, {break} puis les $tribe_2$. \nC'est un long et dangereux voyage, seul tu auras du mal à assurer la sécurité des offrandes. Fais toi accompagner par des personnes de confiance. ]
+		r_08_11_p_ldf_brief_1	[Племена к западу от Эйден-Акви очень благосклонны к Каравану. Как и каждый сезон, \nнужно навестить их от нашего имени и собрать их дары. Ты - верный помощник \nделу Каравана, поэтому мы доверяем тебе это задание. {break} $tribe_1$ так ревностны, что уже несколько раз \nвступали в конфликт с $tribe_2$. Дело в том, что те приносили нам больше даров. \nМы не хотим раздоров, ведь пока они воюют, они ничего не делают для нас. \nПоэтому сначала сходи к $tribe_1$, {break} затем к $tribe_2$. \nЭто долгий и опасный путь, в одиночку тебе будет трудно обеспечить безопасность даров. Пусть тебя сопровождают надежные люди. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_T2_CHIEF1 (bot chief_1)
 {
-		r_08_11_p_t2_chief1	[Je viens collecter vos offrandes à la Karavan.]
+		r_08_11_p_t2_chief1	[Я пришел собрать ваши дары Каравану.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_BC_TRIBE_1 ()
 {
-		r_08_11_p_bc_tribe_1	[Bienvenue à toi ! Nous avons préparé les cadeaux pour la Karavan. Les membres de la tribu ont \ntravaillé nuit et jour pendant plusieurs semaines pour fabriquer tous ces cadeaux. \nNous avons chargé ce mektoub que vous pouvez utiliser pour l'amener à nos amis Karavan. ]
+		r_08_11_p_bc_tribe_1	[Добро пожаловать! Мы приготовили подарки для Каравана. Члены племени \nработали днем и ночью несколько недель, чтобы изготовить все эти подарки. \nМы нагрузили этого мектуба, на котором ты можешь отвезти их нашим друзьям из Каравана. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_OVL_ESCORT ()
 {
-		r_08_11_p_ovl_escort	[Amenez le convoi à la prochaine tribu.]
+		r_08_11_p_ovl_escort	[Доставьте обоз к следующему племени.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_BC_TRIBE_2 (place place_1)
 {
-		r_08_11_p_bc_tribe_2	[Hola ! Voici venir le représentant de la Karavan ! Je dois vous avouer que nous ne sommes pas \npeu fiers des dons que nous avons pu réunir pour vous. {break} Nous allons charger sur votre mektoub toutes les denrées \nrares que nous avons réunis, en provenance de tout Atys. Veillez bien à ce que cela parvienne à $place_1$ en bon état ! ]
+		r_08_11_p_bc_tribe_2	[Эй! Вот и представитель Каравана! Должен признаться, мы немало \nгордимся дарами, которые смогли для вас собрать. {break} Мы нагрузим на вашего мектуба все редкие \nтовары, которые мы собрали со всего Атиса. Позаботьтесь, чтобы они в целости добрались до $place_1$! ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_OVL_ESCORT2 (bot giver)
 {
-		r_08_11_p_ovl_escort2	[Ramenez les offrandes à $giver$]
+		r_08_11_p_ovl_escort2	[Верните дары $giver$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_T2_DEBIREF (bot giver)
 {
-		r_08_11_p_t2_debiref	[J'ai là les offrandes des tribus.]
+		r_08_11_p_t2_debiref	[У меня дары от племен.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_11_P_LDF_DEBRIEF_1 ()
 {
-		r_08_11_p_ldf_debrief_1	[ Par Jena bienveillante, Vous avez fait vite !     \nA en voir la façon dont les mektoubs sont \nchargés je vois que les tribus se sont acquittées\nde leurs offrandes. Vous avez bien oeuvré en \nportant la parole de la Karavan dans ces \nterres reculées. {break}Vous méritez donc notre reconnaissance et \nce cube d'Ambre qui vous montrera le lien \nessentiel entre la Karavan et les tribus d'Atys.]
+		r_08_11_p_ldf_debrief_1	[ Милостивая Джена, как же быстро ты управился!     \nСудя по тому, как нагружены мектубы, \nплемена выполнили свои обязательства \nи принесли дары. Ты хорошо потрудился, \nнеся слово Каравана в эти \nдальние земли. {break}Ты заслуживаешь нашей признательности и \nэтого янтарного куба, который покажет тебе \nсущественную связь между Караваном и племенами Атиса.]
 
 }
 
@@ -80640,476 +80640,476 @@ R_08_16_P_OVL_ATTACK_CHIEF (bot_name group_chief_1)
 // HASH_VALUE 0000000000000000
 R_08_17_MIS_TITLE (bot giver)
 {
-		r_08_17_mis_title	[La leçon de la Karavan]
+		r_08_17_mis_title	[Урок Каравана]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_MIS_DESC (bot giver)
 {
-		r_08_17_mis_desc	[Défaire les gardiens primitifs.]
+		r_08_17_mis_desc	[Победить примитивных стражей.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_LDCF_INTRO_1 (bot player)
 {
-		r_08_17_p_ldcf_intro_1	[Salut à vous $player$. Je vous connais et sais que vous nous avez déjà rendu\nquelques services. Les Zorais ne nous aiment guère et ils aident les Kamis.\nNous voulons donner un message aux peuple Zoraï. Aider les Kamis c’est s’opposer \nà notre toute puissance. Une tribu qui se nomme elle-même Company of the Eternal Tree \nfait partie des plus fervents adorateurs des Kamis. Ils se disent protecteurs d’Atys mais \nrecherchent avant tout à étendre leur territoire. Il faut donner une leçon à ces primitifs. \nFaites sortir le chef de cette tribu et tuez-le. Si vous récupérez des matières premières \nsur leur terrain de récolte, il ne manquera pas de voir qui ose s’en prendre à leurs réserves.\nFaites attention, il risque de venir accompagné de quelques hommes d’armes et magiciens.]
+		r_08_17_p_ldcf_intro_1	[Приветствую, $player$. Я тебя знаю и знаю, что ты уже оказал нам \nнекоторые услуги. Зораи нас не жалуют и помогают Ками.\nМы хотим послать сообщение народу Зораи. Помогать Ками - значит противостоять \nнашему всемогуществу. Племя, называющее себя Company of the Eternal Tree, \nодин из самых ярых почитателей Ками. Они называют себя защитниками Атиса, но \nстремятся прежде всего расширить свою территорию. Этих примитивов нужно проучить. \nВыманите вождя этого племени и убейте его. Если вы заберете сырье \nс их места добычи, он непременно увидит, кто смеет покушаться на их запасы.\nБудьте осторожны, он может прийти в сопровождении нескольких воинов и магов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_SM_WAIT ()
 {
-		r_08_17_p_sm_wait	[La zone grouille de gardes vous devez revenir plus tard]
+		r_08_17_p_sm_wait	[В зоне полно стражников, вернитесь позже]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_WAM_RESET ()
 {
-		r_08_17_p_wam_reset	[Attendez que la zone se libère.]
+		r_08_17_p_wam_reset	[Подождите, пока зона освободится.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_SM_WAIT_1 ()
 {
-		r_08_17_p_sm_wait_1	[La zone de forage semble sûre, vous devriez y retourner.]
+		r_08_17_p_sm_wait_1	[Зона добычи, похоже, безопасна, вам следует вернуться.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_MSG_1 ()
 {
-		r_08_17_p_msg_1	[Le chef et ses gardes se sont mis en route.]
+		r_08_17_p_msg_1	[Вождь и его стражи отправились в путь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_T_WMG_1 ()
 {
-		r_08_17_t_wmg_1	[Le groupe est retourné au campement]
+		r_08_17_t_wmg_1	[Группа вернулась в лагерь]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_T2_FAIL_1 (bot givervar)
 {
-		r_08_17_p_t2_fail_1	[Je n'ai pu tuer les groupes de protecteurs.]
+		r_08_17_p_t2_fail_1	[Мне не удалось убить группы защитников.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_BC_FAIL_1 ()
 {
-		r_08_17_p_bc_fail_1	[C'est embêtant mais continuez ou faites vous aider. Vous devez réussir.]
+		r_08_17_p_bc_fail_1	[Досадно, но продолжайте или попросите помощи. Вы должны добиться успеха.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_T2_DEBRIEF_1 (bot givervar)
 {
-		r_08_17_p_t2_debrief_1	[La compagnie de l'arbre éternel a appris la leçon.]
+		r_08_17_p_t2_debrief_1	[Company of the Eternal Tree усвоила урок.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_08_17_P_BC_DEBRIEF_1 ()
 {
-		r_08_17_p_bc_debrief_1	[Bravo ! Ces primitifs savent maintenant à qui ils ont à faire.\nEn échange de vos loyaux services, nous allons vous entraîner et vous remettre ce précieux cube d’ambre.\nIl vous révèlera l’importance de la Karavan au travers d’une histoire.]
+		r_08_17_p_bc_debrief_1	[Браво! Теперь эти примитивы знают, с кем имеют дело.\nВ благодарность за вашу верную службу мы обучим вас и вручим этот драгоценный янтарный куб.\nОн раскроет вам значение Каравана через историю.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_MIS_TITLE (bot giver)
 {
-		r_09_01_mis_title	[Les gants magiques]
+		r_09_01_mis_title	[Магические перчатки]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_MIS_DESC (bot giver)
 {
-		r_09_01_mis_desc	[Trouvez les ressources nécessaires à la création de gants magiques.]
+		r_09_01_mis_desc	[Найдите ресурсы, необходимые для создания магических перчаток.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_P_LDF_INTRO (faction faction_fyros, bot foreman)
 {
-		r_09_01_p_ldf_intro	[Les combats contre les Kitins lors de la reconquête nous montrèrent que n'étions pas de forts guerriers comme les $faction_fyros.member$. Alors, nous développâmes des techniques magiques inédites qui nous permirent de dominer notre ennemi. Ce savoir se puise dans Atys elle-même.{break}Je t'invite à découvrir les terres d'Atys et à y puiser la force magique qu'y s'y trouve. Quand tu auras puisé suffisamment dans les ressources d'Atys, je te montrerai comment les utiliser pour renforcer ta magie. Cependant, si nos aînés ont mis longtemps avant de découvrir ces ressources, tu mettras moins de temps en allant voir $foreman$.]
+		r_09_01_p_ldf_intro	[Бои с китинами во время отвоевания показали нам, что мы не такие сильные воины, как $faction_fyros.member$. Тогда мы разработали невиданные магические приемы, которые позволили нам одолеть врага. Это знание черпается из самого Атиса.{break}Приглашаю тебя исследовать земли Атиса и почерпнуть в них магическую силу. Когда ты достаточно почерпнешь из ресурсов Атиса, я покажу, как использовать их для усиления твоей магии. Впрочем, нашим старейшинам потребовалось много времени, чтобы открыть эти ресурсы, а тебе потребуется меньше, если ты сходишь к $foreman$.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_P_T2_FOREMAN (bot foreman)
 {
-		r_09_01_p_t2_foreman	[Je viens prendre des informations sur les ressources locales.]
+		r_09_01_p_t2_foreman	[Я пришел узнать о местных ресурсах.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_P_BC_FOREMAN (faction faction_matis, place lieu_rep_oil_01, place lieu_rep_oil_02, place lieu_rep_oil_03, place lieu_rep_resin, place lieu_rep_sap, place lieu_rep_wood, item mp_dung_resin, item mp_enola_sap, item mp_gulatch_oil, item mp_motega_wood)
 {
-		r_09_01_p_bc_foreman	[Je peux vous indiquer où trouver ce que vous cherchez, mais sachez avant tout que vous ne trouverez ces matériaux qu'en hiver. Si vous suivez mes instructions à la lettre, vous devriez vous en sortir très bien. Vous devez réunir les matériaux de base pour crafter les fameux gants de mages $faction_matis$. Pour cela vous aurez besoin des matériaux suivants : $mp_dung_resin$, $mp_enola_sap$, $mp_motega_wood$ et $mp_gulatch_oil$. Notez bien ce que je vais vous indiquer maintenant.{break}Vous trouverez $mp_dung_resin.pia$ $mp_dung_resin.p$ à quelques dizaines de mètres de $lieu_rep_resin$ en direction de l'ouest, de nuit et par beau temps.{break}Vous trouverez ensuite $mp_enola_sap.pia$ $mp_enola_sap.p$ à une centaine de mètres au nord-ouest de $lieu_rep_sap$, de jour et par beau temps.{break}Vous trouverez $mp_motega_wood.pia$ $mp_motega_wood.p$ à 150 mètre environ, au sud de $lieu_rep_wood$, de jour et par mauvais temps.{break}Enfin, vous trouverez $mp_gulatch_oil.pia$ $mp_gulatch_oil.p$ au centre d'un triangle formé par les lieux suivants : $lieu_rep_oil_01$, $lieu_rep_oil_02$ et $lieu_rep_oil_03$. Allez-y de nuit, soit par très beau temps, soit par temps couvert. Bonne chance à vous.]
+		r_09_01_p_bc_foreman	[Я могу подсказать, где найти то, что вы ищете, но знайте прежде всего, что эти материалы встречаются только зимой. Если вы будете в точности следовать моим указаниям, у вас все получится. Вам нужно собрать основные материалы для изготовления знаменитых перчаток мага $faction_matis$. Для этого понадобятся следующие материалы: $mp_dung_resin$, $mp_enola_sap$, $mp_motega_wood$ и $mp_gulatch_oil$. Запомните хорошенько, что я сейчас скажу.{break}$mp_dung_resin.pia$ $mp_dung_resin.p$ вы найдете в нескольких десятках метров к западу от $lieu_rep_resin$, ночью и в хорошую погоду.{break}Затем $mp_enola_sap.pia$ $mp_enola_sap.p$ вы найдете примерно в сотне метров к северо-западу от $lieu_rep_sap$, днем и в хорошую погоду.{break}$mp_motega_wood.pia$ $mp_motega_wood.p$ вы найдете примерно в 150 метрах к югу от $lieu_rep_wood$, днем и в плохую погоду.{break}Наконец, $mp_gulatch_oil.pia$ $mp_gulatch_oil.p$ вы найдете в центре треугольника, образованного следующими местами: $lieu_rep_oil_01$, $lieu_rep_oil_02$ и $lieu_rep_oil_03$. Отправляйтесь туда ночью, либо в очень хорошую погоду, либо в пасмурную. Удачи вам.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_09_01_P_BC_DEBRIEF (bot player)
 {
-		r_09_01_p_bc_debrief	[C'est impressionnant $player$, maintenant que tu sais comment puiser dans les forces d'Atys, je vais t'enseigner une partie de notre passé ainsi que la technique donc je t'avais parlé.]
+		r_09_01_p_bc_debrief	[Впечатляет, $player$. Теперь, когда ты знаешь, как черпать силы Атиса, я расскажу тебе о части нашего прошлого и научу приему, о котором говорил.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_MIS_TITLE (bot giver)
 {
-		r_12_04_mis_title	[Le convoyage]
+		r_12_04_mis_title	[Конвой]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_MIS_DES (bot giver, place crystabell, bot zorai_melasse_merchant)
 {
-		r_12_04_mis_des	[Donnez les herbes médicinales au $zorai_melasse_merchant$ et escortez son mektoub packer jusqu'a $crystabell$]
+		r_12_04_mis_des	[Отдайте лекарственные травы торговцу $zorai_melasse_merchant$ и сопроводите его вьючного мектуба до $crystabell$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_P_LDF_BRIEF_1 (race mektoub, place windermeer, bot zorai_melasse_merchant)
 {
-		r_12_04_p_ldf_brief_1	[Par la trompe du grand $mektoub$! Nos betes vont mourir de froid si l'on ne trouve pas rapidement de quoi les engraisser avant l'hivers.{break}Afin de les préserver, nous leur donnons de la mélasse qui est un mélange de plantes grasses endémique a la flore Zorai. Ce mélange tres apprécié des pachydermes permet de renouveler facilement leur stock de graisse.{break}Le convoi a été attaquée lors d'une escale au nord de Restingwater. Seul une petite partie de la cargaison est arrivée a $windermeer$ mais les betes sont traumatisée par l'attaque et les porteurs ne continueront pas.{break}Si vous réussissez à escorter un des $mektoub$ de $zorai_melasse_merchant$  et à ramener sa précieuse cargaison,je vous apprendrai une technique de combat bien utile pour éviter les mauvais coups.{break}Prenez ces herbes médicinales et donnez les à $zorai_melasse_merchant$ comme monnaie d'échange.]
+		r_12_04_p_ldf_brief_1	[Клянусь хоботом великого $mektoub$! Наши звери умрут от холода, если мы не найдем быстро, чем их откормить до зимы.{break}Чтобы уберечь их, мы даем им патоку - смесь суккулентов, растущих только во флоре Зораи. Эта смесь, которую очень любят толстокожие, позволяет легко восстанавливать запасы жира.{break}Обоз подвергся нападению во время остановки к северу от Рестингвотера. В $windermeer$ дошла лишь малая часть груза, но звери травмированы нападением, а носильщики не пойдут дальше.{break}Если вам удастся сопроводить одного из $mektoub$ торговца $zorai_melasse_merchant$ и доставить его драгоценный груз, я научу вас боевому приему, очень полезному, чтобы избегать вражеских ударов.{break}Возьмите эти лекарственные травы и отдайте их $zorai_melasse_merchant$ в обмен.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_P_LDC_ZORAI_1 (place crystabell, bot giver)
 {
-		r_12_04_p_ldc_zorai_1	[Tu viens chercher la cargaison de mélasse pour engraisser les betes de $crystabell$?{break}Tu m'excuseras au pres de $giver$ mais nous avons été attaqués par des bandits. Je n'ai ni la force ni le courage de reprendre la route pour le livrer.Mes betes sont traumatisées et mes amis veulent rejoindre leur familles.]
+		r_12_04_p_ldc_zorai_1	[Ты пришел за грузом патоки, чтобы откормить зверей $crystabell$?{break}Извинись за меня перед $giver$, но на нас напали бандиты. У меня нет ни сил, ни смелости снова отправляться в путь, чтобы доставить груз. Мои звери травмированы, а друзья хотят вернуться к семьям.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_P_GI_MERCHANT_1 (bot giver, race mektoub)
 {
-		r_12_04_p_gi_merchant_1	[Ce $mektoub$ transporte ce qui me reste de la cargaison, cela devrait suffire a préserver vos troupeaux durant l'hivers.{break}Transmet mes amitiés a $giver$ et bon retour a toi !]
+		r_12_04_p_gi_merchant_1	[Этот $mektoub$ везет остатки моего груза, этого должно хватить, чтобы ваши стада пережили зиму.{break}Передай привет $giver$ и счастливого пути!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_O_ES_ESCORT_1 (place crystabell, race mektoub)
 {
-		r_12_04_o_es_escort_1	[Escortez $mektoub.da$ $mektoub$ jusqu'à $crystabell$]
+		r_12_04_o_es_escort_1	[Сопроводите $mektoub.da$ $mektoub$ до $crystabell$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_P_BC_STABLEBOY ()
 {
-		r_12_04_p_bc_stableboy	[Hé l'amis,soyez sans crainte,je me charge de votre mektoub.]
+		r_12_04_p_bc_stableboy	[Эй, друг, не бойся, я позабочусь о твоем мектубе.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_M_T2_FIN (bot giver)
 {
-		r_12_04_m_t2_fin	[la mélasse est arrivée a destination]
+		r_12_04_m_t2_fin	[Патока доставлена на место]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_04_P_BC_GIVER_1 ()
 {
-		r_12_04_p_bc_giver_1	[Ah,dieu soit loué,vous voici de retour! Bravo pour votre courage, nos betes sont sauvées.Voici votre récompense vous l'avez bien mérité!]
+		r_12_04_p_bc_giver_1	[Ах, слава богу, вы вернулись! Браво за вашу смелость, наши звери спасены. Вот ваша награда, вы ее заслужили!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_MIS_TITLE (bot giver, place place_1)
 {
-		r_12_10_mis_title	[Un onguent pour le sage de $place_1$]
+		r_12_10_mis_title	[Мазь для мудреца $place_1$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_MIS_DESC (bot giver, bot givervar, place place_1)
 {
-		r_12_10_mis_desc	[Ramener un onguent a $givervar$ de $place_1$]
+		r_12_10_mis_desc	[Принести мазь $givervar$ из $place_1$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDF_BRIEF_1 (faction tribu)
 {
-		r_12_10_p_ldf_brief_1	[Jena me comble, en t'envoyant a moi ! \nJe suis bien affaibli depuis peu, et mon mal s'étend \ncomme la Goo, qui gagne tant et plus nos contrées. {break} Je pourrais guérir rapidement de ce mal persistant, si mes os pouvaient encore me porter \net me permettre de couvrir la distance nécessaire \npour rendre visite aux $tribu$ ! {break}Oui, tu ne m'apprends rien, je sais que ce sont \ndes têtes brûlées. Mais cette tribu \nde jeunes sauvages prépare rituellement \nun onguent dont ils ont le secret, \net dont les effets bénéfiques\nme maintiennent en vie. {break} Malheureusement, l'onguent est périssable et doit \nêtre préparé à nouveau à chaque lune. \nMalgré leur propension au pillage et leur attitude \nécervelée, la cité conserve des liens bienveillants \navec cette tribu, d'autant qu'ils me cèdent \nhabituellement un peu de leur onguent. {break} Si tu me ramènes cette merveilleuse \nmédecine à temps, je t'apprendrai une technique \nd'esquive stupéfiante. Je vois bien que tu doutes, \nque je puisse t'enseigner ce type de choses. \nN'oublie pas j'ai été jeune, comme toi et que \nje n'ai pas été plus obéissant que toi autrefois. ]
+		r_12_10_p_ldf_brief_1	[Джена радует меня, посылая тебя ко мне! \nЯ сильно ослабел в последнее время, и моя хворь расползается \nкак Гуу, что все больше захватывает наши края. {break} Я мог бы быстро исцелиться от этого недуга, если бы мои кости еще могли меня нести \nи позволили пройти путь, нужный \nчтобы навестить $tribu$! {break}Да, ты не скажешь мне ничего нового, я знаю, что они \nотчаянные головы. Но это племя \nмолодых дикарей ритуально готовит \nмазь, секрет которой они хранят, \nи ее целебное действие \nподдерживает во мне жизнь. {break} К несчастью, мазь быстро портится и ее нужно \nготовить заново каждую луну. \nНесмотря на их склонность к грабежу и \nбезрассудство, город поддерживает добрые отношения \nс этим племенем, тем более что они обычно \nуступают мне немного своей мази. {break} Если ты вовремя принесешь мне это чудесное \nлекарство, я научу тебя поразительному \nприему уклонения. Я вижу, ты сомневаешься, \nчто я могу научить тебя такому. \nНе забывай, я тоже был молод, как и ты, и \nбыл не более послушным, чем ты. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_1_1 (bot receiver_1)
 {
-		r_12_10_p_t2_receiver_1_1	[Vous devez etre $receiver_1$!]
+		r_12_10_p_t2_receiver_1_1	[Вы, должно быть, $receiver_1$!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_DC_RECEIVER_1 (bot givervar, place place_3, bot receiver_2)
 {
-		r_12_10_dc_receiver_1	[Tu es le messager de $givervar$ ? \nComment va-t-il ? Malade comme il \nest, nous avons bel et bien cru \nqu'il était mort. Sâcré $givervar$ ! \nNon pas que nous nous inquiétions, \nce n'est pas notre genre ; mais \naprès tout, c'est un peu grâce à lui \nsi la cité nous laisse tranquilles. {break} J'espère que tu es patient, car nous avons besoin \nde ton aide pour préparer l'onguent. Vois-tu, \nchaque personne de la tribu est indispensable \npour sa fabrication, mais l'un des nôtres nous a quittés pour la vie facile de la ville. {break} $receiver_2$ de $place_3$ est le fils \nd'un ermite qui récolte des fleurs de Beten. \nCes fleurs rouges nous sont indispensables \npour la décoction finale avant refroidissement. {break} Habituellement, on trouve $receiver_2$ \nà l'entree du village. Va le voir de notre part, \net reviens-nous vite avec ce qu'il te donnera.]
+		r_12_10_dc_receiver_1	[Ты посланник $givervar$? \nКак он? Больной, \nкак он есть, мы и правда решили, \nчто он умер. Ох уж этот $givervar$! \nНе то чтобы мы беспокоились, \nэто не в нашем духе; но \nвсе-таки отчасти благодаря ему \nгород оставляет нас в покое. {break} Надеюсь, ты терпелив, потому что нам нужна \nтвоя помощь, чтобы приготовить мазь. Видишь ли, \nкаждый член племени необходим \nдля ее изготовления, но один из наших ушел в легкую городскую жизнь. {break} $receiver_2$ из $place_3$ - сын \nотшельника, который собирает цветы бетена. \nЭти красные цветы нам необходимы \nдля последнего отвара, пока он не остыл. {break} Обычно $receiver_2$ можно найти \nу входа в деревню. Сходи к нему от нашего имени \nи скорее возвращайся с тем, что он тебе даст.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_2_4 (bot receiver_2)
 {
-		r_12_10_p_t2_receiver_2_4	[Vous etes l'homin que je recherche !]
+		r_12_10_p_t2_receiver_2_4	[Вы тот хомин, которого я ищу!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDC_INTRO_RECEIVER_2 (faction tribu)
 {
-		r_12_10_p_ldc_intro_receiver_2	[Tiens ? Je crois que les $tribu$ ont \nà nouveau besoin des services de mon père. \nVoila qui est réconfortant.]
+		r_12_10_p_ldc_intro_receiver_2	[Надо же? Кажется, $tribu$ \nснова нуждаются в услугах моего отца. \nЭто радует.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DC_QUESTION_1 ()
 {
-		r_12_10_p_dc_question_1	[Alors dis-moi, l'ami, \nt'ont-ils dit de quelle plante \nils manquent, exactement ? ]
+		r_12_10_p_dc_question_1	[Итак, скажи мне, друг, \nони сказали, какого именно растения \nим не хватает? ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_1_1 ()
 {
-		r_12_10_p_da_1_1	[- Des fleurs de Beten]
+		r_12_10_p_da_1_1	[- Цветов бетена]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_1_2 (place place_2)
 {
-		r_12_10_p_da_1_2	[- Des fleurs d'eau de $place_2$]
+		r_12_10_p_da_1_2	[- Водяных цветов $place_2$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_1_3 ()
 {
-		r_12_10_p_da_1_3	[- Des pétales d'Aeden]
+		r_12_10_p_da_1_3	[- Лепестков эйдена]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DC_QUESTION_2 ()
 {
-		r_12_10_p_dc_question_2	[Hum, j'ai peur de faire une confusion. \nNous n'utilisons peut-être pas \nle même nom pour cette fleur. \nT'ont-ils dit de quelle couleur elle est ? ]
+		r_12_10_p_dc_question_2	[Хм, боюсь, как бы не перепутать. \nВозможно, мы по-разному \nназываем этот цветок. \nОни сказали, какого он цвета? ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_2_1 ()
 {
-		r_12_10_p_da_2_1	[- Bleue !]
+		r_12_10_p_da_2_1	[- Синий!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_2_2 ()
 {
-		r_12_10_p_da_2_2	[- Rouge !]
+		r_12_10_p_da_2_2	[- Красный!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_DA_3 ()
 {
-		r_12_10_p_da_3	[- Verte !]
+		r_12_10_p_da_3	[- Зеленый!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDC_2_1 ()
 {
-		r_12_10_p_ldc_2_1	[Je ne vois vraiment pas ce dont \nles Corsaires veulent parler. \nMieux vaut que tu ailles leur redemander.]
+		r_12_10_p_ldc_2_1	[Я правда не понимаю, о чем \nговорят Корсары. \nЛучше сходи и переспроси их.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDC_2_2 ()
 {
-		r_12_10_p_ldc_2_2	[Ah oui, je vois ce dont tu parles. \nLa fleur de Beten a des vertus \ninsoupçonnees que les soigneurs \ndes villes negligent trop.]
+		r_12_10_p_ldc_2_2	[А, да, понимаю, о чем ты. \nУ цветка бетена есть неожиданные \nсвойства, которыми городские целители \nслишком пренебрегают.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDC_2_3 ()
 {
-		r_12_10_p_ldc_2_3	[Je ne vois vraiment pas ce dont les Corsaires veulent parler. \nMieux vaut que tu ailles leur redemander.]
+		r_12_10_p_ldc_2_3	[Я правда не понимаю, о чем говорят Корсары. \nЛучше сходи и переспроси их.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDF_1_2 (faction tribu)
 {
-		r_12_10_p_ldf_1_2	[ Je ne me souviens pas d'une telle plante. \nTu auras oublié le nom exact, et vois-tu, \nAtys recèle des milliers de plantes différentes. \nMieux vaut que tu demandes précisément \nle nom de cette fleur aux $tribu$ et \nque tu reviennes me voir. ]
+		r_12_10_p_ldf_1_2	[ Я не помню такого растения. \nТы, наверное, забыл точное название, а ведь, видишь ли, \nна Атисе тысячи разных растений. \nЛучше точно спроси у $tribu$ \nназвание этого цветка и \nвозвращайся ко мне. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDF_1_3 (faction tribu)
 {
-		r_12_10_p_ldf_1_3	[ Je ne me souviens pas d'une telle plante. \nTu auras oublié le nom exact, et vois-tu, \nAtys recèle des milliers de plantes différentes. \nMieux vaut que tu demandes précisément \nle nom de cette fleur aux $tribu$ et \nque tu reviennes me voir. ]
+		r_12_10_p_ldf_1_3	[ Я не помню такого растения. \nТы, наверное, забыл точное название, а ведь, видишь ли, \nна Атисе тысячи разных растений. \nЛучше точно спроси у $tribu$ \nназвание этого цветка и \nвозвращайся ко мне. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_1_RETOUR (bot receiver_1)
 {
-		r_12_10_p_t2_receiver_1_retour	[Quel est le nom de la plante, deja ?]
+		r_12_10_p_t2_receiver_1_retour	[Как называется это растение, напомните?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_BC_RETOUR_CORSAIRES_1 ()
 {
-		r_12_10_p_bc_retour_corsaires_1	[Dire que la cite nous traite de \ntêtes creuses ! Souviens-toi bien : \nnous avons besoin de fleurs de Beten. \nElles sont rouges comme le sang. \nDépêche-toi, ce vieux nous fait bien rire, \nmais nous le préférons vivant pour que \nla cité nous laisse tranquille. ]
+		r_12_10_p_bc_retour_corsaires_1	[Подумать только, город считает нас \nпустоголовыми! Запомни хорошенько: \nнам нужны цветы бетена. \nОни красные, как кровь. \nПоторопись, этот старик нас смешит, \nно мы предпочитаем, чтобы он был жив, и \nгород оставлял нас в покое. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_2_3 (bot receiver_2)
 {
-		r_12_10_p_t2_receiver_2_3	[Me voici de retour !]
+		r_12_10_p_t2_receiver_2_3	[Вот я и вернулся!]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_LDC_RETOUR_OWEENE_1 ()
 {
-		r_12_10_p_ldc_retour_oweene_1	[ Te revoici ! Je suppose que tu as pris \ngarde à mémoriser le nom de la plante ?]
+		r_12_10_p_ldc_retour_oweene_1	[ Вот и ты снова! Надеюсь, ты не забыл \nзапомнить название растения?]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_FLOWER_1 ()
 {
-		r_12_10_p_t2_receiver_flower_1	[Voici un sachet de ces fleurs. \nPrends garde à toi en chemin...]
+		r_12_10_p_t2_receiver_flower_1	[Вот мешочек этих цветов. \nБудь осторожен в пути...]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_RECEIVER_1_DEBRIEF (bot receiver_2)
 {
-		r_12_10_p_t2_receiver_1_debrief	[$receiver_2$ n'a pas été si facile \nà trouver, si j'en juge le temps que \ntu as mis à nous revenir. \nMais à present, il ne reste plus qu'à {break} plonger quelques fleurs de Beten dans \nla décoction. Voila ! Prends-la et \nhâte-toi vers ton maître. ]
+		r_12_10_p_t2_receiver_1_debrief	[$receiver_2$ нелегко было \nнайти, судя по тому, сколько \nты добирался обратно. \nНо теперь остается только {break} окунуть несколько цветов бетена в \nотвар. Вот так! Бери его и \nспеши к своему учителю. ]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_10_P_T2_GIVER_DEBRIEF ()
 {
-		r_12_10_p_t2_giver_debrief	[ Jena soit bénie une fois encore,\n te voila revenu ! Je souffre tant que \nj'avais peur de ne plus \npouvoir t'accueillir ! Je sens déjà \nle pouvoir de l'onguent me redonner \nune vigueur nouvelle. {break} Tu as bien mérité d'apprendre cette \nsingulière technique que je t'avais \npromise ! Accepte aussi ce cube d'ambre \nqui t'en apprendra plus sur l'histoire \nde notre civilisation.]
+		r_12_10_p_t2_giver_debrief	[ Да будет благословенна Джена еще раз,\n ты вернулся! Мне так плохо, что \nя боялся, что не смогу \nтебя встретить! Я уже чувствую, \nкак сила мази возвращает мне \nновые силы. {break} Ты по праву заслужил научиться этому \nнеобычному приему, который я тебе \nобещал! Прими также этот янтарный куб, \nкоторый расскажет тебе больше об истории \nнашей цивилизации.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_LDF_INTRO (faction fact_zorai, place lieu_thefount, faction tribu_smuggler)
 {
-		r_12_18_p_ldf_intro	[Par Jena ! Les affaires vont tellement bien que je vais bientôt manquer d'espace pour accueillir mes clients ! Cela dit, si mon associé tarde à revenir avec les herbes nécessaires à la confection de mon breuvage, je crains que cette période de prospérité ne prenne fin.{break}D'après le dernier message que j'ai reçu de lui, il aurait des problèmes avec la tribu des $tribu_smuggler.member$ dans la région de $lieu_thefount$. Ces derniers, qui ne portent pas vraiment les $fact_zorai.member$ dans leur coeur, prennent un malin plaisir à surtaxer les malheureux qui s'aventurent sur leur territoire.{break}Si vous pouviez aider mon ami $fact_zorai$ à traverser ces terres je vous en serai très reconnaissant et vous ferai goûter un breuvage qui vous rendra plus vigoureux.{break}Vous le trouverez près du vortex ouest de la région $lieu_thefount$]
+		r_12_18_p_ldf_intro	[Клянусь Дженой! Дела идут так хорошо, что скоро мне не хватит места для клиентов! Впрочем, если мой компаньон задержится с травами для моего напитка, боюсь, этой поре процветания придет конец.{break}Судя по последнему сообщению от него, у него неприятности с племенем $tribu_smuggler.member$ в области $lieu_thefount$. Они не слишком жалуют $fact_zorai.member$ и с наслаждением обирают несчастных, которые забредают на их территорию.{break}Если бы вы помогли моему другу $fact_zorai$ пересечь эти земли, я был бы вам очень признателен и угостил бы напитком, который придаст вам сил.{break}Вы найдете его возле западного вортекса области $lieu_thefount$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_OVL_ALLER_VORTEX (place lieu_vortex, place lieu_thefount)
 {
-		r_12_18_p_ovl_aller_vortex	[Aller au vortex ouest de la région de $lieu_thefount$]
+		r_12_18_p_ovl_aller_vortex	[Отправиться к западному вортексу области $lieu_thefount$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_OVL_PARLER_MARCHAND (bot marchand, bot givervar)
 {
-		r_12_18_p_ovl_parler_marchand	[$givervar$ m'envoie pour vous escorter jusqu'à lui]
+		r_12_18_p_ovl_parler_marchand	[$givervar$ послал меня сопроводить вас к нему]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_DCC_BRIEF_MARCHAND (faction fact_zorai, bot givervar, faction tribu_smuggler)
 {
-		r_12_18_p_dcc_brief_marchand	[Parfait, comme a dû vous l'expliquer $givervar$, la tribu des $tribu_smuggler.member$ mène la vie dure aux $fact_zorai.member$ sur ces terres. Je n'ai pas les moyens de payer leur taxe, ils ne me laisseront donc jamais passer, mais puisque vous proposez de m'escorter jusqu'à $givervar$, je vous suis...]
+		r_12_18_p_dcc_brief_marchand	[Отлично, как вам, должно быть, объяснил $givervar$, племя $tribu_smuggler.member$ изводит $fact_zorai.member$ на этих землях. Мне нечем платить их налог, так что они меня ни за что не пропустят, но раз вы предлагаете сопроводить меня к $givervar$, я иду с вами...]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_OVL_ESCORT_01 (place lieu_windermeer, bot marchand)
 {
-		r_12_18_p_ovl_escort_01	[Escorter $marchand$ jusqu'à $lieu_windermeer$]
+		r_12_18_p_ovl_escort_01	[Сопроводить $marchand$ до $lieu_windermeer$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_LDC_AMBUSCADE ()
 {
-		r_12_18_p_ldc_ambuscade	[Bonjour aventuriers... vous êtes ici sur nos terres et le franchissement de ce vortex est payant ! Si vous souhaitez passer, vous devrez nous verser 20000 dappers... sinon, rebroussez chemin.]
+		r_12_18_p_ldc_ambuscade	[Здравствуйте, путники... вы на наших землях, а проход через этот вортекс платный! Если хотите пройти, заплатите нам 20000 дэпперов... иначе поворачивайте назад.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_ANSWER_PAYER ()
 {
-		r_12_18_p_answer_payer	[Les rêgles sont les rêgles : voici vos 20000 dappers.]
+		r_12_18_p_answer_payer	[Правила есть правила: вот ваши 20000 дэпперов.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_ANSWER_COMBATTRE ()
 {
-		r_12_18_p_answer_combattre	[Non seulement nous ne payerons pas, mais quoi qu'il arrive, nous passerons.]
+		r_12_18_p_answer_combattre	[Мы не только не заплатим, но и пройдем, что бы ни случилось.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_BC_PAYER_TAXE ()
 {
-		r_12_18_p_bc_payer_taxe	[Sage décision, donner moi l'argent et poursuivez votre route.]
+		r_12_18_p_bc_payer_taxe	[Мудрое решение, давайте деньги и продолжайте путь.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_BC_REFUS_PAYER ()
 {
-		r_12_18_p_bc_refus_payer	[Mauvais choix, vous payerez donc de vos vies.]
+		r_12_18_p_bc_refus_payer	[Плохой выбор, вы заплатите своими жизнями.]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_OVL_TUER_BANDITS (bot_name group_bandits)
 {
-		r_12_18_p_ovl_tuer_bandits	[Débarassez vous de ce groupe de bandits]
+		r_12_18_p_ovl_tuer_bandits	[Избавьтесь от этой банды]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_OVL_ESCORT_02 (place lieu_windermeer, bot marchand)
 {
-		r_12_18_p_ovl_escort_02	[Escorter $marchand$ jusqu'à $lieu_windermeer$]
+		r_12_18_p_ovl_escort_02	[Сопроводить $marchand$ до $lieu_windermeer$]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_T2_DEBRIEF (bot givervar)
 {
-		r_12_18_p_t2_debrief	[Votre associé est arrivé à bon port]
+		r_12_18_p_t2_debrief	[Ваш компаньон прибыл на место в целости]
 
 }
 
 // HASH_VALUE 0000000000000000
 R_12_18_P_BC_DEBRIEF ()
 {
-		r_12_18_p_bc_debrief	[Très beau travail, vous me retirez une épine du pied.{break}Et comme convenu, voici la potion fortifiante promise.]
+		r_12_18_p_bc_debrief	[Прекрасная работа, вы вытащили из меня занозу.{break}И, как условлено, вот обещанное укрепляющее зелье.]
 
 }
 
