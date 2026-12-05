@@ -1,53 +1,120 @@
-﻿R_05_41_MIS_TITLE ()
+﻿R_05_41_MIS_TITLE (bot giver, race crea_javing)
 {
-	r_05_41_mis_title	[L'attaque des javings]
+	r_05_41_mis_title	[L'attaque des $crea_javing.p$]
 }
 
-R_05_41_MIS_DESC ()
+R_05_41_MIS_DESC (bot giver, race crea_javing)
 {
-	r_05_41_mis_desc	[Des essaims de javings terrorisent la région. La garde est débordée et demande l'aide de courageux chasseurs.]
+	r_05_41_mis_desc	[Des essaims de $crea_javing.p$ terrorisent la région. La garde est débordée et demande l'aide de courageux chasseurs.]
 }
 
-R_05_41_P_LDF_INTRO_1 (place place_attack_1)
+R_05_41_P_LDC_INTRO (bot chef_tribu, race crea_javing, place lieu_maidengrove, faction tribu_hamazans)
 {
-	r_05_41_p_ldf_intro_1	[La situation est très grave car une volée de javings sème la panique sur notre sol. Il arrive que ces créatures provoquent quelques incidents, mais cette fois-ci il s'agit d'une véritable meute de ces animaux qui attaque de concert en de nombreux endroits du territoire. Si vous parvenez à les repousser, je vous enseignerais un technique de à laquelle les oiseaux sont très sensibles.
-
-Les dernières attaques ont eu lieu près de $place_attack_1$, allez y patrouiller et débarrassez-nous de tout javing que vous pourrez rencontrer.
-]
+	r_05_41_p_ldc_intro	[La situation est très grave car une volée de $crea_javing.p$ sème la panique dans la région de $lieu_maidengrove$. Il arrive que ces créatures provoquent quelques incidents, mais cette fois-ci il s'agit de véritables meutes attaquant en différents endroits du territoire. Si vous parvenez à les repousser, je vous enseignerais une technique à laquelle les oiseaux sont très sensibles. Les dernières attaques ont visé la tribu des $tribu_hamazans.member$. Allez voir $chef_tribu$, le chef de leur tribu, elle vous en dira plus.]
 }
 
-R_05_41_O_ES_PROTECT_1 ()
+R_05_41_P_T2_PARLER_CHEF_HAMAZANS (bot chef_tribu, race crea_javing)
 {
-	r_05_41_o_es_protect_1	[Protégez les marchands des javings]
+	r_05_41_p_t2_parler_chef_hamazans	[Bonjour, je viens vous débarrasser des $crea_javing.p$]
 }
 
-R_05_41_M_T2_MER_LEADER_1 (bot merchant_leader_1)
+R_05_41_P_BC_PARLER_CHEF_HAMAZANS (race crea_javing)
 {
-	r_05_41_m_t2_mer_leader_1	[Nous les avons repoussé]
+	r_05_41_p_bc_parler_chef_hamazans	[Une aide n'est pas de refus, merci d'être venu. La plupart de nos chasseurs sont occupés à repousser ces nuées de $crea_javing.p$ et nous n'avons pas de nouvelles de trois de nos foreuses parties la veille.{break}Elles devraient déjà être rentrées au campement, je commence sérieusement à me faire du souci. Je vais vous indiquer sur votre carte l'endroit où elles ont l'habitude de creuser.{break}Partez à leur recherche je vous prie.]
 }
 
-R_05_41_P_BC_VIS_TRIBE_1 ()
+R_05_41_P_OVL_TROUVER_FOREUSES (place lieu_foreuses)
 {
-	r_05_41_p_bc_vis_tribe_1	[Grand merci vous êtes arrivé à temps ! Sans vous qui sait ce qui aurait pu se passer ? Si vous cherchez à repousser ces javings, peut-être devriez vous faire un tour du côté de la tribu des Icon worshippers. Lorsque nous sommes passés chez eux, ils semblaient avoir beaucoup de problèmes avec ces féroces volatiles.]
+	r_05_41_p_ovl_trouver_foreuses	[Retrouver les trois foreuses]
 }
 
-R_05_41_M_T2_TRI_LEADER_1 (bot tribe_chief_1)
+R_05_41_P_OVL_NETTOYER_ZONE_FOREUSES (bot_name javing_swarm_1, race crea_javing)
 {
-	r_05_41_m_t2_tri_leader_1	[Je viens vous aider contre les javins]
+	r_05_41_p_ovl_nettoyer_zone_foreuses	[Nettoyer la zone en exterminant tous $crea_javing.pda$ $crea_javing.p$]
 }
 
-R_05_41_P_BC_GO_LAIR_1 ()
+R_05_41_P_OVL_PARLER_FOREUSES ()
 {
-	r_05_41_p_bc_go_lair_1	[Heureux de voir que vous avez été envoyé pour nous aider, nous finissions par perdre espoir. A mon avis la meilleure chance de régler le problème est d'aller les déloger de leur repère que nous avons repéré au sud ouest de notre campement.]
+	r_05_41_p_ovl_parler_foreuses	[Trouver le groupe de foreuses et parler leur]
 }
 
-R_05_41_M_T2_DEBRIEF_1 (bot giver)
+R_05_41_P_T2_PARLER_FOREUSE_01 (bot foreuse_01)
 {
-	r_05_41_m_t2_debrief_1	[Les javins sont exterminés.]
+	r_05_41_p_t2_parler_foreuse_01	[La voie est libre, je vais vous escorter jusqu'à votre campement]
 }
 
-R_05_41_P_BC_DEBRIEF_1 ()
+R_05_41_P_T2_PARLER_FOREUSE_02 (bot foreuse_02)
 {
-	r_05_41_p_bc_debrief_1	[Ah vous voilà de retour ! Le mot de votre succès est parvenu à mes oreilles et je tiens à vous féliciter. Prenez ce cube d'Ambre et préparez vous à recevoir mon enseignement.]
+	r_05_41_p_t2_parler_foreuse_02	[La voie est libre, je vais vous escorter jusqu'à votre campement]
+}
+
+R_05_41_P_T2_PARLER_FOREUSE_03 (bot foreuse_03)
+{
+	r_05_41_p_t2_parler_foreuse_03	[La voie est libre, je vais vous escorter jusqu'à votre campement]
+}
+
+R_05_41_P_BC_SAUVEES_01 ()
+{
+	r_05_41_p_bc_sauvees_01	[On est sauvées]
+}
+
+R_05_41_P_BC_SAUVEES_02 ()
+{
+	r_05_41_p_bc_sauvees_02	[Merci infiniment]
+}
+
+R_05_41_P_BC_SAUVEES_03 ()
+{
+	r_05_41_p_bc_sauvees_03	[Allons-y]
+}
+
+R_05_41_P_OVL_ESCORTER_FOREUSES ()
+{
+	r_05_41_p_ovl_escorter_foreuses	[Escorter les foreuses jusqu'à leur campement]
+}
+
+R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_02 (bot chef_tribu)
+{
+	r_05_41_p_ovl_parler_chef_hamazans_02	[Retourner voir $chef_tribu$, le chef de la tribu]
+}
+
+R_05_41_P_T2_PARLER_CHEF_HAMAZANS_02 (bot chef_tribu)
+{
+	r_05_41_p_t2_parler_chef_hamazans_02	[Je vous ramène vos trois foreuses égarées]
+}
+
+R_05_41_P_BC_PARLER_CHEF_HAMAZANS_02 (race crea_javing)
+{
+	r_05_41_p_bc_parler_chef_hamazans_02	[Je vous remercie, au nom de la tribu. Mais le danger n'est pas écarté pour autant. Un groupe de $crea_javing.p$ rôde au sud de notre campement. Cela ne présage rien de bon.{break}S'il vous plait, occupez-vous en !]
+}
+
+R_05_41_P_OVL_JAVINGS_MENACANTS (bot_name javing_swarm_2, race crea_javing)
+{
+	r_05_41_p_ovl_javings_menacants	[Elliminer $crea_javing.pda$ $crea_javing.p$ menaçants au sud du campement]
+}
+
+R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_03 (bot chef_tribu)
+{
+	r_05_41_p_ovl_parler_chef_hamazans_03	[Retourner voir $chef_tribu$, le chef de la tribu]
+}
+
+R_05_41_P_T2_PARLER_CHEF_HAMAZANS_03 (bot chef_tribu, race crea_javing)
+{
+	r_05_41_p_t2_parler_chef_hamazans_03	[La menace des $crea_javing.p$ a été écartée]
+}
+
+R_05_41_P_BC_PARLER_CHEF_HAMAZANS_02 (bot givervar)
+{
+	r_05_41_p_bc_parler_chef_hamazans_02	[Encore merci. Vous pouvez retourner voir $givervar$ et lui conter vos exploits afin qu'elle sache quelle bravoure vous anime.{break}Bonne route.]
+}
+
+R_05_41_M_T2_DEBRIEF (bot givervar, bot chef_tribu)
+{
+	r_05_41_m_t2_debrief	[J'ai terminé ma mission et $chef_tribu$ est satisfaite.]
+}
+
+R_05_41_P_BC_DEBRIEF ()
+{
+	r_05_41_p_bc_debrief	[Ah vous voilà de retour ! Le récit de vos exploits est parvenu jusqu'à mes oreilles et je tiens à vous féliciter. Prenez ce cube d'Ambre et préparez vous à recevoir mon enseignement.]
 }
 

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="2141"/>
+    <ALIAS LAST_GENERATED="2159"/>
     <!--@expanded-->
     <CHILD TYPE="CPrimNode">
       <PROPERTY TYPE="string">
@@ -70,7 +70,7 @@
         <CHILD TYPE="CPrimZone">
           <PT X="8930.362305" Y="-3764.090820" Z="0.000000"/>
           <PT X="8933.693359" Y="-3765.920166" Z="0.000000"/>
-          <PT X="8933.798828" Y="-3762.445313" Z="0.000000"/>
+          <PT X="8933.798828" Y="-3762.445312" Z="0.000000"/>
           <PROPERTY TYPE="string">
             <NAME>ai_activity</NAME>
             <STRING>guard</STRING>
@@ -1106,7 +1106,7 @@
         </CHILD>
         <CHILD TYPE="CPrimZone">
           <PT X="8807.579102" Y="-3607.338623" Z="0.000000"/>
-          <PT X="8807.642578" Y="-3595.507813" Z="0.000000"/>
+          <PT X="8807.642578" Y="-3595.507812" Z="0.000000"/>
           <PT X="8795.862305" Y="-3600.650879" Z="0.000000"/>
           <PROPERTY TYPE="string">
             <NAME>ai_activity</NAME>
@@ -3648,11 +3648,11 @@
           <PT X="8688.917969" Y="-3595.884033" Z="0.000000"/>
           <PT X="8684.105469" Y="-3600.283936" Z="0.000000"/>
           <PT X="8679.151367" Y="-3618.846191" Z="0.000000"/>
-          <PT X="8679.289063" Y="-3625.446045" Z="0.000000"/>
-          <PT X="8682.726563" Y="-3641.121094" Z="0.000000"/>
+          <PT X="8679.289062" Y="-3625.446045" Z="0.000000"/>
+          <PT X="8682.726562" Y="-3641.121094" Z="0.000000"/>
           <PT X="8682.451172" Y="-3652.671143" Z="0.000000"/>
           <PT X="8686.576172" Y="-3656.933594" Z="0.000000"/>
-          <PT X="8691.664063" Y="-3656.933594" Z="0.000000"/>
+          <PT X="8691.664062" Y="-3656.933594" Z="0.000000"/>
           <PT X="8705.138672" Y="-3662.571289" Z="0.000000"/>
           <PT X="8711.463867" Y="-3663.121094" Z="0.000000"/>
           <PT X="8713.938477" Y="-3659.546143" Z="0.000000"/>
@@ -4021,7 +4021,7 @@
         <CHILD TYPE="CPrimZone">
           <PT X="8887.444336" Y="-3716.899414" Z="0.000000"/>
           <PT X="8863.245117" Y="-3703.424316" Z="0.000000"/>
-          <PT X="8777.445313" Y="-3703.149414" Z="0.000000"/>
+          <PT X="8777.445312" Y="-3703.149414" Z="0.000000"/>
           <PT X="8792.872070" Y="-3717.641846" Z="0.000000"/>
           <PT X="8775.546875" Y="-3739.916748" Z="0.000000"/>
           <PT X="8805.075195" Y="-3785.869385" Z="0.000000"/>
@@ -6949,7 +6949,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8693.070313" Y="-3676.489990" Z="0.000000"/>
+              <PT X="8693.070312" Y="-3676.489990" Z="0.000000"/>
               <ANGLE VALUE="0.098178"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -9094,6 +9094,146 @@
                   <NAME>name</NAME>
                   <STRING>alias</STRING>
                 </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_02_08</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_02_08_mace.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : jen_lai_intendant</STRING>
+                  <STRING>decl : bot : tribe_tutors_tribe_chief</STRING>
+                  <STRING>decl : bot : tribe_sacred_sap_tribe_chief</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : faction : tribe_tutors</STRING>
+                  <STRING>decl : faction : tribe_sacred_sap</STRING>
+                  <STRING>decl : place : region_havenofpurity</STRING>
+                  <STRING>decl : place : region_fleetinggarden</STRING>
+                  <STRING>decl : item : icmm1bm_2</STRING>
+                  <STRING>decl : item : iczm1bm_2</STRING>
+                  <STRING>decl : sbrick : bccmea08_cm1bm</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SC 175 250</STRING>
+                  <STRING>req_fame : zorai 275000</STRING>
+                  <STRING>req_encyclo_thema : 02 08</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_02_08_MIS_TITLE</STRING>
+                  <STRING>mission_desc : R_02_08_MIS_DESC</STRING>
+                  <STRING># intro</STRING>
+                  <STRING>dyn_chat : jen_lai_intendant : R_02_08_P_LDC_INTRO; tribe_tutors_tribe_chief; region_havenofpurity; tribe_tutors : intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : intro_resp</STRING>
+                  <STRING># parler_chef_tutors</STRING>
+                  <STRING>add_compass_npc : tribe_tutors_tribe_chief</STRING>
+                  <STRING>talk_to : tribe_tutors_tribe_chief : R_02_08_P_T2_PARLER_CHEF_TUTORS; jen_lai_intendant</STRING>
+                  <STRING># reponse_chef_tutors</STRING>
+                  <STRING>dyn_chat : tribe_tutors_tribe_chief : R_02_08_P_BC_PARLER_CHEF_TUTORS; tribe_sacred_sap_tribe_chief; zorai; region_fleetinggarden; tribe_sacred_sap : reponse_chef_tutors_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : reponse_chef_tutors_resp</STRING>
+                  <STRING># crafter_zorai</STRING>
+                  <STRING>remove_compass_npc : tribe_tutors_tribe_chief</STRING>
+                  <STRING>craft : iczm1bm_2 10 150</STRING>
+                  <STRING># donner_armes_zorai</STRING>
+                  <STRING>add_compass_npc : tribe_sacred_sap_tribe_chief</STRING>
+                  <STRING>give_item : iczm1bm_2 10 150 : tribe_sacred_sap_tribe_chief</STRING>
+                  <STRING># reponse_chef_sacredsap</STRING>
+                  <STRING>dyn_chat : tribe_sacred_sap_tribe_chief : R_02_08_P_BC_PARLER_CHEF_SACREDSAP; tribe_tutors_tribe_chief; tribe_tutors : reponse_chef_sacredsap_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : reponse_chef_sacredsap_resp</STRING>
+                  <STRING># crafter_matis</STRING>
+                  <STRING>remove_compass_npc : tribe_sacred_sap_tribe_chief</STRING>
+                  <STRING>craft : icmm1bm_2 10 150</STRING>
+                  <STRING># donner_armes_matis</STRING>
+                  <STRING>add_compass_npc : tribe_tutors_tribe_chief</STRING>
+                  <STRING>give_item : icmm1bm_2 10 150 : tribe_tutors_tribe_chief</STRING>
+                  <STRING># remerciements_chef_tutors</STRING>
+                  <STRING>dyn_chat : tribe_tutors_tribe_chief : R_02_08_P_BC_PARLER_CHEF_TUTORS_2; jen_lai_intendant : remerciements_chef_tutors_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : remerciements_chef_tutors_resp</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>remove_compass_npc : tribe_tutors_tribe_chief</STRING>
+                  <STRING>talk_to : jen_lai_intendant : R_02_08_P_T2_DEBRIEF</STRING>
+                  <STRING>bot_chat : tell : jen_lai_intendant : R_02_08_P_BC_DEBRIEF</STRING>
+                  <STRING>recv_fame : zorai 45000</STRING>
+                  <STRING>learn_brick : bccmea08_cm1bm</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2142"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_02_08_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_02_08_mace.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : jen_lai_intendant</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SC 175 250</STRING>
+                  <STRING>req_fame : zorai 275000</STRING>
+                  <STRING>req_encyclo_thema_neg : 02 08</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 02 08</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2143"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
               </CHILD>
             </CHILD>
           </CHILD>
@@ -12269,7 +12409,7 @@
           <PT X="9935.417969" Y="-4224.708984" Z="0.000000"/>
           <PT X="9947.792969" Y="-4219.208984" Z="0.000000"/>
           <PT X="9949.167969" Y="-4207.659180" Z="0.000000"/>
-          <PT X="9945.820313" Y="-4203.303711" Z="0.000000"/>
+          <PT X="9945.820312" Y="-4203.303711" Z="0.000000"/>
           <PT X="9941.625977" Y="-4201.103516" Z="0.000000"/>
           <PT X="9925.469727" Y="-4196.566406" Z="0.000000" SELECTED="true"/>
           <PROPERTY TYPE="string">
@@ -12394,7 +12534,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9925.851563" Y="-4195.814941" Z="0.000000"/>
+              <PT X="9925.851562" Y="-4195.814941" Z="0.000000"/>
               <ANGLE VALUE="2.974694"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -12486,7 +12626,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9924.342773" Y="-4195.570313" Z="0.000000"/>
+              <PT X="9924.342773" Y="-4195.570312" Z="0.000000"/>
               <ANGLE VALUE="2.974694"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -12985,7 +13125,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9998.289063" Y="-4273.880371" Z="0.000000"/>
+              <PT X="9998.289062" Y="-4273.880371" Z="0.000000"/>
               <ANGLE VALUE="-0.225803"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -13157,17 +13297,17 @@
           <PT X="9859.532227" Y="-4064.649170" Z="0.000000"/>
           <PT X="9864.344727" Y="-4070.698975" Z="0.000000"/>
           <PT X="9870.807617" Y="-4071.799072" Z="0.000000"/>
-          <PT X="9882.632813" Y="-4072.761719" Z="0.000000"/>
+          <PT X="9882.632812" Y="-4072.761719" Z="0.000000"/>
           <PT X="9885.520508" Y="-4076.061523" Z="0.000000"/>
-          <PT X="9881.257813" Y="-4088.024170" Z="0.000000"/>
+          <PT X="9881.257812" Y="-4088.024170" Z="0.000000"/>
           <PT X="9870.395508" Y="-4105.349121" Z="0.000000"/>
           <PT X="9862.969727" Y="-4115.386719" Z="0.000000"/>
           <PT X="9853.620117" Y="-4121.574219" Z="0.000000"/>
-          <PT X="9834.507813" Y="-4119.786621" Z="0.000000"/>
+          <PT X="9834.507812" Y="-4119.786621" Z="0.000000"/>
           <PT X="9820.208008" Y="-4118.411621" Z="0.000000"/>
           <PT X="9810.583008" Y="-4105.898926" Z="0.000000"/>
           <PT X="9815.120117" Y="-4098.749023" Z="0.000000"/>
-          <PT X="9820.070313" Y="-4082.386719" Z="0.000000"/>
+          <PT X="9820.070312" Y="-4082.386719" Z="0.000000"/>
           <PT X="9819.520508" Y="-4061.486572" Z="0.000000"/>
           <PT X="9820.208008" Y="-4044.573975" Z="0.000000"/>
           <PT X="9832.032227" Y="-4037.286621" Z="0.000000"/>
@@ -13760,7 +13900,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9863.570313" Y="-4244.939941" Z="0.000000"/>
+              <PT X="9863.570312" Y="-4244.939941" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>9913639</STRING>
@@ -13803,7 +13943,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9844.320313" Y="-4210.839844" Z="0.000000"/>
+              <PT X="9844.320312" Y="-4210.839844" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>27621421</STRING>
@@ -13932,7 +14072,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9929.570313" Y="-4192.689941" Z="0.000000"/>
+              <PT X="9929.570312" Y="-4192.689941" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>27620874</STRING>
@@ -14234,7 +14374,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9841.570313" Y="-4029.879883" Z="0.000000"/>
+              <PT X="9841.570312" Y="-4029.879883" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>9964546</STRING>
@@ -14550,7 +14690,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9849.820313" Y="-4058.889893" Z="0.000000"/>
+              <PT X="9849.820312" Y="-4058.889893" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>27882749</STRING>
@@ -14645,7 +14785,7 @@
           <PT X="9825.879883" Y="-4087.939941" Z="0.000000"/>
           <PT X="9828.650391" Y="-4054.489990" Z="0.000000"/>
           <PT X="9800.650391" Y="-4049.659912" Z="0.000000"/>
-          <PT X="9800.320313" Y="-4088.860107" Z="0.000000" SELECTED="true"/>
+          <PT X="9800.320312" Y="-4088.860107" Z="0.000000" SELECTED="true"/>
           <PT X="9797.339844" Y="-4108.220215" Z="0.000000"/>
           <PROPERTY TYPE="string">
             <NAME>ai_movement</NAME>
@@ -20289,7 +20429,7 @@
           <PT X="9560.765625" Y="-3603.384033" Z="0.000000"/>
           <PT X="9559.252930" Y="-3616.171631" Z="0.000000"/>
           <PT X="9554.875977" Y="-3624.227051" Z="0.000000"/>
-          <PT X="9551.164063" Y="-3627.733154" Z="0.000000"/>
+          <PT X="9551.164062" Y="-3627.733154" Z="0.000000"/>
           <PT X="9545.250977" Y="-3628.695801" Z="0.000000"/>
           <PT X="9524.144531" Y="-3635.364502" Z="0.000000" SELECTED="true"/>
           <PROPERTY TYPE="string">
@@ -21735,7 +21875,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9654.570313" Y="-3401.780029" Z="0.000000"/>
+              <PT X="9654.570312" Y="-3401.780029" Z="0.000000"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
                 <STRING>29741843</STRING>
@@ -24280,7 +24420,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="9511.851563" Y="-3556.086182" Z="0.000000"/>
+              <PT X="9511.851562" Y="-3556.086182" Z="0.000000"/>
               <ANGLE VALUE="-11.270458"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -24539,6 +24679,161 @@
                   <STRING>alias</STRING>
                 </PROPERTY>
               </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_17</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_17_zorai_story_2.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_barman</STRING>
+                  <STRING>decl : bot : hoi_cho_intendant</STRING>
+                  <STRING>decl : bot : r_10_17_sage</STRING>
+                  <STRING>decl : item : m0142dxacb01</STRING>
+                  <STRING>decl : bot : r_10_17_kami_gentil</STRING>
+                  <STRING>decl : bot : r_10_17_kami_gentil_group</STRING>
+                  <STRING>decl : bot : r_10_17_sage_group</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : sbrick : </STRING>
+                  <STRING>decl : faction : tribe_shadow_runners</STRING>
+                  <STRING>decl : place : region_maidengrove</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SH 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema : 11 17</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_10_17_MIS_TITLE; tribe_shadow_runners</STRING>
+                  <STRING>mission_desc : R_10_17_MIS_DESC; tribe_shadow_runners</STRING>
+                  <STRING># ldf_intro_1</STRING>
+                  <STRING>dyn_chat : giver : R_10_17_P_LDF_INTRO_1; region_maidengrove; tribe_shadow_runners : ldf_intro_1_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_1_resp</STRING>
+                  <STRING># step_failure_11</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	ai_event : r_10_17_kami_gentil_group; 9</STRING>
+                  <STRING>	ai_event : r_10_17_sage_group; 9</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING># t2_intendant_1</STRING>
+                  <STRING>add_compass_npc : hoi_cho_intendant</STRING>
+                  <STRING>ai_event : r_10_17_sage_group; 0</STRING>
+                  <STRING>talk_to : hoi_cho_intendant : R_10_17_M_T2_INTENDANT_1</STRING>
+                  <STRING># ldc_intendant</STRING>
+                  <STRING>dyn_chat : hoi_cho_intendant : R_10_17_P_BC_INTENDANT_1; region_maidengrove; tribe_shadow_runners : ldc_intendant_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : ldc_intendant_resp</STRING>
+                  <STRING># t2_sage_1</STRING>
+                  <STRING>add_compass_npc : r_10_17_sage</STRING>
+                  <STRING>talk_to : r_10_17_sage : R_10_17_M_T2_SAGE_1</STRING>
+                  <STRING># ldc_sage</STRING>
+                  <STRING>dyn_chat : r_10_17_sage : R_10_17_P_BC_SAGE_1; tribe_shadow_runners : ldc_sage_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : ldc_sage_resp</STRING>
+                  <STRING># forage_1</STRING>
+                  <STRING>forage : m0142dxacb01 5 70</STRING>
+                  <STRING># t2_sage_2</STRING>
+                  <STRING>talk_to : r_10_17_sage : R_10_17_M_T2_SAGE_1A</STRING>
+                  <STRING>ai_event : r_10_17_sage_group; 1</STRING>
+                  <STRING># ldc_sage_2</STRING>
+                  <STRING>dyn_chat : r_10_17_sage : R_10_17_P_BC_GO_KAMIS_1 : ldc_sage_2_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : ldc_sage_2_resp</STRING>
+                  <STRING># escort_1</STRING>
+                  <STRING>set_obj : R_10_17_O_ES_SAGE_1</STRING>
+                  <STRING>escort : r_10_17_sage_group</STRING>
+                  <STRING># ldc_sage2</STRING>
+                  <STRING>dyn_chat : r_10_17_sage :  : ldc_sage2_resp R_10_17_P_BC_SAGE_2ANSWER_OK</STRING>
+                  <STRING>jump_point : ldc_sage2_resp</STRING>
+                  <STRING># give_1</STRING>
+                  <STRING>bot_chat : tell : r_10_17_sage : R_10_17_P_BC_SAGE_3; m0142dxacb01</STRING>
+                  <STRING>give_item : m0142dxacb01 5 70 : r_10_17_sage</STRING>
+                  <STRING>ai_event : r_10_17_sage_group; 1</STRING>
+                  <STRING>ai_event : r_10_17_kami_gentil_group; 0</STRING>
+                  <STRING># step_failure</STRING>
+                  <STRING>ai_event : r_10_17_kami_gentil_group; 1</STRING>
+                  <STRING>talk_to : r_10_17_kami_gentil : R_10_17_M_T2_KAMI_1</STRING>
+                  <STRING>ai_event : r_10_17_kami_gentil_group; 9</STRING>
+                  <STRING>ai_event : r_10_17_sage_group; 9</STRING>
+                  <STRING>recv_fame : zorai 35000</STRING>
+                  <STRING># ldc_kami</STRING>
+                  <STRING>dyn_chat : r_10_17_kami_gentil : R_10_17_P_BC_DEBRIEF_1 : ldc_kami_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : ldc_kami_resp</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2158"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_17_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_17_zorai_story_2.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_barman</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SH 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema_neg : 10 17</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 10 17</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2159"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
             </CHILD>
           </CHILD>
         </CHILD>
@@ -24628,6 +24923,166 @@
                   <NAME>name</NAME>
                   <STRING>alias</STRING>
                 </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_06_20</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_06_20_kitin_story_2.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_guard_chief</STRING>
+                  <STRING>decl : bot : r_06_20_group_kitin_1</STRING>
+                  <STRING>decl : bot : r_06_20_group_kitin_2</STRING>
+                  <STRING>decl : item : m0695ixxcc01</STRING>
+                  <STRING>decl : bot : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING>decl : bot : r_06_20_outpost_12_welcomer</STRING>
+                  <STRING>decl : bot : r_06_20_outpost_12_welcomer_group</STRING>
+                  <STRING>decl : place : place_outpost_zorai_12</STRING>
+                  <STRING>decl : sbrick : bthp13</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : bot : tribe_shadow_runners</STRING>
+                  <STRING>decl : place : region_havenofpurity</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 75 250; SM 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema : 06 20</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_06_20_MIS_TITLE; tribe_shadow_runners</STRING>
+                  <STRING>mission_desc : R_06_20_MIS_DESC; tribe_shadow_runners</STRING>
+                  <STRING># step_failure_12</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	ai_event : r_06_20_group_kitin_1; 9</STRING>
+                  <STRING>	ai_event : r_06_20_group_kitin_2; 9</STRING>
+                  <STRING>	ai_event : r_06_20_outpost_12_welcomer_group; 9</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING># ldf_intro_1</STRING>
+                  <STRING>dyn_chat : giver : R_06_20_P_LDF_INTRO_1; tribe_shadow_runners : ldf_intro_1_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_1_resp</STRING>
+                  <STRING># t2_sr_chief_1</STRING>
+                  <STRING>add_compass_npc : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING>talk_to : tribe_shadowrunners_tribe_chief : R_06_20_M_T2_CHIEF_1</STRING>
+                  <STRING>remove_compass_npc : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING># linear_dyn_chat_continue_14</STRING>
+                  <STRING>dyn_chat : tribe_shadowrunners_tribe_chief : R_06_20_P_BC_CHIEF_1; region_havenofpurity : linear_dyn_chat_continue_14_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_14_resp</STRING>
+                  <STRING># visit_outpost_1</STRING>
+                  <STRING>ai_event : r_06_20_outpost_12_welcomer_group; 0</STRING>
+                  <STRING>visit : place_outpost_zorai_12</STRING>
+                  <STRING>system_msg : R_06_20_P_SM_NOISE_1</STRING>
+                  <STRING>ai_event : r_06_20_group_kitin_1; 0</STRING>
+                  <STRING>ai_event : r_06_20_group_kitin_1; 1</STRING>
+                  <STRING># t2_welcomer_1</STRING>
+                  <STRING>talk_to : r_06_20_outpost_12_welcomer : R_06_20_M_T2_WELCOMER_1</STRING>
+                  <STRING># linear_dyn_chat_continue_15</STRING>
+                  <STRING>dyn_chat : r_06_20_outpost_12_welcomer : R_06_20_P_BC_BRIEF_1 : linear_dyn_chat_continue_15_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_15_resp</STRING>
+                  <STRING># kill_1</STRING>
+                  <STRING>set_obj : R_06_20_O_KI_RAID_1</STRING>
+                  <STRING>kill_group : r_06_20_group_kitin_1</STRING>
+                  <STRING># t2_welcomer_2</STRING>
+                  <STRING>add_compass_npc : r_06_20_outpost_12_welcomer</STRING>
+                  <STRING>talk_to : r_06_20_outpost_12_welcomer : R_06_20_M_T2_WELCOMER_1A</STRING>
+                  <STRING>ai_event : r_06_20_group_kitin_2; 0</STRING>
+                  <STRING>remove_compass_npc : r_06_20_outpost_12_welcomer</STRING>
+                  <STRING># linear_dyn_chat_continue_16</STRING>
+                  <STRING>dyn_chat : r_06_20_outpost_12_welcomer : R_06_20_P_BC_TOBOSS_1 : linear_dyn_chat_continue_16_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_16_resp</STRING>
+                  <STRING># kill_2</STRING>
+                  <STRING>set_obj : R_06_20_O_KI_BIGKITIN_1</STRING>
+                  <STRING>kill_group : r_06_20_group_kitin_2</STRING>
+                  <STRING># loot_1</STRING>
+                  <STRING>loot_mp : m0695ixxcc01 1 80</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>add_compass_npc : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING>give_item : m0695ixxcc01 1 80 : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING>bot_chat : tell : tribe_shadowrunners_tribe_chief : R_06_20_P_BC_DEBRIEF_1</STRING>
+                  <STRING>ai_event : r_06_20_group_kitin_1; 9</STRING>
+                  <STRING>ai_event : r_06_20_group_kitin_2; 9</STRING>
+                  <STRING>ai_event : r_06_20_outpost_12_welcomer_group; 9</STRING>
+                  <STRING>learn_brick : bthp13 : tribe_shadowrunners_tribe_chief</STRING>
+                  <STRING>recv_fame : zorai 35000</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2150"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_06_20_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_06_20_kitin_story_2.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_guard_chief</STRING>
+                  <STRING>decl : faction : zorail</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 75 250; SM 75 250</STRING>
+                  <STRING>req_fame : zorail 225000</STRING>
+                  <STRING>req_encyclo_thema_neg : 06 20</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 06 20</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2151"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
               </CHILD>
             </CHILD>
           </CHILD>
@@ -24841,6 +25296,163 @@
                   </PROPERTY>
                 </CHILD>
               </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_24</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_24_izam.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>mono</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_intendant</STRING>
+                  <STRING>decl : bot : zorai_prospector_1_z5</STRING>
+                  <STRING>decl : bot : r_05_24_izam</STRING>
+                  <STRING>decl : item : m0261dxacb01</STRING>
+                  <STRING>decl : bot : r_05_24_grp_izam</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : sbrick : btsta13</STRING>
+                  <STRING>decl : race : Lightbird</STRING>
+                  <STRING>decl : place : region_maidengrove</STRING>
+                  <STRING>decl : place : place_lieudit_maidengrove_4</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 75 250; SM 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_05_24_MIS_TITLE; Lightbird</STRING>
+                  <STRING>mission_desc : R_05_24_MIS_DESC; Lightbird</STRING>
+                  <STRING># linear_dyn_chat_fail_intro</STRING>
+                  <STRING>dyn_chat : giver : R_05_24_P_LDF_BRIEF_1; Lightbird; region_maidengrove : linear_dyn_chat_fail_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : linear_dyn_chat_fail_intro_resp</STRING>
+                  <STRING># talk_to_prospector</STRING>
+                  <STRING>add_compass_npc : zorai_prospector_1_z5</STRING>
+                  <STRING>talk_to : zorai_prospector_1_z5 : R_05_24_M_T2_PROSPECTOR_1; giver</STRING>
+                  <STRING>bot_chat : tell : zorai_prospector_1_z5 : R_05_24_P_BC_PROSPECTOR_BRIEF_1; r_05_24_izam; region_maidengrove; m0261dxacb01</STRING>
+                  <STRING>recv_item : m0261dxacb01 1 150 : zorai_prospector_1_z5</STRING>
+                  <STRING># waitline</STRING>
+                  <STRING>jump_point : queue_start_r_05_24_izam_wait</STRING>
+                  <STRING>queue_start : r_05_24_izam_wait : 18000</STRING>
+                  <STRING></STRING>
+                  <STRING>crash : zorai</STRING>
+                  <STRING>handle_release : r_05_24_grp_izam</STRING>
+                  <STRING>/crash</STRING>
+                  <STRING></STRING>
+                  <STRING>failure</STRING>
+                  <STRING>handle_release : r_05_24_grp_izam</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING></STRING>
+                  <STRING>player_reconnect</STRING>
+                  <STRING>handle_release : r_05_24_grp_izam</STRING>
+                  <STRING>jump : queue_start_r_05_24_izam_wait</STRING>
+                  <STRING>/player_reconnect</STRING>
+                  <STRING></STRING>
+                  <STRING>handle_create : r_05_24_grp_izam</STRING>
+                  <STRING># tame</STRING>
+                  <STRING>set_obj : R_05_24_O_GI_TO_IZAM_1</STRING>
+                  <STRING>give_item : m0261dxacb01 1 150 : r_05_24_izam</STRING>
+                  <STRING>ai_event : r_05_24_grp_izam; 1</STRING>
+                  <STRING># escort</STRING>
+                  <STRING>set_obj : R_05_24_O_ES_IZAM_1; giver; r_05_24_izam</STRING>
+                  <STRING>escort : r_05_24_grp_izam</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>system_msg : R_05_24_P_SMG_IZAM; giver; Lightbird</STRING>
+                  <STRING>talk_to : giver : R_05_24_M_ES_END_1; Lightbird</STRING>
+                  <STRING>handle_release : r_05_24_grp_izam</STRING>
+                  <STRING></STRING>
+                  <STRING>crash : zorai</STRING>
+                  <STRING>/crash</STRING>
+                  <STRING></STRING>
+                  <STRING>failure</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING></STRING>
+                  <STRING>player_reconnect</STRING>
+                  <STRING>/player_reconnect</STRING>
+                  <STRING></STRING>
+                  <STRING>queue_end : r_05_24_izam_wait</STRING>
+                  <STRING>bot_chat : tell : giver : R_05_24_P_BC_DEBRIEF_1</STRING>
+                  <STRING>recv_fame : zorai 35000</STRING>
+                  <STRING>learn_brick : btsta13 : giver</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2144"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_24_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_24_izam.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_intendant</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SC 25 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema_neg : 05 24</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 05 24</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2145"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
             </CHILD>
           </CHILD>
         </CHILD>
@@ -24934,6 +25546,154 @@
                   <NAME>name</NAME>
                   <STRING>alias</STRING>
                 </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_11</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_11_zorai_culture_religion.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_sage</STRING>
+                  <STRING>decl : bot : zora_kami_master</STRING>
+                  <STRING>decl : faction : kami</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : sbrick : btsap16</STRING>
+                  <STRING>decl : item : iczm2ms</STRING>
+                  <STRING>decl : sbrick : bmoetmc00050</STRING>
+                  <STRING>decl : bot : hyyu</STRING>
+                  <STRING>decl : item : m0101dxajd01</STRING>
+                  <STRING>decl : item : m0118dxajd01</STRING>
+                  <STRING>decl : item : m0155dxajd01</STRING>
+                  <STRING>decl : item : m0506chncb01</STRING>
+                  <STRING>decl : place : region_maidengrove</STRING>
+                  <STRING>decl : place : place_outpost_zorai_08</STRING>
+                  <STRING>decl : place : place_outpost_zorai_11</STRING>
+                  <STRING>decl : place : place_outpost_zorai_14</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SM 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema : 10 11</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_10_11_MIS_TITLE</STRING>
+                  <STRING>mission_desc : R_10_11_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : hoi_cho_sage : R_10_11_P_LDF_INTRO; zora_kami_master; player : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># rituel_kami</STRING>
+                  <STRING>add_compass_npc : zora_kami_master</STRING>
+                  <STRING>talk_to : zora_kami_master : R_10_11_P_T2_INTRO</STRING>
+                  <STRING># linear_dyn_chat_continue_13</STRING>
+                  <STRING>dyn_chat : zora_kami_master : R_10_11_P_BC_RITUEL; hyyu : linear_dyn_chat_continue_13_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_13_resp</STRING>
+                  <STRING># learn</STRING>
+                  <STRING>add_compass_npc : hyyu</STRING>
+                  <STRING>talk_to : hyyu : R_10_11_P_T2_LEARN</STRING>
+                  <STRING>remove_compass_npc : hyyu</STRING>
+                  <STRING>remove_compass_npc : zora_kami_master</STRING>
+                  <STRING># linear_dyn_chat_continue_14</STRING>
+                  <STRING>dyn_chat : hyyu : R_10_11_P_BC_LEARN; m0506chncb01; m0101dxajd01; m0118dxajd01; m0155dxajd01; place_outpost_zorai_08; place_outpost_zorai_11; place_outpost_zorai_14; 5; 5; 10; 10; region_maidengrove : linear_dyn_chat_continue_14_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_14_resp</STRING>
+                  <STRING># step_forage_1_&amp;_2</STRING>
+                  <STRING>forage : m0101dxajd01 5 75; m0118dxajd01 5 75</STRING>
+                  <STRING># step_forage3_ou_loot</STRING>
+                  <STRING>any</STRING>
+                  <STRING>	loot_mp : m0506chncb01 10 75</STRING>
+                  <STRING>	forage : m0155dxajd01 10 75</STRING>
+                  <STRING>/any</STRING>
+                  <STRING># craft</STRING>
+                  <STRING>craft : iczm2ms 1 75</STRING>
+                  <STRING># cast</STRING>
+                  <STRING>cast : bmoetmc00050</STRING>
+                  <STRING># give</STRING>
+                  <STRING>give_item : iczm2ms 1 75 : zora_kami_master</STRING>
+                  <STRING>bot_chat : tell : zora_kami_master : R_10_11_P_BC_GIVE; hoi_cho_sage</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>talk_to : giver : R_10_11_P_T2_DEBRIEF</STRING>
+                  <STRING>bot_chat : tell : giver : R_10_11_P_BC_DEBRIEF; player</STRING>
+                  <STRING>recv_fame : zorai 35000</STRING>
+                  <STRING>learn_brick : btsap16</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2156"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_11_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_11_zorai_culture_religion.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : hoi_cho_sage</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SM 75 250</STRING>
+                  <STRING>req_fame : zorai 225000</STRING>
+                  <STRING>req_encyclo_thema_neg : 10 11</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 10 11</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2157"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
               </CHILD>
             </CHILD>
           </CHILD>
@@ -25537,7 +26297,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8646.445313" Y="-2946.649170" Z="0.000000"/>
+              <PT X="8646.445312" Y="-2946.649170" Z="0.000000"/>
               <ANGLE VALUE="-6.185020"/>
               <PROPERTY TYPE="string">
                 <NAME>XXX</NAME>
@@ -34174,7 +34934,7 @@
                 </CHILD>
               </CHILD>
               <CHILD TYPE="CPrimPoint">
-                <PT X="8738.320313" Y="-2773.179932" Z="0.000000"/>
+                <PT X="8738.320312" Y="-2773.179932" Z="0.000000"/>
                 <!--@expanded-->
                 <PROPERTY TYPE="string">
                   <NAME>alias</NAME>
@@ -34607,10 +35367,10 @@
             <PT X="8735.237305" Y="-2808.080078" Z="0.000000"/>
             <PT X="8710.697266" Y="-2805.770020" Z="0.000000"/>
             <PT X="8692.828125" Y="-2797.780029" Z="0.000000"/>
-            <PT X="8686.007813" Y="-2790.629883" Z="0.000000"/>
+            <PT X="8686.007812" Y="-2790.629883" Z="0.000000"/>
             <PT X="8682.657227" Y="-2778.439941" Z="0.000000"/>
             <PT X="8670.557617" Y="-2778.439941" Z="0.000000"/>
-            <PT X="8673.507813" Y="-2796.530029" Z="0.000000"/>
+            <PT X="8673.507812" Y="-2796.530029" Z="0.000000"/>
             <PT X="8677.597656" Y="-2803.110107" Z="0.000000"/>
             <PT X="8688.627930" Y="-2814.280029" Z="0.000000"/>
             <PROPERTY TYPE="string">
@@ -35981,7 +36741,7 @@
                 </CHILD>
               </CHILD>
               <CHILD TYPE="CPrimPoint">
-                <PT X="8523.820313" Y="-2817.729980" Z="0.000000"/>
+                <PT X="8523.820312" Y="-2817.729980" Z="0.000000"/>
                 <PROPERTY TYPE="string">
                   <NAME>alias</NAME>
                   <STRING>10425218</STRING>
@@ -36416,7 +37176,7 @@
             <PT X="8566.740234" Y="-2748.330078" Z="0.000000"/>
             <PT X="8562.400391" Y="-2754.310059" Z="0.000000"/>
             <PT X="8569.110352" Y="-2765.850098" Z="0.000000"/>
-            <PT X="8564.320313" Y="-2782.100098" Z="0.000000"/>
+            <PT X="8564.320312" Y="-2782.100098" Z="0.000000"/>
             <PROPERTY TYPE="string">
               <NAME>ai_movement</NAME>
               <STRING>wander</STRING>
@@ -36980,7 +37740,7 @@
             <PT X="8694.530273" Y="-2880.820068" Z="0.000000"/>
             <PT X="8688.629883" Y="-2877.520020" Z="0.000000"/>
             <PT X="8678.660156" Y="-2879.060059" Z="0.000000"/>
-            <PT X="8678.320313" Y="-2891.679932" Z="0.000000"/>
+            <PT X="8678.320312" Y="-2891.679932" Z="0.000000"/>
             <PT X="8673.120117" Y="-2894.080078" Z="0.000000"/>
             <PT X="8662.120117" Y="-2893.669922" Z="0.000000"/>
             <PT X="8661.190430" Y="-2903.120117" Z="0.000000"/>
@@ -39627,7 +40387,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8531.164063" Y="-2829.274658" Z="0.000000"/>
+              <PT X="8531.164062" Y="-2829.274658" Z="0.000000"/>
               <ANGLE VALUE="-5.026556"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -40267,7 +41027,7 @@
           <PT X="8737.984375" Y="-2939.240234" Z="0.000000"/>
           <PT X="8743.759766" Y="-2960.140137" Z="0.000000"/>
           <PT X="8748.104492" Y="-2960.987305" Z="0.000000"/>
-          <PT X="8765.570313" Y="-2959.199951" Z="0.000000"/>
+          <PT X="8765.570312" Y="-2959.199951" Z="0.000000"/>
           <PT X="8773.129883" Y="-2957.409912" Z="0.000000"/>
           <PT X="8778.080078" Y="-2956.653564" Z="0.000000"/>
           <PT X="8785.985352" Y="-2956.658447" Z="0.000000" SELECTED="true"/>
@@ -40729,8 +41489,8 @@
           <PT X="8673.309570" Y="-2855.459961" Z="0.000000"/>
           <PT X="8674.145508" Y="-2861.579834" Z="0.000000"/>
           <PT X="8672.622070" Y="-2868.655029" Z="0.000000"/>
-          <PT X="8664.382813" Y="-2878.079834" Z="0.000000"/>
-          <PT X="8645.820313" Y="-2879.729980" Z="0.000000"/>
+          <PT X="8664.382812" Y="-2878.079834" Z="0.000000"/>
+          <PT X="8645.820312" Y="-2879.729980" Z="0.000000"/>
           <PT X="8631.107422" Y="-2868.867188" Z="0.000000"/>
           <PT X="8630.970703" Y="-2852.367188" Z="0.000000"/>
           <PT X="8641.557617" Y="-2841.642334" Z="0.000000"/>
@@ -40743,7 +41503,7 @@
           <PT X="8712.589844" Y="-2832.939697" Z="0.000000"/>
           <PT X="8723.316406" Y="-2829.879883" Z="0.000000"/>
           <PT X="8729.089844" Y="-2840.054688" Z="0.000000"/>
-          <PT X="8724.414063" Y="-2845.554688" Z="0.000000"/>
+          <PT X="8724.414062" Y="-2845.554688" Z="0.000000"/>
           <PT X="8720.839844" Y="-2852.704590" Z="0.000000"/>
           <PT X="8714.652344" Y="-2857.242188" Z="0.000000"/>
           <PT X="8708.051758" Y="-2855.042236" Z="0.000000"/>
@@ -41682,7 +42442,7 @@
         </CHILD>
         <CHILD TYPE="CPrimPath">
           <PT X="8532.032227" Y="-2950.353516" Z="0.000000"/>
-          <PT X="8534.507813" Y="-2958.053711" Z="0.000000"/>
+          <PT X="8534.507812" Y="-2958.053711" Z="0.000000"/>
           <PT X="8536.157227" Y="-2965.753662" Z="0.000000"/>
           <PT X="8542.207031" Y="-2968.778564" Z="0.000000"/>
           <PT X="8549.082031" Y="-2971.528564" Z="0.000000"/>
@@ -41694,12 +42454,12 @@
           <PT X="8591.019531" Y="-2987.341064" Z="0.000000"/>
           <PT X="8598.032227" Y="-2983.216064" Z="0.000000"/>
           <PT X="8603.533203" Y="-2980.741455" Z="0.000000"/>
-          <PT X="8606.695313" Y="-2977.303955" Z="0.000000"/>
+          <PT X="8606.695312" Y="-2977.303955" Z="0.000000"/>
           <PT X="8602.433594" Y="-2966.716553" Z="0.000000"/>
           <PT X="8602.708008" Y="-2956.678955" Z="0.000000"/>
-          <PT X="8606.695313" Y="-2942.516357" Z="0.000000"/>
-          <PT X="8606.695313" Y="-2936.466553" Z="0.000000"/>
-          <PT X="8603.257813" Y="-2934.128906" Z="0.000000"/>
+          <PT X="8606.695312" Y="-2942.516357" Z="0.000000"/>
+          <PT X="8606.695312" Y="-2936.466553" Z="0.000000"/>
+          <PT X="8603.257812" Y="-2934.128906" Z="0.000000"/>
           <PT X="8598.583008" Y="-2936.604004" Z="0.000000"/>
           <PT X="8596.520508" Y="-2940.178955" Z="0.000000"/>
           <PT X="8589.645508" Y="-2950.904053" Z="0.000000"/>
@@ -41707,11 +42467,11 @@
           <PT X="8571.358398" Y="-2971.253906" Z="0.000000"/>
           <PT X="8562.558594" Y="-2969.878906" Z="0.000000"/>
           <PT X="8553.208008" Y="-2964.378906" Z="0.000000"/>
-          <PT X="8544.132813" Y="-2950.904053" Z="0.000000"/>
+          <PT X="8544.132812" Y="-2950.904053" Z="0.000000"/>
           <PT X="8537.395508" Y="-2944.303955" Z="0.000000"/>
           <PT X="8536.295898" Y="-2936.053955" Z="0.000000"/>
           <PT X="8530.658203" Y="-2934.953857" Z="0.000000"/>
-          <PT X="8528.320313" Y="-2939.216553" Z="0.000000"/>
+          <PT X="8528.320312" Y="-2939.216553" Z="0.000000"/>
           <PT X="8529.283203" Y="-2945.128906" Z="0.000000" SELECTED="true"/>
           <PROPERTY TYPE="string">
             <NAME>ai_activity</NAME>
@@ -42584,7 +43344,7 @@
           <PT X="8602.777344" Y="-2837.149170" Z="0.000000"/>
           <PT X="8611.713867" Y="-2840.586670" Z="0.000000"/>
           <PT X="8615.151367" Y="-2844.230469" Z="0.000000"/>
-          <PT X="8620.445313" Y="-2848.767822" Z="0.000000"/>
+          <PT X="8620.445312" Y="-2848.767822" Z="0.000000"/>
           <PT X="8626.013672" Y="-2851.517822" Z="0.000000"/>
           <PT X="8628.901367" Y="-2850.899170" Z="0.000000"/>
           <PT X="8631.995117" Y="-2848.905273" Z="0.000000"/>
@@ -43950,10 +44710,10 @@
           <PT X="8653.190430" Y="-2881.850098" Z="0.000000"/>
           <PT X="8652.089844" Y="-2870.570068" Z="0.000000"/>
           <PT X="8646.419922" Y="-2868.229980" Z="0.000000"/>
-          <PT X="8642.570313" Y="-2864.649902" Z="0.000000"/>
+          <PT X="8642.570312" Y="-2864.649902" Z="0.000000"/>
           <PT X="8641.740234" Y="-2859.570068" Z="0.000000"/>
           <PT X="8639.950195" Y="-2859.149902" Z="0.000000"/>
-          <PT X="8637.070313" Y="-2859.290039" Z="0.000000"/>
+          <PT X="8637.070312" Y="-2859.290039" Z="0.000000"/>
           <PT X="8635.549805" Y="-2861.489990" Z="0.000000"/>
           <PT X="8634.870117" Y="-2867.540039" Z="0.000000"/>
           <PT X="8635.000000" Y="-2874.969971" Z="0.000000"/>
@@ -44196,7 +44956,7 @@
           <PT X="8692.519531" Y="-2891.949951" Z="0.000000"/>
           <PT X="8692.519531" Y="-2884.250000" Z="0.000000"/>
           <PT X="8686.469727" Y="-2879.300049" Z="0.000000"/>
-          <PT X="8676.570313" Y="-2874.899902" Z="0.000000"/>
+          <PT X="8676.570312" Y="-2874.899902" Z="0.000000"/>
           <PT X="8665.019531" Y="-2877.100098" Z="0.000000"/>
           <PT X="8658.419922" Y="-2880.679932" Z="0.000000"/>
           <PT X="8644.389648" Y="-2890.020020" Z="0.000000"/>
@@ -44211,8 +44971,8 @@
           <PT X="8623.219727" Y="-2965.929932" Z="0.000000"/>
           <PT X="8613.870117" Y="-2969.770020" Z="0.000000"/>
           <PT X="8602.870117" Y="-2982.699951" Z="0.000000"/>
-          <PT X="8591.320313" Y="-2988.199951" Z="0.000000"/>
-          <PT X="8572.070313" Y="-2993.429932" Z="0.000000"/>
+          <PT X="8591.320312" Y="-2988.199951" Z="0.000000"/>
+          <PT X="8572.070312" Y="-2993.429932" Z="0.000000"/>
           <PT X="8570.690430" Y="-2988.469971" Z="0.000000"/>
           <PT X="8573.169922" Y="-2980.500000" Z="0.000000"/>
           <PT X="8567.940430" Y="-2976.379883" Z="0.000000"/>
@@ -44672,7 +45432,7 @@
           <PT X="8525.919922" Y="-2943.209961" Z="0.000000"/>
           <PT X="8514.650391" Y="-2915.989990" Z="0.000000"/>
           <PT X="8521.250000" Y="-2870.610107" Z="0.000000"/>
-          <PT X="8522.070313" Y="-2839.530029" Z="0.000000"/>
+          <PT X="8522.070312" Y="-2839.530029" Z="0.000000"/>
           <PT X="8522.620117" Y="-2825.790039" Z="0.000000"/>
           <PT X="8516.299805" Y="-2815.060059" Z="0.000000"/>
           <PT X="8514.650391" Y="-2807.080078" Z="0.000000"/>
@@ -44768,7 +45528,7 @@
               </PROPERTY>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8540.570313" Y="-2824.310059" Z="0.000000"/>
+              <PT X="8540.570312" Y="-2824.310059" Z="0.000000"/>
               <ANGLE VALUE="-1.560980"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -45109,16 +45869,16 @@
           <PT X="8722.389648" Y="-2988.280029" Z="0.000000"/>
           <PT X="8722.940430" Y="-2994.610107" Z="0.000000"/>
           <PT X="8728.440430" Y="-2997.909912" Z="0.000000"/>
-          <PT X="8738.070313" Y="-2998.459961" Z="0.000000"/>
+          <PT X="8738.070312" Y="-2998.459961" Z="0.000000"/>
           <PT X="8739.169922" Y="-3000.929932" Z="0.000000"/>
           <PT X="8734.490234" Y="-3003.409912" Z="0.000000"/>
-          <PT X="8724.320313" Y="-3004.229980" Z="0.000000"/>
+          <PT X="8724.320312" Y="-3004.229980" Z="0.000000"/>
           <PT X="8715.519531" Y="-3001.479980" Z="0.000000"/>
           <PT X="8711.940430" Y="-2987.179932" Z="0.000000"/>
           <PT X="8710.839844" Y="-2976.729980" Z="0.000000"/>
           <PT X="8704.790039" Y="-2971.780029" Z="0.000000"/>
           <PT X="8703.419922" Y="-2961.330078" Z="0.000000"/>
-          <PT X="8707.820313" Y="-2957.479980" Z="0.000000"/>
+          <PT X="8707.820312" Y="-2957.479980" Z="0.000000"/>
           <PT X="8713.040039" Y="-2957.209961" Z="0.000000"/>
           <PT X="8717.169922" Y="-2961.610107" Z="0.000000"/>
           <PT X="8718.269531" Y="-2969.580078" Z="0.000000"/>
@@ -45890,7 +46650,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8724.601563" Y="-2759.264404" Z="0.000000"/>
+              <PT X="8724.601562" Y="-2759.264404" Z="0.000000"/>
               <ANGLE VALUE="-17.298393"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -46286,7 +47046,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8736.007813" Y="-2784.545654" Z="0.000000" SELECTED="true"/>
+              <PT X="8736.007812" Y="-2784.545654" Z="0.000000" SELECTED="true"/>
               <ANGLE VALUE="-10.386894"/>
               <PROPERTY TYPE="string">
                 <NAME>alias</NAME>
@@ -48498,6 +49258,129 @@
                   </PROPERTY>
                 </CHILD>
               </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_10</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_10_zorai_new_beginning.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_sage</STRING>
+                  <STRING>decl : bot : zorai_hunter_z1</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : sbrick : btsta17</STRING>
+                  <STRING>decl : bot : r_10_10_group</STRING>
+                  <STRING>decl : place : place_hoi_cho</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING>req_encyclo_thema : 10 10</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_10_10_MIS_TITLE</STRING>
+                  <STRING>mission_desc : R_10_10_MIS_DESC</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : zora_sage : R_10_10_P_LDF_INTRO_1; zorai_hunter_z1 : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># talk_hunter</STRING>
+                  <STRING>add_compass_npc : zorai_hunter_z1</STRING>
+                  <STRING>talk_to : zorai_hunter_z1 : R_10_10_P_T2_HUNTER_1</STRING>
+                  <STRING>bot_chat : tell : zorai_hunter_z1 : R_10_10_P_BC_HUNTER_1; zora_sage; place_hoi_cho</STRING>
+                  <STRING>remove_compass_npc : zorai_hunter_z1</STRING>
+                  <STRING># kill_group_goo</STRING>
+                  <STRING>handle_create : r_10_10_group : 3000</STRING>
+                  <STRING>add_compass_npc : r_10_10_creature_01</STRING>
+                  <STRING>set_obj : R_10_10_P_OVL_KILL_GROUP_GOO</STRING>
+                  <STRING>kill_group : r_10_10_group</STRING>
+                  <STRING>remove_compass_npc : r_10_10_creature_01</STRING>
+                  <STRING>handle_release : r_10_10_group</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>add_compass_npc : zora_sage</STRING>
+                  <STRING>talk_to : zora_sage : R_10_10_P_T2_DEBRIEF_1</STRING>
+                  <STRING>remove_compass_npc : zora_sage</STRING>
+                  <STRING>bot_chat : tell : zora_sage : R_10_10_P_BC_DEBRIEF</STRING>
+                  <STRING>recv_fame : zorai 30000</STRING>
+                  <STRING>learn_brick : btsta17</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2154"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_10_10_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_10_10_zorai_new_beginning.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_sage</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING>req_encyclo_thema_neg : 10 10</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 10 10</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2155"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
             </CHILD>
           </CHILD>
         </CHILD>
@@ -48858,6 +49741,137 @@
                   </PROPERTY>
                 </CHILD>
               </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_29</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_29_slaveni.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_intendant</STRING>
+                  <STRING>decl : bot : zorai_prospector_1_z1</STRING>
+                  <STRING>decl : bot : zorai_prospector_2_z1</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : sbrick : absf_lightning_wall_01</STRING>
+                  <STRING>decl : creature_model : cpdjb1</STRING>
+                  <STRING>decl : creature_model : cpdjb2</STRING>
+                  <STRING>decl : creature_model : cpdjb4</STRING>
+                  <STRING>decl : item : m0171cpdjb01</STRING>
+                  <STRING>decl : item : m0660cpdcb01</STRING>
+                  <STRING>decl : item : m0170cpdjb01</STRING>
+                  <STRING>decl : item : m0475cpdca01</STRING>
+                  <STRING>decl : place : place_lieudit_citiesofintuition_1</STRING>
+                  <STRING>decl : race : SapEnslaver</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING>req_encyclo_thema : 05 29</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_05_29_MIS_TITLE; SapEnslaver</STRING>
+                  <STRING>mission_desc : R_05_29_MIS_DESC; SapEnslaver</STRING>
+                  <STRING># ldf_intro</STRING>
+                  <STRING>dyn_chat : zora_intendant : R_05_29_P_LDF_INTRO; SapEnslaver : ldf_intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldf_intro_resp</STRING>
+                  <STRING># talk_1</STRING>
+                  <STRING>talk_to : zorai_prospector_1_z1 : R_05_29_P_T2_PROSPECTOR1; SapEnslaver</STRING>
+                  <STRING># linear_dyn_chat_continue_8</STRING>
+                  <STRING>dyn_chat : zorai_prospector_1_z1 : R_05_29_P_BC_PROSPECTOR1; zora_intendant; place_lieudit_citiesofintuition_1; zorai_prospector_2_z1; cpdjb1; cpdjb2; cpdjb4 : linear_dyn_chat_continue_8_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_8_resp</STRING>
+                  <STRING># talk_2</STRING>
+                  <STRING>talk_to : zorai_prospector_2_z1 : R_05_29_P_T2_PROSPECTOR2; zora_intendant; SapEnslaver</STRING>
+                  <STRING># linear_dyn_chat_continue_10</STRING>
+                  <STRING>dyn_chat : zorai_prospector_2_z1 : R_05_29_P_LDC_PROSPECTOR2; zora_intendant; m0171cpdjb01; m0660cpdcb01; m0170cpdjb01; m0475cpdca01 : linear_dyn_chat_continue_10_resp ANSWER_OK</STRING>
+                  <STRING>jump_point : linear_dyn_chat_continue_10_resp</STRING>
+                  <STRING># step_ooo_7</STRING>
+                  <STRING>ooo</STRING>
+                  <STRING>	loot_mp : m0171cpdjb01 1 10; m0660cpdcb01 2 20; m0170cpdjb01 5 40; m0475cpdca01 2 40</STRING>
+                  <STRING>/ooo</STRING>
+                  <STRING># give</STRING>
+                  <STRING>give_item : m0171cpdjb01 1 10; m0660cpdcb01 2 20; m0170cpdjb01 5 40; m0475cpdca01 2 40 : zora_intendant</STRING>
+                  <STRING>bot_chat : tell : zora_intendant : R_05_29_P_BC_GIVE; SapEnslaver</STRING>
+                  <STRING>recv_fame : zorai 30000</STRING>
+                  <STRING>learn_action : absf_lightning_wall_01</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2146"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_29_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_29_slaveni.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_intendant</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING>req_encyclo_thema_neg : 05 29</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_unlock</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 05 29</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2147"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
             </CHILD>
           </CHILD>
         </CHILD>
@@ -49025,6 +50039,192 @@
                 </PROPERTY>
                 <CHILD TYPE="CPrimAlias">
                   <ALIAS VALUE="2141"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_41</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_41_javing.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_guard_chief</STRING>
+                  <STRING>decl : bot : tribe_hamazans_of_the_dead_seed_tribe_chief</STRING>
+                  <STRING>decl : bot : r_05_41_foreuse_01</STRING>
+                  <STRING>decl : bot : r_05_41_foreuse_02</STRING>
+                  <STRING>decl : bot : r_05_41_foreuse_03</STRING>
+                  <STRING>decl : faction : zorai</STRING>
+                  <STRING>decl : faction : tribe_hamazans_of_the_dead_seed</STRING>
+                  <STRING>decl : place : place_r_05_41_foreuses</STRING>
+                  <STRING>decl : place : region_maidengrove</STRING>
+                  <STRING>decl : bot : r_05_41_group_javing_01</STRING>
+                  <STRING>decl : bot : r_05_41_group_javing_02</STRING>
+                  <STRING>decl : bot : r_05_41_group_foreuses</STRING>
+                  <STRING>decl : race : race_c1</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_05_41_MIS_TITLE; race_c1</STRING>
+                  <STRING>mission_desc : R_05_41_MIS_DESC; race_c1</STRING>
+                  <STRING># intro</STRING>
+                  <STRING>dyn_chat : zora_guard_chief : R_05_41_P_LDC_INTRO; tribe_hamazans_of_the_dead_seed_tribe_chief; race_c1; region_maidengrove; tribe_hamazans_of_the_dead_seed : intro_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : intro_resp</STRING>
+                  <STRING># parler_chef_hamazans_01</STRING>
+                  <STRING>add_compass_npc : tribe_hamazans_of_the_dead_seed_tribe_chief</STRING>
+                  <STRING>talk_to : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_T2_PARLER_CHEF_HAMAZANS; race_c1</STRING>
+                  <STRING>bot_chat : tell : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_BC_PARLER_CHEF_HAMAZANS; race_c1</STRING>
+                  <STRING># start_queue</STRING>
+                  <STRING>jump_point : queue_start_r_05_41_queue_foreuses</STRING>
+                  <STRING>queue_start : r_05_41_queue_foreuses : 36000</STRING>
+                  <STRING></STRING>
+                  <STRING>crash : zorai</STRING>
+                  <STRING>handle_release : r_05_41_group_foreuses</STRING>
+                  <STRING>/crash</STRING>
+                  <STRING></STRING>
+                  <STRING>failure</STRING>
+                  <STRING>handle_release : r_05_41_group_foreuses</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING></STRING>
+                  <STRING>player_reconnect</STRING>
+                  <STRING>handle_release : r_05_41_group_foreuses</STRING>
+                  <STRING>jump : queue_start_r_05_41_queue_foreuses</STRING>
+                  <STRING>/player_reconnect</STRING>
+                  <STRING></STRING>
+                  <STRING>handle_create : r_05_41_group_foreuses</STRING>
+                  <STRING>handle_create : r_05_41_group_javing_01 : 3000</STRING>
+                  <STRING># retrouver_foreuses</STRING>
+                  <STRING>add_compass_place : place_r_05_41_foreuses</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_TROUVER_FOREUSES</STRING>
+                  <STRING>visit : place_r_05_41_foreuses</STRING>
+                  <STRING>remove_compass_place : place_r_05_41_foreuses</STRING>
+                  <STRING># nettoyer_zone_foreuses</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_NETTOYER_ZONE_FOREUSES; race_c1</STRING>
+                  <STRING>kill_group : r_05_41_group_javing_01</STRING>
+                  <STRING># parler_foreuses</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_PARLER_FOREUSES</STRING>
+                  <STRING>any</STRING>
+                  <STRING>	talk_to : r_05_41_foreuse_01 : R_05_41_P_T2_PARLER_FOREUSE_01</STRING>
+                  <STRING>	talk_to : r_05_41_foreuse_02 : R_05_41_P_T2_PARLER_FOREUSE_02</STRING>
+                  <STRING>	talk_to : r_05_41_foreuse_03 : R_05_41_P_T2_PARLER_FOREUSE_03</STRING>
+                  <STRING>/any</STRING>
+                  <STRING>bot_chat : tell : r_05_41_foreuse_01 : R_05_41_P_BC_SAUVEES_01</STRING>
+                  <STRING>bot_chat : tell : r_05_41_foreuse_02 : R_05_41_P_BC_SAUVEES_02</STRING>
+                  <STRING>bot_chat : tell : r_05_41_foreuse_03 : R_05_41_P_BC_SAUVEES_03</STRING>
+                  <STRING>ai_event : r_05_41_group_foreuses; 1</STRING>
+                  <STRING>handle_release : r_05_41_group_javing_01</STRING>
+                  <STRING># escorter_foreuses</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_ESCORTER_FOREUSES</STRING>
+                  <STRING>escort : r_05_41_group_foreuses</STRING>
+                  <STRING># parler_chef_hamazans_02</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_02</STRING>
+                  <STRING>talk_to : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_T2_PARLER_CHEF_HAMAZANS_02</STRING>
+                  <STRING>bot_chat : tell : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_BC_PARLER_CHEF_HAMAZANS_02; race_c1</STRING>
+                  <STRING>handle_release : r_05_41_group_foreuses</STRING>
+                  <STRING></STRING>
+                  <STRING>crash : zorai</STRING>
+                  <STRING>/crash</STRING>
+                  <STRING></STRING>
+                  <STRING>failure</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING></STRING>
+                  <STRING>player_reconnect</STRING>
+                  <STRING>/player_reconnect</STRING>
+                  <STRING></STRING>
+                  <STRING>queue_end : r_05_41_queue_foreuses</STRING>
+                  <STRING># elliminer_javings_menacants</STRING>
+                  <STRING>handle_create : r_05_41_group_javing_02 : 6000</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_JAVINGS_MENACANTS; race_c1</STRING>
+                  <STRING>kill_group : r_05_41_group_javing_02</STRING>
+                  <STRING>handle_release : r_05_41_group_javing_02</STRING>
+                  <STRING># parler_chef_hamazans_03</STRING>
+                  <STRING>set_obj : R_05_41_P_OVL_PARLER_CHEF_HAMAZANS_03</STRING>
+                  <STRING>talk_to : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_T2_PARLER_CHEF_HAMAZANS_03; race_c1</STRING>
+                  <STRING>bot_chat : tell : tribe_hamazans_of_the_dead_seed_tribe_chief : R_05_41_P_BC_PARLER_CHEF_HAMAZANS_02; zora_guard_chief</STRING>
+                  <STRING>remove_compass_npc : tribe_hamazans_of_the_dead_seed_tribe_chief</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>talk_to : zora_guard_chief : R_05_41_M_T2_DEBRIEF; tribe_hamazans_of_the_dead_seed_tribe_chief</STRING>
+                  <STRING>bot_chat : tell : giver : R_05_41_P_BC_DEBRIEF</STRING>
+                  <STRING>recv_fame : zorai 30000</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2148"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_05_41_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_05_41_javing.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_guard_chief</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_skill : SF 25 250; SM 25 250</STRING>
+                  <STRING>req_fame : zorai 200000</STRING>
+                  <STRING>req_encyclo_thema_neg : 05 41</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 05 41</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2149"/>
                   <PROPERTY TYPE="string">
                     <NAME>class</NAME>
                     <STRING>alias</STRING>
@@ -49218,6 +50418,172 @@
                   <NAME>name</NAME>
                   <STRING>alias</STRING>
                 </PROPERTY>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_08_17</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_08_17_karavan_and_zorai.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_karavan_officer</STRING>
+                  <STRING>decl : place : place_lieudit_havenofpurity_1</STRING>
+                  <STRING>decl : bot : r_08_17_group</STRING>
+                  <STRING>decl : faction : karavan</STRING>
+                  <STRING>decl : item : m0109dxacb01</STRING>
+                  <STRING>decl : item : m0118dxacb01</STRING>
+                  <STRING>decl : item : m0565dxacb01</STRING>
+                  <STRING>decl : item : m0533dxacb01</STRING>
+                  <STRING>decl : item : m0497dxacb01</STRING>
+                  <STRING>decl : item : m0031dxacb01</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_fame : karavan 250000</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : R_08_17_MIS_TITLE</STRING>
+                  <STRING>mission_desc : R_08_17_MIS_DESC</STRING>
+                  <STRING># ldcf_intro_1</STRING>
+                  <STRING>dyn_chat : zora_karavan_officer : R_08_17_P_LDCF_INTRO_1; player : ldcf_intro_1_resp ANSWER_OK</STRING>
+                  <STRING>fail</STRING>
+                  <STRING>jump_point : ldcf_intro_1_resp</STRING>
+                  <STRING># visit_place</STRING>
+                  <STRING>jump_point : visit_place</STRING>
+                  <STRING>add_compass_place : place_lieudit_havenofpurity_1</STRING>
+                  <STRING>visit : place_lieudit_havenofpurity_1</STRING>
+                  <STRING>ai_event : r_08_17_group; 0</STRING>
+                  <STRING># egs_mess</STRING>
+                  <STRING>hide_obj</STRING>
+                  <STRING>any</STRING>
+                  <STRING>	wait_msg : ok</STRING>
+                  <STRING>	jump : step_any_6</STRING>
+                  <STRING>	wait_msg : not_ok</STRING>
+                  <STRING>	jump : wait</STRING>
+                  <STRING>/any</STRING>
+                  <STRING># wait</STRING>
+                  <STRING>jump_point : wait</STRING>
+                  <STRING>system_msg : R_08_17_P_SM_WAIT</STRING>
+                  <STRING>set_obj : R_08_17_P_WAM_RESET</STRING>
+                  <STRING>wait_msg : reset</STRING>
+                  <STRING>system_msg : R_08_17_P_SM_WAIT_1</STRING>
+                  <STRING># jump to visit_place</STRING>
+                  <STRING>jump : visit_place</STRING>
+                  <STRING># fail_r08_17</STRING>
+                  <STRING>failure</STRING>
+                  <STRING>	ai_event : r_08_17_group; 9</STRING>
+                  <STRING>	jump : fail</STRING>
+                  <STRING>/failure</STRING>
+                  <STRING># step_any_6</STRING>
+                  <STRING>jump_point : step_any_6</STRING>
+                  <STRING>timer : 43200</STRING>
+                  <STRING>any</STRING>
+                  <STRING>	forage : m0109dxacb01 1 35</STRING>
+                  <STRING>	forage : m0118dxacb01 1 35</STRING>
+                  <STRING>	forage : m0565dxacb01 1 35</STRING>
+                  <STRING>	forage : m0533dxacb01 1 35</STRING>
+                  <STRING>	forage : m0497dxacb01 1 35</STRING>
+                  <STRING>	forage : m0031dxacb01 1 35</STRING>
+                  <STRING>/any</STRING>
+                  <STRING>ai_event : r_08_17_group; 1</STRING>
+                  <STRING># kill_group</STRING>
+                  <STRING>system_msg : R_08_17_P_MSG_1</STRING>
+                  <STRING>any</STRING>
+                  <STRING>	set_obj : R_08_17_T_WMG_1</STRING>
+                  <STRING>	wait_msg : failure_kill_r_08_17</STRING>
+                  <STRING>	jump : fail</STRING>
+                  <STRING>	wait_msg : group_r08_17_killed</STRING>
+                  <STRING>	timer : 0</STRING>
+                  <STRING>	ai_event : r_08_17_group; 9</STRING>
+                  <STRING>	jump : debrief</STRING>
+                  <STRING>/any</STRING>
+                  <STRING># fail</STRING>
+                  <STRING>jump_point : fail</STRING>
+                  <STRING>add_compass_npc : zora_karavan_officer</STRING>
+                  <STRING>talk_to : zora_karavan_officer : R_08_17_P_T2_FAIL_1</STRING>
+                  <STRING>bot_chat : tell : zora_karavan_officer : R_08_17_P_BC_FAIL_1</STRING>
+                  <STRING>jump : visit_place</STRING>
+                  <STRING># debrief</STRING>
+                  <STRING>jump_point : debrief</STRING>
+                  <STRING>add_compass_npc : zora_karavan_officer</STRING>
+                  <STRING>talk_to : zora_karavan_officer : R_08_17_P_T2_DEBRIEF_1</STRING>
+                  <STRING>bot_chat : tell : zora_karavan_officer : R_08_17_P_BC_DEBRIEF_1</STRING>
+                  <STRING>recv_fame : karavan 40000</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2152"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
+              </CHILD>
+              <CHILD TYPE="CPrimNode">
+                <PROPERTY TYPE="string">
+                  <NAME>class</NAME>
+                  <STRING>mission</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string">
+                  <NAME>name</NAME>
+                  <STRING>R_08_17_UNLOCK</STRING>
+                </PROPERTY>
+                <PROPERTY TYPE="string_array">
+                  <NAME>script</NAME>
+                  <STRING># script generated from 'rite_08_17_karavan_and_zorai.primitive'</STRING>
+                  <STRING></STRING>
+                  <STRING>#mission tags and pre-requisites</STRING>
+                  <STRING>solo</STRING>
+                  <STRING>no_list</STRING>
+                  <STRING>auto : UNLOCK_RITE_M_AUTO</STRING>
+                  <STRING>mission_icon : generic_rite</STRING>
+                  <STRING>need_validation</STRING>
+                  <STRING></STRING>
+                  <STRING>#Variables declaration</STRING>
+                  <STRING>decl : bot : giver</STRING>
+                  <STRING>decl : bot : player</STRING>
+                  <STRING>decl : bot : zora_karavan_officer</STRING>
+                  <STRING></STRING>
+                  <STRING>#pre-requisites</STRING>
+                  <STRING>req_fame : karavan 250000</STRING>
+                  <STRING>req_encyclo_thema_neg : 08 17</STRING>
+                  <STRING></STRING>
+                  <STRING>#script</STRING>
+                  <STRING>mission_title : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING>mission_desc : UNLOCK_RITE_DEFAULT_TEXT</STRING>
+                  <STRING># step_4</STRING>
+                  <STRING>bot_chat : tell : giver : UNLOCK_RITE_P_INTRO</STRING>
+                  <STRING>encyclo_unlock : 08 17</STRING>
+                  <STRING></STRING>
+                </PROPERTY>
+                <CHILD TYPE="CPrimAlias">
+                  <ALIAS VALUE="2153"/>
+                  <PROPERTY TYPE="string">
+                    <NAME>class</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                  <PROPERTY TYPE="string">
+                    <NAME>name</NAME>
+                    <STRING>alias</STRING>
+                  </PROPERTY>
+                </CHILD>
               </CHILD>
             </CHILD>
           </CHILD>
@@ -49812,11 +51178,11 @@
           </PROPERTY>
         </CHILD>
         <CHILD TYPE="CPrimZone">
-          <PT X="10062.164063" Y="-3632.623535" Z="0.000000"/>
-          <PT X="10012.414063" Y="-3642.613281" Z="0.000000"/>
+          <PT X="10062.164062" Y="-3632.623535" Z="0.000000"/>
+          <PT X="10012.414062" Y="-3642.613281" Z="0.000000"/>
           <PT X="9994.062500" Y="-3676.291260" Z="0.000000"/>
           <PT X="9996.698242" Y="-3707.137939" Z="0.000000"/>
-          <PT X="10021.382813" Y="-3733.679199" Z="0.000000"/>
+          <PT X="10021.382812" Y="-3733.679199" Z="0.000000"/>
           <PT X="10075.937500" Y="-3728.848877" Z="0.000000"/>
           <PT X="10098.110352" Y="-3701.986084" Z="0.000000"/>
           <PT X="10094.316406" Y="-3661.941895" Z="0.000000" SELECTED="true"/>
@@ -52497,7 +53863,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8702.507813" Y="-3225.968262" Z="0.000000"/>
+              <PT X="8702.507812" Y="-3225.968262" Z="0.000000"/>
               <ANGLE VALUE="1.109375"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
@@ -70336,7 +71702,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8972.351563" Y="-2951.465332" Z="0.000000"/>
+              <PT X="8972.351562" Y="-2951.465332" Z="0.000000"/>
               <ANGLE VALUE="-1.649336"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
@@ -70540,7 +71906,7 @@
               </CHILD>
             </CHILD>
             <CHILD TYPE="CPrimPoint">
-              <PT X="8972.351563" Y="-2951.465332" Z="0.000000"/>
+              <PT X="8972.351562" Y="-2951.465332" Z="0.000000"/>
               <ANGLE VALUE="-1.649336"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
@@ -94401,8 +95767,8 @@
         <PT X="8712.458984" Y="-3410.503174" Z="0.000000"/>
         <PT X="8706.783203" Y="-3396.718750" Z="0.000000"/>
         <PT X="8682.929688" Y="-3383.290527" Z="0.000000"/>
-        <PT X="8675.601563" Y="-3339.139648" Z="0.000000"/>
-        <PT X="8714.570313" Y="-3335.389160" Z="0.000000"/>
+        <PT X="8675.601562" Y="-3339.139648" Z="0.000000"/>
+        <PT X="8714.570312" Y="-3335.389160" Z="0.000000"/>
         <PT X="8745.598633" Y="-3340.689697" Z="0.000000"/>
         <PT X="8756.342773" Y="-3357.546631" Z="0.000000"/>
         <PT X="8763.246094" Y="-3366.882568" Z="0.000000"/>
@@ -94801,9 +96167,9 @@
         <PT X="9275.627930" Y="-3778.581055" Z="0.000000"/>
         <PT X="9295.958984" Y="-3759.081787" Z="0.000000"/>
         <PT X="9333.254883" Y="-3770.958252" Z="0.000000"/>
-        <PT X="9331.296875" Y="-3738.070313" Z="0.000000"/>
+        <PT X="9331.296875" Y="-3738.070312" Z="0.000000"/>
         <PT X="9332.909180" Y="-3725.266357" Z="0.000000"/>
-        <PT X="9296.476563" Y="-3706.016357" Z="0.000000"/>
+        <PT X="9296.476562" Y="-3706.016357" Z="0.000000"/>
         <PT X="9259.668945" Y="-3709.154297" Z="0.000000"/>
         <PROPERTY TYPE="string">
           <NAME>ai_movement</NAME>
@@ -95411,7 +96777,7 @@
       <CHILD TYPE="CPrimPath">
         <PT X="9501.483398" Y="-3945.098389" Z="0.000000"/>
         <PT X="9482.296875" Y="-3938.702637" Z="0.000000"/>
-        <PT X="9484.695313" Y="-3960.288086" Z="0.000000"/>
+        <PT X="9484.695312" Y="-3960.288086" Z="0.000000"/>
         <PT X="9505.081055" Y="-3961.087646" Z="0.000000"/>
         <PT X="9515.474609" Y="-3971.880371" Z="0.000000"/>
         <PT X="9517.472656" Y="-4002.659668" Z="0.000000"/>
@@ -95423,12 +96789,12 @@
         <PT X="9520.690430" Y="-4155.385254" Z="0.000000"/>
         <PT X="9510.697266" Y="-4125.605469" Z="0.000000"/>
         <PT X="9481.716797" Y="-4115.212402" Z="0.000000"/>
-        <PT X="9485.914063" Y="-4082.234619" Z="0.000000"/>
+        <PT X="9485.914062" Y="-4082.234619" Z="0.000000"/>
         <PT X="9487.512695" Y="-4057.051514" Z="0.000000"/>
         <PT X="9505.500000" Y="-4039.263428" Z="0.000000"/>
         <PT X="9521.491211" Y="-4024.273682" Z="0.000000"/>
         <PT X="9519.891602" Y="-3967.312012" Z="0.000000"/>
-        <PT X="9535.882813" Y="-3957.718506" Z="0.000000"/>
+        <PT X="9535.882812" Y="-3957.718506" Z="0.000000"/>
         <PT X="9549.074219" Y="-3966.312744" Z="0.000000"/>
         <PT X="9558.467773" Y="-3967.511963" Z="0.000000"/>
         <PT X="9565.262695" Y="-3958.518066" Z="0.000000"/>
@@ -95493,7 +96859,7 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="9501.882813" Y="-3945.347656" Z="0.000000"/>
+            <PT X="9501.882812" Y="-3945.347656" Z="0.000000"/>
             <ANGLE VALUE="2.621266"/>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>

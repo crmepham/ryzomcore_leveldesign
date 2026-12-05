@@ -5,7 +5,7 @@
 
 R_05_33_MIS_DESC (bot giver, race clopper, place crystabell)
 {
-	r_05_33_mis_desc	[Le chef des gardes $crystabell.pr$ $crystabell$ dresse une liste des différents carnivores de la région et espère posséder $clopper.ia$ $clopper$.]
+	r_05_33_mis_desc	[The guard in $crystabell$ is listing the various carnivores in the region and hopes to come into possession of $clopper.ia$ $clopper$ specimen.]
 }
 
 R_05_33_P_LDF_INTRO_1 (race clopper, place place_creek_1, place windsofmuse)
@@ -13,7 +13,7 @@ R_05_33_P_LDF_INTRO_1 (race clopper, place place_creek_1, place windsofmuse)
 	r_05_33_p_ldf_intro_1	[We'd really love to get a closer look at $clopper.pda$ $clopper.p$. Shouldn't be too hard finding one in $windsofmuse$...{break} Get yourself over to $place_creek_1$, and with a bit of luck you'll be able to catch a specimen and bring it back to me. Use brute force to make the creature yield and obey.{break} In return, I'll teach you a secret technique of our defensive magic.{break}<**Beware as this is a dangerous mission, you may need a little help.**>]
 }
 
-R_05_33_O_KI_FAKE_1_1 (creature_model r1, int q1, race clopper)
+R_05_33_O_KI_FAKE_1_1 (creature_model clopper, int creature_to_kill_quantity_1)
 {
 	r_05_33_o_ki_fake_1_1	[Subdue $clopper.ia$ $clopper$ by force.]
 }
@@ -51,21 +51,6 @@ R_05_33_P_BC_FLUTE_1 (race clopper)
 R_05_33_P_SM_PLAYFLUTE (item clopper_flute)
 {
 	r_05_33_p_sm_playflute	[&AMB&Vous jouez de $clopper_flute.da$ $clopper_flute$...]
-}
-
-R_05_33_P_SM_WAIT (race clopper)
-{
-	r_05_33_p_sm_wait	[&AMB&...mais aucun $clopper$ ne semble répondre à votre appel, repassez plus tard]
-}
-
-R_05_33_O_WM_WAIT (race clopper, place place_creek_1)
-{
-	r_05_33_o_wm_wait	[Attendez qu'il y ait $clopper.ia$ $clopper$ à dompter à $place_creek_1$]
-}
-
-R_05_33_P_SM_ENDWAIT (race clopper, place place_creek_1)
-{
-	r_05_33_p_sm_endwait	[&AMB&Il est temps d'aller vérifier s'il y a $clopper.pia$ $clopper.p$ à dompter à $place_creek_1$]
 }
 
 R_05_33_P_SM_ESCORT_START (race clopper)
