@@ -76252,24 +76252,6 @@ EGS_ENCHANTMENT_INVALID ()
 
 }
 
-TELEPORTER_ACQUIRED (item i)
-{
-			[&SYS&Vous avez appris le téléporteur $i$. Vous pouvez désormais vous y téléporter depuis n'importe quel téléporteur que vous connaissez.]
-
-}
-
-TELEPORTER_ALREADY_KNOWN (item i)
-{
-			[&SYS&Vous connaissez déjà le téléporteur $i$. Le pacte est consommé.]
-
-}
-
-TELEPORTER_TICKETS_CONVERTED (int n)
-{
-			[&SYS&Vos $n$ pactes de téléportation sont devenus des téléporteurs utilisables depuis n'importe quel autel de téléportation que vous connaissez.]
-
-}
-
 TELEPORTER_NOT_ENOUGH_MONEY (money m)
 {
 			[&CHK&Il vous faut $m$ dappers pour utiliser ce téléporteur.]
@@ -76282,8 +76264,20 @@ TELEPORTER_FAME_TOO_LOW ()
 
 }
 
-TELEPORTER_UNKNOWN ()
+TELEPORTER_TICKET_ALREADY_OWNED ()
 {
-			[&CHK&Vous ne connaissez pas cette destination, ou vous êtes trop loin d'un autel de téléportation que vous connaissez.]
+			[&CHK&Vous possédez déjà ce ticket de téléportation.]
+
+}
+
+TELEPORTER_TICKETS_GIVEN (int n)
+{
+			[&SYS&Vous avez reçu $n$ ticket(s) de téléportation pour les téléporteurs que vous aviez appris. Un ticket est permanent et reste dans votre sac ; chaque utilisation coûte son prix.]
+
+}
+
+TELEPORTER_TICKETS_REFUNDED (int n, money m)
+{
+			[&SYS&Vous déteniez plus de tickets de téléportation que nécessaire (un par destination). Les $n$ ticket(s) en trop ont été retirés et vous avez été remboursé de $m$ dappers.]
 
 }

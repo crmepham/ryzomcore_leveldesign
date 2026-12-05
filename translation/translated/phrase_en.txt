@@ -74359,24 +74359,6 @@ EGS_ENCHANTMENT_INVALID ()
 
 }
 
-TELEPORTER_ACQUIRED (item i)
-{
-			[&SYS&You have learned the teleporter $i$. You can now teleport there from any teleporter you know.]
-
-}
-
-TELEPORTER_ALREADY_KNOWN (item i)
-{
-			[&SYS&You already know the teleporter $i$. The pact is used up.]
-
-}
-
-TELEPORTER_TICKETS_CONVERTED (int n)
-{
-			[&SYS&Your $n$ teleportation pacts have become teleporters you can use from any teleporter altar you know.]
-
-}
-
 TELEPORTER_NOT_ENOUGH_MONEY (money m)
 {
 			[&CHK&You need $m$ dappers to use this teleporter.]
@@ -74389,8 +74371,20 @@ TELEPORTER_FAME_TOO_LOW ()
 
 }
 
-TELEPORTER_UNKNOWN ()
+TELEPORTER_TICKET_ALREADY_OWNED ()
 {
-			[&CHK&You do not know this destination, or you are too far from a teleporter altar you know.]
+			[&CHK&You already own this teleport ticket.]
+
+}
+
+TELEPORTER_TICKETS_GIVEN (int n)
+{
+			[&SYS&You received $n$ teleport ticket(s) for the teleporters you had learned. A ticket is permanent and stays in your bag; each use costs its price.]
+
+}
+
+TELEPORTER_TICKETS_REFUNDED (int n, money m)
+{
+			[&SYS&You held more teleport tickets than needed (one per destination). The extra $n$ ticket(s) were removed and you were refunded $m$ dappers.]
 
 }
