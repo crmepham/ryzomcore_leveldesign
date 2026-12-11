@@ -12067,6 +12067,15 @@ EGS_CREATURE_STOPS_CHASING_E (entity e)
 
 }
 
+MIS_ITEM_TAKEN_BACK (item i, int qt)
+{
+	(qt = 1)
+		mis_item_taken_back_1	[&TSK&ミッションが完了しなかったため、$i$を取り上げられました。]
+
+		mis_item_taken_back_some	[&TSK&ミッションが完了しなかったため、$i$を$qt$個取り上げられました。]
+
+}
+
 // HASH_VALUE 7B2438D04B0B3990
 EGS_ALREADY_HAVE_MOUNT ()
 {

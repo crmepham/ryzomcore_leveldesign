@@ -12742,6 +12742,15 @@ EGS_CREATURE_STOPS_CHASING_E (entity e)
 
 }
 
+MIS_ITEM_TAKEN_BACK (item i, int qt)
+{
+	(qt = 1)
+		mis_item_taken_back_1	[&TSK&Задание не выполнено, предмет изъят: $i$.]
+
+		mis_item_taken_back_some	[&TSK&Задание не выполнено, предметы изъяты: $qt$ $i.p$.]
+
+}
+
 // HASH_VALUE 7B2438D04B0B3990
 EGS_ALREADY_HAVE_MOUNT ()
 {
