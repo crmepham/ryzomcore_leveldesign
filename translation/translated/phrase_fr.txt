@@ -83214,3 +83214,160 @@ CARAVAN_LORE_MATIS_32 ()
 
 }
 
+// Classic+ armour dyeing (EGS character_dyeing.cpp)
+DYEING_NOT_AT_MASTER ()
+{
+		dyeing_not_at_master	[&CHK&Vous devez être en conversation avec un maître teinturier.]
+
+}
+
+DYEING_BUSY ()
+{
+		dyeing_busy	[&CHK&Vous êtes déjà en train de tremper une armure.]
+
+}
+
+DYEING_ITEM_BUSY (item i)
+{
+		dyeing_item_busy	[&CHK&$i$ : cet objet est en cours de teinture et ne peut pas être utilisé avant la fin.]
+
+}
+
+DYEING_CANT_DO ()
+{
+		dyeing_cant_do	[&CHK&Cela est impossible.]
+
+}
+
+DYEING_ITEM_LOCKED (item i)
+{
+		dyeing_item_locked	[&CHK&$i$ : cet objet est verrouillé.]
+
+}
+
+DYEING_NOT_ENOUGH_MONEY (int n)
+{
+		dyeing_not_enough_money	[&CHK&Il vous faut $n$ dappers.]
+
+}
+
+DYEING_NOT_ENOUGH_ROOM ()
+{
+		dyeing_not_enough_room	[&CHK&Il n'y a pas assez de place dans votre sac.]
+
+}
+
+DYEING_TOO_MANY (int n)
+{
+		dyeing_too_many	[&CHK&Vous pouvez en fabriquer au plus $n$ à la fois.]
+
+}
+
+DYEING_NOT_A_MATERIAL (item i)
+{
+		dyeing_not_a_material	[&CHK&$i$ : impossible à broyer en pigment.]
+
+}
+
+DYEING_GRIND_COLOR ()
+{
+		dyeing_grind_color	[&CHK&Broyez des matières d'une seule couleur à la fois.]
+
+}
+
+DYEING_GRIND_QUANTITY (int n)
+{
+		dyeing_grind_quantity	[&CHK&Broyez les matières par multiples de $n$.]
+
+}
+
+DYEING_GROUND (int n, item i)
+{
+		dyeing_ground	[&ITM&Vous avez broyé : $i$ (x$n$).]
+
+}
+
+DYEING_NOT_ENOUGH_PIGMENT (item i)
+{
+		dyeing_not_enough_pigment	[&CHK&Vous n'avez pas assez de pigment : $i$.]
+
+}
+
+DYEING_MIX_COLORS ()
+{
+		dyeing_mix_colors	[&CHK&Choisissez un à trois pigments de couleurs différentes.]
+
+}
+
+DYEING_RARE_GRADE ()
+{
+		dyeing_rare_grade	[&CHK&Cette couleur rare demande des pigments excellents ou suprêmes. Rien n'a été utilisé.]
+
+}
+
+DYEING_MIXED (int n, item i)
+{
+		dyeing_mixed	[&ITM&Vous avez fabriqué : $i$ (x$n$).]
+
+}
+
+DYEING_NEW_COLOR (item i)
+{
+		dyeing_new_color	[&ITM&Nouvelle page dans votre livre des teintures : $i$.]
+
+}
+
+DYEING_NOT_DYEABLE (item i)
+{
+		dyeing_not_dyeable	[&CHK&$i$ : impossible à teindre.]
+
+}
+
+DYEING_NOT_ENOUGH_DYE (item i)
+{
+		dyeing_not_enough_dye	[&CHK&Vous n'avez pas assez de teinture : $i$.]
+
+}
+
+DYEING_SAME_COLOR (item i, item d)
+{
+		dyeing_same_color	[&CHK&$i$ a déjà cette couleur ($d$).]
+
+}
+
+DYEING_DIPPING_STOPPED ()
+{
+		dyeing_dipping_stopped	[&CHK&Trempage interrompu. Rien n'a été utilisé.]
+
+}
+
+DYEING_DYED (item i, item d)
+{
+		dyeing_dyed	[&ITM&Teinture terminée : $i$ ($d$).]
+
+}
+
+DYEING_IN_VAT (item i, item d, int n)
+{
+		dyeing_in_vat	[&ITM&$i$ est dans la cuve ($d$). Minutes restantes : $n$.]
+
+}
+
+DYEING_READY (item i, item d)
+{
+		dyeing_ready	[&ITM&Sorti de la cuve : $i$ ($d$).]
+
+}
+
+DYEING_NOT_DYED (item i)
+{
+		dyeing_not_dyed	[&CHK&$i$ : cet objet n'est pas teint.]
+
+}
+
+DYEING_STRIPPED (item i)
+{
+		dyeing_stripped	[&ITM&La teinture a été retirée : $i$.]
+
+}
+

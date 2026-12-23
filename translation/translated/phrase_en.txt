@@ -81825,3 +81825,160 @@ CARAVAN_LORE_MATIS_32 ()
 
 }
 
+// Classic+ armour dyeing (EGS character_dyeing.cpp)
+DYEING_NOT_AT_MASTER ()
+{
+		dyeing_not_at_master	[&CHK&You need to be talking to a Dye Master.]
+
+}
+
+DYEING_BUSY ()
+{
+		dyeing_busy	[&CHK&You are already dipping armour.]
+
+}
+
+DYEING_ITEM_BUSY (item i)
+{
+		dyeing_item_busy	[&CHK&$i$: this item is being dyed and cannot be used until it is ready.]
+
+}
+
+DYEING_CANT_DO ()
+{
+		dyeing_cant_do	[&CHK&This cannot be done.]
+
+}
+
+DYEING_ITEM_LOCKED (item i)
+{
+		dyeing_item_locked	[&CHK&$i$: this item is locked.]
+
+}
+
+DYEING_NOT_ENOUGH_MONEY (int n)
+{
+		dyeing_not_enough_money	[&CHK&You need $n$ dappers.]
+
+}
+
+DYEING_NOT_ENOUGH_ROOM ()
+{
+		dyeing_not_enough_room	[&CHK&There is not enough room in your bag.]
+
+}
+
+DYEING_TOO_MANY (int n)
+{
+		dyeing_too_many	[&CHK&You can make at most $n$ at a time.]
+
+}
+
+DYEING_NOT_A_MATERIAL (item i)
+{
+		dyeing_not_a_material	[&CHK&$i$: this cannot be ground into pigment.]
+
+}
+
+DYEING_GRIND_COLOR ()
+{
+		dyeing_grind_color	[&CHK&Grind materials of one colour at a time.]
+
+}
+
+DYEING_GRIND_QUANTITY (int n)
+{
+		dyeing_grind_quantity	[&CHK&Grind materials in multiples of $n$.]
+
+}
+
+DYEING_GROUND (int n, item i)
+{
+		dyeing_ground	[&ITM&You ground $i$ (x$n$).]
+
+}
+
+DYEING_NOT_ENOUGH_PIGMENT (item i)
+{
+		dyeing_not_enough_pigment	[&CHK&You do not have enough pigment: $i$.]
+
+}
+
+DYEING_MIX_COLORS ()
+{
+		dyeing_mix_colors	[&CHK&Choose one to three pigments of different colours.]
+
+}
+
+DYEING_RARE_GRADE ()
+{
+		dyeing_rare_grade	[&CHK&This rare colour needs Excellent or Supreme pigments. Nothing was used.]
+
+}
+
+DYEING_MIXED (int n, item i)
+{
+		dyeing_mixed	[&ITM&You made $i$ (x$n$).]
+
+}
+
+DYEING_NEW_COLOR (item i)
+{
+		dyeing_new_color	[&ITM&New entry in your Dye Book: $i$.]
+
+}
+
+DYEING_NOT_DYEABLE (item i)
+{
+		dyeing_not_dyeable	[&CHK&$i$: this cannot be dyed.]
+
+}
+
+DYEING_NOT_ENOUGH_DYE (item i)
+{
+		dyeing_not_enough_dye	[&CHK&You do not have enough dye: $i$.]
+
+}
+
+DYEING_SAME_COLOR (item i, item d)
+{
+		dyeing_same_color	[&CHK&$i$ already has this colour ($d$).]
+
+}
+
+DYEING_DIPPING_STOPPED ()
+{
+		dyeing_dipping_stopped	[&CHK&Dipping stopped. Nothing was used.]
+
+}
+
+DYEING_DYED (item i, item d)
+{
+		dyeing_dyed	[&ITM&$i$ has been dyed ($d$).]
+
+}
+
+DYEING_IN_VAT (item i, item d, int n)
+{
+		dyeing_in_vat	[&ITM&$i$ is now in the dye vat ($d$). Minutes until it is ready: $n$.]
+
+}
+
+DYEING_READY (item i, item d)
+{
+		dyeing_ready	[&ITM&Out of the dye vat: $i$ ($d$).]
+
+}
+
+DYEING_NOT_DYED (item i)
+{
+		dyeing_not_dyed	[&CHK&$i$: this item is not dyed.]
+
+}
+
+DYEING_STRIPPED (item i)
+{
+		dyeing_stripped	[&ITM&The dye was removed: $i$.]
+
+}
+

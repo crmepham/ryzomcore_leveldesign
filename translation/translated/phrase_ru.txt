@@ -83449,3 +83449,160 @@ CARAVAN_LORE_MATIS_32 ()
 
 }
 
+// Classic+ armour dyeing (EGS character_dyeing.cpp)
+DYEING_NOT_AT_MASTER ()
+{
+		dyeing_not_at_master	[&CHK&Для этого нужно говорить с мастером-красильщиком.]
+
+}
+
+DYEING_BUSY ()
+{
+		dyeing_busy	[&CHK&Вы уже окунаете доспехи в краску.]
+
+}
+
+DYEING_ITEM_BUSY (item i)
+{
+		dyeing_item_busy	[&CHK&$i$: предмет окрашивается, пользоваться им пока нельзя.]
+
+}
+
+DYEING_CANT_DO ()
+{
+		dyeing_cant_do	[&CHK&Это невозможно.]
+
+}
+
+DYEING_ITEM_LOCKED (item i)
+{
+		dyeing_item_locked	[&CHK&$i$: предмет заблокирован.]
+
+}
+
+DYEING_NOT_ENOUGH_MONEY (int n)
+{
+		dyeing_not_enough_money	[&CHK&Вам нужно дапперов: $n$.]
+
+}
+
+DYEING_NOT_ENOUGH_ROOM ()
+{
+		dyeing_not_enough_room	[&CHK&В вашей сумке недостаточно места.]
+
+}
+
+DYEING_TOO_MANY (int n)
+{
+		dyeing_too_many	[&CHK&За один раз можно изготовить не больше $n$.]
+
+}
+
+DYEING_NOT_A_MATERIAL (item i)
+{
+		dyeing_not_a_material	[&CHK&$i$: из этого нельзя намолоть пигмент.]
+
+}
+
+DYEING_GRIND_COLOR ()
+{
+		dyeing_grind_color	[&CHK&За один раз можно молоть материалы только одного цвета.]
+
+}
+
+DYEING_GRIND_QUANTITY (int n)
+{
+		dyeing_grind_quantity	[&CHK&Количество материалов должно быть кратно $n$.]
+
+}
+
+DYEING_GROUND (int n, item i)
+{
+		dyeing_ground	[&ITM&Вы намололи: $i$ (x$n$).]
+
+}
+
+DYEING_NOT_ENOUGH_PIGMENT (item i)
+{
+		dyeing_not_enough_pigment	[&CHK&Недостаточно пигмента: $i$.]
+
+}
+
+DYEING_MIX_COLORS ()
+{
+		dyeing_mix_colors	[&CHK&Выберите от одного до трёх пигментов разного цвета.]
+
+}
+
+DYEING_RARE_GRADE ()
+{
+		dyeing_rare_grade	[&CHK&Для этого редкого цвета нужны отличные или превосходные пигменты. Ничего не израсходовано.]
+
+}
+
+DYEING_MIXED (int n, item i)
+{
+		dyeing_mixed	[&ITM&Вы изготовили: $i$ (x$n$).]
+
+}
+
+DYEING_NEW_COLOR (item i)
+{
+		dyeing_new_color	[&ITM&Новая запись в вашей книге красок: $i$.]
+
+}
+
+DYEING_NOT_DYEABLE (item i)
+{
+		dyeing_not_dyeable	[&CHK&$i$: это нельзя окрасить.]
+
+}
+
+DYEING_NOT_ENOUGH_DYE (item i)
+{
+		dyeing_not_enough_dye	[&CHK&Недостаточно краски: $i$.]
+
+}
+
+DYEING_SAME_COLOR (item i, item d)
+{
+		dyeing_same_color	[&CHK&$i$: этот цвет уже есть ($d$).]
+
+}
+
+DYEING_DIPPING_STOPPED ()
+{
+		dyeing_dipping_stopped	[&CHK&Окрашивание прервано. Ничего не израсходовано.]
+
+}
+
+DYEING_DYED (item i, item d)
+{
+		dyeing_dyed	[&ITM&Окрашено: $i$ ($d$).]
+
+}
+
+DYEING_IN_VAT (item i, item d, int n)
+{
+		dyeing_in_vat	[&ITM&$i$ теперь в красильном чане ($d$). Осталось минут: $n$.]
+
+}
+
+DYEING_READY (item i, item d)
+{
+		dyeing_ready	[&ITM&Готово, вынуто из чана: $i$ ($d$).]
+
+}
+
+DYEING_NOT_DYED (item i)
+{
+		dyeing_not_dyed	[&CHK&$i$: предмет не окрашен.]
+
+}
+
+DYEING_STRIPPED (item i)
+{
+		dyeing_stripped	[&ITM&Краска снята: $i$.]
+
+}
+

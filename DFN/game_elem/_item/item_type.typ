@@ -62,6 +62,8 @@
   <DEFINITION Label="MektoubMountTicket" Value="MEKTOUB_MOUNT_TICKET"/>
   <DEFINITION Label="CompanionTicket" Value="COMPANION_TICKET"/>
   <DEFINITION Label="TamingStick" Value="TAMING_STICK"/>
+  <DEFINITION Label="Pigment" Value="PIGMENT"/>
+  <DEFINITION Label="Dye" Value="DYE"/>
   <DEFINITION Label="Food" Value="FOOD"/>
   <DEFINITION Label="TatooMale" Value="TATOO_MALE"/>
   <DEFINITION Label="HairMale" Value="HAIR_MALE"/>
