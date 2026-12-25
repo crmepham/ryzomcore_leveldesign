@@ -152,6 +152,13 @@ MapPanoplyFileList = None
 MapHlsBankFileName = None
 
 
+# *** IG LIGHT OPTIONS ***
+
+# Classic+: the street clusters of Pyr are about 15 m high. Seen from a camera above them, the tents, stables and
+# carts of the streets were not drawn. The clusters are made visible from outside, as in the other cities.
+IgOutdoorClustersVisible = [ "street.ig" ]
+
+
 # *** AI WMAP OPTIONS ***
 AiWmapContinentName = ContinentName
 AiWmapVerbose = 0

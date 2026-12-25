@@ -82436,13 +82436,112 @@ CARAVAN_SIT_START ()
 
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&La Bénédiction d'Atys vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée, de meilleurs prix chez les marchands et aucune perte d'expérience due à un compagnon.]
+			[&SYS&La Bénédiction d'Atys vous accompagne pendant $minutes$ minutes : régénération plus rapide, plus de matières premières à la cueillette, récupération des auras plus courte, plus de renommée et de meilleurs prix chez les marchands.]
 
 }
 
 CARAVAN_BLESSING_ENDED ()
 {
 			[&SYS&La Bénédiction d'Atys a pris fin.]
+
+}
+
+CARAVAN_OFFERING_ACCEPTED (int dappers, int mins, int form)
+{
+	(mins = 1)
+		caravan_offering_accepted_one	[Atys accepte votre offrande de $dappers$ dappers. La Bénédiction d'Atys vous accompagne pendant 1 minute.]
+
+	(mins > 1)
+		caravan_offering_accepted_many	[Atys accepte votre offrande de $dappers$ dappers. La Bénédiction d'Atys vous accompagne pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_0 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_0_hour	[Le feu se souvient de chaque voyageur assis près de lui, et il le bénit. Nourrissez la flamme d'une offrande, et Atys vous bénira même si vous ne pouvez pas rester. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant une heure.]
+
+	(mins = 1)
+		caravan_offering_say_0_one	[Le feu se souvient de chaque voyageur assis près de lui, et il le bénit. Nourrissez la flamme d'une offrande, et Atys vous bénira même si vous ne pouvez pas rester. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_0_many	[Le feu se souvient de chaque voyageur assis près de lui, et il le bénit. Nourrissez la flamme d'une offrande, et Atys vous bénira même si vous ne pouvez pas rester. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_1 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_1_hour	[Chaque dapper gagné sur la route se partage près du feu. Partagez le vôtre avec Atys, et Atys partagera sa bénédiction avec vous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant une heure.]
+
+	(mins = 1)
+		caravan_offering_say_1_one	[Chaque dapper gagné sur la route se partage près du feu. Partagez le vôtre avec Atys, et Atys partagera sa bénédiction avec vous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_1_many	[Chaque dapper gagné sur la route se partage près du feu. Partagez le vôtre avec Atys, et Atys partagera sa bénédiction avec vous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_2 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_2_hour	[Faites des offrandes quand vous le pouvez, et les Kamis vous transmettront leur magie. Ma-Duk a créé Atys, et une offrande à Atys les honore tous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant une heure.]
+
+	(mins = 1)
+		caravan_offering_say_2_one	[Faites des offrandes quand vous le pouvez, et les Kamis vous transmettront leur magie. Ma-Duk a créé Atys, et une offrande à Atys les honore tous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_2_many	[Faites des offrandes quand vous le pouvez, et les Kamis vous transmettront leur magie. Ma-Duk a créé Atys, et une offrande à Atys les honore tous. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_3 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_3_hour	[Ne prenez que ce dont vous avez besoin, et plantez une graine pour ce que vous prenez. Une offrande à Atys est cette graine, et Atys rend toute gentillesse. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant une heure.]
+
+	(mins = 1)
+		caravan_offering_say_3_one	[Ne prenez que ce dont vous avez besoin, et plantez une graine pour ce que vous prenez. Une offrande à Atys est cette graine, et Atys rend toute gentillesse. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_3_many	[Ne prenez que ce dont vous avez besoin, et plantez une graine pour ce que vous prenez. Une offrande à Atys est cette graine, et Atys rend toute gentillesse. Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_X (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_x_hour	[Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant une heure.]
+
+	(mins = 1)
+		caravan_offering_say_x_one	[Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_x_many	[Offrir $dappers$ dappers à Atys ? En retour, Atys vous bénira pendant $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_ANSWER_MAKE ()
+{
+			[Faire l'offrande]
+
+}
+
+CARAVAN_OFFERING_ANSWER_NOT_NOW ()
+{
+			[Pas maintenant]
+
+}
+
+CARAVAN_OFFERING_NOT_NEEDED ()
+{
+			[&SYS&La bénédiction d'Atys vous emplit déjà. Votre offrande n'est pas nécessaire pour le moment.]
+
+}
+
+CARAVAN_OFFERING_TOO_SMALL (int dappers)
+{
+			[&SYS&Votre offrande est trop modeste : Atys demande $dappers$ dappers.]
 
 }
 
@@ -83211,6 +83310,133 @@ CARAVAN_LORE_MATIS_31 ()
 CARAVAN_LORE_MATIS_32 ()
 {
 		caravan_lore_matis_32	[Honneur, loyauté et beauté : partagez-les avec le monde, et même une caravane portera la gloire des Matis.]
+
+}
+
+// Classic+ armour dyeing (EGS character_dyeing.cpp)
+DYEING_NOT_AT_MASTER ()
+{
+		dyeing_not_at_master	[&CHK&Vous devez être en conversation avec un maître teinturier.]
+
+}
+
+DYEING_BUSY ()
+{
+		dyeing_busy	[&CHK&Vous êtes déjà en train de teindre ou de fabriquer une teinture.]
+
+}
+
+DYEING_ITEM_BUSY (item i)
+{
+		dyeing_item_busy	[&CHK&$i$ : cet objet est en cours de teinture et ne peut pas être utilisé avant la fin.]
+
+}
+
+DYEING_CANT_DO ()
+{
+		dyeing_cant_do	[&CHK&Cela est impossible.]
+
+}
+
+DYEING_ITEM_LOCKED (item i)
+{
+		dyeing_item_locked	[&CHK&$i$ : cet objet est verrouillé.]
+
+}
+
+DYEING_NOT_ENOUGH_MONEY (int n)
+{
+		dyeing_not_enough_money	[&CHK&Il vous faut $n$ dappers.]
+
+}
+
+DYEING_NOT_ENOUGH_ROOM ()
+{
+		dyeing_not_enough_room	[&CHK&Il n'y a pas assez de place dans votre sac.]
+
+}
+
+DYEING_TOO_MANY (int n)
+{
+		dyeing_too_many	[&CHK&Vous pouvez en fabriquer au plus $n$ à la fois.]
+
+}
+
+DYEING_NOT_A_MATERIAL (item i)
+{
+		dyeing_not_a_material	[&CHK&$i$ : impossible à broyer en pigment.]
+
+}
+
+DYEING_GRIND_COLOR ()
+{
+		dyeing_grind_color	[&CHK&Broyez des matières d'une seule couleur à la fois.]
+
+}
+
+DYEING_GRIND_QUANTITY (int n)
+{
+		dyeing_grind_quantity	[&CHK&Broyez les matières par multiples de $n$.]
+
+}
+
+DYEING_GROUND (int n, item i)
+{
+		dyeing_ground	[&ITM&Vous avez broyé : $i$ (x$n$).]
+
+}
+
+DYEING_NOT_ENOUGH_PIGMENT (item i)
+{
+		dyeing_not_enough_pigment	[&CHK&Vous n'avez pas assez de pigment : $i$.]
+
+}
+
+DYEING_MIX_COLORS ()
+{
+		dyeing_mix_colors	[&CHK&Choisissez un à trois pigments de couleurs différentes.]
+
+}
+
+DYEING_MIXED (int n, item i)
+{
+		dyeing_mixed	[&ITM&Vous avez fabriqué : $i$ (x$n$).]
+
+}
+
+DYEING_NEW_COLOR (item i)
+{
+		dyeing_new_color	[&ITM&Nouvelle page dans votre livre des teintures : $i$.]
+
+}
+
+DYEING_NOT_DYEABLE (item i)
+{
+		dyeing_not_dyeable	[&CHK&$i$ : impossible à teindre.]
+
+}
+
+DYEING_NOT_ENOUGH_DYE (item i)
+{
+		dyeing_not_enough_dye	[&CHK&Vous n'avez pas assez de teinture : $i$.]
+
+}
+
+DYEING_SAME_COLOR (item i, item d)
+{
+		dyeing_same_color	[&CHK&$i$ a déjà cette couleur ($d$).]
+
+}
+
+DYEING_DIPPING_STOPPED ()
+{
+		dyeing_dipping_stopped	[&CHK&Interrompu. Rien n'a été utilisé.]
+
+}
+
+DYEING_DYED (item i, item d)
+{
+		dyeing_dyed	[&ITM&Teinture terminée : $i$ ($d$).]
 
 }
 
