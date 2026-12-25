@@ -43,6 +43,10 @@ InterfaceSourceDirectories = [ ]
 InterfaceSourceDirectories += [ [ "interfaces/v3" ] + [ "interfaces/r2_interface" ] ]
 InterfaceSourceDirectories += [ [ "interfaces/v3_outgame/ui" ] ]
 InterfaceSourceDirectories += [ [ "interfaces/v3_login" ] ]
+# Classic+: the same pictures at four times the size (the client takes the scale from "_4x" in the name of the sheet)
+InterfaceSourceDirectories += [ [ "interfaces/ui_4x" ] ]
+InterfaceSourceDirectories += [ [ "interfaces/ring_4x" ] ]
+InterfaceSourceDirectories += [ [ "interfaces/items_4x" ] ]
 
 InterfaceDxtcSourceDirectories = [ ]
 InterfaceDxtcSourceDirectories += [ "interfaces/v3_bricks" ]
