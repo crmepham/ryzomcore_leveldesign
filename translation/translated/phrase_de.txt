@@ -81556,9 +81556,108 @@ CARAVAN_SIT_START ()
 
 }
 
+CARAVAN_OFFERING_ACCEPTED (int dappers, int mins, int form)
+{
+	(mins = 1)
+		caravan_offering_accepted_one	[Atys nimmt Eure Opfergabe von $dappers$ Dapper an. Der Atys-Segen begleitet Euch 1 Minute lang.]
+
+	(mins > 1)
+		caravan_offering_accepted_many	[Atys nimmt Eure Opfergabe von $dappers$ Dapper an. Der Atys-Segen begleitet Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_SAY_0 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_0_hour	[Das Feuer erinnert sich an jeden Reisenden, der an ihm saß, und es segnet ihn. Nährt die Flamme mit einer Opfergabe, und Atys segnet Euch, auch wenn Ihr nicht bleiben könnt. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch eine Stunde lang.]
+
+	(mins = 1)
+		caravan_offering_say_0_one	[Das Feuer erinnert sich an jeden Reisenden, der an ihm saß, und es segnet ihn. Nährt die Flamme mit einer Opfergabe, und Atys segnet Euch, auch wenn Ihr nicht bleiben könnt. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch 1 Minute lang.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_0_many	[Das Feuer erinnert sich an jeden Reisenden, der an ihm saß, und es segnet ihn. Nährt die Flamme mit einer Opfergabe, und Atys segnet Euch, auch wenn Ihr nicht bleiben könnt. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_SAY_1 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_1_hour	[Jeder Dapper, der unterwegs verdient wird, wird am Feuer geteilt. Teilt Eure mit Atys, und Atys teilt den Segen mit Euch. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch eine Stunde lang.]
+
+	(mins = 1)
+		caravan_offering_say_1_one	[Jeder Dapper, der unterwegs verdient wird, wird am Feuer geteilt. Teilt Eure mit Atys, und Atys teilt den Segen mit Euch. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch 1 Minute lang.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_1_many	[Jeder Dapper, der unterwegs verdient wird, wird am Feuer geteilt. Teilt Eure mit Atys, und Atys teilt den Segen mit Euch. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_SAY_2 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_2_hour	[Bringt Opfergaben dar, wann Ihr könnt, und die Kami werden Euch ihre Magie weitergeben. Ma-Duk hat Atys erschaffen, und eine Opfergabe an Atys ehrt sie alle. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch eine Stunde lang.]
+
+	(mins = 1)
+		caravan_offering_say_2_one	[Bringt Opfergaben dar, wann Ihr könnt, und die Kami werden Euch ihre Magie weitergeben. Ma-Duk hat Atys erschaffen, und eine Opfergabe an Atys ehrt sie alle. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch 1 Minute lang.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_2_many	[Bringt Opfergaben dar, wann Ihr könnt, und die Kami werden Euch ihre Magie weitergeben. Ma-Duk hat Atys erschaffen, und eine Opfergabe an Atys ehrt sie alle. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_SAY_3 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_3_hour	[Nehmt nur, was Ihr braucht, und pflanzt für alles, was Ihr nehmt, einen Samen. Eine Opfergabe an Atys ist dieser Samen, und Atys vergilt jede Freundlichkeit. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch eine Stunde lang.]
+
+	(mins = 1)
+		caravan_offering_say_3_one	[Nehmt nur, was Ihr braucht, und pflanzt für alles, was Ihr nehmt, einen Samen. Eine Opfergabe an Atys ist dieser Samen, und Atys vergilt jede Freundlichkeit. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch 1 Minute lang.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_3_many	[Nehmt nur, was Ihr braucht, und pflanzt für alles, was Ihr nehmt, einen Samen. Eine Opfergabe an Atys ist dieser Samen, und Atys vergilt jede Freundlichkeit. Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_SAY_X (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_x_hour	[Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch eine Stunde lang.]
+
+	(mins = 1)
+		caravan_offering_say_x_one	[Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch 1 Minute lang.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_x_many	[Atys $dappers$ Dapper als Opfergabe darbringen? Dafür segnet Atys Euch $mins$ Minuten lang.]
+
+}
+
+CARAVAN_OFFERING_ANSWER_MAKE ()
+{
+			[Die Opfergabe darbringen]
+
+}
+
+CARAVAN_OFFERING_ANSWER_NOT_NOW ()
+{
+			[Jetzt nicht]
+
+}
+
+CARAVAN_OFFERING_NOT_NEEDED ()
+{
+			[&SYS&Der Segen von Atys erfüllt Euch bereits. Eure Opfergabe wird jetzt nicht gebraucht.]
+
+}
+
+CARAVAN_OFFERING_TOO_SMALL (int dappers)
+{
+			[&SYS&Eure Opfergabe ist zu klein: Atys verlangt $dappers$ Dapper.]
+
+}
+
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&Der Atys-Segen begleitet Euch $minutes$ Minuten lang: schnellere Regeneration, mehr Rohmaterial beim Sammeln, kürzere Aura-Erholung, mehr Ansehen, bessere Händlerpreise und kein Erfahrungsverlust durch einen Begleiter.]
+			[&SYS&Der Atys-Segen begleitet Euch $minutes$ Minuten lang: schnellere Regeneration, mehr Rohmaterial beim Sammeln, kürzere Aura-Erholung, mehr Ansehen und bessere Händlerpreise.]
 
 }
 

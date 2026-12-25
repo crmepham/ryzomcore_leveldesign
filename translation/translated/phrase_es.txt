@@ -81020,9 +81020,108 @@ CARAVAN_SIT_START ()
 
 }
 
+CARAVAN_OFFERING_ACCEPTED (int dappers, int mins, int form)
+{
+	(mins = 1)
+		caravan_offering_accepted_one	[Atys acepta tu ofrenda de $dappers$ dappers. La Bendición de Atys te acompaña durante 1 minuto.]
+
+	(mins > 1)
+		caravan_offering_accepted_many	[Atys acepta tu ofrenda de $dappers$ dappers. La Bendición de Atys te acompaña durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_SAY_0 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_0_hour	[El fuego recuerda a cada viajero que se sentó a su lado, y lo bendice. Alimenta la llama con una ofrenda y Atys te bendecirá aunque no puedas quedarte. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante una hora.]
+
+	(mins = 1)
+		caravan_offering_say_0_one	[El fuego recuerda a cada viajero que se sentó a su lado, y lo bendice. Alimenta la llama con una ofrenda y Atys te bendecirá aunque no puedas quedarte. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante 1 minuto.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_0_many	[El fuego recuerda a cada viajero que se sentó a su lado, y lo bendice. Alimenta la llama con una ofrenda y Atys te bendecirá aunque no puedas quedarte. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_SAY_1 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_1_hour	[Cada dapper ganado en el camino se comparte junto al fuego. Comparte el tuyo con Atys, y Atys compartirá contigo su bendición. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante una hora.]
+
+	(mins = 1)
+		caravan_offering_say_1_one	[Cada dapper ganado en el camino se comparte junto al fuego. Comparte el tuyo con Atys, y Atys compartirá contigo su bendición. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante 1 minuto.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_1_many	[Cada dapper ganado en el camino se comparte junto al fuego. Comparte el tuyo con Atys, y Atys compartirá contigo su bendición. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_SAY_2 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_2_hour	[Haz ofrendas cuando puedas, y los Kamis te transmitirán su magia. Ma-Duk creó Atys, y una ofrenda a Atys los honra a todos. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante una hora.]
+
+	(mins = 1)
+		caravan_offering_say_2_one	[Haz ofrendas cuando puedas, y los Kamis te transmitirán su magia. Ma-Duk creó Atys, y una ofrenda a Atys los honra a todos. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante 1 minuto.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_2_many	[Haz ofrendas cuando puedas, y los Kamis te transmitirán su magia. Ma-Duk creó Atys, y una ofrenda a Atys los honra a todos. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_SAY_3 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_3_hour	[Toma solo lo que necesites y planta una semilla por lo que tomes. Una ofrenda a Atys es esa semilla, y Atys devuelve toda amabilidad. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante una hora.]
+
+	(mins = 1)
+		caravan_offering_say_3_one	[Toma solo lo que necesites y planta una semilla por lo que tomes. Una ofrenda a Atys es esa semilla, y Atys devuelve toda amabilidad. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante 1 minuto.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_3_many	[Toma solo lo que necesites y planta una semilla por lo que tomes. Una ofrenda a Atys es esa semilla, y Atys devuelve toda amabilidad. ¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_SAY_X (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_x_hour	[¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante una hora.]
+
+	(mins = 1)
+		caravan_offering_say_x_one	[¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante 1 minuto.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_x_many	[¿Ofrecer $dappers$ dappers a Atys? A cambio, Atys te bendecirá durante $mins$ minutos.]
+
+}
+
+CARAVAN_OFFERING_ANSWER_MAKE ()
+{
+			[Hacer la ofrenda]
+
+}
+
+CARAVAN_OFFERING_ANSWER_NOT_NOW ()
+{
+			[Ahora no]
+
+}
+
+CARAVAN_OFFERING_NOT_NEEDED ()
+{
+			[&SYS&La bendición de Atys ya te llena. Tu ofrenda no hace falta ahora.]
+
+}
+
+CARAVAN_OFFERING_TOO_SMALL (int dappers)
+{
+			[&SYS&Tu ofrenda es demasiado pequeña: Atys pide $dappers$ dappers.]
+
+}
+
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&La Bendición de Atys te acompaña durante $minutes$ minutos: regeneración más rápida, más materias primas al recolectar, recuperación de auras más corta, más fama, mejores precios con los mercaderes y ninguna pérdida de experiencia por un compañero.]
+			[&SYS&La Bendición de Atys te acompaña durante $minutes$ minutos: regeneración más rápida, más materias primas al recolectar, recuperación de auras más corta, más fama y mejores precios con los mercaderes.]
 
 }
 

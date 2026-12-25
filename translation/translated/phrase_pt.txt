@@ -72032,9 +72032,108 @@ CARAVAN_SIT_START ()
 
 }
 
+CARAVAN_OFFERING_ACCEPTED (int dappers, int mins, int form)
+{
+	(mins = 1)
+		caravan_offering_accepted_one	[Atys accepts your offering of $dappers$ dappers. The Atys Blessing is with you for 1 minute.]
+
+	(mins > 1)
+		caravan_offering_accepted_many	[Atys accepts your offering of $dappers$ dappers. The Atys Blessing is with you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_0 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_0_hour	[The fire remembers every traveller who sat beside it, and it blesses them. Feed the flame with an offering, and Atys will bless you even when you cannot stay. Offer $dappers$ dappers to Atys? In return, Atys will bless you for an hour.]
+
+	(mins = 1)
+		caravan_offering_say_0_one	[The fire remembers every traveller who sat beside it, and it blesses them. Feed the flame with an offering, and Atys will bless you even when you cannot stay. Offer $dappers$ dappers to Atys? In return, Atys will bless you for 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_0_many	[The fire remembers every traveller who sat beside it, and it blesses them. Feed the flame with an offering, and Atys will bless you even when you cannot stay. Offer $dappers$ dappers to Atys? In return, Atys will bless you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_1 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_1_hour	[Every dapper earned on the road is shared at the fire. Share yours with Atys, and Atys will share its blessing with you. Offer $dappers$ dappers to Atys? In return, Atys will bless you for an hour.]
+
+	(mins = 1)
+		caravan_offering_say_1_one	[Every dapper earned on the road is shared at the fire. Share yours with Atys, and Atys will share its blessing with you. Offer $dappers$ dappers to Atys? In return, Atys will bless you for 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_1_many	[Every dapper earned on the road is shared at the fire. Share yours with Atys, and Atys will share its blessing with you. Offer $dappers$ dappers to Atys? In return, Atys will bless you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_2 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_2_hour	[Give offerings when you can, and the Kamis will share their magic with you. Ma-Duk made Atys, and an offering to Atys honours them all. Offer $dappers$ dappers to Atys? In return, Atys will bless you for an hour.]
+
+	(mins = 1)
+		caravan_offering_say_2_one	[Give offerings when you can, and the Kamis will share their magic with you. Ma-Duk made Atys, and an offering to Atys honours them all. Offer $dappers$ dappers to Atys? In return, Atys will bless you for 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_2_many	[Give offerings when you can, and the Kamis will share their magic with you. Ma-Duk made Atys, and an offering to Atys honours them all. Offer $dappers$ dappers to Atys? In return, Atys will bless you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_3 (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_3_hour	[Take only what you need, and plant a seed for what you take. An offering to Atys is that seed, and Atys repays every kindness. Offer $dappers$ dappers to Atys? In return, Atys will bless you for an hour.]
+
+	(mins = 1)
+		caravan_offering_say_3_one	[Take only what you need, and plant a seed for what you take. An offering to Atys is that seed, and Atys repays every kindness. Offer $dappers$ dappers to Atys? In return, Atys will bless you for 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_3_many	[Take only what you need, and plant a seed for what you take. An offering to Atys is that seed, and Atys repays every kindness. Offer $dappers$ dappers to Atys? In return, Atys will bless you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_SAY_X (int dappers, int mins, int form)
+{
+	(mins = 60)
+		caravan_offering_say_x_hour	[Offer $dappers$ dappers to Atys? In return, Atys will bless you for an hour.]
+
+	(mins = 1)
+		caravan_offering_say_x_one	[Offer $dappers$ dappers to Atys? In return, Atys will bless you for 1 minute.]
+
+	(mins > 1 & mins < 60)
+		caravan_offering_say_x_many	[Offer $dappers$ dappers to Atys? In return, Atys will bless you for $mins$ minutes.]
+
+}
+
+CARAVAN_OFFERING_ANSWER_MAKE ()
+{
+			[Make the offering]
+
+}
+
+CARAVAN_OFFERING_ANSWER_NOT_NOW ()
+{
+			[Not now]
+
+}
+
+CARAVAN_OFFERING_NOT_NEEDED ()
+{
+			[&SYS&Atys's blessing already fills you. Your offering is not needed now.]
+
+}
+
+CARAVAN_OFFERING_TOO_SMALL (int dappers)
+{
+			[&SYS&Your offering is too small: Atys asks for $dappers$ dappers.]
+
+}
+
 CARAVAN_BLESSING_GIVEN (int minutes)
 {
-			[&SYS&The Atys Blessing is with you for $minutes$ minutes: faster regeneration, more raw materials from foraging, shorter aura recovery, more fame, better merchant prices and no experience lost to a companion.]
+			[&SYS&The Atys Blessing is with you for $minutes$ minutes: faster regeneration, more raw materials from foraging, shorter aura recovery, more fame and better merchant prices.]
 
 }
 
