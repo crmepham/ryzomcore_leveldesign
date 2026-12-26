@@ -72595,3 +72595,138 @@ OPS_FACTION_MEMBERS_ONLY ()
 
 }
 
+SPIRE_COLLECTOR_SAY_KAMI (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_kami_00	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire is not raised yet: Kami $kami$, Karavan $karavan$, of $goal$ batches needed. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_kami_01	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire is not raised yet: Kami $kami$, Karavan $karavan$, of $goal$ batches needed. You are $missing$ short of a batch.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_kami_10	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Kami hold it: Kami $kami$, Karavan $karavan$. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_kami_11	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Kami hold it: Kami $kami$, Karavan $karavan$. You are $missing$ short of a batch.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_kami_20	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Karavan holds it: Kami $kami$, Karavan $karavan$. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+		spire_collector_say_kami_21	[The Kami raise the spire from the gifts of Atys. Today they ask for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Karavan holds it: Kami $kami$, Karavan $karavan$. You are $missing$ short of a batch.]
+
+}
+
+SPIRE_COLLECTOR_SAY_KARAVAN (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_karavan_00	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire is not raised yet: Kami $kami$, Karavan $karavan$, of $goal$ batches needed. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_karavan_01	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire is not raised yet: Kami $kami$, Karavan $karavan$, of $goal$ batches needed. You are $missing$ short of a batch.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_karavan_10	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Kami hold it: Kami $kami$, Karavan $karavan$. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_karavan_11	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Kami hold it: Kami $kami$, Karavan $karavan$. You are $missing$ short of a batch.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_karavan_20	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Karavan holds it: Kami $kami$, Karavan $karavan$. Batches you may still hand in today: $left$. In your bag: $have$.]
+
+		spire_collector_say_karavan_21	[Jena's Karavan raises the spire from what travellers bring. Today it asks for $mat$ or better, of quality $quality$ or higher, $size$ to a batch. The spire stands, and the Karavan holds it: Kami $kami$, Karavan $karavan$. You are $missing$ short of a batch.]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_ONE ()
+{
+		spire_collector_answer_one	[Hand in one batch]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_MANY (int n, int form)
+{
+		spire_collector_answer_many	[Hand in $n$ batches]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_NOT_NOW ()
+{
+		spire_collector_answer_not_now	[Not now]
+
+}
+
+SPIRE_COLLECTOR_NOT_ACTIVE ()
+{
+		spire_collector_not_active	[&CHK&The spires are dormant for now. Come back later.]
+
+}
+
+SPIRE_COLLECTOR_NOT_OPEN ()
+{
+		spire_collector_not_open	[&CHK&This spire cannot be raised yet. A neighbouring spire must stand first.]
+
+}
+
+SPIRE_COLLECTOR_OTHER_SIDE ()
+{
+		spire_collector_other_side	[&CHK&You serve the other side. This collector cannot take your materials.]
+
+}
+
+SPIRE_COLLECTOR_NO_SPIRE ()
+{
+		spire_collector_no_spire	[&CHK&This collector has no spire to serve.]
+
+}
+
+SPIRE_COLLECTOR_LIMIT (int points)
+{
+		spire_collector_limit	[&CHK&Faction points earned from hand-ins today: $points$. Come back tomorrow.]
+
+}
+
+SPIRE_HANDIN_MISSING (item mat, int quality, int missing)
+{
+		spire_handin_missing	[&CHK&Not enough $mat$ or better, of quality $quality$ or higher: $missing$ more needed.]
+
+}
+
+SPIRE_HANDIN_REFUSED ()
+{
+		spire_handin_refused	[&CHK&The spire cannot take your materials now.]
+
+}
+
+SPIRE_HANDIN_DONE (int batches, int form, faction side, int total)
+{
+	(batches = 1)
+		spire_handin_done_one	[&SYS&You hand in 1 batch of materials. You now have $total$ faction points with $side.mda$ $side$.]
+
+		spire_handin_done_many	[&SYS&You hand in $batches$ batches of materials. You now have $total$ faction points with $side.mda$ $side$.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KAMI ()
+{
+		spire_handin_online_kami	[&SYS&The spire awakens! It is raised, and the Kami hold it.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KARAVAN ()
+{
+		spire_handin_online_karavan	[&SYS&The spire awakens! It is raised, and the Karavan holds it.]
+
+}
+
+SPIRE_HANDIN_OWNER_KAMI ()
+{
+		spire_handin_owner_kami	[&SYS&Your gift tips the spire: it now belongs to the Kami.]
+
+}
+
+SPIRE_HANDIN_OWNER_KARAVAN ()
+{
+		spire_handin_owner_karavan	[&SYS&Your gift tips the spire: it now belongs to the Karavan.]
+
+}
+

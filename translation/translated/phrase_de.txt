@@ -82604,3 +82604,138 @@ OPS_FACTION_MEMBERS_ONLY ()
 
 }
 
+SPIRE_COLLECTOR_SAY_KAMI (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_kami_00	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht noch nicht: Kami $kami$, Karavan $karavan$, von $goal$ nötigen Lieferungen. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_kami_01	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht noch nicht: Kami $kami$, Karavan $karavan$, von $goal$ nötigen Lieferungen. Euch fehlen $missing$ für eine Lieferung.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_kami_10	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Kami halten sie: Kami $kami$, Karavan $karavan$. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_kami_11	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Kami halten sie: Kami $kami$, Karavan $karavan$. Euch fehlen $missing$ für eine Lieferung.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_kami_20	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Karavan hält sie: Kami $kami$, Karavan $karavan$. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+		spire_collector_say_kami_21	[Die Kami lassen die Spirale aus den Gaben von Atys wachsen. Heute verlangen sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Karavan hält sie: Kami $kami$, Karavan $karavan$. Euch fehlen $missing$ für eine Lieferung.]
+
+}
+
+SPIRE_COLLECTOR_SAY_KARAVAN (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_karavan_00	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht noch nicht: Kami $kami$, Karavan $karavan$, von $goal$ nötigen Lieferungen. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_karavan_01	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht noch nicht: Kami $kami$, Karavan $karavan$, von $goal$ nötigen Lieferungen. Euch fehlen $missing$ für eine Lieferung.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_karavan_10	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Kami halten sie: Kami $kami$, Karavan $karavan$. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_karavan_11	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Kami halten sie: Kami $kami$, Karavan $karavan$. Euch fehlen $missing$ für eine Lieferung.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_karavan_20	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Karavan hält sie: Kami $kami$, Karavan $karavan$. Lieferungen, die Ihr heute noch abgeben könnt: $left$. In Eurer Tasche: $have$.]
+
+		spire_collector_say_karavan_21	[Jenas Karavan errichtet die Spirale aus dem, was Reisende bringen. Heute verlangt sie: $mat$ oder besser, Qualität $quality$ oder höher, $size$ pro Lieferung. Die Spirale steht, und die Karavan hält sie: Kami $kami$, Karavan $karavan$. Euch fehlen $missing$ für eine Lieferung.]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_ONE ()
+{
+		spire_collector_answer_one	[Eine Lieferung abgeben]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_MANY (int n, int form)
+{
+		spire_collector_answer_many	[$n$ Lieferungen abgeben]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_NOT_NOW ()
+{
+		spire_collector_answer_not_now	[Jetzt nicht]
+
+}
+
+SPIRE_COLLECTOR_NOT_ACTIVE ()
+{
+		spire_collector_not_active	[&CHK&Die Spiralen ruhen im Moment. Komm später wieder.]
+
+}
+
+SPIRE_COLLECTOR_NOT_OPEN ()
+{
+		spire_collector_not_open	[&CHK&Diese Spirale kann noch nicht errichtet werden. Zuerst muss eine benachbarte Spirale stehen.]
+
+}
+
+SPIRE_COLLECTOR_OTHER_SIDE ()
+{
+		spire_collector_other_side	[&CHK&Du dienst der anderen Seite. Dieser Sammler kann deine Materialien nicht annehmen.]
+
+}
+
+SPIRE_COLLECTOR_NO_SPIRE ()
+{
+		spire_collector_no_spire	[&CHK&Dieser Sammler hat keine Spirale, der er dienen kann.]
+
+}
+
+SPIRE_COLLECTOR_LIMIT (int points)
+{
+		spire_collector_limit	[&CHK&Heute durch Lieferungen verdiente Fraktionspunkte: $points$. Komm morgen wieder.]
+
+}
+
+SPIRE_HANDIN_MISSING (item mat, int quality, int missing)
+{
+		spire_handin_missing	[&CHK&Nicht genug $mat$ oder besser, Qualität $quality$ oder höher: Es fehlen noch $missing$.]
+
+}
+
+SPIRE_HANDIN_REFUSED ()
+{
+		spire_handin_refused	[&CHK&Die Spirale kann deine Materialien jetzt nicht annehmen.]
+
+}
+
+SPIRE_HANDIN_DONE (int batches, int form, faction side, int total)
+{
+	(batches = 1)
+		spire_handin_done_one	[&SYS&Du gibst 1 Lieferung Materialien ab. Du hast jetzt $total$ $side$-Fraktionspunkte.]
+
+		spire_handin_done_many	[&SYS&Du gibst $batches$ Lieferungen Materialien ab. Du hast jetzt $total$ $side$-Fraktionspunkte.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KAMI ()
+{
+		spire_handin_online_kami	[&SYS&Die Spirale erwacht! Sie steht, und die Kami halten sie.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KARAVAN ()
+{
+		spire_handin_online_karavan	[&SYS&Die Spirale erwacht! Sie steht, und die Karavan hält sie.]
+
+}
+
+SPIRE_HANDIN_OWNER_KAMI ()
+{
+		spire_handin_owner_kami	[&SYS&Deine Gabe lässt die Spirale kippen: Sie gehört jetzt den Kami.]
+
+}
+
+SPIRE_HANDIN_OWNER_KARAVAN ()
+{
+		spire_handin_owner_karavan	[&SYS&Deine Gabe lässt die Spirale kippen: Sie gehört jetzt der Karavan.]
+
+}
+

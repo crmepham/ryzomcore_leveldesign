@@ -83482,3 +83482,138 @@ OPS_FACTION_MEMBERS_ONLY ()
 
 }
 
+SPIRE_COLLECTOR_SAY_KAMI (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_kami_00	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire n'est pas encore dressée : Kami $kami$, Karavan $karavan$, sur $goal$ lots nécessaires. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_kami_01	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire n'est pas encore dressée : Kami $kami$, Karavan $karavan$, sur $goal$ lots nécessaires. Il vous manque $missing$ pour un lot.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_kami_10	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_kami_11	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_kami_20	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+		spire_collector_say_kami_21	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+
+}
+
+SPIRE_COLLECTOR_SAY_KARAVAN (item mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing)
+{
+	(owner = 0 & missing = 0)
+		spire_collector_say_karavan_00	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire n'est pas encore dressée : Kami $kami$, Karavan $karavan$, sur $goal$ lots nécessaires. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+	(owner = 0 & missing > 0)
+		spire_collector_say_karavan_01	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire n'est pas encore dressée : Kami $kami$, Karavan $karavan$, sur $goal$ lots nécessaires. Il vous manque $missing$ pour un lot.]
+
+	(owner = 1 & missing = 0)
+		spire_collector_say_karavan_10	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+	(owner = 1 & missing > 0)
+		spire_collector_say_karavan_11	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+
+	(owner = 2 & missing = 0)
+		spire_collector_say_karavan_20	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+
+		spire_collector_say_karavan_21	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : $mat$ ou mieux, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_ONE ()
+{
+		spire_collector_answer_one	[Remettre un lot]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_MANY (int n, int form)
+{
+		spire_collector_answer_many	[Remettre $n$ lots]
+
+}
+
+SPIRE_COLLECTOR_ANSWER_NOT_NOW ()
+{
+		spire_collector_answer_not_now	[Pas maintenant]
+
+}
+
+SPIRE_COLLECTOR_NOT_ACTIVE ()
+{
+		spire_collector_not_active	[&CHK&Les spires sont en sommeil pour le moment. Revenez plus tard.]
+
+}
+
+SPIRE_COLLECTOR_NOT_OPEN ()
+{
+		spire_collector_not_open	[&CHK&Cette spire ne peut pas encore être dressée. Une spire voisine doit d'abord l'être.]
+
+}
+
+SPIRE_COLLECTOR_OTHER_SIDE ()
+{
+		spire_collector_other_side	[&CHK&Vous servez l'autre camp. Ce collecteur ne peut pas accepter vos matériaux.]
+
+}
+
+SPIRE_COLLECTOR_NO_SPIRE ()
+{
+		spire_collector_no_spire	[&CHK&Ce collecteur n'a aucune spire à servir.]
+
+}
+
+SPIRE_COLLECTOR_LIMIT (int points)
+{
+		spire_collector_limit	[&CHK&Points de faction gagnés aujourd'hui en remises : $points$. Revenez demain.]
+
+}
+
+SPIRE_HANDIN_MISSING (item mat, int quality, int missing)
+{
+		spire_handin_missing	[&CHK&Pas assez de $mat$ ou mieux, de qualité $quality$ ou plus : il en faut encore $missing$.]
+
+}
+
+SPIRE_HANDIN_REFUSED ()
+{
+		spire_handin_refused	[&CHK&La spire ne peut pas accepter vos matériaux pour le moment.]
+
+}
+
+SPIRE_HANDIN_DONE (int batches, int form, faction side, int total)
+{
+	(batches = 1)
+		spire_handin_done_one	[&SYS&Vous remettez 1 lot de matériaux. Vous avez maintenant $total$ points de faction avec $side.mda$ $side$.]
+
+		spire_handin_done_many	[&SYS&Vous remettez $batches$ lots de matériaux. Vous avez maintenant $total$ points de faction avec $side.mda$ $side$.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KAMI ()
+{
+		spire_handin_online_kami	[&SYS&La spire s'éveille ! Elle est dressée et les Kamis la tiennent.]
+
+}
+
+SPIRE_HANDIN_ONLINE_KARAVAN ()
+{
+		spire_handin_online_karavan	[&SYS&La spire s'éveille ! Elle est dressée et la Karavan la tient.]
+
+}
+
+SPIRE_HANDIN_OWNER_KAMI ()
+{
+		spire_handin_owner_kami	[&SYS&Votre don fait pencher la spire : elle appartient désormais aux Kamis.]
+
+}
+
+SPIRE_HANDIN_OWNER_KARAVAN ()
+{
+		spire_handin_owner_karavan	[&SYS&Votre don fait pencher la spire : elle appartient désormais à la Karavan.]
+
+}
+
