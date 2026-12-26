@@ -82026,3 +82026,33 @@ DYEING_DYED (item i, item d)
 
 }
 
+TELEPORTER_MOUNT_SENT (money m)
+{
+			[&SYS&Tu montura está en camino hacia ti. Te ha costado $m$ dappers.]
+
+}
+
+TELEPORTER_MOUNT_NONE ()
+{
+			[&CHK&No tienes montura.]
+
+}
+
+TELEPORTER_MOUNT_DEAD ()
+{
+			[&CHK&Tu montura está muerta.]
+
+}
+
+TELEPORTER_MOUNT_RIDDEN ()
+{
+			[&CHK&Estás montando tu montura. Desmonta primero.]
+
+}
+
+TELEPORTER_MOUNT_CANT ()
+{
+			[&CHK&Tu montura no puede ser enviada a ese destino.]
+
+}
+

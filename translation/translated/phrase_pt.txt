@@ -72911,3 +72911,33 @@ CARAVAN_LORE_MATIS_32 ()
 
 }
 
+TELEPORTER_MOUNT_SENT (money m)
+{
+			[&SYS&Your mount is on its way to you. It cost you $m$ dappers.]
+
+}
+
+TELEPORTER_MOUNT_NONE ()
+{
+			[&CHK&You have no mount.]
+
+}
+
+TELEPORTER_MOUNT_DEAD ()
+{
+			[&CHK&Your mount is dead.]
+
+}
+
+TELEPORTER_MOUNT_RIDDEN ()
+{
+			[&CHK&You are riding your mount. Get off it first.]
+
+}
+
+TELEPORTER_MOUNT_CANT ()
+{
+			[&CHK&Your mount cannot be sent to that destination.]
+
+}
+
