@@ -83693,3 +83693,33 @@ DYEING_DYED (item i, item d)
 
 }
 
+TELEPORTER_MOUNT_SENT (money m)
+{
+			[&SYS&Ваше ездовое животное уже идёт к вам. Это стоило вам $m$ дэпперов.]
+
+}
+
+TELEPORTER_MOUNT_NONE ()
+{
+			[&CHK&У вас нет ездового мектуба.]
+
+}
+
+TELEPORTER_MOUNT_DEAD ()
+{
+			[&CHK&Ваш ездовой мектуб мёртв.]
+
+}
+
+TELEPORTER_MOUNT_RIDDEN ()
+{
+			[&CHK&Вы едете на своём ездовом мектубе. Сначала спешьтесь.]
+
+}
+
+TELEPORTER_MOUNT_CANT ()
+{
+			[&CHK&Ваш ездовой мектуб не может быть отправлен в этот пункт назначения.]
+
+}
+

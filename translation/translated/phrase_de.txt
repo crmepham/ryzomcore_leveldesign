@@ -82562,3 +82562,33 @@ DYEING_DYED (item i, item d)
 
 }
 
+TELEPORTER_MOUNT_SENT (money m)
+{
+			[&SYS&Dein Reittier ist auf dem Weg zu dir. Das hat dich $m$ Dapper gekostet.]
+
+}
+
+TELEPORTER_MOUNT_NONE ()
+{
+			[&CHK&Du hast kein Reittier.]
+
+}
+
+TELEPORTER_MOUNT_DEAD ()
+{
+			[&CHK&Dein Reittier ist tot.]
+
+}
+
+TELEPORTER_MOUNT_RIDDEN ()
+{
+			[&CHK&Du reitest dein Reittier. Steige zuerst ab.]
+
+}
+
+TELEPORTER_MOUNT_CANT ()
+{
+			[&CHK&Dein Reittier kann nicht zu diesem Ziel geschickt werden.]
+
+}
+
