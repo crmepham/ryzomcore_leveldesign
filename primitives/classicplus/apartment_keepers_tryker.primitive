@@ -1,0 +1,499 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="9"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>apartment_keeper_entrances</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keeper_entrances_tryker</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>Building_template_Player_Tryker</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_TR_keeper_windermeer</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_TR_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_TR_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_TR_keeper_windermeer</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_TR_keeper_to_windermeer</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_TR_keeper_windermeer</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; windermeer apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_teleport</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_trigger</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>TT_TR_keeper_windermeer</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>pacs_trigger_id</NAME>
+          <STRING>100005</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_x</NAME>
+          <STRING>15670.249</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_y</NAME>
+          <STRING>-32917.081</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>arrival_room</NAME>
+            <STRING>room_template_TR_player_room</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>arrival_spawn_zone</NAME>
+            <STRING>spawn_inst_TR_pjroom</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>building_instance</NAME>
+            <STRING>building_instance_TR_keeper_windermeer</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>building_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>BD_TR_keeper_windermeer</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="15675.374700" Y="-32917.552537" Z="0.000000"/>
+        <ANGLE VALUE="4.113523"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_TR_keeper_windermeer</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the windermeer apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>Building_template_Player_Tryker</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_TR_keeper_crystabell</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_TR_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_TR_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_TR_keeper_crystabell</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_TR_keeper_to_crystabell</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_TR_keeper_crystabell</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; crystabell apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_teleport</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_trigger</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>TT_TR_keeper_crystabell</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>pacs_trigger_id</NAME>
+          <STRING>100006</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_x</NAME>
+          <STRING>17877.431</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_y</NAME>
+          <STRING>-31856.446</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>arrival_room</NAME>
+            <STRING>room_template_TR_player_room</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>arrival_spawn_zone</NAME>
+            <STRING>spawn_inst_TR_pjroom</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>building_instance</NAME>
+            <STRING>building_instance_TR_keeper_crystabell</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>building_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>BD_TR_keeper_crystabell</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="17882.076724" Y="-31858.662859" Z="0.000000"/>
+        <ANGLE VALUE="-2.523091"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_TR_keeper_crystabell</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the crystabell apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keepers_tryker</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="4"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>apartment_keepers</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="5"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_windermeer</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="6"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="15673.965433" Y="-32919.617475" Z="0.000000"/>
+            <ANGLE VALUE="0.971930"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_TR_keeper_windermeer</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>trha3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="7"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_crystabell</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="8"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="17880.039853" Y="-31860.112396" Z="0.000000"/>
+            <ANGLE VALUE="-5.664684"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_TR_keeper_crystabell</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>trha3</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="9"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>

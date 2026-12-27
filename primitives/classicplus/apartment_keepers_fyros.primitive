@@ -1,0 +1,447 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="9"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>apartment_keeper_entrances</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keeper_entrances_fyros</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>building_template_Player_Fyros</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_FY_keeper_dyron</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_FY_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_FY_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_FY_keeper_dyron</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_FY_keeper_to_dyron</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_FY_keeper_dyron</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; dyron apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="16574.600000" Y="-24593.200000" Z="0.000000"/>
+        <ANGLE VALUE="1.570797"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_FY_keeper_dyron</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the dyron apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>building_template_Player_Fyros</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_FY_keeper_thesos</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_FY_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_FY_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_FY_keeper_thesos</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_FY_keeper_to_thesos</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_FY_keeper_thesos</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; thesos apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_teleport</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_trigger</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>TT_FY_keeper_thesos</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>pacs_trigger_id</NAME>
+          <STRING>100002</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_x</NAME>
+          <STRING>19548.460</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_y</NAME>
+          <STRING>-26337.566</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>arrival_room</NAME>
+            <STRING>room_template_FY_player_room</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>arrival_spawn_zone</NAME>
+            <STRING>spawn_inst_FY_pjroom</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>building_instance</NAME>
+            <STRING>building_instance_FY_keeper_thesos</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>building_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>BD_FY_keeper_thesos</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="19553.569758" Y="-26338.188710" Z="0.000000"/>
+        <ANGLE VALUE="-2.199115"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_FY_keeper_thesos</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the thesos apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keepers_fyros</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="4"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>apartment_keepers</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="5"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_dyron</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="6"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="16572.500000" Y="-24593.000000" Z="0.000000"/>
+            <ANGLE VALUE="-1.570796"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_FY_keeper_dyron</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>fyha2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="7"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_thesos</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="8"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="19552.100294" Y="-26340.211252" Z="0.000000"/>
+            <ANGLE VALUE="-5.340708"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_FY_keeper_thesos</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>fyha2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="9"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>
