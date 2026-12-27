@@ -1,0 +1,499 @@
+<?xml version="1.0"?>
+<PRIMITIVES VERSION="1">
+  <ROOT_PRIMITIVE TYPE="CPrimNode">
+    <ALIAS LAST_GENERATED="9"/>
+    <CHILD TYPE="CPrimNode">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>apartment_keeper_entrances</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keeper_entrances_matis</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="1"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>building_template_Player_Matis</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_MA_keeper_davae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_MA_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_MA_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_MA_keeper_davae</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="2"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_MA_keeper_to_davae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_MA_keeper_davae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; davae apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_teleport</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_trigger</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>TT_MA_keeper_davae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>pacs_trigger_id</NAME>
+          <STRING>100003</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_x</NAME>
+          <STRING>4288.912</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_y</NAME>
+          <STRING>-4042.586</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>arrival_room</NAME>
+            <STRING>room_template_MA_player_room</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>arrival_spawn_zone</NAME>
+            <STRING>spawn_inst_MA_pjroom</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>building_instance</NAME>
+            <STRING>building_instance_MA_keeper_davae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>building_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>BD_MA_keeper_davae</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="4283.808561" Y="-4041.913036" Z="0.000000"/>
+        <ANGLE VALUE="-5.350524"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_MA_keeper_davae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the davae apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>building_template</NAME>
+          <STRING>building_template_Player_Matis</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>building_instance</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>default_exit_spawn</NAME>
+          <STRING>spawn_MA_keeper_avalae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_room</NAME>
+          <STRING>room_template_MA_player_room</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>keeper_arrival_spawn</NAME>
+          <STRING>spawn_inst_MA_pjroom</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>building_instance_MA_keeper_avalae</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="3"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>teleport_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>icon</NAME>
+            <STRING>Exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>TD_MA_keeper_to_avalae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>pets_allowed</NAME>
+            <STRING>false</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>place_name</NAME>
+            <STRING>exit</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>teleport_spawn_zone</NAME>
+            <STRING>spawn_MA_keeper_avalae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string_array">
+            <NAME>text_info</NAME>
+            <STRING>player room --&gt; avalae apartment keeper</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimNode">
+        <PROPERTY TYPE="string">
+          <NAME>auto_teleport</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_trigger</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>TT_MA_keeper_avalae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>pacs_trigger_id</NAME>
+          <STRING>100004</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_x</NAME>
+          <STRING>4898.941</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_y</NAME>
+          <STRING>-4455.984</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>walkin_radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>arrival_room</NAME>
+            <STRING>room_template_MA_player_room</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>arrival_spawn_zone</NAME>
+            <STRING>spawn_inst_MA_pjroom</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>building_instance</NAME>
+            <STRING>building_instance_MA_keeper_avalae</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>building_destination</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>BD_MA_keeper_avalae</STRING>
+          </PROPERTY>
+        </CHILD>
+      </CHILD>
+      <CHILD TYPE="CPrimPoint">
+        <PT X="4903.231068" Y="-4453.138593" Z="0.000000"/>
+        <ANGLE VALUE="-7.775441"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>teleport_spawn_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>spawn_MA_keeper_avalae</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>radius</NAME>
+          <STRING>1.5</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string_array">
+          <NAME>text_info</NAME>
+          <STRING>exit of the avalae apartment keeper</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>use_z</NAME>
+          <STRING>false</STRING>
+        </PROPERTY>
+      </CHILD>
+    </CHILD>
+    <CHILD TYPE="CPrimZone">
+      <PROPERTY TYPE="string">
+        <NAME>class</NAME>
+        <STRING>npc_manager</STRING>
+      </PROPERTY>
+      <PROPERTY TYPE="string">
+        <NAME>name</NAME>
+        <STRING>apartment_keepers_matis</STRING>
+      </PROPERTY>
+      <CHILD TYPE="CPrimAlias">
+        <ALIAS VALUE="4"/>
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>alias</STRING>
+        </PROPERTY>
+      </CHILD>
+      <CHILD TYPE="CPrimZone">
+        <PROPERTY TYPE="string">
+          <NAME>class</NAME>
+          <STRING>npc_zone</STRING>
+        </PROPERTY>
+        <PROPERTY TYPE="string">
+          <NAME>name</NAME>
+          <STRING>apartment_keepers</STRING>
+        </PROPERTY>
+        <CHILD TYPE="CPrimAlias">
+          <ALIAS VALUE="5"/>
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>alias</STRING>
+          </PROPERTY>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_davae</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="6"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4285.297808" Y="-4039.905016" Z="0.000000"/>
+            <ANGLE VALUE="-8.492117"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_MA_keeper_davae</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>maha2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="7"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_keeper_avalae</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="8"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="4903.427217" Y="-4455.630887" Z="0.000000"/>
+            <ANGLE VALUE="-10.917034"/>
+            <PROPERTY TYPE="string_array">
+              <NAME>chat_parameters</NAME>
+              <STRING>op : apartment_keeper : building_instance_MA_keeper_avalae</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string_array">
+              <NAME>equipment</NAME>
+              <STRING>CL: 3</STRING>
+              <STRING>CU: 3</STRING>
+              <STRING>ch: 0 1 2 3 4 5</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_keeper</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>maha2</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="9"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+      </CHILD>
+    </CHILD>
+  </ROOT_PRIMITIVE>
+</PRIMITIVES>
