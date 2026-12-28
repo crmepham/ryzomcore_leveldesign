@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="9"/>
+    <ALIAS LAST_GENERATED="11"/>
     <CHILD TYPE="CPrimNode">
       <PROPERTY TYPE="string">
         <NAME>class</NAME>
@@ -233,8 +233,8 @@
         </CHILD>
       </CHILD>
       <CHILD TYPE="CPrimPoint">
-        <PT X="19553.569758" Y="-26338.188710" Z="0.000000"/>
-        <ANGLE VALUE="-2.199115"/>
+        <PT X="19566.630000" Y="-26308.710000" Z="-2.700000"/>
+        <ANGLE VALUE="1.019272"/>
         <PROPERTY TYPE="string">
           <NAME>class</NAME>
           <STRING>teleport_spawn_zone</STRING>
@@ -332,7 +332,8 @@
             <ANGLE VALUE="-1.570796"/>
             <PROPERTY TYPE="string_array">
               <NAME>chat_parameters</NAME>
-              <STRING>op : apartment_keeper : building_instance_FY_keeper_dyron</STRING>
+              <STRING>op : player_caretaker : building_instance_FY_keeper_dyron</STRING>
+              <STRING>menu: MENU_WHOAMI WHOAMI_CARETAKER</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -350,7 +351,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>apartment_keeper</STRING>
+              <STRING>caretaker_dyron$fct_p_caretaker$</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -400,11 +401,12 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="19552.100294" Y="-26340.211252" Z="0.000000"/>
+            <PT X="19549.500000" Y="-26334.500000" Z="0.000000"/>
             <ANGLE VALUE="-5.340708"/>
             <PROPERTY TYPE="string_array">
               <NAME>chat_parameters</NAME>
-              <STRING>op : apartment_keeper : building_instance_FY_keeper_thesos</STRING>
+              <STRING>op : player_caretaker : building_instance_FY_keeper_thesos</STRING>
+              <STRING>menu: MENU_WHOAMI WHOAMI_CARETAKER</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -422,7 +424,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>apartment_keeper</STRING>
+              <STRING>caretaker_thesos$fct_p_caretaker$</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -430,6 +432,68 @@
             </PROPERTY>
             <CHILD TYPE="CPrimAlias">
               <ALIAS VALUE="9"/>
+              <PROPERTY TYPE="string">
+                <NAME>class</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+              <PROPERTY TYPE="string">
+                <NAME>name</NAME>
+                <STRING>alias</STRING>
+              </PROPERTY>
+            </CHILD>
+          </CHILD>
+        </CHILD>
+        <CHILD TYPE="CPrimNode">
+          <PROPERTY TYPE="string">
+            <NAME>class</NAME>
+            <STRING>npc_group</STRING>
+          </PROPERTY>
+          <PROPERTY TYPE="string">
+            <NAME>name</NAME>
+            <STRING>apartment_portal_thesos</STRING>
+          </PROPERTY>
+          <CHILD TYPE="CPrimAlias">
+            <ALIAS VALUE="10"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>alias</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimNode">
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_group_parameters</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>parameters</STRING>
+            </PROPERTY>
+          </CHILD>
+          <CHILD TYPE="CPrimPoint">
+            <PT X="19548.460000" Y="-26337.566000" Z="0.000000"/>
+            <ANGLE VALUE="6.100000"/>
+            <PROPERTY TYPE="string">
+              <NAME>class</NAME>
+              <STRING>npc_bot</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>is_stuck</NAME>
+              <STRING>true</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>name</NAME>
+              <STRING>apartment_portal_thesos</STRING>
+            </PROPERTY>
+            <PROPERTY TYPE="string">
+              <NAME>sheet_client</NAME>
+              <STRING>object_fx_apartment_lift</STRING>
+            </PROPERTY>
+            <CHILD TYPE="CPrimAlias">
+              <ALIAS VALUE="11"/>
               <PROPERTY TYPE="string">
                 <NAME>class</NAME>
                 <STRING>alias</STRING>
