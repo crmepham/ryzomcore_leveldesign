@@ -12631,10 +12631,22 @@ EGS_ENTER_FACTION_REGION (place region_name, faction f)
 
 }
 
+EGS_ENTER_FACTION_REGION_LEVELS (place region_name, faction f, int min, int max)
+{
+			[&ZON&Está en $region_name.da$ $region_name$ ($min$-$max$). Esta región está dominada por la facción $f$.]
+
+}
+
 // HASH_VALUE 062CB50A9010D642
 EGS_ENTER_NEUTRAL_REGION (place region_name)
 {
 			[&ZON&Estás en la región $region_name.da$ $region_name$. Esta región es neutral.]
+
+}
+
+EGS_ENTER_NEUTRAL_REGION_LEVELS (place region_name, int min, int max)
+{
+			[&ZON&Estás en la región $region_name.da$ $region_name$ ($min$-$max$). Esta región es neutral.]
 
 }
 
