@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PRIMITIVES VERSION="1">
   <ROOT_PRIMITIVE TYPE="CPrimNode">
-    <ALIAS LAST_GENERATED="9"/>
+    <ALIAS LAST_GENERATED="13"/>
     <CHILD TYPE="CPrimNode">
       <PROPERTY TYPE="string">
         <NAME>class</NAME>
@@ -89,60 +89,8 @@
           </PROPERTY>
         </CHILD>
       </CHILD>
-      <CHILD TYPE="CPrimNode">
-        <PROPERTY TYPE="string">
-          <NAME>auto_teleport</NAME>
-          <STRING>false</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>class</NAME>
-          <STRING>teleport_trigger</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>name</NAME>
-          <STRING>TT_ZO_keeper_jen_lai</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>pacs_trigger_id</NAME>
-          <STRING>100007</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_x</NAME>
-          <STRING>8733.965</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_y</NAME>
-          <STRING>-3751.982</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_radius</NAME>
-          <STRING>1.5</STRING>
-        </PROPERTY>
-        <CHILD TYPE="CPrimNode">
-          <PROPERTY TYPE="string">
-            <NAME>arrival_room</NAME>
-            <STRING>room_template_ZO_player_room</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>arrival_spawn_zone</NAME>
-            <STRING>spawn_inst_ZO_pjroom</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>building_instance</NAME>
-            <STRING>building_instance_ZO_keeper_jen_lai</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>class</NAME>
-            <STRING>building_destination</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>name</NAME>
-            <STRING>BD_ZO_keeper_jen_lai</STRING>
-          </PROPERTY>
-        </CHILD>
-      </CHILD>
       <CHILD TYPE="CPrimPoint">
-        <PT X="8729.566541" Y="-3754.656659" Z="0.000000"/>
+        <PT X="8712.073242" Y="-3633.026611" Z="0.000000"/>
         <ANGLE VALUE="1.610067"/>
         <PROPERTY TYPE="string">
           <NAME>class</NAME>
@@ -158,7 +106,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string_array">
           <NAME>text_info</NAME>
-          <STRING>exit of the jen_lai apartment keeper</STRING>
+          <STRING>exit of the jen_lai apartment: the messengers quarters door</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>use_z</NAME>
@@ -232,60 +180,8 @@
           </PROPERTY>
         </CHILD>
       </CHILD>
-      <CHILD TYPE="CPrimNode">
-        <PROPERTY TYPE="string">
-          <NAME>auto_teleport</NAME>
-          <STRING>false</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>class</NAME>
-          <STRING>teleport_trigger</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>name</NAME>
-          <STRING>TT_ZO_keeper_hoi_cho</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>pacs_trigger_id</NAME>
-          <STRING>100008</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_x</NAME>
-          <STRING>9573.983</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_y</NAME>
-          <STRING>-3431.444</STRING>
-        </PROPERTY>
-        <PROPERTY TYPE="string">
-          <NAME>walkin_radius</NAME>
-          <STRING>1.5</STRING>
-        </PROPERTY>
-        <CHILD TYPE="CPrimNode">
-          <PROPERTY TYPE="string">
-            <NAME>arrival_room</NAME>
-            <STRING>room_template_ZO_player_room</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>arrival_spawn_zone</NAME>
-            <STRING>spawn_inst_ZO_pjroom</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>building_instance</NAME>
-            <STRING>building_instance_ZO_keeper_hoi_cho</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>class</NAME>
-            <STRING>building_destination</STRING>
-          </PROPERTY>
-          <PROPERTY TYPE="string">
-            <NAME>name</NAME>
-            <STRING>BD_ZO_keeper_hoi_cho</STRING>
-          </PROPERTY>
-        </CHILD>
-      </CHILD>
       <CHILD TYPE="CPrimPoint">
-        <PT X="9568.937870" Y="-3430.422845" Z="0.000000"/>
+        <PT X="9522.646484" Y="-3408.621826" Z="0.000000"/>
         <ANGLE VALUE="0.863938"/>
         <PROPERTY TYPE="string">
           <NAME>class</NAME>
@@ -301,7 +197,7 @@
         </PROPERTY>
         <PROPERTY TYPE="string_array">
           <NAME>text_info</NAME>
-          <STRING>exit of the hoi_cho apartment keeper</STRING>
+          <STRING>exit of the hoi_cho apartment: the intendant quarters door</STRING>
         </PROPERTY>
         <PROPERTY TYPE="string">
           <NAME>use_z</NAME>
@@ -380,11 +276,12 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="8729.468390" Y="-3752.158586" Z="0.000000"/>
-            <ANGLE VALUE="-1.531526"/>
+            <PT X="8707.850000" Y="-3626.680000" Z="-82.450000"/>
+            <ANGLE VALUE="4.612905"/>
             <PROPERTY TYPE="string_array">
               <NAME>chat_parameters</NAME>
-              <STRING>op : apartment_keeper : building_instance_ZO_keeper_jen_lai</STRING>
+              <STRING>op : player_caretaker : building_instance_ZO_keeper_jen_lai</STRING>
+              <STRING>menu: MENU_WHOAMI WHOAMI_CARETAKER</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -402,7 +299,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>apartment_keeper</STRING>
+              <STRING>caretaker_jen_lai$fct_p_caretaker$</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
@@ -452,11 +349,12 @@
             </PROPERTY>
           </CHILD>
           <CHILD TYPE="CPrimPoint">
-            <PT X="9570.561490" Y="-3428.521831" Z="0.000000"/>
-            <ANGLE VALUE="-2.277655"/>
+            <PT X="9514.594000" Y="-3413.706000" Z="-81.545000"/>
+            <ANGLE VALUE="0.472800"/>
             <PROPERTY TYPE="string_array">
               <NAME>chat_parameters</NAME>
-              <STRING>op : apartment_keeper : building_instance_ZO_keeper_hoi_cho</STRING>
+              <STRING>op : player_caretaker : building_instance_ZO_keeper_hoi_cho</STRING>
+              <STRING>menu: MENU_WHOAMI WHOAMI_CARETAKER</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>class</NAME>
@@ -474,7 +372,7 @@
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>name</NAME>
-              <STRING>apartment_keeper</STRING>
+              <STRING>caretaker_hoi_cho$fct_p_caretaker$</STRING>
             </PROPERTY>
             <PROPERTY TYPE="string">
               <NAME>sheet_client</NAME>
