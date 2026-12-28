@@ -83553,77 +83553,77 @@ SPIRE_COMPONENT (int type)
 SPIRE_COLLECTOR_SAY_KAMI (dyn_string_id mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing, int link, int need)
 {
 	(owner = 0 & missing = 0 & need = 1)
-		spire_collector_say_kami_00_one	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_00_one	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 0 & missing = 0)
-		spire_collector_say_kami_00	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_00	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 0 & missing > 0 & need = 1)
-		spire_collector_say_kami_01_one	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_01_one	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Il vous manque $missing$ pour un lot.]
 
 	(owner = 0 & missing > 0)
-		spire_collector_say_kami_01	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_01	[Les Kamis font croître la spire avec les dons d'Atys. Aujourd'hui, ils demandent : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Il vous manque $missing$ pour un lot.]
 
 	(owner = 1 & missing = 0 & link = 0)
-		spire_collector_say_kami_10	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_10	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 1 & missing = 0 & link > 0)
-		spire_collector_say_kami_10l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_10l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 1 & missing > 0 & link = 0)
-		spire_collector_say_kami_11	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_11	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
 
 	(owner = 1 & missing > 0 & link > 0)
-		spire_collector_say_kami_11l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_11l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
 
 	(owner = 2 & missing = 0 & link = 0)
-		spire_collector_say_kami_20	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_20	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 2 & missing = 0 & link > 0)
-		spire_collector_say_kami_20l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_kami_20l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 2 & missing > 0 & link = 0)
-		spire_collector_say_kami_21	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_21	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
 
-		spire_collector_say_kami_21l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_kami_21l	[La spire boit ce que donne Atys. Rendez-lui ses dons, et sa vie coulera en vous. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
 }
 
 SPIRE_COLLECTOR_SAY_KARAVAN (dyn_string_id mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing, int link, int need)
 {
 	(owner = 0 & missing = 0 & need = 1)
-		spire_collector_say_karavan_00_one	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_00_one	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 0 & missing = 0)
-		spire_collector_say_karavan_00	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_00	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 0 & missing > 0 & need = 1)
-		spire_collector_say_karavan_01_one	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_01_one	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand 1 lot de plus aura été offert. Il vous manque $missing$ pour un lot.]
 
 	(owner = 0 & missing > 0)
-		spire_collector_say_karavan_01	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_01	[La Karavan de Jena dresse la spire avec ce que les voyageurs apportent. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire sera dressée quand $need$ lots de plus auront été offerts. Il vous manque $missing$ pour un lot.]
 
 	(owner = 1 & missing = 0 & link = 0)
-		spire_collector_say_karavan_10	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_10	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 1 & missing = 0 & link > 0)
-		spire_collector_say_karavan_10l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_10l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 1 & missing > 0 & link = 0)
-		spire_collector_say_karavan_11	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_11	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
 
 	(owner = 1 & missing > 0 & link > 0)
-		spire_collector_say_karavan_11l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_11l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et les Kamis la tiennent : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
 
 	(owner = 2 & missing = 0 & link = 0)
-		spire_collector_say_karavan_20	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_20	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 2 & missing = 0 & link > 0)
-		spire_collector_say_karavan_20l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
+		spire_collector_say_karavan_20l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Lots que vous pouvez encore remettre aujourd'hui : $left$. Dans votre sac : $have$.]
 
 	(owner = 2 & missing > 0 & link = 0)
-		spire_collector_say_karavan_21	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_21	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Il vous manque $missing$ pour un lot.]
 
-		spire_collector_say_karavan_21l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
+		spire_collector_say_karavan_21l	[La spire a faim de carburant. Nourrissez-la, et sa puissance est vôtre. Aujourd'hui, elle demande : matériaux de type « $mat$ » de cette terre, forés ou chassés, de classe fine à excellente, qualité $quality$ ou plus, $size$ par lot. La spire est dressée et la Karavan la tient : Kami $kami$, Karavan $karavan$. Les spires liées font compter chaque lot $link$% de plus. Il vous manque $missing$ pour un lot.]
 }
 
 SPIRE_COLLECTOR_ANSWER_ONE ()
@@ -83676,7 +83676,7 @@ SPIRE_COLLECTOR_LIMIT (int points)
 
 SPIRE_HANDIN_MISSING (dyn_string_id mat, int quality, int missing)
 {
-		spire_handin_missing	[&CHK&Pas assez de matériaux de type « $mat$ » de cette terre, de qualité $quality$ ou plus : il en faut encore $missing$.]
+		spire_handin_missing	[&CHK&Pas assez de matériaux de type « $mat$ » de cette terre, de classe fine à excellente et de qualité $quality$ ou plus : il en faut encore $missing$.]
 
 }
 
