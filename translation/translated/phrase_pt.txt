@@ -26858,7 +26858,49 @@ FORAGE_SOURCE_DEPLETED ()
 // HASH_VALUE 412CAB4305C0AFD1
 FORAGE_SOURCE_IMPACT_MODE (int m)
 {
-		Forage_source_impact_mode0 [&SYS&The fonte modo é  $m$   .]
+	(m = 0)
+			[&SYS&Aqui o risco de extração aumenta depressa e a vida da fonte diminui devagar.]
+
+	(m = 1)
+			[&SYS&Aqui o risco de extração aumenta de forma constante e a vida da fonte diminui devagar.]
+
+	(m = 2)
+			[&SYS&Aqui o risco de extração aumenta devagar e a vida da fonte diminui depressa.]
+
+	(m = 3)
+			[&SYS&Aqui o risco de extração aumenta de forma constante e a vida da fonte diminui depressa.]
+
+	(m = 4)
+			[&SYS&Aqui o risco de extração aumenta devagar e a vida da fonte diminui de forma constante.]
+
+	(m = 5)
+			[&SYS&Aqui o risco de extração aumenta depressa e a vida da fonte diminui de forma constante.]
+
+	(m = 11)
+			[&SYS&Esta é uma fonte tranquila: o risco de extração e a vida da fonte mudam devagar. Vigie primeiro o risco de extração.]
+
+	(m = 14)
+			[&SYS&Esta é uma fonte tranquila: o risco de extração e a vida da fonte mudam devagar. Vigie primeiro a vida da fonte.]
+
+	(m = 20)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui devagar.]
+
+	(m = 21)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui devagar.]
+
+	(m = 22)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui depressa.]
+
+	(m = 23)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui depressa.]
+
+	(m = 24)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui de forma constante.]
+
+	(m = 25)
+			[&SYS&Esta fonte é segura, não há risco de extração. Sua vida diminui de forma constante.]
+
+			[&SYS&Esta é uma fonte tranquila e segura: não há risco de extração e sua vida diminui devagar.]
 
 }
 

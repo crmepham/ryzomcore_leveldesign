@@ -29087,7 +29087,49 @@ FORAGE_SOURCE_DEPLETED ()
 // HASH_VALUE 412CAB4305C0AFD1
 FORAGE_SOURCE_IMPACT_MODE (int m)
 {
-		forage_source_impact_mode0	[&SYS&Der Status der Quelle liegt bei $m$.]
+	(m = 0)
+			[&SYS&Das Abbaurisiko steigt hier schnell, und die Quellenhaltbarkeit sinkt langsam.]
+
+	(m = 1)
+			[&SYS&Das Abbaurisiko steigt hier stetig, und die Quellenhaltbarkeit sinkt langsam.]
+
+	(m = 2)
+			[&SYS&Das Abbaurisiko steigt hier langsam, und die Quellenhaltbarkeit sinkt schnell.]
+
+	(m = 3)
+			[&SYS&Das Abbaurisiko steigt hier stetig, und die Quellenhaltbarkeit sinkt schnell.]
+
+	(m = 4)
+			[&SYS&Das Abbaurisiko steigt hier langsam, und die Quellenhaltbarkeit sinkt stetig.]
+
+	(m = 5)
+			[&SYS&Das Abbaurisiko steigt hier schnell, und die Quellenhaltbarkeit sinkt stetig.]
+
+	(m = 11)
+			[&SYS&Dies ist eine ruhige Quelle: Abbaurisiko und Quellenhaltbarkeit ändern sich langsam. Achte zuerst auf das Abbaurisiko.]
+
+	(m = 14)
+			[&SYS&Dies ist eine ruhige Quelle: Abbaurisiko und Quellenhaltbarkeit ändern sich langsam. Achte zuerst auf die Quellenhaltbarkeit.]
+
+	(m = 20)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt langsam.]
+
+	(m = 21)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt langsam.]
+
+	(m = 22)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt schnell.]
+
+	(m = 23)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt schnell.]
+
+	(m = 24)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt stetig.]
+
+	(m = 25)
+			[&SYS&Diese Quelle ist sicher, es besteht kein Abbaurisiko. Ihre Haltbarkeit sinkt stetig.]
+
+			[&SYS&Dies ist eine ruhige und sichere Quelle: Es besteht kein Abbaurisiko, und ihre Haltbarkeit sinkt langsam.]
 
 }
 
