@@ -82759,10 +82759,10 @@ SPIRE_COLLECTOR_SAY_KAMI (dyn_string_id mat, int quality, int size, int kami, in
 		spire_collector_say_kami_00	[Lo que entregas alza esta torre para los Kami. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 0 & missing > 0 & need = 1)
-		spire_collector_say_kami_01_one	[Lo que entregas alza esta torre para los Kami. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se haya ofrecido 1 lote más. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_01_one	[Lo que entregas alza esta torre para los Kami. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se haya ofrecido 1 lote más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 0 & missing > 0)
-		spire_collector_say_kami_01	[Lo que entregas alza esta torre para los Kami. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_01	[Lo que entregas alza esta torre para los Kami. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 1 & missing = 0 & link = 0)
 		spire_collector_say_kami_10	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
@@ -82771,10 +82771,10 @@ SPIRE_COLLECTOR_SAY_KAMI (dyn_string_id mat, int quality, int size, int kami, in
 		spire_collector_say_kami_10l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 1 & missing > 0 & link = 0)
-		spire_collector_say_kami_11	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_11	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 1 & missing > 0 & link > 0)
-		spire_collector_say_kami_11l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_11l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 2 & missing = 0 & link = 0)
 		spire_collector_say_kami_20	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
@@ -82783,9 +82783,9 @@ SPIRE_COLLECTOR_SAY_KAMI (dyn_string_id mat, int quality, int size, int kami, in
 		spire_collector_say_kami_20l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 2 & missing > 0 & link = 0)
-		spire_collector_say_kami_21	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_21	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
-		spire_collector_say_kami_21l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Te faltan $missing$ para un lote.]
+		spire_collector_say_kami_21l	[Lo que entregas fortalece a los Kami en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 }
 
 SPIRE_COLLECTOR_SAY_KARAVAN (dyn_string_id mat, int quality, int size, int kami, int karavan, int goal, int owner, int left, int have, int missing, int link, int need)
@@ -82797,10 +82797,10 @@ SPIRE_COLLECTOR_SAY_KARAVAN (dyn_string_id mat, int quality, int size, int kami,
 		spire_collector_say_karavan_00	[Lo que entregas alza esta torre para la Karavan de Jena. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 0 & missing > 0 & need = 1)
-		spire_collector_say_karavan_01_one	[Lo que entregas alza esta torre para la Karavan de Jena. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se haya ofrecido 1 lote más. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_01_one	[Lo que entregas alza esta torre para la Karavan de Jena. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se haya ofrecido 1 lote más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 0 & missing > 0)
-		spire_collector_say_karavan_01	[Lo que entregas alza esta torre para la Karavan de Jena. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_01	[Lo que entregas alza esta torre para la Karavan de Jena. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alzará cuando se hayan ofrecido $need$ lotes más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 1 & missing = 0 & link = 0)
 		spire_collector_say_karavan_10	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
@@ -82809,10 +82809,10 @@ SPIRE_COLLECTOR_SAY_KARAVAN (dyn_string_id mat, int quality, int size, int kami,
 		spire_collector_say_karavan_10l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 1 & missing > 0 & link = 0)
-		spire_collector_say_karavan_11	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_11	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 1 & missing > 0 & link > 0)
-		spire_collector_say_karavan_11l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_11l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y los Kami la tienen: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
 	(owner = 2 & missing = 0 & link = 0)
 		spire_collector_say_karavan_20	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
@@ -82821,9 +82821,9 @@ SPIRE_COLLECTOR_SAY_KARAVAN (dyn_string_id mat, int quality, int size, int kami,
 		spire_collector_say_karavan_20l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. En tu mochila: $have$.]
 
 	(owner = 2 & missing > 0 & link = 0)
-		spire_collector_say_karavan_21	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_21	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 
-		spire_collector_say_karavan_21l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Te faltan $missing$ para un lote.]
+		spire_collector_say_karavan_21l	[Lo que entregas fortalece a la Karavan de Jena en esta torre. Hoy recibo: materiales de tipo «$mat$» de esta tierra, extraídos o cazados, de clase Fino a Excelente, calidad $quality$ o más, $size$ por lote. La torre se alza y la Karavan la tiene: Kami $kami$, Karavan $karavan$. Las torres enlazadas hacen que cada lote cuente un $link$% más. Lotes que aún puedes entregar hoy: $left$. Te faltan $missing$ para un lote.]
 }
 
 SPIRE_COLLECTOR_ANSWER_ONE ()
