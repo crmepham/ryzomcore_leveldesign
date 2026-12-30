@@ -29661,7 +29661,49 @@ FORAGE_SOURCE_DEPLETED ()
 // HASH_VALUE 412CAB4305C0AFD1
 FORAGE_SOURCE_IMPACT_MODE (int m)
 {
-		forage_source_impact_mode0	[&SYS&La source est en mode $m$.]
+	(m = 0)
+			[&SYS&Ici, le risque d'extraction augmente rapidement et la vie de la source diminue lentement.]
+
+	(m = 1)
+			[&SYS&Ici, le risque d'extraction augmente régulièrement et la vie de la source diminue lentement.]
+
+	(m = 2)
+			[&SYS&Ici, le risque d'extraction augmente lentement et la vie de la source diminue rapidement.]
+
+	(m = 3)
+			[&SYS&Ici, le risque d'extraction augmente régulièrement et la vie de la source diminue rapidement.]
+
+	(m = 4)
+			[&SYS&Ici, le risque d'extraction augmente lentement et la vie de la source diminue régulièrement.]
+
+	(m = 5)
+			[&SYS&Ici, le risque d'extraction augmente rapidement et la vie de la source diminue régulièrement.]
+
+	(m = 11)
+			[&SYS&Cette source est paisible : le risque d'extraction et la vie de la source évoluent lentement. Surveillez d'abord le risque d'extraction.]
+
+	(m = 14)
+			[&SYS&Cette source est paisible : le risque d'extraction et la vie de la source évoluent lentement. Surveillez d'abord la vie de la source.]
+
+	(m = 20)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue lentement.]
+
+	(m = 21)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue lentement.]
+
+	(m = 22)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue rapidement.]
+
+	(m = 23)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue rapidement.]
+
+	(m = 24)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue régulièrement.]
+
+	(m = 25)
+			[&SYS&Cette source est sûre, il n'y a aucun risque d'extraction. Sa vie diminue régulièrement.]
+
+			[&SYS&Cette source est paisible et sûre : il n'y a aucun risque d'extraction et sa vie diminue lentement.]
 
 }
 

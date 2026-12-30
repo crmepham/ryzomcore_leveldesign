@@ -28771,7 +28771,49 @@ FORAGE_SOURCE_DEPLETED ()
 // HASH_VALUE 412CAB4305C0AFD1
 FORAGE_SOURCE_IMPACT_MODE (int m)
 {
-		forage_source_impact_mode0	[&SYS&The source mode is $m$.]
+	(m = 0)
+			[&SYS&Extraction risk rises quickly here, and source life drops slowly.]
+
+	(m = 1)
+			[&SYS&Extraction risk rises steadily here, and source life drops slowly.]
+
+	(m = 2)
+			[&SYS&Extraction risk rises slowly here, and source life drops quickly.]
+
+	(m = 3)
+			[&SYS&Extraction risk rises steadily here, and source life drops quickly.]
+
+	(m = 4)
+			[&SYS&Extraction risk rises slowly here, and source life drops steadily.]
+
+	(m = 5)
+			[&SYS&Extraction risk rises quickly here, and source life drops steadily.]
+
+	(m = 11)
+			[&SYS&This is a gentle source: extraction risk and source life change slowly. Watch the extraction risk first.]
+
+	(m = 14)
+			[&SYS&This is a gentle source: extraction risk and source life change slowly. Watch the source life first.]
+
+	(m = 20)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops slowly.]
+
+	(m = 21)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops slowly.]
+
+	(m = 22)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops quickly.]
+
+	(m = 23)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops quickly.]
+
+	(m = 24)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops steadily.]
+
+	(m = 25)
+			[&SYS&This source is safe, there is no extraction risk. Its life drops steadily.]
+
+			[&SYS&This is a gentle and safe source: there is no extraction risk, and its life drops slowly.]
 
 }
 
