@@ -27445,7 +27445,7 @@ FAME_CULT_NOT_GOOD_FOR_GUILD ()
 }
 
 // HASH_VALUE ECD981627BEB3DEC
-FAME_GAIN_CHAR (faction faction, int propagation_type, int points)
+FAME_GAIN_CHAR (faction faction, int propagation_type, literal points)
 {
 	(propagation_type = 0)
 		fame_gain_char	[You gain $points$ of fame with $faction.da$ $faction$]
@@ -27473,7 +27473,7 @@ FAME_GAIN_GUILD (faction faction, int propagation_type)
 }
 
 // HASH_VALUE 32BBF57BC1CDB105
-FAME_LOST_CHAR (faction faction, int propagation_type, int points)
+FAME_LOST_CHAR (faction faction, int propagation_type, literal points)
 {
 	(propagation_type = 0)
 		fame_lost_char	[You lost $points$ of fame with $faction.da$ $faction$]
